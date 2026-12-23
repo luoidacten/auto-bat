@@ -8,7 +8,9 @@
 |---|---|---|
 | **Nộ** — tích khi giao tranh, đầy thì bùng nổ | Boran · Wukong · Ariston | 2 rìu · gậy hai đầu · đại đao |
 | **Nội Năng** — tự hồi, tiêu để kích hoạt | Tsukiyo · Kazuki · Kip | vòng phi tiêu · song kiếm hai tốc độ · không có (dịch chuyển) |
-| **Combo** — chuỗi sự kiện ra đòn đặc biệt | Ryoma · Bạch Diệp · Joker | không có (kiếm khí) · vòng phi kiếm mọc thêm · tay bài 3 lá |
+| **Combo** — chuỗi sự kiện ra đòn đặc biệt | Ryoma · Diệp Thanh Phong · Mirage | không có (kiếm khí) · quạt sắt đổi hình theo dạng · 2 mảnh gương phản đạn |
+
+> Phụ lục (mục 12) còn 2 tướng combo đã thiết kế để làm sau: **Bạch Diệp** (vòng phi kiếm mọc thêm) và **Joker** (tay bài 3 lá).
 
 ---
 
@@ -247,7 +249,103 @@ Valerius đã có kiếm quay; ở đây tổng quát thành một hệ để 7 
 
 ---
 
-## 9. BẠCH DIỆP — Vạn kiếm *(Combo chuỗi + vũ khí mọc thêm)*
+## 9. DIỆP THANH PHONG — Thiết phiến ba dạng *(Combo nhịp gió)*
+| title | role | cost | hp | spd | bounce | knock | size | màu |
+|---|---|---|---|---|---|---|---|---|
+| Thiết phiến ba dạng | Nhịp chạm đổi dạng gió | 3 | 95 | 1.05 | 1 | 1.0 | 0.9 | `#7ad0b0` / `#1d5a4a` |
+
+**Vũ khí quay quanh:** 1 **quạt sắt**, hình dạng đổi theo dạng gió:
+| Dạng | Quạt | `len` | `turn` | `hit` | Chặn đạn |
+|---|---|---|---|---|---|
+| Thuận | Mở rộng như tấm khiên | 55 | 2.0s | 0.4 | Mọi đạn bay vào mặt quạt |
+| Bão Hòa | Xòe, quay nhanh tạo gió | 45 | 0.8s | 0.6 | Không |
+| Nghịch | Gập lại thành dao ngắn | 35 | 0.6s | 0.9 | Không |
+
+**Nội tại — Khí Áp Phong Vũ (combo theo nhịp)**
+- **Thước Gió** 0–100, bắt đầu 50.
+  - **Chạm tường: gió −15** (kéo về Thuận).
+  - **Chạm địch: gió +15** (đẩy về Nghịch).
+  - Bị chạm: không đổi.
+- Nên combo của Thanh Phong là **nhịp chạm**:
+  - Chạm tường liên tục thì về **Thuận**.
+  - Chạm địch liên tục thì sang **Nghịch**.
+  - Xen kẽ tường – địch thì giữ **Bão Hòa**.
+
+| Dạng | Hiệu ứng thường trực |
+|---|---|
+| **Thuận** (≤ 35) | +15% tốc. **Phong Hộ:** chặn trọn 1 cú chạm mỗi 8s. Mỗi lần chạm tường bắn 1 lốc nhỏ vào địch, ×0.6 Dame, chậm 20% 1s |
+| **Bão Hòa** (36–64) | **Gió Mê:** mỗi đòn trúng +1 tầng lên địch (4s); đủ 3 tầng thì **ngủ 1s** (mỗi mục tiêu 1 lần / 8s; đòn đánh thức ×1.2). Mỗi 5s, lần chạm kế phóng 3 luồng lốc hất văng, choáng 0.4s |
+| **Nghịch** (≥ 65) | **+20% sát thương**, lực hút về địch mạnh gấp đôi. Mỗi 5s **Đột Kích**: lao tốc ×2.5 vào địch, ×1.5 Dame |
+
+**Đòn chuyển dạng (combo finisher)** — ra ngay khi thước gió **bước sang dạng mới**:
+| Chuyển sang | Đòn | Hiệu ứng |
+|---|---|---|
+| → Thuận | **Vực Xoáy** | Tại chỗ chạm tường vừa rồi mở vực xoáy bán kính 110 trong 1.5s: hút và giữ chân địch, mỗi 0.25s ×0.1 Dame |
+| → Bão Hòa | **Khí Áp Bộc Phá** | Nổ quanh mình đẩy 400, xóa chậm và trói trên người |
+| → Nghịch | **Đâm Sau Lưng** | Dịch chuyển ra sau lưng địch, đâm ×1.5 Dame (tính chí mạng) |
+
+| | 1 | 2 | 3 |
+|---|---|---|---|
+| **A** | **Toàn Phong Quy** — mỗi lần chạm tường phóng thêm 1 lốc thẳng theo hướng bật, ×1 Dame. Ở Thuận: lốc lớn, cuối đường mở Vực Xoáy nhỏ. Ở Nghịch: Thanh Phong lướt theo lốc | **Bát Diện Phong Trận** — mỗi lần chạm địch: sóng gió 360° đẩy 400. Ở Bão Hòa: địch bị đẩy mà đập tường thì choáng 0.8s | **Thiết Phiến** — quạt dài thêm 40% và chặn đạn ở **cả ba dạng** |
+| **B** | **Mê Tung Phong Vực** — cứ 3 lần bị chạm, đòn theo dạng: Thuận hút địch vào giữa + mù và câm lặng 1.2s · Bão Hòa tàng hình 1s, lướt 200, để lốc hất ở điểm cuối · Nghịch lướt xuyên 250 rồi sét giáng ×1.4 | **Nghịch Chuyển Canh Khí** — cứ 3 lần đổi dạng: lật thước gió (gió = 100 − gió), đổi dạng ngay và hồi 6 máu | **Phong Hộ Tái Sinh** — Phong Hộ hồi 5s thay 8s và dùng được ở mọi dạng |
+| **C** | **Cơn Gió Đưa Giấc** — mỗi 12s: vùng bão bán kính 170 quanh địch 4s, chậm 50%; địch ở trong đủ 1.5s thì **ngủ 1.2s**, đòn đánh thức ×1.5 | **Tuyệt Ảnh Ám Sát** — khóa Nghịch vĩnh viễn: luôn +30% sát thương và Đột Kích mỗi 4s, nhưng mất mọi đòn chuyển dạng | **Tâm Bão** — sau 5s: ở Bão Hòa miễn bị đẩy và giảm 15% sát thương nhận |
+
+**P:** `dmg:2.2, wind0:50, windW:15, windH:15, calmAt:35, revAt:65, fanCalm:[55,2,.4], fanStorm:[45,.8,.6], fanRev:[35,.6,.9], calmSpd:.15, guardT:8, calmGust:.6, calmSl:.2, mistN:3, mistT:4, sleep:1, sleepCd:8, wake:1.2, stormT:5, stormStun:.4, revX:.2, revPull:2, raidT:5, raidSpd:2.5, raidX:1.5, vortexR:110, vortexT:1.5, vortexTick:.1, burstPush:400, backX:1.5, gustX:1, ringPush:400, wallStun:.8, fanLen:1.4, mazeN:3, mazeBlind:1.2, mazeDash:200, mazeBolt:1.4, flipN:3, flipHeal:6, guardT2:5, lullT:12, lullR:170, lullDur:4, lullSl:.5, lullIn:1.5, lullSleep:1.2, lullWake:1.5, lockX:.3, lockRaid:4, eyeT:5, eyeRed:.15`
+
+- **Nguồn:** nội tại ← Khí Áp Phong Vũ (bản cũ S1 kéo −17.5, S2 đẩy +17.5; nay chạm tường kéo, chạm địch đẩy) · đòn chuyển dạng ← luật "shift" bản cũ (dùng ở Bão Hòa thì ra hiệu ứng dạng mới) · A1 ← S1 Toàn Phong Quy · A2 ← S2 Bát Diện Phong Trận · B1 ← S3 Mê Tung Phong Vực · B2 ← chiêu phụ Nghịch Chuyển Canh Khí · C1 ← S4 Cơn Gió Đưa Giấc · C2 ← nhánh Tuyệt Ảnh Ám Sát · C3 ← nhánh Tâm Bão Bất Khả Xâm Phạm · A3, B3 ← cây tiến hóa.
+- **Ghi chú:** thước gió phải hiện rõ dưới bóng, có 3 vùng màu (Thuận lam nhạt, Bão Hòa xanh lá, Nghịch cam). Khắc chế Thanh Phong: bóng không cho chạm tường liên tục (bóng to ép giữa sân) làm Thanh Phong kẹt ở Nghịch, đánh gần với bóng trâu.
+
+---
+
+## 10. MIRAGE — Gương ảo thuật *(Combo chuỗi 3 bước)*
+| title | role | cost | hp | spd | bounce | knock | size | màu |
+|---|---|---|---|---|---|---|---|---|
+| Gương ảo thuật | Đặt – Găm – Đổi, rồi Hộp Tử Thần | 3 | 85 | 1.1 | 1 | 0.9 | 0.9 | `#e0b0ff` / `#3a2060` |
+
+> Tên trong game: **Mirage**. Hình tượng tấm gương: vũ khí là hai mảnh gương phản đạn, ảo ảnh là những tấm gương đứng trên sân.
+
+**Vũ khí quay quanh:** 2 **mảnh gương** đối xứng, `len` 50, `turn` 1.3s, `hit` 0.5.
+- **Phản đạn:** đạn địch chạm mặt gương thì bay ngược lại kẻ bắn (đổi phe). Khác khiên Valerius ở chỗ không chặn mà trả lại.
+
+**Nội tại — Ảo Thuật Ba Nhịp (combo đúng thứ tự)**
+1. **Đặt** — chạm tường: để lại một **Ảo Ảnh** đứng yên tại chỗ 6s (tối đa 2). Ảo ảnh có 15 máu, đạn tự ngắm của địch có thể nhắm nhầm vào nó *(hệ bóng giả của Alice, bản đứng yên)*.
+2. **Găm** — chạm địch: găm **Ảo Ấn** lên địch 5s.
+3. **Đổi** — bị chạm: **đổi chỗ** với ảo ảnh xa địch nhất (thoát khỏi kẻ vừa húc).
+- Làm đủ **Đặt → Găm → Đổi đúng thứ tự trong 5s**: **Màn Ảo Thuật**. **Hộp Tử Thần** hiện quanh địch, cảnh báo 1.2s, bán kính 150, rồi nổ ×4 Dame và choáng 1s. Địch đang mang Ảo Ấn chịu thêm ×1.5.
+- Sai thứ tự thì chuỗi xóa. Riêng nhịp **Đặt** luôn mở chuỗi mới.
+- Giao diện hiện 3 ô nhịp cạnh bóng (Đặt / Găm / Đổi) sáng dần lên, để người xem đếm cùng.
+
+| | 1 | 2 | 3 |
+|---|---|---|---|
+| **A** | **Tàn Ảnh Lướt Xuyên** — mỗi lần chạm tường: lướt tốc ×2 trong 0.4s, **xuyên qua** địch nếu trên đường (×1 Dame). Xuyên qua tính là nhịp **Găm** | **Phi Dao Hoán Vị** — mỗi 4s ném phi dao vào địch (×0.8, tính là nhịp **Găm**). Nhịp **Đổi** có thể đổi chỗ với **địch đang cắm dao** thay vì với ảo ảnh, kèm choáng 1s | **Gương Vỡ** — ảo ảnh bị phá thì vỡ nổ ×1.5 Dame quanh 110 |
+| **B** | **Hộp Tử Thần Lớn** — Màn Ảo Thuật rộng thêm 40%, ×5 Dame | **Biến Ảnh** — cứ 3 lần chạm tường: ảo ảnh tồn tại 10s, tối đa 3 | **Gương Phản Chiếu** — cứ 2 viên đạn bị gương phản lại: viên kế tiếp phản ×2 sát thương |
+| **C** | **Phân Thân Hoàn Hảo** — mỗi 15s: phân thân mang 50% chỉ số trong 6s, tự đánh và **tự làm chuỗi 3 nhịp riêng** | **Đại Thoát Hiểm** — lần đầu dưới 25% máu: miễn sát thương 2s, dịch chuyển 250, đặt 3 ảo ảnh | **Ảo Thuật Nhanh** — sau 6s: chuỗi giữ 8s và **không cần đúng thứ tự** |
+
+**P:** `dmg:2.2, mirN:2, mirLen:50, mirTurn:1.3, mirHit:.5, illT:6, illMax:2, illHp:15, markT:5, chainT:5, boxWarn:1.2, boxR:150, boxX:4, boxStun:1, markX:1.5, phase:2, phaseT:.4, phaseX:1, knifeT:4, knifeX:.8, swapStun:1, shatter:1.5, shatterR:110, boxR2:1.4, boxX2:5, longN:3, illT2:10, illMax2:3, reflN:2, reflX:2, cloneT:15, clonePct:.5, cloneDur:6, escAt:.25, escSafe:2, escTp:250, escN:3, fastT:6, chainT2:8`
+
+- **Nguồn:** nội tại ← Biến Ảnh (đặt ảo ảnh tĩnh, đổi chỗ) + Đòn Đánh Ảo Ấn + S3 Hộp Tử Thần · A1 ← S1 Tàn Ảnh Lướt Xuyên · A2 ← S2 Phi Dao Hoán Vị · B2 ← chiêu phụ Biến Ảnh (giữ lâu, nhiều ảo ảnh hơn) · C1 ← S4 Phân Thân Hoàn Hảo · C2 ← nội tại Đại Thoát Hiểm · gương phản đạn ← mới, theo chủ đề gương · A3, B1, B3, C3 ← cây tiến hóa.
+- **Ghi chú:** Mirage cố tình **để bị chạm** ở nhịp cuối, nên mạnh trước bóng húc liên tục (Koda, Borg) và yếu trước bóng đánh xa không chạm. Với đối thủ đánh xa, chọn A2 vì phi dao làm được nhịp Găm từ xa và đổi chỗ với địch thay cho bị chạm. Gương phản đạn làm Mirage cũng khắc chế được Elara và Zero.
+
+## 11. Thứ tự dựng đề xuất
+| Bước | Việc | Lý do |
+|---|---|---|
+| 1 | Hệ **vũ khí quay quanh** tổng quát (mục 1.1), chuyển kiếm Valerius sang hệ mới | 7 tướng dùng chung; luật "gạt vũ khí" làm game đẹp hơn ngay cả với tướng cũ |
+| 2 | **Wukong** | Thử hệ Nộ + gậy hai đầu + chặn đạn |
+| 3 | **Boran**, **Ariston** | Nộ tấn công và Nộ phòng thủ |
+| 4 | Hệ **Nội Năng** (mục 1.3) + **Kip** | Kip đơn giản nhất nhóm Nội Năng |
+| 5 | **Kazuki**, **Tsukiyo** | Nội Năng có nhịp, có ba nhánh |
+| 6 | Hệ **combo** (mục 1.4) + **Ryoma** | 4 cặp, dễ hiểu nhất |
+| 7 | **Mirage** | Chuỗi 3 nhịp, dùng lại hệ bóng giả (bản đứng yên) và vũ khí phản đạn |
+| 8 | **Diệp Thanh Phong** | Phức tạp nhất: quạt đổi hình theo dạng, 3 đòn chuyển dạng |
+| sau | Bạch Diệp, Joker (phụ lục) | Đã thiết kế, xếp sau |
+
+Mỗi tướng xong: thêm vào `HEROES` ở `server.py`, vẽ mặt trong `art.js`, chạy `bal()`.
+
+---
+
+## 12. Phụ lục — tướng combo dự phòng (đã thiết kế, làm sau)
+
+### 12.1. BẠCH DIỆP — Vạn kiếm *(Combo chuỗi + vũ khí mọc thêm)*
 | title | role | cost | hp | spd | bounce | knock | size | màu |
 |---|---|---|---|---|---|---|---|---|
 | Vạn kiếm | Càng nảy liên tục càng nhiều kiếm | 3 | 90 | 1.0 | 1 | 0.9 | 0.9 | `#bfe8ff` / `#264a66` |
@@ -275,7 +373,7 @@ Valerius đã có kiếm quay; ở đây tổng quát thành một hệ để 7 
 
 ---
 
-## 10. JOKER — Tay bài bịp *(Combo tay bài)*
+### 12.2. JOKER — Tay bài bịp *(Combo tay bài)*
 | title | role | cost | hp | spd | bounce | knock | size | màu |
 |---|---|---|---|---|---|---|---|---|
 | Tay bài bịp | Rút 3 lá, đánh ra theo bộ | 3 | 90 | 1.05 | 1 | 1.0 | 0.9 | `#7ee07e` / `#3d1a5c` |
@@ -311,19 +409,3 @@ Valerius đã có kiếm quay; ở đây tổng quát thành một hệ để 7 
 
 - **Nguồn:** nội tại ← Bịp Bợm (4 chất, Ấn Mặt Trời / Mặt Trăng, Giả Ngây Ngô, luôn giữ 1 lá) · A1 ← S1 Phi Bài Sắc Cạnh · A2 ← S2 Rút Bài May Rủi · B1 ← S3 Tráo Bài · C1 ← S4 Ván Cờ Đổi Chiều · combo bộ bài ← mới (lấy cảm hứng từ bài tây, hợp chủ đề nhà cái của dự án) · A3, B2, B3, C2, C3 ← cây tiến hóa.
 - **Ghi chú:** tướng ngẫu nhiên nhất, hợp để xem và đặt cược. Cần hiệu ứng "lật bài" rõ khi đánh tay bài: 3 lá bay ra, hiện tên bộ ("THÙNG BÍCH!"). Tráo Sinh Mệnh có giới hạn 25% để không lật kèo quá vô lý.
-
----
-
-## 11. Thứ tự dựng đề xuất
-| Bước | Việc | Lý do |
-|---|---|---|
-| 1 | Hệ **vũ khí quay quanh** tổng quát (mục 1.1), chuyển kiếm Valerius sang hệ mới | 7 tướng dùng chung; luật "gạt vũ khí" làm game đẹp hơn ngay cả với tướng cũ |
-| 2 | **Wukong** | Thử hệ Nộ + gậy hai đầu + chặn đạn |
-| 3 | **Boran**, **Ariston** | Nộ tấn công và Nộ phòng thủ |
-| 4 | Hệ **Nội Năng** (mục 1.3) + **Kip** | Kip đơn giản nhất nhóm Nội Năng |
-| 5 | **Kazuki**, **Tsukiyo** | Nội Năng có nhịp, có ba nhánh |
-| 6 | Hệ **combo** (mục 1.4) + **Ryoma** | 4 cặp, dễ hiểu nhất |
-| 7 | **Bạch Diệp** | Combo chuỗi + vòng kiếm mọc thêm |
-| 8 | **Joker** | Ngẫu nhiên nhiều nhất, cân bằng sau cùng |
-
-Mỗi tướng xong: thêm vào `HEROES` ở `server.py`, vẽ mặt trong `art.js`, chạy `bal()`.
