@@ -146,6 +146,8 @@ Năm tướng Elara, Borg, Valerius, Ignatius, Death đã có đặc tả chi ti
 
 ## 5. Mẫu chuyển đổi tướng (3 tướng làm mẫu + khung cho AI làm tiếp)
 
+> ⚠ **Đã thay bằng `bong/TUONG_MAU.md`** (thang Classic: 100 máu, Dame 1, tiến hóa A / B / C). Mục 5 dưới đây dùng chỉ số bản cũ, chỉ giữ để tham khảo cách đọc chiêu; khi làm tướng mới hãy theo `TUONG_MAU.md`.
+
 > Mục này chỉ làm **mẫu**: 3 tướng hoàn chỉnh (Elara, Borg, Ignatius), cùng luật và khung trống.
 > 37 tướng còn lại do AI khác làm theo đúng luật 5.2 và khung 5.3, dựa trên `NHAN_VAT.md` và `unity/TUONG_DAU_TIEN.md`.
 > Mọi con số có nhãn [CHỈNH ĐƯỢC] là điểm xuất phát, sẽ cân bằng lại sau khi chơi thử.
