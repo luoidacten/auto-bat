@@ -1,4 +1,4 @@
-# BG — 3 TƯỚNG HOÀN TOÀN MỚI: HARIKA · HAKARI · DRACULA
+# BG — 4 TƯỚNG HOÀN TOÀN MỚI: HARIKA · HAKARI · DRACULA · BATTER
 
 > Bản hướng dẫn thiết kế, không có code. Thang số theo `js/heroes.js` của BG (máu 80–140, Dame gốc 1.6–3.4, sân 640, bán kính bóng chuẩn 54).
 > Nội tại cốt lõi theo ý tưởng của bạn; phần còn lại (chỉ số, tiến hóa A/B/C, con số) do tôi thiết kế.
@@ -9,6 +9,7 @@
 | **Harika** | Đao phủ: chậm, nặng, một nhát chí mạng | **Trảm** — cứ 3s cảnh báo vùng trước mặt 2s rồi chém cực mạnh, gây **Đánh Văng** |
 | **Hakari** | Kiếm khách: nhanh, chém liên tục | **Liên Trảm** — có địch trong vùng trước mặt thì chém liên tục |
 | **Dracula** | Ma cà rồng: cắn bằng đầu có răng, bám và hút | **Hút Máu** — chạm địch bằng đầu có răng thì bám dính, hút máu liên tục 3s |
+| **Batter** | Cầu thủ đánh bóng: chờ bị chạm rồi phản đòn | **Đánh Bóng** — bị chạm thì vào thế gậy, sau 5s vung cực mạnh như Harika (Đánh Văng) |
 
 Harika và Hakari là cặp chị em, tên gần nhau, lối đánh đối lập nhau (một nhát cực nặng ↔ ngàn nhát nhẹ). Khi bốc gacha ra cả hai, người chơi được chọn một bóng nặng hoặc một bóng nhanh.
 
@@ -133,17 +134,51 @@ Bóng hiện chỉ có vận tốc. Ba tướng này cần một **hướng mặ
 
 ---
 
-## 5. Đối đầu đáng xem
+## 5. BATTER — Cầu thủ đánh bóng *(phản đòn bằng gậy)*
+| title | role | cost | hp | spd | bounce | knock | size | màu |
+|---|---|---|---|---|---|---|---|---|
+| Cầu thủ đánh bóng | Bị chạm thì vào thế gậy, vung văng | 3 | 115 | 0.95 | 1 | 1.3 | 1.05 | `#f2f2f2` / `#1f3fa8` |
+
+**Hướng mặt:** bình thường theo hướng bay. Trong **Thế Gậy**, mặt khóa về kẻ vừa chạm, xoay 300°/giây. Mặt trước vẽ cây gậy bóng chày.
+
+**Nội tại — Đánh Bóng**
+- Bị bóng địch chạm (khi chưa ở Thế Gậy, hồi 2s) → vào **Thế Gậy**:
+  - Tốc bóng −50%.
+  - Hiện **vùng cảnh báo** hình nón trước mặt (bán kính 170, góc 110°), hướng về kẻ vừa chạm; khóa hướng ở 0.5s cuối.
+  - **Sau 5s:** vung gậy cực mạnh — **×4 Dame + Đánh Văng** (cùng hiệu ứng của Harika, mục 1.3).
+- **Tích lực:** mỗi lần bị chạm thêm trong Thế Gậy, cú vung mạnh thêm 10% (tối đa +50%).
+- Chạm địch bình thường: ×0.7 Dame.
+- Khác Harika: Harika chém theo nhịp đều 3s; Batter **chờ bị đánh** rồi mới phản đòn, nên là tướng phản công.
+
+| | 1 | 2 | 3 |
+|---|---|---|---|
+| **A** | **Mắt Tinh** — trong Thế Gậy, bóng địch **đi vào vùng cảnh báo** thì vung **ngay** (0.15s), không chờ hết 5s. Cú vung này **chuẩn hơn**: hướng văng tự chỉnh về **tường gần nhất của nạn nhân** (chắc chắn đập vật thể) và ×4.5 Dame | **Đánh Bật Đạn** — cú vung trúng đạn địch trong vùng thì đánh ngược lại kẻ bắn, ×2 sát thương | **Gậy Sắt** — cú vung ×5 Dame, nhưng Thế Gậy kéo dài 6s |
+| **B** | **Dồn Lực** — mỗi lần bị chạm trong Thế Gậy: +15% lực vung (tối đa +60%) và Thế Gậy ngắn đi 1s | **Chặn Bóng** — cứ 3 lần chạm tường: vung nhẹ không cần vào thế, ×1.5 Dame, đẩy 400 (không Đánh Văng) | **Chạy Gôn** — sau mỗi cú vung trúng: +40% tốc 2s và hồi 5 máu |
+| **C** | **Home Run** — mỗi 12s: cú vung kế Đánh Văng siêu mạnh, đập vật thể mất 18% máu tối đa thay 10% | **Ngôi Sao Sân Bóng** — sau 6s: Thế Gậy chỉ còn 3s | **Tự Ném Tự Đánh** — mỗi 8s ném một quả bóng chày vào địch, ×1.2 Dame, choáng 0.3s; quả bóng nảy về trong vùng gậy thì Batter đánh lại lần nữa ×2 |
+
+**P:** `dmg:2.5, stanceCd:2, stanceSlow:.5, R:170, deg:110, lock:.5, turn:300, stanceT:5, swingX:4, stackX:.1, stackMax:.5, body:.7, eyeDelay:.15, eyeX:4.5, reflX:2, ironX:5, ironT:6, loadX:.15, loadMax:.6, loadCut:1, buntN:3, buntX:1.5, buntPush:400, runSpd:.4, runT:2, runHeal:5, homerT:12, homerPct:.18, starT:6, starStance:3, pitchT:8, pitchX:1.2, pitchStun:.3, rebatX:2`
+
+- **Nguồn:** hoàn toàn mới, theo ý tưởng của bạn. Dùng lại vùng cảnh báo (1.2) và Đánh Văng (1.3) của Harika, nên dựng ngay sau Harika gần như không tốn thêm hệ thống.
+- **Ghi chú cân bằng:**
+  - Không có A1 thì 5s chờ khá lâu, đối thủ có nhiều thời gian né khỏi vùng; đó là lý do A1 Mắt Tinh mạnh. Nếu chơi thử thấy bản gốc quá thụ động, rút thời gian thế gậy (`stanceT`) xuống 3s trước khi đụng các số khác.
+  - Batter khắc chế bóng chuyên húc (Koda, Borg, Dracula): húc vào là tự kích hoạt thế gậy.
+  - Batter yếu trước bóng đánh xa không bao giờ chạm (Elara, Zero), trừ khi chọn A2 Đánh Bật Đạn.
+- **Đối đầu đáng xem:** Batter vs Harika (hai vùng cảnh báo, ai vung trước?), Batter vs Dracula (bám vào Batter là tự kích thế gậy, Đánh Văng gỡ Dracula ra).
+
+---
+
+## 6. Đối đầu đáng xem
 | Cặp | Vì sao hay |
 |---|---|
 | Harika vs Dracula | Dracula muốn bám sát, Harika muốn địch đứng trước mặt 2s. Ai bắt được nhịp của ai? |
 | Hakari vs Valerius | Ngàn nhát nhẹ gặp khiên chặn và phản kích |
 | Dracula vs Koda (nhánh mới) | Hai bóng cùng biết cắn giữ, nhưng một bên hồi máu, một bên gây chảy máu |
 | Harika vs Lyra | Cả hai đẩy địch vào tường; Đánh Văng 10% máu vs Đập Tường ×1.5 |
+| Batter vs Harika | Hai vùng cảnh báo cùng lúc, ai vung trước thì người kia bay |
 
 ---
 
-## 6. KODA — nhánh mới "Cắn Giữ"
+## 7. KODA — nhánh mới "Cắn Giữ"
 Theo yêu cầu: Koda có khả năng bám như Dracula ở một nhánh, nhưng **gây chảy máu thay vì hút máu**, để hai tướng không trùng nhau.
 
 **Đổi lựa chọn C2 của Koda:** *Mùi Máu Tươi* → **Cắn Giữ**
@@ -157,13 +192,14 @@ Lý do chọn C2: *Mùi Máu Tươi* hiện chỉ là tăng số (cú phóng nha
 
 ---
 
-## 7. Thứ tự dựng
+## 8. Thứ tự dựng
 | Bước | Việc |
 |---|---|
 | 1 | Hệ **hướng mặt** (1.1) và **vùng trước mặt + cảnh báo** (1.2) |
 | 2 | **Hakari** — dùng vùng trước mặt, chưa cần hiệu ứng mới |
 | 3 | Hiệu ứng **Đánh Văng** (1.3) + **Harika** |
-| 4 | Hệ **bám dính** (1.4) + **Dracula** |
-| 5 | Nhánh **Cắn Giữ** cho Koda (dùng lại hệ bám) |
+| 4 | **Batter** — dùng lại vùng cảnh báo và Đánh Văng của Harika |
+| 5 | Hệ **bám dính** (1.4) + **Dracula** |
+| 6 | Nhánh **Cắn Giữ** cho Koda (dùng lại hệ bám) |
 
-Mỗi tướng xong: thêm vào `HEROES` ở `server.py`, vẽ mặt trong `art.js` (Harika: đại kiếm; Hakari: katana; Dracula: răng nanh), chạy `bal()`.
+Mỗi tướng xong: thêm vào `HEROES` ở `server.py`, vẽ mặt trong `art.js` (Harika: đại kiếm; Hakari: katana; Dracula: răng nanh; Batter: gậy bóng chày), chạy `bal()`.
