@@ -1,0 +1,136 @@
+# BG — DANH SÁCH TOÀN BỘ TƯỚNG THEO LỐI ĐÁNH
+
+> Tổng hợp **27 tướng**: 6 đã có trong game, 21 đã thiết kế.
+> Nguồn: `js/heroes.js` của BG (đang có), `TUONG_DOT2.md`, `TUONG_DOT3.md`, `TUONG_MOI.md` (đã thiết kế).
+
+| Trạng thái | Số tướng | Tướng |
+|---|---|---|
+| ✅ Đang có trong game | 6 | Classic, Elara, Valerius, Koda, Ignatius, Florian |
+| 📐 Đợt 2 (`TUONG_DOT2.md`) | 6 | Roxie, Alice, Lyra, Borg, Aria, Zero |
+| 📐 Đợt 3 (`TUONG_DOT3.md`) | 9 | Boran, Wukong, Ariston, Tsukiyo, Kazuki, Kip, Ryoma, Diệp Thanh Phong, Mirage |
+| 📐 Tướng mới (`TUONG_MOI.md`) | 4 | Harika, Hakari, Dracula, Batter |
+| 🗂 Phụ lục, làm sau (`TUONG_DOT3.md` mục 12) | 2 | Bạch Diệp, Joker |
+
+---
+
+## 1. Bảng tổng theo lối đánh
+
+### 🔴 Húc trực diện — lao vào va, mạnh dần trong trận
+| Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
+|---|---|---|---|---|
+| **Classic** | Càng chạm càng đau | Mỗi lần chạm, Dame tăng dồn | — | ✅ |
+| **Borg** | Càng ít máu càng đau, nhốt địch | Huyết Chiến (×1.5 khi thấp máu), Đấm Móc, Đấu Trường La Mã | — | 📐 |
+| **Boran** | Càng đánh càng điên | **Nộ** tích khi đánh trúng; đầy Nộ thì gây sát thương chuẩn, có tiến hóa hóa dã thú | 2 rìu | 📐 |
+| **Wukong** | Tích Côn Thức, hóa đá | **Nộ** tích khi đánh và bị đánh; đủ 2 Khí Ấn thì hóa đá | Gậy hai đầu (chặn đạn nhỏ) | 📐 |
+
+### 🟣 Sát thủ cơ động — chọn lúc lao vào, rồi thoát ra
+| Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
+|---|---|---|---|---|
+| **Koda** | Bám tường rồi phóng | Bám tường, Chảy Máu cộng dồn; nhánh mới **Cắn Giữ** | — | ✅ |
+| **Florian** | Nhặt hoa rồi đâm lao | Hoa mọc trên sân, Đâm Lao xuyên địch, Tứ Ấn | — | ✅ |
+| **Kip** | Dịch chuyển ra sau lưng | **Nội Năng** dạng 3 điểm, mỗi điểm 1 lần dịch chuyển | — | 📐 |
+| **Tsukiyo** | Nhẫn giả ba nhánh | **Nội Năng** tự hồi; Kỹ Thuật / Tất Sát / Ẩn Thân | Vòng 4 phi tiêu | 📐 |
+| **Dracula** | Cắn bằng đầu, bám, hút máu | Chạm bằng đầu thì **bám** 3s, hút máu | — | 📐 |
+
+### ⚔ Kiếm khách liên chiêu — combo, nhịp, chém liên tục
+| Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
+|---|---|---|---|---|
+| **Hakari** | Ngàn nhát nhẹ | Chém liên tục khi địch trong vùng trước mặt, tốc chém tăng dần | — | 📐 |
+| **Kazuki** | Hai kiếm hai nhịp | **Nội Năng** + nhịp trái/phải; đỡ đòn thì hồi năng lượng | Song kiếm hai tốc độ | 📐 |
+| **Ryoma** | Đòn đổi theo 2 sự kiện gần nhất | **Combo** 4 cặp chạm tường / chạm địch | — | 📐 |
+
+### 🟤 Đỡ đòn và phản đòn — chịu đòn rồi trả lại
+| Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
+|---|---|---|---|---|
+| **Valerius** | To, nặng, trâu | Khiên chặn đạn, kiếm chém, Phản Kích | Khiên + kiếm | ✅ |
+| **Ariston** | Càng bị đánh càng nguy hiểm | **Nộ** tích khi bị đánh; đầy thì Đại Phán Quyết | Đại đao quay chậm | 📐 |
+| **Batter** | Bị chạm thì vào thế gậy | Thế Gậy 5s rồi vung ×4 + **Đánh Văng** | — (gậy phía trước) | 📐 |
+
+### 💥 Một nhát chí mạng — cảnh báo rõ, trúng là đau
+| Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
+|---|---|---|---|---|
+| **Harika** | Đao phủ | Cứ 3s cảnh báo vùng 2s rồi chém ×4 + **Đánh Văng** (đập vật thể mất 10% máu tối đa) | — (đại kiếm phía trước) | 📐 |
+
+### 🟢 Bắn xa — giữ khoảng cách, không cần va
+| Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
+|---|---|---|---|---|
+| **Elara** | Cung xoay quanh, giòn | Cứ 1.4s bắn theo hướng cung, tên trúng thì Dame tăng | Cung | ✅ |
+| **Zero** | Xạ thủ băng đạn chính xác | Luôn tự ngắm, băng 6 viên, chạm tường nạp 1 viên | — (súng) | 📐 |
+
+### 🟠 Phép và khống chế — vùng, cộng dồn, đổi dạng
+| Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
+|---|---|---|---|---|
+| **Ignatius** | Pháo lửa cộng dồn | Chạm tường bắn cầu lửa, 6 tầng Hỏa Ấn thì nổ | — | ✅ |
+| **Lyra** | Làm chậm, trói, đẩy vào tường | Bong bóng, Thủy Triều 3 tầng trói, Đập Tường ×1.5 | — | 📐 |
+| **Diệp Thanh Phong** | Nhịp chạm đổi dạng gió | **Combo** nhịp gió: Thuận / Bão Hòa / Nghịch, 3 đòn chuyển dạng | Quạt sắt đổi hình | 📐 |
+
+### 🎭 Đánh lừa — ảo ảnh, đổi chỗ, phản đạn
+| Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
+|---|---|---|---|---|
+| **Alice** | Bóng giả nổ, đâm sau lưng | Bóng giả nảy cùng, vỡ thì nổ; Hộp Ảo Thuật | — | 📐 |
+| **Mirage** | Đặt – Găm – Đổi | **Combo** 3 bước đúng thứ tự → Hộp Tử Thần | 2 mảnh gương phản đạn | 📐 |
+
+### 🔵 Triệu hồi và công trình — đánh bằng thứ khác ngoài thân
+| Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
+|---|---|---|---|---|
+| **Roxie & T-Zero** | Nhặt bánh răng, dựng ụ pháo | Bánh răng trên sân, ụ pháo tự bắn, cưỡi robot T-Zero | — | 📐 |
+| **Aria & Oktava** | Hai bóng nối dây | Oktava đồng hành, 3 nốt nhạc theo sự kiện | — | 📐 |
+
+### 🗂 Phụ lục (đã thiết kế, làm sau)
+| Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh |
+|---|---|---|---|
+| **Bạch Diệp** | Nảy tường liên tục để nhiều kiếm | **Combo** chuỗi chạm tường; vòng kiếm dày dần | Vòng phi kiếm mọc thêm |
+| **Joker** | Rút 3 lá, đánh theo bộ | **Combo** tay bài: Thùng, Đôi, Joker | Tay bài 3 lá |
+
+---
+
+## 2. Tướng theo hệ tài nguyên
+| Hệ | Tướng |
+|---|---|
+| **Nộ** (đỏ cam, tích khi giao tranh) | Boran (đánh trúng), Wukong (đánh và bị đánh), Ariston (bị đánh) |
+| **Nội Năng** (xanh lam, tự hồi, tiêu để kích hoạt) | Tsukiyo (thanh hồi nhanh), Kazuki (hồi chậm, đỡ đòn hồi), Kip (3 điểm) |
+| **Combo** (chuỗi sự kiện) | Ryoma (cặp sự kiện), Diệp Thanh Phong (nhịp gió), Mirage (3 bước đúng thứ tự), Bạch Diệp, Joker |
+| **Thanh riêng khác** | Alice (Náo Nhiệt), Borg (theo % máu đã mất), Ignatius (tầng Hỏa Ấn), Koda (tầng Chảy Máu), Lyra (tầng Thủy Triều) |
+| Không có thanh | Classic, Elara, Valerius, Florian, Zero, Roxie, Aria, Harika, Hakari, Dracula, Batter |
+
+## 3. Tướng có vũ khí quay quanh (9)
+Elara (cung) · Valerius (khiên + kiếm) · Boran (2 rìu) · Wukong (gậy hai đầu) · Ariston (đại đao) · Tsukiyo (vòng phi tiêu) · Kazuki (song kiếm) · Diệp Thanh Phong (quạt sắt) · Mirage (2 mảnh gương).
+Thêm 2 ở phụ lục: Bạch Diệp (vòng phi kiếm), Joker (tay bài).
+Vũ khí có trên mặt trước, không quay: Harika (đại kiếm), Hakari (katana), Batter (gậy), Zero (súng), Dracula (răng nanh).
+
+---
+
+## 4. Vòng khắc chế giữa các lối đánh
+```
+   Húc trực diện ──thắng──▶ Bắn xa ──thắng──▶ Đỡ đòn / Phản đòn
+         ▲                                            │
+         └──────────────────thắng─────────────────────┘
+```
+- **Húc thắng Bắn xa:** áp sát liên tục, bóng bắn xa giòn và nhẹ.
+- **Bắn xa thắng Đỡ đòn / Phản đòn:** không bao giờ chạm nên không kích hoạt phản đòn, thế gậy, Đức Tin.
+- **Đỡ đòn / Phản đòn thắng Húc:** mỗi cú húc nạp phản kích, Đức Tin, thế gậy.
+
+Các lối còn lại chen vào vòng này:
+| Lối đánh | Mạnh trước | Yếu trước |
+|---|---|---|
+| Sát thủ cơ động | Phép vùng, Bắn xa | Đỡ đòn, Kiếm khách (bị chém khi lao vào) |
+| Kiếm khách liên chiêu | Húc, Sát thủ | Phép và khống chế (bị đẩy ra khỏi vùng chém) |
+| Một nhát chí mạng (Harika) | Bóng to chậm, Húc | Sát thủ nhanh, Đánh lừa (bóng giả hứng nhát chém) |
+| Phép và khống chế | Kiếm khách, Húc | Sát thủ dịch chuyển (Kip) |
+| Đánh lừa | Bắn xa và tự ngắm (đạn nhắm nhầm bóng giả) | Đòn diện rộng (Ignatius, Harika C2) |
+| Triệu hồi / công trình | Đỡ đòn (đánh từ xa bằng ụ, Oktava) | Sát thủ dí sát không cho dựng |
+
+---
+
+## 5. Nhận xét của người thiết kế
+- **Thừa:** Húc và Sát thủ có tổng 9 tướng. Đủ rồi; tướng sau nên tránh thêm nhóm này.
+- **Thiếu:**
+  - **Bắn xa chỉ có 2** (Elara, Zero). Vì Bắn xa là một đỉnh của vòng khắc chế, nên thêm 1–2 tướng. Gợi ý đưa **Bạch Diệp** từ phụ lục lên, hoặc thiết kế lại **Percy** (trận địa nỏ đứng yên) hay **Dr. Vector** (laser xuyên).
+  - **Một nhát chí mạng chỉ có Harika** (Batter lai giữa nhóm này và Phản đòn).
+- **Hệ thống dùng chung nhiều nhất** (nên dựng trước):
+  - Vùng cảnh báo trước mặt: Harika, Hakari, Batter.
+  - Đánh Văng: Harika, Batter.
+  - Bóng giả: Alice, Mirage, Kip, Wukong B3.
+  - Vũ khí quay quanh: 9 tướng.
+- **Tướng nên mở sớm cho người mới:** Classic, Elara, Valerius, Zero, Borg. Luật đơn giản, nhìn là hiểu.
+- **Tướng nên để sau, cho người chơi lâu năm:** Diệp Thanh Phong, Mirage, Aria, Tsukiyo, Joker. Nhiều trạng thái, cần học.
