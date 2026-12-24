@@ -1,6 +1,6 @@
 # BG — DANH SÁCH TOÀN BỘ TƯỚNG THEO LỐI ĐÁNH
 
-> Tổng hợp **52 tướng**: 31 đã có trong game (bản BG mới nhất, gồm cả đợt 4), 21 đã thiết kế chờ dựng (6 tướng đợt 5, 4 tướng đợt 6, 2 tướng đợt 7, 7 tướng đợt 8, 2 phụ lục). Phù thủy (`PHU_THUY.md`) là dạng biến hình, không tính là tướng riêng.
+> Tổng hợp **57 tướng**: 31 đã có trong game (bản BG mới nhất, gồm cả đợt 4), 26 đã thiết kế chờ dựng (6 tướng đợt 5, 4 tướng đợt 6, 2 tướng đợt 7, 7 tướng đợt 8, 5 tướng đợt 9, 2 phụ lục). Phù thủy (`PHU_THUY.md`) là dạng biến hình, không tính là tướng riêng.
 > Nguồn: `js/heroes.js` của BG (đang có), `TUONG_DOT2.md`, `TUONG_DOT3.md`, `TUONG_MOI.md` (đã thiết kế).
 
 | Trạng thái | Số tướng | Tướng |
@@ -14,6 +14,7 @@
 | 📐 Đợt 6 (`TUONG_DOT6.md`) | 4 | Rannata, July, Kurena, Mochi |
 | 📐 Đợt 7 (`TUONG_DOT7.md`) | 2 | Sniper, Aurum |
 | 📐 Đợt 8 (`TUONG_DOT8.md`) | 7 | Jack, Clint, Theron, Galo, Dr. Caelus, Luca, Dahlia |
+| 📐 Đợt 9 (`TUONG_DOT9.md`) | 5 | Vesper, Justus, Chrono & Neo, Ratok, Olivia |
 
 > Ghi chú: bản BG mới nhất đã dựng xong 25 tướng của các đợt 1–3 và tướng mới; dấu 📐 ở các bảng dưới là trạng thái lúc thiết kế.
 | 🗂 Phụ lục, làm sau (`TUONG_DOT3.md` mục 12) | 2 | Bạch Diệp, Joker |
@@ -119,6 +120,15 @@
 | **Dr. Caelus** | Đoán trước | Đặt vòng nổ ở chỗ địch sắp bay tới, tua ngược địch | — | 📐 Đợt 8 |
 | **Luca** | Cải trang | Lừa đòn, đủ Náo Nhiệt thì biến thành đối thủ | — | 📐 Đợt 8 |
 | **Dahlia** | Khắc chế triệu hồi và ảo ảnh | Độc đủ 5 tầng thì Câm Lặng; chạm ảo ảnh, lính, ụ pháo của địch thì cướp thành đồng minh | — | 📐 Đợt 8 |
+
+### 🌑 Năm lối chơi riêng của đợt 9 *(từ game cũ)*
+| Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
+|---|---|---|---|---|
+| **Vesper** | Săn từ bóng tối | 2 Vùng Tối trên sân, ẩn thân rồi Đòn Bất Ngờ | — | 📐 Đợt 9 |
+| **Justus** | Chiếm đất | 3 Dấu Thánh nối thành tam giác Thánh Địa | — | 📐 Đợt 9 |
+| **Chrono & Neo** | Tiếng vọng | Bóng quá khứ lặp lại đường bay và phát bắn 3s trước | — | 📐 Đợt 9 |
+| **Ratok** | Vung tạ | Quả tạ kéo sau lưng, móc neo đu vòng cung | — (tạ xích) | 📐 Đợt 9 |
+| **Olivia** | Hy sinh vì đồng đội | Khi vỡ truyền Phước Lành cho bóng kế | — | 📐 Đợt 9 |
 
 ### 🗂 Phụ lục (đã thiết kế, làm sau)
 | Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh |
