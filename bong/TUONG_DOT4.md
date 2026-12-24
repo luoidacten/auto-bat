@@ -3,7 +3,7 @@
 > Bản hướng dẫn thiết kế, không có code. Thang số theo `js/heroes.js` của BG (máu 80–140, Dame gốc 1.6–3.4, sân 640, bán kính bóng chuẩn 54).
 > 6 tướng:
 > - **Tesla**, **Lôi Minh**: nội tại theo ý tưởng của bạn; phần còn lại tôi thiết kế.
-> - **Mira, Seren, Rinne, Aurelia**: lấy **cảm hứng** từ *Madoka Magica* (thiếu nữ phép thuật, viên ngọc linh hồn vẩn đục rồi hắc hóa). Tên, ngoại hình, màu sắc đều tự đặt, **không dùng tên hay hình nhân vật gốc**, để tránh vấn đề bản quyền.
+> - **Mira, Seren, Rinne, Aurelia**: lấy **cảm hứng** từ *Madoka Magica* (thiếu nữ phép thuật, viên ngọc linh hồn vẩn đục rồi hóa phù thủy). Tên, ngoại hình, màu sắc đều tự đặt, **không dùng tên hay hình nhân vật gốc**, để tránh vấn đề bản quyền.
 
 | Tướng | Bản sắc | Nhóm lối đánh |
 |---|---|---|
@@ -11,7 +11,7 @@
 | **Lôi Minh** | Cắm 3 giáo, hóa tia sét lao qua 3 giáo | 💥 Một nhát chí mạng (có cảnh báo) |
 | **Mira** | Cung ánh sáng, mưa tên hy vọng | 🟢 Bắn xa |
 | **Seren** | Ngưng thời gian, đạn chờ rồi đồng loạt lao tới | 🟢 Bắn xa / khống chế |
-| **Rinne** | Kiếm sĩ tự hồi máu, dễ hắc hóa | ⚔ Kiếm khách |
+| **Rinne** | Chạm tường rồi chém lượt xuyên qua địch, tự tạo tường kiếm | ⚔ Kiếm khách |
 | **Aurelia** | Ruy băng trói, hàng súng hỏa mai, đại pháo | 🔵 Công trình / bắn xa |
 
 Đợt này bổ sung đúng chỗ thiếu trong `DANH_SACH_TUONG.md`: thêm 2–3 tướng **bắn xa** (Mira, Seren, Aurelia) và 1 tướng **một nhát chí mạng** (Lôi Minh).
@@ -33,7 +33,7 @@ Dựa trên **Dây Âm** của Aria (A3): cùng hàm khoảng cách tới đoạ
 ### 1.3. Hóa tia sét (bất tử khi lao)
 Lôi Minh. Bóng thành tia sét: **miễn sát thương, không va chạm**, lao theo một chuỗi điểm định sẵn, gây sát thương lên mọi bóng địch trên đường.
 
-### 1.4. Ngọc Linh Hồn (hệ chung của 4 thiếu nữ phép thuật)
+### 1.4. Ngọc Linh Hồn & Dạng Phù Thủy (hệ chung của 4 thiếu nữ phép thuật)
 - Thanh **Ô Uế** 0–100 (màu tím đen, vẽ như viên ngọc dần sẫm lại), bắt đầu 0.
 - **Tăng:**
   - +1 cho mỗi 1% máu bị mất.
@@ -41,13 +41,19 @@ Lôi Minh. Bóng thành tia sét: **miễn sát thương, không va chạm**, la
 - **Giảm:**
   - **Hạt Thanh Tẩy** mọc trên sân mỗi 8s (chỉ bóng có Ngọc Linh Hồn nhặt được): −30.
   - Một số tiến hóa có ghi thanh tẩy.
-- **Đầy 100 → Hắc Hóa 6s:**
-  - To ×1.3, sát thương +50%.
-  - Đổi một hiệu ứng riêng theo tướng.
-  - **Mất 3% máu tối đa mỗi giây.**
-  - Hết 6s thì Ô Uế về 40.
-- Đây là đánh đổi rủi ro / phần thưởng: để Hắc Hóa thì mạnh hẳn nhưng tự mất máu. Người chơi chọn tiến hóa để **thanh tẩy** (an toàn) hoặc **chủ động Hắc Hóa** (liều).
-- Vẽ: lúc Hắc Hóa, bóng đổi bảng màu sang tối, có hiệu ứng vết mực loang và tiếng chuông vỡ.
+
+**Đầy 100 Ô Uế → HÓA PHÙ THỦY** (mỗi vòng tối đa 1 lần):
+1. **Biến hình 0.8s:** ngọc vỡ, bóng đứng yên và miễn sát thương, màn hình tối lại.
+2. **Kết giới:** một vòng tường tròn bán kính 230 hiện quanh tâm sân. Cả hai bóng bị nhốt bên trong; bóng đang ở ngoài thì bị kéo vào. Mỗi phù thủy có kết giới với hiệu ứng riêng.
+3. **Dạng phù thủy 8s:**
+   - Bóng to ×1.4, đổi hình và màu.
+   - **Nội tại và cả 3 tiến hóa A/B/C của dạng người tạm tắt.** Thay bằng **nội tại phù thủy** và **sức mạnh phù thủy** (chiêu tự kích hoạt theo nhịp).
+   - Nhận ít hơn 20% sát thương. **Mất 3% máu tối đa mỗi giây.**
+4. **Kết thúc:** kết giới vỡ, trở về dạng người, Ô Uế về 30, **kiệt sức 0.6s** (chậm 50%). Sau đó Ô Uế dừng ở 99 tới hết vòng (không hóa lần nữa).
+
+- Đây là đánh đổi rủi ro / phần thưởng: 8s phù thủy rất mạnh, nhưng tự mất khoảng 24% máu tối đa và để lộ khoảng kiệt sức. Người chơi chọn tiến hóa **thanh tẩy** (an toàn), **chủ động hóa phù thủy** (liều), hoặc **từ chối hóa phù thủy**.
+- Chi tiết 4 dạng phù thủy ở **mục 8**.
+- Vẽ: biến hình có vết mực loang và tiếng chuông vỡ; kết giới mỗi phù thủy một họa tiết riêng.
 
 ### 1.5. Ngưng Thời
 Seren.
@@ -127,15 +133,15 @@ Seren B2 / C3. Lưu **vị trí và máu** của bóng trong 3s gần nhất (m�
 - Mỗi 1.6s bắn một tên sáng vào địch (tự ngắm), ×0.7 Dame.
 - Tên trúng thì **tách** thành 4 tia nhỏ tỏa ra quanh địch, mỗi tia ×0.25. Tia trúng tường thì tan thành hạt sáng.
 - **Ngọc Linh Hồn** (mục 1.4). Mira chịu Ô Uế **chậm hơn 25%** (lối an toàn).
-- **Hắc Hóa:** tên đổi màu đen, tách 8 tia thay vì 4, nhưng tia cũng tự làm Mira mất 0.5 máu mỗi tia trúng.
+- **Dạng phù thủy:** Phù Thủy Ánh Sáng Đảo Ngược (mục 8.1).
 
 | | 1 | 2 | 3 |
 |---|---|---|---|
 | **A** | **Tên Xuyên Sáng** — tên chính xuyên qua địch và vẫn tách tia | **Tên Dẫn Lối** — tia nhỏ tự đuổi địch | **Ánh Sáng Chữa Lành** — mỗi tia trúng hồi 0.3 máu |
 | **B** | **Vòng Tên** — cứ 3 lần bị chạm: bắn 12 tên quanh 360°, mỗi tên ×0.4 | **Hy Vọng Lan Tỏa** — cứ 5 tên trúng: thanh tẩy 15 Ô Uế | **Liên Tiễn** — cứ 2 lần chạm tường: bắn thêm ngay 1 tên |
-| **C** | **Nguyện Ước Cuối Cùng** *(+40 Ô Uế)* — mỗi 15s: mưa tên sáng phủ cả sân 2s, mỗi 0.2s một tên rơi vào vị trí địch ×0.6 | **Thiên Sứ Hộ Mệnh** — lần đầu dưới 20% máu: Ô Uế về 0, hồi 20% máu, 1.5s miễn sát thương | **Hy Vọng Tuyệt Vọng** — Hắc Hóa không mất máu nhưng chỉ kéo dài 4s |
+| **C** | **Nguyện Ước Cuối Cùng** *(+40 Ô Uế)* — mỗi 15s: mưa tên sáng phủ cả sân 2s, mỗi 0.2s một tên rơi vào vị trí địch ×0.6 | **Thiên Sứ Hộ Mệnh** — lần đầu dưới 20% máu: Ô Uế về 0, hồi 20% máu, 1.5s miễn sát thương | **Hy Vọng Tuyệt Vọng** — dạng phù thủy không mất máu nhưng chỉ kéo dài 5s |
 
-**P:** `dmg:2.1, bowLen:45, bowTurn:1.6, bowHit:.3, shotT:1.6, shotX:.7, split:4, splitX:.25, taint:.75, darkSplit:8, darkCost:.5, mend:.3, ringN:3, ringK:12, ringX:.4, hopeN:5, hope:15, twinN:2, wishT:15, wishTaint:40, wishDur:2, wishTick:.2, wishX:.6, angelAt:.2, angelHeal:.2, angelSafe:1.5, darkT:4`
+**P:** `dmg:2.1, bowLen:45, bowTurn:1.6, bowHit:.3, shotT:1.6, shotX:.7, split:4, splitX:.25, taint:.75, mend:.3, ringN:3, ringK:12, ringX:.4, hopeN:5, hope:15, twinN:2, wishT:15, wishTaint:40, wishDur:2, wishTick:.2, wishX:.6, angelAt:.2, angelHeal:.2, angelSafe:1.5, witchT2:5`
 
 - **Cảm hứng:** thiếu nữ cầm cung ánh sáng, hy vọng, lời nguyện ước cuối cùng.
 - **Ghi chú:** bắn xa ổn định, ít rủi ro. Tia tách đánh tốt bóng giả, ụ pháo, cột. Gậy của Wukong và gương của Mirage khắc chế tên chính.
@@ -151,7 +157,7 @@ Seren B2 / C3. Lưu **vị trí và máu** của bóng trong 3s gần nhất (m�
 - Bắn súng lục mỗi 1s vào địch (tự ngắm), ×0.6 Dame.
 - Cứ **4 lần chạm tường → Ngưng Thời 1.5s** (mục 1.5): Seren vẫn bay và bắn; đạn bắn ra đứng chờ; hết ngưng thì đồng loạt lao tới. Mỗi lần Ngưng Thời **+25 Ô Uế**.
 - **Ngọc Linh Hồn** (mục 1.4).
-- **Hắc Hóa:** Ngưng Thời dài 2.5s nhưng mỗi lần tốn thêm 5% máu tối đa.
+- **Dạng phù thủy:** Phù Thủy Đồng Hồ Vỡ (mục 8.2).
 
 | | 1 | 2 | 3 |
 |---|---|---|---|
@@ -159,37 +165,48 @@ Seren B2 / C3. Lưu **vị trí và máu** của bóng trong 3s gần nhất (m�
 | **B** | **Tua Lại** — cứ 3 lần bị chạm: tua vị trí và máu của Seren về **2s trước** (mục 1.6) | **Nhịp Kim Giây** — cứ 3 lần chạm tường (thay vì 4) là Ngưng Thời | **Đồng Hồ Vỡ** — cứ 2 lần Ngưng Thời: thanh tẩy 30 Ô Uế |
 | **C** | **Mưa Đạn Thời Gian** *(+30 Ô Uế)* — mỗi 14s: Ngưng Thời 1.5s và tự bắn liên thanh 12 viên dồn quanh địch | **Vòng Lặp Vô Tận** — lần đầu vỡ: tua về trạng thái **3s trước** (vị trí và máu) | **Bước Thời Gian** — sau mỗi Ngưng Thời: +40% tốc 2s |
 
-**P:** `dmg:2.0, gunT:1, gunX:.6, stopN:4, stopT:1.5, stopTaint:25, stopImm:4, darkStop:2.5, darkCost:.05, bombR:120, bombX:1.5, bombLife:4, fanN:3, fanX:.35, frozenX:2, rewN:3, rewT:2, stopN2:3, crackN:2, crack:30, rainT:14, rainTaint:30, rainN:12, loopT:3, stepSpd:.4, stepT:2`
+**P:** `dmg:2.0, gunT:1, gunX:.6, stopN:4, stopT:1.5, stopTaint:25, stopImm:4, bombR:120, bombX:1.5, bombLife:4, fanN:3, fanX:.35, frozenX:2, rewN:3, rewT:2, stopN2:3, crackN:2, crack:30, rainT:14, rainTaint:30, rainN:12, loopT:3, stepSpd:.4, stepT:2`
 
 - **Cảm hứng:** thiếu nữ dừng thời gian, khiên đồng hồ, bom, vòng lặp thời gian.
-- **Ghi chú cân bằng (quan trọng):** Ngưng Thời là hiệu ứng mạnh nhất game. Giữ ở 1.5s, có miễn 4s sau mỗi lần, và Ô Uế tăng nhanh làm Seren Hắc Hóa sớm, tự mất máu. Chạy `bal()` riêng cho Seren trước khi mở.
+- **Ghi chú cân bằng (quan trọng):** Ngưng Thời là hiệu ứng mạnh nhất game. Giữ ở 1.5s, có miễn 4s sau mỗi lần, và Ô Uế tăng nhanh làm Seren hóa phù thủy sớm (tự mất máu). Chạy `bal()` riêng cho Seren trước khi mở.
 - **Khắc chế:** Kip (dịch chuyển trước khi bị ngưng), Áo Choàng Gió (giảm sát thương đạn), bóng húc dí sát để Seren khó chạm tường liên tục.
 
 ---
 
-## 6. RINNE — Kiếm sĩ tự hồi *(kiếm khách · Ngọc Linh Hồn)*
+## 6. RINNE — Kiếm lượt xuyên tường *(kiếm khách · Ngọc Linh Hồn)*
 | title | role | cost | hp | spd | bounce | knock | size | màu |
 |---|---|---|---|---|---|---|---|---|
-| Thiếu nữ kiếm xanh | Hồi máu nhanh, dễ hắc hóa | 3 | 110 | 1.1 | 1 | 1 | 0.95 | `#6fb8ff` / `#10305e` |
+| Thiếu nữ kiếm xanh | Chạm tường rồi chém lượt xuyên qua địch | 3 | 100 | 1.2 | 1 | 0.9 | 0.9 | `#6fb8ff` / `#10305e` |
 
-**Vũ khí quay quanh:** 3 thanh kiếm, `len` 55, `turn` 1.1s, `hit` 0.5.
+**Hướng mặt:** theo hướng lao. Mặt trước vẽ một thanh kiếm chĩa thẳng (không quay quanh người).
 
-**Nội tại — Hồi Phục Không Ngừng**
-- Mỗi giây hồi 2 máu. Bị chạm: hồi thêm 3 máu ngay.
-- **Mỗi 1 máu hồi được +1 Ô Uế**, nên Rinne Hắc Hóa nhanh nhất trong 4 thiếu nữ.
-- **Ngọc Linh Hồn** (mục 1.4).
-- **Hắc Hóa — Hiệp Sĩ Bóng Tối:** 3 kiếm nhập thành 1 đại kiếm (`len` 110, `hit` 1.6, quay 1 vòng / 1.4s), ngừng tự hồi máu.
+**Nội tại — Kiếm Lượt**
+- **Chạm tường:** khựng **0.15s** (Koda bám 0.5s, Rinne nhanh hơn hẳn), rồi **lao** thẳng về phía địch gần nhất với tốc ×3.
+- Đường lao **xuyên qua** địch: chém ×1.4 Dame lên mọi bóng địch trên đường, **không bật lại**, bay tiếp tới tường phía sau. Chạm tường đó thì lại khựng 0.15s và chém lượt về.
+  → Rinne chém qua lại xuyên địch như con thoi.
+- Mỗi bóng địch dính tối đa 1 nhát mỗi lượt lao.
+- Chạm thân địch ngoài lúc lao: ×0.6 Dame.
+
+**Nội tại — Tường Kiếm** (chủ động tạo tường để bật nhanh)
+- Khi có địch **ngay trước mặt** (trong nón 60°, gần hơn 260) và Rinne đang lao: cắm một **bức tường kiếm** ngay **sau lưng địch**, theo hướng lao (cách địch 90, dài 140, tồn tại 1.2s). Hồi 4s.
+- Rinne chém xuyên qua địch → đập vào tường kiếm → khựng 0.15s → **chém lượt ngược lại ngay**. Thành 2 nhát liền mà không phải đợi bay tới tường sân.
+- Tường kiếm là **tường thật**: bóng địch cũng nảy vào nó. Đặt đúng lúc thì địch bị kẹt giữa tường kiếm và đường chém.
+
+**Nội tại — Hồi Phục**
+- Mỗi lượt chém trúng hồi 2 máu. **Mỗi 1 máu hồi +1 Ô Uế**, nên Rinne hóa phù thủy nhanh nhất.
+- **Ngọc Linh Hồn** (mục 1.4); dạng phù thủy ở mục 8.3.
 
 | | 1 | 2 | 3 |
 |---|---|---|---|
-| **A** | **Phóng Kiếm** — mỗi lần chạm tường phóng 1 kiếm vào địch (×1), kiếm bay về vòng sau 1s | **Kiếm Dày** — vòng có 5 kiếm thay 3 | **Đâm Liều** — chạm địch khi máu dưới 50%: ×1.6 Dame |
-| **B** | **Bánh Xe Kiếm** — cứ 3 lần chạm địch: vòng kiếm quay nhanh gấp 3 trong 2s | **Thân Bất Hoại** — cứ 3 lần bị chạm: hồi 15 máu (vẫn tính Ô Uế) | **Tĩnh Tâm Kiếm Đạo** — cứ 4 lần chạm tường: thanh tẩy 20 Ô Uế |
-| **C** | **Kiếm Vũ Chiều Tà** *(+30 Ô Uế)* — mỗi 12s: 10 kiếm rơi vòng quanh địch, mỗi kiếm ×0.6 | **Chấp Nhận Bóng Tối** — Hắc Hóa kéo dài 10s và hồi lại máu bằng 30% sát thương gây ra | **Không Hối Tiếc** — Rinne không bao giờ Hắc Hóa (Ô Uế dừng ở 99); bù lại hồi máu chậm đi một nửa |
+| **A** | **Lượt Kép** — mỗi lượt chém 2 nhát, mỗi nhát ×0.8 Dame | **Tường Kiếm Sắc** — tường kiếm gây ×1 Dame lên bóng địch chạm vào nó | **Vô Ảnh Bộ** — trong lúc lao, Rinne miễn sát thương |
+| **B** | **Liên Lượt** — cứ 3 lượt chém trúng liên tiếp (giữa chừng không bị chạm): lượt kế ×2.5 Dame | **Lồng Kiếm** — tường kiếm cắm **2 bức** (trước và sau địch), nhốt địch ở giữa; Rinne bật qua lại 4 lượt rất nhanh. Hồi 6s | **Thân Bất Hoại** — cứ 3 lần bị chạm: hồi 12 máu (vẫn tính Ô Uế) |
+| **C** | **Kiếm Vũ Chiều Tà** *(+30 Ô Uế)* — mỗi 12s: 6 lượt chém xuyên liên tiếp từ 6 hướng quanh địch, không cần tường | **Chấp Nhận Bóng Tối** — dạng phù thủy kéo dài 12s và chỉ mất 1.5% máu mỗi giây | **Không Hối Tiếc** — không bao giờ hóa phù thủy (Ô Uế dừng ở 99); bù lại Tường Kiếm hồi 2.5s |
 
-**P:** `dmg:2.3, swN:3, swLen:55, swTurn:1.1, swHit:.5, regen:2, hitHeal:3, healTaint:1, darkLen:110, darkHit:1.6, darkTurn:1.4, throwX:1, throwBack:1, swN2:5, riskAt:.5, riskX:1.6, wheelN:3, wheelX:3, wheelT:2, tankN:3, tank:15, calmN:4, calm:20, duskT:12, duskTaint:30, duskN:10, duskX:.6, embraceT:10, embraceLeech:.3, cap:99, slowHeal:.5`
+**P:** `dmg:2.2, cling:.15, dashSpd:3, slashX:1.4, body:.6, wallCone:60, wallRange:260, wallGap:90, wallLen:140, wallLife:1.2, wallCd:4, slashHeal:2, healTaint:1, twinX:.8, wallX:1, chainN:3, chainX:2.5, cageCd:6, cageN:4, tankN:3, tank:12, duskT:12, duskTaint:30, duskN:6, embraceT:12, embraceDrain:.015, wallCd2:2.5`
 
-- **Cảm hứng:** kiếm sĩ hồi phục cực nhanh, đánh đổi bản thân, sa vào bóng tối.
-- **Ghi chú:** ba lối chơi rõ ràng: thanh tẩy để giữ an toàn (B3), chủ động Hắc Hóa (C2), hoặc từ chối Hắc Hóa (C3). Khắc chế: Vết Thương Sâu / Tử Huyết của Dracula (chặn hồi máu), đòn chuẩn của Boran.
+- **Cảm hứng:** kiếm sĩ lao nhanh, tự hồi phục, đánh đổi bản thân rồi sa vào bóng tối.
+- **Khác Koda:** Koda bám tường lâu (0.5s), phóng vào địch rồi **va và bật lại**, gây chảy máu. Rinne khựng rất ngắn, **chém xuyên qua** rồi bay tiếp, lại tự tạo được tường để chém liên hoàn.
+- **Khắc chế:** bóng to, nặng đứng gần tường (đường lao ngắn, khó tạo tường kiếm); hiệu ứng chặn hồi máu (Tử Huyết của Dracula); Kip dịch chuyển ra khỏi lồng kiếm.
 
 ---
 
@@ -203,7 +220,7 @@ Seren B2 / C3. Lưu **vị trí và máu** của bóng trong 3s gần nhất (m�
 - Mỗi súng **bắn 1 phát** khi bóng địch đi qua trước họng (họng hướng ra giữa sân), ×1.2 Dame, rồi biến mất.
 - Chạm địch: quấn ruy băng, **trói 0.5s** (mỗi địch 1 lần / 4s).
 - **Ngọc Linh Hồn** (mục 1.4).
-- **Hắc Hóa:** súng không biến mất sau khi bắn (bắn mỗi 1.5s) trong 6s.
+- **Dạng phù thủy:** Phù Thủy Tiệc Trà (mục 8.4).
 
 | | 1 | 2 | 3 |
 |---|---|---|---|
@@ -211,30 +228,74 @@ Seren B2 / C3. Lưu **vị trí và máu** của bóng trong 3s gần nhất (m�
 | **B** | **Loạt Đạn** — cứ 5 súng đang đứng: tất cả bắn cùng lúc vào địch | **Lưới Ruy Băng** — cứ 3 lần bị chạm: giăng lưới ruy băng giữa 2 súng gần nhất, địch chạm lưới bị trói 1s | **Trà Chiều** — cứ 4 lần chạm tường: thanh tẩy 25 Ô Uế, hồi 5 máu |
 | **C** | **Đại Pháo Ruy Băng** *(+35 Ô Uế)* — mỗi 14s: ruy băng trói địch 1s, triệu đại pháo bắn một phát ×7 Dame (có cảnh báo 0.8s) | **Thao Diễn** — sau 5s: tối đa 8 súng | **Ruy Băng Cứu Rỗi** — lần đầu dưới 25% máu: ruy băng quấn thành kén 1.5s (miễn sát thương), hồi 20% máu |
 
-**P:** `dmg:2.1, gunMax:5, gunX:1.2, bind:.5, bindCd:4, darkGun:1.5, bind2:.8, bindPull:300, aim:1, ribbonSh:8, ribbonT:3, volleyN:5, netN:3, netRoot:1, teaN:4, tea:25, teaHeal:5, cannonT:14, cannonTaint:35, cannonBind:1, cannonWarn:.8, cannonX:7, drillT:5, gunMax2:8, cocoonAt:.25, cocoonT:1.5, cocoonHeal:.2`
+**P:** `dmg:2.1, gunMax:5, gunX:1.2, bind:.5, bindCd:4, bind2:.8, bindPull:300, aim:1, ribbonSh:8, ribbonT:3, volleyN:5, netN:3, netRoot:1, teaN:4, tea:25, teaHeal:5, cannonT:14, cannonTaint:35, cannonBind:1, cannonWarn:.8, cannonX:7, drillT:5, gunMax2:8, cocoonAt:.25, cocoonT:1.5, cocoonHeal:.2`
 
 - **Cảm hứng:** thiếu nữ dùng ruy băng biến thành súng hỏa mai, đại pháo kết liễu, tiệc trà.
 - **Ghi chú:** chạm tường càng nhiều thì sân càng nhiều súng, giống Tesla nhưng súng **bắn một lần rồi biến mất**. Tesla là bãi mìn lâu dài, Aurelia là loạt đạn ngắn hạn. Khắc chế: Kính Thật (đánh vật thể ×2, phá súng nhanh), Bùa Tỉnh Táo (rút ngắn trói ruy băng), bóng dí sát không cho Aurelia chạm tường.
 
 ---
 
-## 8. Đối đầu đáng xem
+## 8. Dạng Phù Thủy
+Luật chung ở mục 1.4: 8s, kết giới bán kính 230, nội tại và tiến hóa dạng người tạm tắt, nhận ít hơn 20% sát thương, mất 3% máu tối đa mỗi giây, mỗi vòng 1 lần. Tên và hình phù thủy đều tự đặt.
+
+### 8.1. Mira → **Phù Thủy Ánh Sáng Đảo Ngược**
+| Phần | Nội dung |
+|---|---|
+| Hình | Bóng trắng thành đen, quầng sáng thành vòng gai; cung hóa thành đôi cánh kính vỡ |
+| Kết giới | **Giáo đường kính màu:** tường kết giới là kính, mũi tên chạm tường **nảy lại** (tối đa 2 lần) |
+| Nội tại phù thủy — **Tia Tuyệt Vọng** | Mỗi tên tách 8 tia đen thay vì 4. Địch trúng 3 tia trong 2s bị **Tuyệt Vọng**: gây ít hơn 30% sát thương trong 3s |
+| Sức mạnh phù thủy — **Vòng Gai Sáng** | Mỗi 2s bắn một vòng 10 tên đen quanh 360°, mỗi tên ×0.4 Dame (nảy trên tường kính) |
+
+### 8.2. Seren → **Phù Thủy Đồng Hồ Vỡ**
+| Phần | Nội dung |
+|---|---|
+| Hình | Bóng thành mặt đồng hồ nứt, các bánh răng lơ lửng quanh |
+| Kết giới | **Mặt đồng hồ:** kim giờ (dài 200) và kim phút (dài 150) quay quanh tâm kết giới như hai vũ khí quay khổng lồ. Địch chạm kim nhận ×1 Dame và bị đẩy 300 |
+| Nội tại phù thủy — **Thời Gian Riêng** | Seren và đạn của Seren nhanh ×1.6. Mọi đạn địch trong kết giới chậm 50% |
+| Sức mạnh phù thủy — **Giật Lùi** | Mỗi 2.5s: địch bị **tua về vị trí 1s trước** (mục 1.6) và choáng 0.3s. Tiếng tích tắc ngược báo trước 0.5s |
+
+### 8.3. Rinne → **Phù Thủy Kiếm Mộ**
+| Phần | Nội dung |
+|---|---|
+| Hình | Bóng thành giáp sắt đen, kiếm thành đại kiếm dài gấp đôi, áo choàng rách |
+| Kết giới | **Nghĩa địa kiếm:** tường kết giới cắm đầy kiếm. Bóng địch chạm tường kết giới nhận ×1 Dame |
+| Nội tại phù thủy — **Đại Kiếm Không Ngừng** | Chạm tường là chém xuyên ngay, **không khựng**, tốc ×4. Mỗi lần chạm tường tự mọc một tường kiếm sau lưng địch (không cần hồi). Ngừng tự hồi máu; thay bằng **hút máu 30%** sát thương gây ra |
+| Sức mạnh phù thủy — **Mộ Kiếm Trồi** | Mỗi 3s: cảnh báo 0.5s, 6 thanh kiếm trồi lên từ sàn quanh địch, mỗi thanh ×0.8 Dame |
+
+### 8.4. Aurelia → **Phù Thủy Tiệc Trà**
+| Phần | Nội dung |
+|---|---|
+| Hình | Bóng thành ấm trà vàng khổng lồ, ruy băng tung bay thành tua rua |
+| Kết giới | **Phòng tiệc ruy băng:** 12 khẩu súng hỏa mai mọc quanh tường kết giới, **bắn tuần tự** vào địch, mỗi 0.4s một phát ×0.5 Dame |
+| Nội tại phù thủy — **Ruy Băng Siết** | Chạm địch: trói 1s (hồi 2s thay 4s), mỗi lần trói gắn **Vết Nứt** 3s |
+| Sức mạnh phù thủy — **Mời Ngồi** | Mỗi 3s: ruy băng kéo địch về giữa phòng tiệc (lực 600), ngay vào tầm hàng súng |
+
+### 8.5. Cân bằng dạng phù thủy
+- 8s phù thủy tự mất ≈ 24% máu tối đa, cộng 0.6s kiệt sức lúc kết thúc. Đối thủ có cách đáp trả: **né trong kết giới 8s** rồi phản công lúc phù thủy kiệt sức.
+- Kết giới nhốt cả hai, nên bóng bắn xa của đối thủ không thả diều được nữa. Đó là điểm mạnh cố ý của dạng phù thủy.
+- Nếu mô phỏng thấy quá mạnh: giảm thời gian dạng phù thủy (8s → 6s) trước, giữ mức mất máu.
+
+---
+
+## 9. Đối đầu đáng xem
 | Cặp | Vì sao hay |
 |---|---|
 | Tesla vs Aurelia | Hai bên cùng biến sân thành bãi công trình |
 | Lôi Minh vs Harika | Hai nhát chí mạng có cảnh báo, ai né được? |
 | Seren vs Lôi Minh | Ngưng thời giữa lúc Lôi Minh đang hóa sét? Luật: tia sét **bất tử** nên không bị ngưng, nhưng giáo thì bị ngưng |
 | Rinne vs Dracula | Hồi máu không ngừng gặp kẻ chặn hồi máu |
+| Rinne vs Koda | Hai bóng cùng chơi tường: một bên chém xuyên, một bên bám rồi va |
+| Phù thủy vs phù thủy | Cả hai cùng đầy Ô Uế: hai kết giới chồng nhau, lấy kết giới hóa sau |
 | Mira vs Mirage | Tên sáng gặp gương phản đạn |
 
-## 9. Thứ tự dựng
+## 10. Thứ tự dựng
 | Bước | Việc |
 |---|---|
 | 1 | Hệ **vật thể cắm** (1.1) + **Tesla** (tia nối 1.2 làm ở A1) |
 | 2 | **Lôi Minh** — dùng lại vật thể cắm, thêm hóa tia sét (1.3) |
-| 3 | Hệ **Ngọc Linh Hồn** (1.4) + **Mira** (đơn giản nhất trong 4) |
+| 3 | Hệ **Ngọc Linh Hồn & Dạng Phù Thủy** (1.4, mục 8) + **Mira** (đơn giản nhất trong 4) |
 | 4 | **Aurelia** (vật thể cắm + Ngọc Linh Hồn) |
-| 5 | **Rinne** |
+| 5 | **Rinne** — thêm tường kiếm tạm (dùng lại tường lửa / vòng tường đã có) |
 | 6 | Hệ **Ngưng Thời** (1.5) + **Tua lại** (1.6) + **Seren**; cân bằng riêng |
 
 Mỗi tướng xong: thêm vào `HEROES` ở `server.py`, vẽ mặt trong `art.js`, chạy `bal()`.

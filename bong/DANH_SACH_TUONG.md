@@ -39,7 +39,7 @@
 | Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
 |---|---|---|---|---|
 | **Hakari** | Ngàn nhát nhẹ | Chém liên tục khi địch trong vùng trước mặt, tốc chém tăng dần | — | 📐 |
-| **Rinne** | Kiếm sĩ tự hồi, dễ hắc hóa | Ngọc Linh Hồn; hắc hóa thành đại kiếm | 3 kiếm | 📐 Đợt 4 |
+| **Rinne** | Chạm tường rồi chém lượt xuyên qua địch | Khựng 0.15s rồi lao xuyên; tự tạo tường kiếm để bật nhanh; Ngọc Linh Hồn → Phù Thủy Kiếm Mộ | — (kiếm phía trước) | 📐 Đợt 4 |
 | **Kazuki** | Hai kiếm hai nhịp | **Nội Năng** + nhịp trái/phải; đỡ đòn thì hồi năng lượng | Song kiếm hai tốc độ | 📐 |
 | **Ryoma** | Đòn đổi theo 2 sự kiện gần nhất | **Combo** 4 cặp chạm tường / chạm địch | — | 📐 |
 
@@ -100,7 +100,7 @@
 | **Nội Năng** (xanh lam, tự hồi, tiêu để kích hoạt) | Tsukiyo (thanh hồi nhanh), Kazuki (hồi chậm, đỡ đòn hồi), Kip (3 điểm) |
 | **Combo** (chuỗi sự kiện) | Ryoma (cặp sự kiện), Diệp Thanh Phong (nhịp gió), Mirage (3 bước đúng thứ tự), Bạch Diệp, Joker |
 | **Thanh riêng khác** | Alice (Náo Nhiệt), Borg (theo % máu đã mất), Ignatius (tầng Hỏa Ấn), Koda (tầng Chảy Máu), Lyra (tầng Thủy Triều) |
-| **Ngọc Linh Hồn** (Ô Uế, đầy thì Hắc Hóa) | Mira, Seren, Rinne, Aurelia |
+| **Ngọc Linh Hồn** (Ô Uế, đầy thì hóa phù thủy 8s) | Mira, Seren, Rinne, Aurelia |
 | Không có thanh | Classic, Elara, Valerius, Florian, Zero, Roxie, Aria, Harika, Hakari, Dracula, Batter |
 
 ## 3. Tướng có vũ khí quay quanh (9)
