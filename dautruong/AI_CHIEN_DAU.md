@@ -1,0 +1,247 @@
+# AUTO BATTLE — HƯỚNG DẪN AI ĐÁNH KHÔNG NGU
+
+> Tài liệu ý tưởng, **không có code**. Đọc cùng `THIET_KE_TONG.md`.
+> Mục 1–8 là luật chung cho mọi tướng. Mục 9 là sổ tay của 6 tướng đợt 1. Các đợt sau (`DOT_2.md` … `DOT_10.md`) ghi sổ tay ngay dưới từng tướng, gồm 2 phần:
+> - **🤖 Tự chơi:** AI cầm tướng này đánh thế nào.
+> - **👁 Gặp tướng này:** AI ở phía đối diện phải làm gì.
+
+## 1. AI nghĩ theo thứ tự nào
+Mỗi 0.1s AI đi từ trên xuống, gặp tầng nào đúng thì làm và **bỏ qua các tầng dưới**.
+
+| Tầng | Câu hỏi | Ví dụ |
+|---|---|---|
+| **1. Sống còn** | Tôi sắp chết, sắp rớt, sắp ăn đòn lớn không? | Bị đẩy ra mép thì Tốc Biến vào; thiên thạch rơi thì chạy ra |
+| **2. Luật cấm** | Địch đang ở trạng thái không nên đánh không? (mục 3) | Địch bất tử thì chạy |
+| **3. Kết liễu** | Tổng sát thương sẵn có đủ giết không? | Đủ thì xả hết, kể cả Thiêu Đốt |
+| **4. Cơ hội** | Địch vừa hở không? (mục 4) | Địch vừa trượt chiêu thoát thì lao vào |
+| **5. Chuỗi chiêu** | Chuỗi của tướng tôi có đủ điều kiện mở không? | Theo sổ tay từng tướng |
+| **6. Cự ly** | Tôi đứng đúng khoảng cách của mình chưa? | Tầm xa giữ mép tầm, cận chiến đi vòng áp vào |
+
+Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng "Tất tay!" bỏ qua tầng 2.
+
+## 2. Năm câu hỏi trước khi bấm bất kỳ chiêu nào
+1. **Có tới không?** Trong tầm, không có cột hay tường chắn, địch không ở trạng thái không thể bị chọn.
+2. **Có trúng không?** Ngắm vào **chỗ địch sẽ đứng** lúc chiêu tới, không phải chỗ đang đứng. Ước lượng dưới 45% thì chưa bấm, trừ khi để ép địch lùi.
+3. **Có phí không?** Địch đang choáng 1s thì không ném thêm choáng; nối khi choáng còn 0.2s. Khiên đang đầy thì không bật khiên.
+4. **Có cần giữ lại không?** Chiêu gắn nhãn *Thoát* hoặc *Ngắt* chỉ dùng tấn công khi giết được địch hoặc địch đã hết mối đe dọa cần nó.
+5. **Bấm xong tôi đứng ở đâu?** Chiêu lướt không được kết thúc cách mép vực dưới 2 đv, trong vùng nguy hiểm, hay ngay trước mặt địch đang tụ chiêu.
+
+### Nhãn chiêu
+| Nhãn | AI hiểu là |
+|---|---|
+| **Mở** | Bắt đầu giao tranh, thường là khống chế hoặc áp sát |
+| **Nối** | Chỉ dùng khi mục tiêu đang bị khống chế hoặc làm chậm |
+| **Kết** | Để dành khi mục tiêu dưới ngưỡng máu |
+| **Ép** | Dùng thường xuyên để bào máu, trượt cũng không sao |
+| **Đẩy** | Chỉ dùng khi hướng đẩy có lợi: tới tường, tới vực, hoặc ra xa khi bị dí |
+| **Thủ** | Bấm **theo đòn địch**, không bấm theo hồi chiêu |
+| **Thoát** | Giữ lại tới khi thật cần |
+| **Ngắt** | Giữ để phá chiêu tụ của địch |
+
+## 3. Thấy địch đang thế nào thì làm gì
+
+### 3.1. Đừng đánh, hãy tránh
+| Địch đang… | AI làm | Ngoại lệ |
+|---|---|---|
+| **Bất tử** (máu không xuống dưới 1: Valerius S4, Boran nhánh 12) | **Chạy ngay**, đi vòng quanh cột, giữ chiêu mạnh. Dùng làm chậm và trói để kéo dài khoảng cách. Quay lại đánh **đúng 0.2s cuối** | Sàn vực và địch đứng gần mép: **đẩy xuống**. Bất tử không cứu được rớt đài |
+| **Không nhận sát thương** (Đồng Hồ Cát, trứng, sương mù) | Ngừng mọi chiêu. Đứng vào vị trí đẹp, tụ sẵn chiêu lớn để nổ đúng lúc hết | Đặt bẫy, đặt trụ, nhặt đồ, hồi máu trong lúc chờ |
+| **Thế phản đòn** (Florian S3, Kazuki chiêu phụ, Luca S2) | **Ngừng đánh trong thời gian thế**, lùi 1 bước. Chỉ dùng thứ không kích hoạt phản: vùng trên sàn, vật triệu hồi, độc đang có sẵn | Cố ý ném một đòn yếu nhất từ xa nếu phản đòn chỉ choáng kẻ đứng gần |
+| **Giơ khiên phía trước** (Valerius S3, Caelus S2) | Vòng ra sau, hoặc chờ hết | Chiêu đánh từ trên xuống hoặc nổ sau lưng vẫn dùng |
+| **Gồng hút sát thương** (Borg S3, Gideon S1/S3, Batter) | Ngừng đánh, ra khỏi tầm đòn trả | Đòn khống chế nếu địch vẫn bị choáng được |
+| **Cường hóa có giờ hạn** (dạng thú, cuồng nộ, biến hình) | **Thả diều cho hết giờ**: giữ xa, dùng chiêu làm chậm, đổi Lá Chắn hoặc Kiệt Sức | Địch dưới 20% máu và tôi đủ sát thương |
+| **Không thể cản phá** | Không ném khống chế. Vẫn được gây sát thương | — |
+| **Không thể bị chọn** | Không bấm chiêu nhắm mục tiêu; đi khỏi chỗ địch sắp hiện ra | Đặt vùng sát thương vào điểm hiện ra nếu đã báo trước |
+| **Tàng hình** | Không đứng yên. Tựa lưng vào cột hoặc tường, bật chiêu quanh thân, quét chiêu diện rộng vào hướng thấy cuối | Sàn vực: đi vào giữa sân |
+
+### 3.1b. Tình huống riêng của các đợt sau
+| Tình huống | Ai có | AI làm |
+|---|---|---|
+| **Địch hóa phù thủy** | 6 tướng đợt 8 | Chạy và thủ, vì phù thủy tự mất máu. Chỉ đánh khi nó dưới 25%, hoặc khi mình bị dồn góc |
+| **Ngọc Ô Uế trên 70** | 6 tướng đợt 8 | Không đánh lẻ. Đủ sát thương thì giết hẳn, không đủ thì lùi. Giẫm Hạt Thanh Tẩy khi tiện đường |
+| **Bị bám vào người** | Dracula | Dùng chiêu đẩy hoặc hất tung; không có thì lướt vào tường gần nhất |
+| **Sắp bị ngưng thời** | Seren | Rời khỏi vòng bom **trước**; lướt ra ngoài 6 đv trong 0.5s báo |
+| **Đủ tầng thì nổ** (độc, sóng, Điện, vạch cào) | Koda, Lyra, Galo, Tesla, Dahlia | Còn thiếu 1 tầng thì lùi hết thời gian của tầng. Riêng Dahlia: dùng chiêu quan trọng trước khi đủ 5 |
+| **Thanh đầy thì có đòn chí tử** | Ariston, Luca, Batter | Ngừng đòn lắt nhắt nuôi thanh. Dồn một lượt, hoặc rời đi cho thanh tụt |
+| **Vật của mình sắp bị cướp** | Dahlia S2 | Cho vật tự nổ hoặc thu về nếu làm được |
+| **Đạn xuyên cột** | Sniper S1/S4, Raven khi đã đánh dấu | Không nấp cột. Đổi hướng lúc tia ngắm khóa |
+| **Bị đổi chỗ** | Mirage, Alice, Joker | Địch sát mép mà mình ở giữa sân: dịch sang để chỗ địch đứng không còn là chỗ chết. Giữ chiêu lướt |
+| **Bị trả về chỗ cũ** | Dr. Caelus | Trước khi lao vào, không xuất phát từ sát mép |
+| **Tài nguyên hiện ra ngoài** (đạn, xúc xắc, lá bài, quạt, kiếm, giáo, bình) | Zero, Clint, Jack, Joker, Thanh Phong, Bạch Diệp, Lôi Minh, Aurum | AI được đọc, vì người chơi cũng thấy. Vào lúc địch cạn, lùi lúc địch đầy |
+
+### 3.2. Phá đi
+| Địch đang… | AI làm |
+|---|---|
+| **Tụ chiêu, niệm, nhắm bắn** | Có chiêu *Ngắt* thì ngắt ở **nửa sau** thời gian tụ. Không có thì chạy ngang (không chạy lùi theo đường đạn), hoặc nấp sau cột |
+| **Đứng yên hồi máu** | Bắn chiêu tầm xa bất kỳ để ngắt; ưu tiên hơn việc giữ cự ly |
+| **Có vật triệu hồi, ụ, cột, lính** | Phá nếu cần **dưới 3 đòn** và vật đó gây hại nhiều; không thì kéo giao tranh ra khỏi tầm của nó |
+| **Có ảo ảnh** | Tìm bản thật: thứ đang ra chiêu, mất máu thật, có thanh hồi chiêu dùng. Chưa rõ thì dùng chiêu diện rộng, **không dùng chiêu cuối** |
+| **Có khiên** | Khiên ngắn dưới 3s: lùi chờ hết. Khiên lâu: bào bằng đòn thường, giữ chiêu lớn cho sau khi khiên vỡ |
+| **Đứng trong vùng của nó** (sân khấu, pháp trận, vòng lửa) | Ra khỏi vùng, đánh từ ngoài. Bị nhốt trong vùng: đứng sát rìa đối diện địch |
+
+### 3.3. Tận dụng
+| Địch vừa… | AI làm |
+|---|---|
+| Dùng hụt chiêu thoát hoặc chiêu thủ | Ghi nhớ giờ hồi. Đây là lúc mở chuỗi chính |
+| Bị choáng, trói, hất tung | Tung chiêu *Nối* và chiêu tụ lâu nhất vừa đủ thời gian khống chế |
+| Đứng cách tường hoặc vực **ít hơn quãng đẩy của tôi** | Đi vòng để đứng **đối diện** mép rồi mới dùng chiêu *Đẩy* |
+| Hết mana, hết đạn, hết năng lượng | Ép liên tục, không cho nghỉ |
+| Đang thu chiêu lớn | Đánh vào nhịp đó, đừng lùi |
+| Dưới 25% máu | Chuyển sang chiêu chắc trúng. Không đuổi vào góc có bẫy |
+
+## 4. Đọc bài của địch
+- **Chỉ biết thứ nhìn thấy:** AI thấy địch dùng chiêu thì tự bấm giờ hồi trong đầu, sai số ±10%. AI không được đọc hồi chiêu, mana hay lệnh của địch.
+- **Bảng nguy hiểm:** mỗi tướng địch có 1–2 chiêu "phải sợ" (ghi ở phần 👁). Chiêu đó **chưa dùng** thì AI giữ chiêu né; **vừa dùng** thì AI mạnh dạn.
+- **Nhớ thói quen trong trận:** ghi 3 lần gần nhất. Địch lướt sang trái cả 3 lần thì ngắm lệch trái. Địch luôn mở khiên khi thấy tôi tụ chiêu thì tụ giả rồi hủy.
+- **So sức mỗi 1s:** tính "tôi cần bao lâu để giết nó" và "nó cần bao lâu để giết tôi", có kể chiêu sẵn sàng. Lợi hơn 20% thì đánh; thua hơn 20% thì kéo dài, chờ hồi chiêu.
+
+## 5. Né đòn
+| Kiểu đòn | Cách né |
+|---|---|
+| Đạn bay thẳng | Bước **ngang**, không bước lùi. Đạn to thì nấp cột |
+| Vòng báo dưới chân | Chạy ra bằng **đường ngắn nhất**, không chạy qua người địch. Không kịp thì dùng chiêu *Thoát* ở 0.2s cuối |
+| Nón trước mặt | Bước ra sau lưng địch nếu đang sát, lùi nếu đang ở nửa ngoài |
+| Quét quanh thân | Lùi ngay, quay lại khi đòn xong |
+| Lao tới | Bước ngang, để địch lao trúng tường |
+| Laser, đường dài | Đi vuông góc với đường, vòng qua cột |
+| Chiêu nhắm chắc trúng | Không né được: bật khiên, giảm sát thương hoặc phép bổ trợ đúng lúc đạn chạm |
+
+Phản xạ 0.2–0.35s theo độ khó. Mức Dễ bỏ lỡ khoảng 50% đòn, Vừa 30%, Khó 15%. AI **không được** né hoàn hảo.
+
+## 6. Mép vực và tường
+- Luôn biết hai số: khoảng cách của tôi tới mép, và **quãng đẩy lớn nhất** trong các chiêu địch đang có sẵn (mỗi chiêu một quãng cố định, máu thấp không làm bị đẩy xa hơn).
+- Khoảng cách nhỏ hơn quãng đó thì đi vào trong, trừ khi địch vừa dùng chiêu đẩy.
+- Muốn đẩy địch: đứng ở phía trong, đi chéo ép địch ra mép, chờ địch dùng chiêu thoát rồi mới đẩy.
+- **Địch không có chiêu đẩy, hoặc chiêu đẩy đang hồi:** được đứng sát mép tự do, kể cả khi thấp máu.
+- Trên sàn tường: không đứng cách tường dưới 1.5 đv, trừ tướng dùng tường (Koda, Lôi Minh, Sniper, Tesla).
+
+## 7. Dùng phép bổ trợ và trang bị kích hoạt
+| Món | Bấm khi | Đừng bấm khi |
+|---|---|---|
+| Tốc Biến | Sắp rớt; né đòn đủ giết; nối tầm để giết chắc | Chỉ để chạy nhanh hơn |
+| Neo Trọng Lực | Thấy chiêu đẩy, kéo của địch vừa tung | Đang ở giữa sân |
+| Hồi Máu | Dưới 35% và **không** có Thiêu Đốt | Trên 60% |
+| Lá Chắn | Địch vừa tung chuỗi chính | Trước khi giao tranh |
+| Thiêu Đốt | Địch còn dưới 25%, hoặc địch bắt đầu hồi máu | Địch đang bất tử |
+| Kiệt Sức | Địch mở cường hóa hoặc sát thủ vừa áp sát | Địch hết chiêu |
+| Thanh Tẩy | Bị khống chế trên 0.8s **và** còn đòn theo sau | Bị làm chậm nhẹ |
+| Sóng Xung Lực | Đẩy vào tường, vực, hoặc tầm xa bị dí | Địch có Neo |
+| Đồng Hồ Cát | Đòn lớn sắp tới, hoặc chờ chiêu hồi trong 2s | Đứng trong vùng sẽ còn cháy sau khi hết |
+| Gươm Tàn Bạo | Địch đang chạy, máu địch còn nhiều | Để kết liễu |
+| Đai Tên Lửa | Nối tầm vào chuỗi | Hướng lao ra mép |
+| Rìu Lốc | Tôi dưới 60% và địch trong 2 đv | Đầy máu |
+| Găng Từ Trường | Kéo địch vào chuỗi, hoặc kéo khỏi vùng có lợi | Địch là cận chiến mạnh hơn tôi |
+| Lời Nguyện | Dưới 50%, hoặc đồng đội sắp gục | Đầy máu |
+| Khăn Thủy Ngân | Bị choáng hoặc áp chế giữa chuỗi địch | Bị làm chậm |
+| Cung Phong Thần | Đổi góc bắn hoặc né ngang | Lướt về phía địch cận chiến |
+
+## 8. Những lỗi "ngu" phải chặn
+| Lỗi | Cách chặn |
+|---|---|
+| Chạy tới chạy lui liên tục | Đã chọn hướng thì giữ ít nhất 0.4s, trừ khi có nguy hiểm mới |
+| Đứng im nhìn nhau | Quá 4s không ai trúng ai: cộng dần ham muốn tấn công cho cả hai |
+| Xả chiêu ngay khi hồi | Mỗi chiêu phải qua 5 câu hỏi ở mục 2 |
+| Dùng chiêu thoát để lao vào | Nhãn *Thoát* chỉ mở khóa khi tính ra giết được |
+| Đánh vào kẻ bất tử | Bảng 3.1 nằm trên mọi chuỗi chiêu |
+| Tự đi vào góc | Điểm tới gần góc bị trừ điểm; tầm xa thả diều theo **vòng tròn**, không theo đường thẳng |
+| Hủy chiêu tụ giữa chừng | Chỉ hủy khi địch ra khỏi vùng trúng hoặc có đòn đủ giết tôi |
+| Chết mà chiêu cuối còn nguyên | Dưới 35% máu, ngưỡng dùng chiêu cuối hạ dần; dưới 15% thì dùng ngay khi có thể trúng |
+| Đuổi vô vọng | Đuổi 3s không gần thêm thì dừng, quay về chỗ có lợi |
+| Hai tướng cùng đội trùng khống chế | Võ Đài: chờ khống chế của đồng đội còn 0.2s mới nối |
+
+### Bài thử cho AI *(phải đạt trước khi thêm tướng mới)*
+1. Valerius bật bất tử: địch **bỏ chạy trong 0.5s**, và mất dưới 15% máu tối đa trong thời gian đó.
+2. Florian vào Thế Thủ: địch ngừng đòn, tối thiểu 7/10 lần.
+3. Đồng Hồ Cát: không chiêu lớn nào bị ném vào tượng vàng.
+4. Sàn vực, 100 trận: không tướng nào tự lướt ra mép.
+5. Elara gặp Valerius ở góc sân: Elara thoát góc trong 3s.
+6. Không tướng nào gục mà còn cả chiêu cuối lẫn phép bổ trợ quá 25% số hiệp.
+7. Đối thủ của phù thủy: trong 5s đầu sau khi nó hóa, giữ khoảng cách trên 4 đv ít nhất 70% thời gian.
+8. Bị Dracula bám mà còn chiêu đẩy: dùng nó trong 0.6s.
+9. Mỗi chiêu của mỗi tướng đều được dùng ít nhất 1 lần trong 80% số hiệp dài hơn 20s.
+
+---
+
+## 9. Sổ tay 6 tướng đợt 1
+
+### VALERIUS
+**🤖 Tự chơi**
+- **Cự ly:** 1.5–2.5 đv, luôn quay mặt về địch.
+- **Chuỗi chính:** chiêu phụ áp sát → S1 làm chậm → đánh thường → S2.
+- **S3 là chiêu *Thủ*:** bật khi địch vung chiêu lớn; cú húc cuối phải hướng về tường hoặc vực. Đi vòng cho đúng góc trước.
+- **S4:** bật khi dưới 25% máu và địch còn trong 5 đv, hoặc khi nhận đòn đủ chết. Bật xong **chỉ đuổi, không lùi**.
+- **Cấm:** giơ khiên khi địch không đánh; đứng cách mép dưới 3 đv lúc bất tử.
+
+**👁 Gặp Valerius**
+- Khiên đang giơ: vòng ra sau hoặc ngừng 1s. Không ném chiêu lớn vào khiên.
+- S4 sáng vàng: chạy theo vòng quanh cột 3–4s, giữ chiêu mạnh tới lúc hết. Có chiêu đẩy và gần vực thì đẩy.
+
+### RYOMA
+**🤖 Tự chơi**
+- **Cự ly:** ra vào quanh 2–4 đv.
+- **Chọn cặp combo theo tình huống:** địch xa thì S3+S2; địch sát thì S1+S1; cần khống chế thì S2+S2; cần thoát thì S3+S3.
+- Luôn giữ **1 lượt S3** để thoát. Không để 2 lượt S1 cùng đầy quá 2s.
+- **Chiêu phụ:** dùng ngay khi thấy đạn bay tới, hoặc khi đủ 3 Kiếm Khí.
+- **S4:** khi địch dưới 45% máu, hoặc để né một chiêu lớn vì không thể bị chọn 1.2s.
+- **Cấm:** đánh lẻ một chiêu rồi để quá 2s; dùng S4 vào địch đang có khiên dày.
+
+**👁 Gặp Ryoma**
+- Đếm lượt: Ryoma vừa dùng cả hai S3 thì không còn đường lui, hãy vào.
+- Khăn sáng đủ 3 dải thì đừng ném đạn, sẽ bị chém.
+- Khống chế giữa hai chiêu để cắt combo.
+
+### VESPER
+**🤖 Tự chơi**
+- **Cự ly:** ngoài 6 đv khi chờ, áp sát khi vào.
+- **Chuỗi chính:** S3 vòng ra sau → đánh thường từ sau lưng → S2 xuyên → S1 ném, giữ lượt dịch chuyển để đuổi hoặc thoát.
+- Chưa ở sau lưng thì chưa đánh, trừ khi địch dưới 20% máu.
+- **S4:** khi địch dưới 50%, hoặc để tàng ra sau lưng né đòn.
+- Xong chuỗi mà địch còn trên 40% thì **rút ra**, chờ S3.
+- **Cấm:** đứng đổi đòn trước mặt; dùng S3 khi địch đang quét diện rộng.
+
+**👁 Gặp Vesper**
+- Tựa lưng vào cột hoặc tường để mất góc sau lưng.
+- Vesper vừa tàng hình: quét chiêu quanh thân sau khoảng 1–1.5s.
+- Dính dao S1: quay mặt về phía sau, chuẩn bị khống chế ngay điểm hiện ra.
+
+### IGNATIUS
+**🤖 Tự chơi**
+- **Cự ly:** 5–7 đv.
+- **Chuỗi chính:** S1 → S1 khi hồi → S2 tụ đầy lúc địch bị chậm hoặc đang bận → đánh thường cho đủ 6 tầng.
+- Ưu tiên giữ Hỏa Ấn không tắt: còn 0.7s mà chưa có chiêu thì đánh thường.
+- **Chiêu phụ và S3 là *Thoát*.** Bị áp sát: chiêu phụ trước, S3 sau.
+- **S4:** khi địch bị khống chế, bị dồn góc, hoặc đang có 4–5 tầng.
+- **Cấm:** tụ S2 khi địch cận chiến trong 3 đv; dịch chuyển về phía địch khi trên 30% máu.
+
+**👁 Gặp Ignatius**
+- Đi ngang liên tục; đang có 5 tầng thì lùi ra cho tắt.
+- Thấy quả cầu chuyển trắng: nấp cột.
+- Ignatius vừa dùng cả chiêu phụ và S3: đây là lúc lao vào.
+
+### ELARA
+**🤖 Tự chơi**
+- **Cự ly:** 5.5–6.2 đv, bắn một phát lùi một bước, lùi theo **vòng tròn** quanh sân.
+- **Chuỗi chính:** đòn Tập Trung → S1 → đánh thường. S2 khi địch bị chậm, bị choáng hoặc cách trên 5 đv.
+- **Chiêu phụ trước, S3 sau** khi bị áp sát. S3 không nhảy ra mép.
+- **S4:** xa trên 8 đv thì choáng lâu hơn; dùng để kết liễu hoặc ngắt chiêu tụ.
+- **Cấm:** tụ S2 khi địch trong 3 đv; đứng yên bắn khi địch đang lao tới.
+
+**👁 Gặp Elara**
+- Cận chiến: đi zích zắc, giữ chiêu lao cho tới khi S3 và chiêu phụ đã dùng.
+- Thấy quỳ gối kéo cung: bước ngang hoặc nấp cột.
+- Ép vào góc, đừng đuổi thẳng.
+
+### ROXIE & T-ZERO
+**🤖 Tự chơi**
+- **10s đầu:** nhặt bánh răng, dựng ụ ở giữa mình và địch, chưa giao tranh.
+- Đứng **sau ụ** 2–3 đv. Có 3 bánh răng thừa thì ghép Mảnh.
+- **S2 nổ ụ** khi địch trong 2.5 đv quanh ụ, hoặc khi ụ còn dưới 20% máu.
+- **S3 là *Thoát*,** dùng cả khi đang bị choáng.
+- **Buồng Lái:** gọi robot khi dưới 60% máu hoặc địch vừa mở chuỗi. Khi lái thì lao tới, không giữ cự ly. Robot còn dưới 15% máu và địch trong 3 đv thì Tự Hủy.
+- **Tự Hành:** gọi ngay khi đủ 3 Mảnh; Roxie đứng phía đối diện để địch bị kẹp.
+- **Cyborg:** chuyển hẳn sang cự ly 1.5–2 đv.
+- **Cấm:** đi nhặt bánh răng nằm sát mép vực hoặc sát chân địch.
+
+**👁 Gặp Roxie**
+- Ép ngay 10s đầu, giẫm bánh răng khi tiện đường.
+- Phá ụ nếu dưới 3 đòn; không đứng cạnh ụ đang nháy đỏ.
+- Buồng Lái: giữ chiêu cuối cho **sau khi Roxie bật ra**. Tự Hành: bỏ qua robot, đánh Roxie.

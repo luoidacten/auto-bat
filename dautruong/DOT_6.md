@@ -1,0 +1,208 @@
+# ĐỢT 6 — PHÉP VÀ THÁNH ĐƯỜNG: Lyra, Diệp Thanh Phong, Bạch Diệp, Dr. Caelus, Justus, Olivia
+
+> Tài liệu ý tưởng, **không có code**. Luật chung: `THIET_KE_TONG.md`. Luật AI chung: `AI_CHIEN_DAU.md`.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy.
+> Cột Tài nguyên chỉ ghi "Mana" mà không có số: xạ thủ, sát thủ, đấu sĩ dùng 320 +40; pháp sư dùng 400 +48.
+> Mọi con số là khởi điểm, chưa đấu thử.
+> Tướng có hiệu ứng cho đồng minh (Justus, Olivia, Lyra): khi Solo thì tự dùng cho mình; khi Võ Đài thì chia theo luật ghi ở từng chiêu.
+
+| Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Lyra** | Pháp sư | 1400 +162 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.5 | Mana 420 +50 | `#4ab8e8` |
+| **Thanh Phong** | Pháp sư | 1420 +163 | 54 +2.9 | 26 +3.7 | 31 +1.6 | 0.68 +2% | 3.45 | 4.8 | Thước Gió | `#7ad0b0` |
+| **Bạch Diệp** | Pháp sư | 1380 +160 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.72 +2.2% | 3.45 | 4.8 | Mana 420 +50 | `#bfe8ff` |
+| **Dr. Caelus** | Pháp sư | 1380 +160 | 52 +2.8 | 24 +3.6 | 31 +1.5 | 0.62 +1.5% | 3.35 | 5.8 | Mana 420 +50 | `#4ad0ff` |
+| **Justus** | Pháp sư đỡ đòn | 1500 +170 | 54 +2.9 | 30 +3.9 | 34 +2.0 | 0.63 +1.5% | 3.35 | 5.0 | Đức Tin 100 | `#f0d27a` |
+| **Olivia** | Hỗ trợ | 1450 +165 | 52 +2.8 | 27 +3.8 | 32 +1.8 | 0.63 +1.5% | 3.35 | 5.5 | Mana 400 +48 | `#ffe9a0` |
+
+---
+
+## 1. LYRA — Thủy triều
+*Làm chậm, trói, rồi con sóng cuốn đi. Ở sàn vực, sóng là án tử.*
+
+| Ô | Chiêu | Hồi · Mana | Tác dụng |
+|---|---|---|---|
+| NT | **Thủy Triều** | — | Đòn thường chậm 12% 1s. Chiêu trúng gắn 1 tầng (4s); đủ 3 tầng: trói 0.75s (mỗi mục tiêu 6s) |
+| S1 | **Bong Bóng Nước** | 6→4 · 50 | 8 đv: 70→210 +55% SMPT, chậm 25%. Mục tiêu đang bị chậm bởi **chiêu**: choáng 0.7s (mỗi 6s) |
+| S2 | **Sóng Dâng** | 11→8 · 60 | Sóng 7 đv rộng 1.4: 60→180 +45% SMPT, **đẩy 1.5→3 đv** theo hướng sóng |
+| S3 | **Dòng Chảy** | 14→10 · 60 | Khiên 80→240 +40% SMPT 2.5s, +30% tốc chạy 2s. Võ Đài: thêm cho đồng minh thấp máu nhất |
+| S4 | **Đại Hồng Thủy** | 100/85/70 · 100 | Báo 0.8s, điểm trong 9 đv, 3.5 đv: 280/420/560 +90% SMPT, hất tung 0.8s; vực xoáy 4s chậm 35%, hút nhẹ, mỗi giây 1 tầng |
+
+| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+|---|---|---|---|
+| **3** | **Bật Nảy:** S1 nảy lại mục tiêu sau 0.6s, 35% sát thương | **Tốc Hành:** đòn trúng +4% tốc chạy, tối đa 3 | **Mạch Ngầm:** S3 hồi thêm 8% máu đã mất |
+| **6** | **Cắt Góc:** S2 rộng 2.6 đv | **Chắn Lối:** khiên S3 vỡ để 3 bẫy trói 0.6s | **Giữ Chân:** trói 3 tầng dài 1.1s |
+| **9** | **Xuyên Phá:** S2 làm đập tường choáng thêm 0.5s | **Niệm Chú:** đang niệm S4 có khiên 20% máu | **Tử Địa:** vực xoáy cấm lướt |
+| **12** | **Thủy Trụ:** S4 thêm 4 cột nước quanh Lyra, **đẩy 2 đv** kẻ áp sát | **Đại Dương:** S4 rộng 5 đv | **Nước Mắt:** đòn chí tử vào bong bóng 2s rồi hồi 25% máu (1 lần mỗi trận) |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đánh thường | Ngón tay vẽ vòng | Giọt nước xoay | Gợn sóng dưới chân, 1–3 vòng = số tầng |
+| S1 | Thổi | Bong bóng ánh cầu vồng | Bọc đầu địch rồi vỡ |
+| S2 | Hai tay nâng, nước dâng sau lưng | Tường sóng bạc đầu | Địch cuộn trong sóng |
+| S3 | Ôm vai | Dải nước quấn người | Vỡ thành mưa |
+| S4 | 0.8s, trời tối, vòng nước quay | Cột nước phụt lên | Vực xoáy lấp lánh |
+
+**🤖 Tự chơi** — Cự ly 5–6 đv. Chuỗi: đánh thường → S1 → S2 → S1 cho đủ 3 tầng. **S2 chỉ tung khi có việc**: đẩy vào tường, đẩy xuống vực, hoặc đẩy kẻ áp sát. S4 khi địch bị trói. S3 lúc địch vừa mở chuỗi. Cấm: S2 đẩy địch ra khỏi vực xoáy.
+**👁 Gặp Lyra** — Có 2 vòng nước dưới chân: lùi 4s. Không đứng quay lưng ra vực khi S2 chưa dùng. Áp sát ngay sau khi S2 hụt.
+
+---
+
+## 2. DIỆP THANH PHONG — Người điều gió
+*Mỗi chiêu làm gió đổi chiều, và gió đổi chiều thì chiêu cũng đổi.*
+
+**Thước Gió 0–100**, bắt đầu 50. Dưới 35 là **Thuận** (thủ, kiểm soát); 35–65 là **Bão Hòa** (ru ngủ); trên 65 là **Nghịch** (tấn công).
+
+| Ô | Hồi | 🌿 Thuận | 🌫 Bão Hòa | 🌪 Nghịch |
+|---|---|---|---|---|
+| NT | — | +12% tốc chạy; mỗi 12s chặn 1 đòn thường | Đòn trúng gắn Gió Mê, 4 tầng ngủ 0.9s (mỗi 10s) | +15% sát thương, tầm đánh còn 2.5 đv |
+| S1 **Toàn Phong Quy** *(gió −18)* | 7→5 | Lốc 7 đv, cuối đường giữ chân 0.8s | Lốc nhanh, hất tung 0.4s | Lướt theo lốc 4 đv, chém bồi 40% |
+| | | 65→185 +50% SMPT | như bên | như bên |
+| S2 **Bát Diện Phong Trận** *(gió +18)* | 9→7 | **Đẩy 2.5 đv**, màn gió chặn đạn 2s | **Đẩy 1.5 đv**, chậm 40% | Hiện sau lưng địch 5 đv, đâm ×1.3 |
+| | | 60→180 +45% SMPT, quanh 3 đv | như bên | như bên |
+| S3 **Mê Tung** | 14→10 | Vùng 3.5 đv 3s, chậm 35%, địch trong vùng giảm tầm nhìn | Lướt 4 đv, tàng hình 1s | Lướt 5 đv, sét gió 80→220 +60% SMPT |
+| S4 **Gió Đưa Giấc** | 100/85/70 | Vùng 4 đv 5s: chậm 40%; ở trong 1.8s thì ngủ 1.2s; đòn đánh thức +40%. 200/300/400 +70% SMPT chia đều | như bên | như bên |
+| P **Nghịch Chuyển** | 14 | Nhảy sang Nghịch, lướt tới 3 đv | Xóa khống chế, **đẩy 1.5 đv** | Về Thuận, lướt lùi 3 đv, khiên 80 +12/cấp |
+
+| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+|---|---|---|---|
+| **3** | **Thuận Chiều:** Thuận +20% tốc chạy | **Tàn Bạo:** Nghịch +22% sát thương | **Phong Hộ:** chặn đòn hồi 8s |
+| **6** | **Xuyên Thấu:** lốc Thuận hút mạnh, giữ 1.2s | **Phản Hồi:** màn gió dội đạn, 40 +6/cấp mỗi viên | **Lốc Kép:** sau đâm sau lưng, dùng lại hất tung 0.4s |
+| **9** | **Hơi Thở:** P hồi 6% máu | **Vô Hạn:** S1 Nghịch trúng hồi ngay (mỗi 7s) | **Tâm Bão:** Bão Hòa giảm 12% sát thương, +50% Kháng Đẩy |
+| **12** | **Tuyệt Ảnh:** khóa gió ở Nghịch | **Long Quyển:** S4 có vòi rồng tâm, hất tung 0.8s | **Lời Ru:** ngủ dài 1.8s |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Chung | Quạt sắt: **mở rộng** khi Thuận, **nửa khép** khi Bão Hòa, **khép thành dao** khi Nghịch | Lá trúc bay theo hướng gió, màu xanh → trắng → đỏ | |
+| S1 | Vẽ vòng | Lốc cuốn lá | Địch xoay |
+| S2 | Quạt quét | Vòng gió, hoặc hiện sau lưng | Lá cắt áo |
+| S3 | Che mặt | Sương hoặc vệt lướt | Sấm nhỏ |
+| S4 | Thổi nhẹ lên quạt | Cánh đồng cỏ gợn sóng | Chữ "zZ" bằng mây |
+
+**🤖 Tự chơi** — Chọn gió theo cảnh: đang bị dí thì về Thuận, địch dưới 50% máu thì sang Nghịch, chờ hồi chiêu thì ở Bão Hòa. **Tính trước:** muốn sang Nghịch thì dùng S2 trước S1. P để đổi cực khi cần gấp, giữ làm *Thoát* nếu dưới 40% máu. Cấm: S1, S2 luân phiên vô nghĩa làm gió kẹt ở giữa khi cần đánh.
+**👁 Gặp Thanh Phong** — Nhìn quạt. Khép thành dao: giữ khống chế, tựa lưng vào cột. Mở rộng: ngừng bắn đạn vào màn gió. Vùng cỏ S4: ra ngay, đừng ở quá 1.8s.
+
+---
+
+## 3. BẠCH DIỆP — Vạn kiếm triệu
+*Càng đánh trúng, sau lưng càng nhiều kiếm.*
+
+| Ô | Chiêu | Hồi · Mana | Tác dụng |
+|---|---|---|---|
+| NT | **Vạn Kiếm** | — | Mỗi 4 đòn thường trúng hoặc mỗi chiêu trúng: +1 Kiếm (tối đa 20 trong hiệp). Mỗi Kiếm +1.5% sát thương phép. Ngoài giao tranh 5s mất 1 mỗi giây |
+| S1 | **Loạn Trảm** | 0.6 · 25, tăng +20 mỗi lần liên tiếp trong 2s | Bắn 1/2/3/4 kiếm tùy lần liên tiếp, 7.5 đv, mỗi kiếm 20→48 +14% SMPT, kiếm sau cùng mục tiêu 60% |
+| S2 | **Kiếm Trận** | 12→9 · 60 | Vùng 3 đv trong 8 đv, 3s: tổng 90→270 +70% SMPT, chậm 25% |
+| S3 | **Kiếm Hộ Pháp** | 15→11 · 50 | Lướt lùi 4 đv; khiên 50→150 +6 mỗi Kiếm, 2.5s |
+| S4 | **Thiên Kiếm Trận** | 100/85/70 · 100 | Báo 0.7s, vùng 4 đv: mọi Kiếm rơi, 200/300/400 +60% SMPT, +2.5% mỗi Kiếm, choáng 0.7s. **Mất nửa số Kiếm** |
+
+| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+|---|---|---|---|
+| **3** | **Tụ Kiếm:** 3 đòn được 1 Kiếm | **Tiết Kiệm:** S1 chỉ tăng +12 mana | **Tầm Xa:** +0.7 tầm đánh |
+| **6** | **Trọng Lực:** S2 cấm lướt 1.2s | **Bộc Phá:** S3 tiêu 3 Kiếm, **đẩy 2 đv** quanh mình | **Hấp Năng:** S2 trúng hồi 8 mana mỗi nhịp |
+| **9** | **Xuyên Giáp:** S1 xuyên 25% kháng phép | **Bất Diệt:** Kiếm không tụt | **Kiếm Hộ Thân:** từ 10 Kiếm, chặn 1 đạn nhỏ mỗi 3s |
+| **12** | **Kiếm Hải:** sau S4, S1 miễn mana 3s | **Quy Tông:** S4 không mất Kiếm | **Kiếm Giáp:** mỗi Kiếm +1.5 giáp và kháng phép |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Nội tại | Số kiếm bay sau lưng xếp hình quạt; 20 kiếm thành đôi cánh | | |
+| S1 | Ngón tay chỉ | Kiếm băng lam nối đuôi | Cắm rồi tan thành tuyết |
+| S2 | Ấn tay xuống | Kiếm cổ rơi thẳng | Vòng trận sáng |
+| S3 | Phất tay áo | Lướt, kiếm khép thành vỏ | Tiếng leng keng |
+| S4 | 0.7s, kiếm bay hết lên trời | Trời mở, kiếm trút xuống | Trắng xanh, khựng cực mạnh |
+
+**🤖 Tự chơi** — Cự ly 4.8 đv, đánh thường đều tay để gom Kiếm. S1 bấm 2–3 lần liên tiếp rồi nghỉ, không bấm lần 4 trừ khi kết liễu. S2 đặt trên đường địch lùi. S4 khi có 12 Kiếm trở lên và địch bị chậm. Cấm: để mana dưới 50 khi S3 đã hồi.
+**👁 Gặp Bạch Diệp** — Đánh sớm, **trước khi đủ 8 Kiếm**. Câu giờ 5s cho Kiếm rụng. Mọi kiếm bay lên trời: chạy khỏi vòng.
+
+---
+
+## 4. DR. CAELUS — Nhà tính toán thời không
+*Anh ta đặt bẫy ở nơi bạn sắp tới, rồi trả bạn về nơi bạn vừa rời.*
+
+| Ô | Chiêu | Hồi · Mana | Tác dụng |
+|---|---|---|---|
+| NT | **Điểm Xác Suất** | — | Địch di chuyển hoặc lướt trong 10 đv: +4 mỗi giây, +10 mỗi lần lướt. Đủ 100: chiêu kế miễn mana, +25% sát thương |
+| S1 | **Ma Trận** | 12→9 · 60 | Điểm trong 8 đv, báo 0.6s, 2.5 đv: 70→210 +55% SMPT, choáng 0.9s; vùng còn 3s, cấm lướt |
+| S2 | **Phản Xạ Lượng Tử** | 14→10 · 50 | 2s chặn mọi đạn phía trước. Bấm lại: 60→180 +40% SMPT, **đẩy 2.5 đv** |
+| S3 | **Tia Phân Rã** | 9→7 · 60 | Tụ 0.5s, đường 10 đv: 90→250 +75% SMPT. Trúng kẻ trong Ma Trận: +25%, ma trận thêm 1s |
+| S4 | **Nghịch Đảo** | 110/95/80 · 100 | Chọn địch trong 8 đv: sau 0.5s kéo nó về **vị trí 3s trước**, 250/375/500 +80% SMPT, chậm 40%. Hoặc chọn mình: về vị trí và **50/65/80% số máu đã mất** trong 3s |
+
+| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+|---|---|---|---|
+| **3** | **Dữ Liệu:** điểm tích nhanh +50% | **Bước Nhảy:** +8% tốc chạy | **Cường Hóa:** S1 rộng 3 đv |
+| **6** | **Khóa:** kẻ bị tua cấm lướt 2s | **Tường Lửa:** S2 chắn cả hai bên | **Hấp Thụ:** S2 chặn đạn cho khiên 40% |
+| **9** | **Bào Mòn:** S3 bỏ qua 35% kháng phép | **Dự Đoán:** S1 báo chỉ 0.4s | **Điểm Yếu:** +10% lên kẻ vừa lướt |
+| **12** | **Khởi Động Lại:** dưới 20% máu tự tua (1 lần mỗi hiệp) | **Vòng Lặp:** S4 lên địch hồi S1 và S3 | **Tối Ưu:** +20 tăng tốc chiêu |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Nội tại | Đường dự đoán nét đứt hiện trước mặt địch (người xem thấy) | | |
+| S1 | Thả khối lập phương sáng | Lưới ô vuông trải ra | Ô sập khóa chân |
+| S2 | Đưa bàn tay | Mặt phẳng lục giác | Đạn đứng yên giữa lưới |
+| S3 | Hai tay tụ điểm sáng | Tia lam trắng | Vật thể vỡ thành điểm ảnh |
+| S4 | Đồng hồ cát lật ngược | Bóng mờ các vị trí cũ của địch hiện ra, địch trôi ngược | Kim đồng hồ dừng |
+
+**🤖 Tự chơi** — Cự ly 6–7 đv. S1 đặt ở **chỗ địch sẽ tới sau 0.6s**, ưu tiên phía sau lưng nó để chặn đường lùi. Chuỗi: S1 choáng → S3. **S4 lên địch ngay sau khi nó lao vào** (trả nó về xa) hoặc vừa thoát. S4 lên mình khi vừa mất trên 30% máu trong 3s. Cấm: S4 lên mình khi không mất máu.
+**👁 Gặp Dr. Caelus** — Đổi hướng ngay khi thấy khối lập phương. Trước khi lao vào, đi qua **chỗ an toàn** 3s trước đó, đừng từ sát mép mà vào. Dồn sát thương giết hẳn, đừng để hắn kịp tua.
+
+---
+
+## 5. JUSTUS — Kiếm phán xét
+*Không cần mana, chỉ cần tin. Đứng trong trận của Justus là đang chịu tội.*
+
+| Ô | Chiêu | Hồi · Đức Tin | Tác dụng |
+|---|---|---|---|
+| NT | **Ý Chí Kiên Định** | 25 | Đức Tin tự hồi 4/giây. Chặn chiêu đầu tiên trúng mình, rồi chậm 35% quanh 3.5 đv 1.5s |
+| S1 | **Kiếm Trừng Phạt** | 8→6 · 20 | Đánh dấu địch trong 7 đv, 0.5s sau kiếm rơi 1.5 đv: 75→215 +55% SMPT, choáng 0.6s |
+| S2 | **Thánh Quang Hộ Thể** | 15→11 · 25 | Khiên 90→250 +40% SMPT 3s, xóa khống chế. Khiên bị phá sớm: hoàn 20 Đức Tin. Võ Đài: cả đồng minh trong 5 đv, 60% |
+| S3 | **Tia Phán Quyết** | 11→8 · 10 + 8/giây | Chiếu 8 đv tối đa 3s, đi chậm 30%: mỗi 0.5s 22→62 +16% SMPT, mỗi nhịp trúng liên tiếp +10% |
+| S4 | **Trận Địa Thanh Tẩy** | 100/85/70 · 40 | Pháp trận 5 đv 5s: tổng 250/375/500 +90% SMPT, −20% kháng phép; mỗi 1.5s Justus và đồng minh nhận khiên 5% máu |
+
+| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+|---|---|---|---|
+| **3** | **Thuần Khiết:** hồi 5.5 mỗi giây | **Rơi Nhanh:** S1 rơi sau 0.35s | **Cổ Ngữ:** đòn thường trúng +3 Đức Tin |
+| **6** | **Hộ Thể:** khiên S2 +25% | **Xuyên Thấu:** S3 bỏ qua 25% kháng phép | **Cương Nhu:** nội tại thêm **đẩy 2 đv** kẻ áp sát |
+| **9** | **Cầu Nguyện:** nội tại hồi 18s | **Giam Cầm:** S4 cấm lướt | **Bất Hoại:** trên 80 Đức Tin giảm 12% sát thương |
+| **12** | **Giáo Hoàng:** S4 câm lặng 1s lúc mở | **Thiên Sứ:** dưới 25% máu nhận khiên 25% máu (1 lần mỗi hiệp) | **Tam Kiếm:** S1 rơi 3 kiếm nối nhau, kiếm sau 35% |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| S1 | Lật trang kinh | Vòng đỏ rồi kiếm vàng rơi | Kiếm cắm, chữ cổ cháy |
+| S2 | Chắp tay | Vòm kính màu nhà thờ | Vỡ kính nhiều màu |
+| S3 | Giơ sách | Chùm sáng trắng vàng, dày dần | Vệt cháy trên giáp |
+| S4 | Cắm sách xuống sàn | Vòng hoa văn cửa sổ hoa hồng | Cột sáng nhỏ quanh rìa |
+| Nội tại | — | Bàn tay thiên sứ đỡ đòn | Lông vũ rơi |
+
+**🤖 Tự chơi** — Cự ly 4.5–5 đv. Chuỗi: S1 choáng → S3 chiếu ngay. S4 dưới chân **mình** khi địch cận chiến, dưới chân **địch** khi địch tầm xa. S2 để giải khống chế hoặc đỡ chuỗi. Giữ tối thiểu 25 Đức Tin cho S2. Cấm: S3 khi địch có cột che.
+**👁 Gặp Justus** — Dùng **chiêu rẻ nhất phá nội tại trước**, rồi mới tung chiêu chính. Tia S3: nấp cột hoặc khống chế để ngắt. Ra khỏi pháp trận, đừng đấu trong đó.
+
+---
+
+## 6. OLIVIA — Nữ tu ban phước
+*Solo thì lì, có đồng đội thì gần như không chết.*
+
+| Ô | Chiêu | Hồi · Mana | Tác dụng |
+|---|---|---|---|
+| NT | **Thánh Ý** | 15 | Tự nhận khiên phép 60 +10/cấp. Đòn thường là tia phép +25% SMPT. Mỗi 3 đòn trúng: hồi 1.5% máu |
+| S1 | **Dây Dẫn Thánh Linh** | 12→9 · 55 | Lên địch 7 đv: 75→215 +55% SMPT, trói 0.9→1.3s. Lên đồng minh: hồi 60→180 +35% SMPT và kéo về cạnh |
+| S2 | **Thánh Hộ Thể** | 14→10 · 60 | Khiên 60→180 +35% SMPT, cộng 10% máu đã mất, 3s; vỡ hoặc hết giờ nổ 2.5 đv 50→150 +35% SMPT. Võ Đài: cả đồng minh trong 5 đv |
+| S3 | **Thánh Lễ** | 13→10 · 60 | Vùng 3.5 đv 4s: hồi 1→1.8% máu mỗi giây, +15% sát thương; địch bên trong **mất khiên và tăng tốc**, nhận 80→240 +60% SMPT |
+| S4 | **Ban Phước** | 110/95/80 · 100 | Hồi 200/300/400 +60% SMPT (+40% nếu dưới 40% máu), +30% tốc chạy 3s, không thể cản phá 1.5s. Võ Đài: cả đội |
+| P | **Ý Chí Thần Quan** | 20 | Cầu nguyện tối đa 2.5s: mỗi giây hồi 4% máu, 8% mana. Bị tướng đánh là ngắt |
+
+| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+|---|---|---|---|
+| **3** | **Xuyên Thấu:** đòn thường −12% kháng phép 3s | **Thánh Ý:** khiên nội tại +40% | **Thanh Tịnh:** P thêm 1.5% máu mỗi giây |
+| **6** | **Kháng Bộc Phá:** có khiên S2 giảm 10% sát thương | **Thần Phạt:** S1 thêm 40% sát thương nếu địch thử lướt lúc bị trói | **Vội Vã:** P chỉ cần 1.5s |
+| **9** | **Thanh Trừng:** kẻ trong S3 không nhận khiên mới 2s | **Cuồng Tín:** đứng trong S3 hút máu 12% mọi nguồn | **Cứu Rỗi:** khiên S2 nổ choáng 0.5s |
+| **12** | **Tối Cao:** S4 mở thêm một Thánh Lễ dưới chân | **Phán Xét:** hồi máu dư thành sát thương chuẩn 30% quanh mình | **Hy Sinh** *(Võ Đài)*: khi gục, đồng minh hồi 25% máu, +15% sát thương 8s |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đánh thường | Chuông nhỏ rung | Hạt sáng vàng | Vòng sáng nhỏ |
+| S1 | Chuỗi hạt quấn tay | Dây sáng bay | Chuỗi hạt khóa chân; đồng minh thì kéo nhẹ |
+| S2 | Ôm ngực | Vỏ sáng hoa huệ | Nổ cánh hoa trắng |
+| S3 | Rung chuông | Thảm nến tròn mọc | Khiên địch bong như giấy |
+| S4 | 0.4s, cánh sáng mở | Cột sáng ấm | Mưa lông vũ |
+
+**🤖 Tự chơi** — Cự ly 5 đv, đánh **trong vùng S3 của mình**. Chuỗi: S1 trói → S3 đặt giữa hai người → đánh thường. S2 khi dưới 70% và địch xả chuỗi. P chỉ khi địch ở xa trên 8 đv hoặc bị trói. S4 khi dưới 40%, không chờ dưới 15%. Võ Đài: đứng sau đồng đội 3 đv, ưu tiên cứu.
+**👁 Gặp Olivia** — Mang Thiêu Đốt hoặc giảm hồi máu. Kéo giao tranh **ra ngoài thảm nến**. Thấy quỳ cầu nguyện: ngắt ngay bằng bất cứ đòn gì. Võ Đài: giết Olivia trước.

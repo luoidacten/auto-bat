@@ -1,17 +1,17 @@
 # AUTO BATTLE — 6 TƯỚNG MẪU
 
 > Luật chung, chỉ số và phong cách hình: `THIET_KE_TONG.md`. Tài liệu ý tưởng, **không có code**.
-> Số ghi `a/b/c/d/e` là theo cấp chiêu 1→5; chiêu cuối theo 3 cấp. `đv` ≈ bề ngang một tướng. Lực đẩy tính ở Trọng Lượng 100, trước khi nhân theo máu.
+> Số ghi `a/b/c/d/e` là theo cấp chiêu 1→5; chiêu cuối theo 3 cấp. `đv` ≈ bề ngang một tướng. Quãng đẩy ghi ở chiêu nào thì đúng bằng chừng đó, không phụ thuộc máu; đánh thường không đẩy.
 
 ## Chỉ số gốc *(cấp 1, và mức tăng mỗi cấp)*
-| Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Trọng Lượng | Tài nguyên |
-|---|---|---|---|---|---|---|---|---|---|---|
-| **Valerius** | Đỡ đòn | 1500 +165 | 62 +3.4 | 36 +4.2 | 32 +2.0 | 0.68 +2% | 3.45 | 1.7 | 120 | Mana 300 +40 |
-| **Ryoma** | Đấu sĩ | 1500 +175 | 60 +3.3 | 31 +3.8 | 32 +2.0 | 0.72 +2.5% | 3.55 | 1.6 | 100 | Không dùng mana |
-| **Vesper** | Sát thủ | 1500 +170 | 64 +3.6 | 29 +3.6 | 30 +1.5 | 0.78 +3% | 3.65 | 1.35 | 85 | Mana 300 +36 |
-| **Ignatius** | Pháp sư | 1400 +165 | 54 +2.8 | 22 +3.6 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.5 | 85 | Mana 420 +50 |
-| **Elara** | Xạ thủ | 1400 +160 | 56 +3.0 | 26 +3.8 | 30 +1.4 | 0.68 +3% | 3.3 | 6.2 | 85 | Mana 320 +40 |
-| **Roxie** | Triệu hồi | 1400 +165 | 58 +3.0 | 28 +3.9 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.0 | 90 | Bánh răng |
+| Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên |
+|---|---|---|---|---|---|---|---|---|---|
+| **Valerius** | Đỡ đòn | 1500 +165 | 62 +3.4 | 36 +4.2 | 32 +2.0 | 0.68 +2% | 3.45 | 1.7 | Mana 300 +40 |
+| **Ryoma** | Đấu sĩ | 1500 +175 | 60 +3.3 | 31 +3.8 | 32 +2.0 | 0.72 +2.5% | 3.55 | 1.6 | Không dùng mana |
+| **Vesper** | Sát thủ | 1500 +170 | 64 +3.6 | 29 +3.6 | 30 +1.5 | 0.78 +3% | 3.65 | 1.35 | Mana 300 +36 |
+| **Ignatius** | Pháp sư | 1400 +165 | 54 +2.8 | 22 +3.6 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.5 | Mana 420 +50 |
+| **Elara** | Xạ thủ | 1400 +160 | 56 +3.0 | 26 +3.8 | 30 +1.4 | 0.68 +3% | 3.3 | 6.2 | Mana 320 +40 |
+| **Roxie** | Triệu hồi | 1400 +165 | 58 +3.0 | 28 +3.9 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.0 | Bánh răng |
 
 Mana hồi 6 mỗi giây.
 
@@ -205,7 +205,7 @@ Mana hồi 6 mỗi giây.
 Mỗi hiệp bắt đầu với 3 bánh răng; từ hiệp có chiêu cuối thì thêm **2 Mảnh** sẵn.
 
 ### T-Zero là một nhân vật riêng
-- Máu 500/850/1200 +50% SMPT, giáp và kháng phép 50/70/90, Trọng Lượng 180, tốc chạy 3.2, ở lại tới khi bị phá.
+- Máu 500/850/1200 +50% SMPT, giáp và kháng phép 50/70/90, Kháng Đẩy 40%, tốc chạy 3.2, ở lại tới khi bị phá.
 - **Bộ chiêu:** *Đấm Thép* (mỗi 1.6s, 50/80/110 +25% SMPT, đẩy 1 đv) · *Phun Lửa* (mỗi 6s, nón 4 đv trong 1s, tổng 100/150/200 +40% SMPT) · *Húc* (mỗi 9s, lao 4 đv, đẩy 2.5 đv).
 - **Hết máu:** nổ 3 đv, 120/180/240 +40% SMPT.
 

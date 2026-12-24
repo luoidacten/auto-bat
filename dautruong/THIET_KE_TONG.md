@@ -1,7 +1,7 @@
 # AUTO BATTLE — THIẾT KẾ TỔNG
 
 > Bản ý tưởng và số liệu, **không có code**. Dựng lại từ bản Legacy: giữ đẩy lùi, đập tường, rớt đài, mệnh lệnh HLV; thay điểm văng % bằng **máu, giáp và bộ chỉ số MOBA**.
-> 6 tướng mẫu và hoạt ảnh từng chiêu: `6_TUONG_MAU.md`.
+> 6 tướng mẫu và hoạt ảnh từng chiêu: `6_TUONG_MAU.md`. 51 tướng còn lại: `DOT_2.md` đến `DOT_10.md` (danh sách đủ 57 tướng ở cuối `DOT_10.md`). Luật cho AI: `AI_CHIEN_DAU.md`.
 > Mọi con số là khởi điểm. Tôi mới ước lượng thời gian hạ gục bằng phép tính tay ở cấp 9 (mục 12), chưa thử trong trận thật.
 
 ## 1. Ba chế độ
@@ -46,16 +46,19 @@ Cả ba dùng **chung** tướng, chỉ số, trang bị và sàn đấu. Làm �
 | **Kháng Hiệu Ứng** | Rút ngắn khống chế, trừ hất tung và bị đẩy |
 | **Tốc Chạy** | Khoảng 3.3–3.7 đv/giây |
 | **Tầm Đánh** | Cận chiến 1.3–1.8, tầm xa 5–6.2 |
-| **Trọng Lượng** | Chống bị đẩy (mục 4) |
+| **Kháng Đẩy** | Rút ngắn quãng bị chiêu đẩy (mục 4); gốc là 0% |
 | **Mana hoặc tài nguyên riêng** | Hồi đầy đầu mỗi hiệp |
 
 `1 đv` ≈ bề ngang một tướng. Sát thương **chuẩn** bỏ qua mọi giáp.
 
 ## 4. Đẩy lùi, đập tường, rớt đài
 
-**Công thức:** `Quãng bị đẩy = lực × 100 / Trọng Lượng × (0.8 + 0.7 × phần máu đã mất)`
+**Đẩy lùi chỉ đến từ chiêu.** Mỗi chiêu ghi sẵn quãng đẩy của nó, ví dụ "đẩy 2.5 đv" là đẩy đúng 2.5 đv.
 
-Đầy máu thì bị đẩy ×0.8, gần chết thì ×1.5. Đây là cảm giác "điểm văng" của Legacy, nhưng tính bằng máu.
+- **Máu còn nhiều hay ít không ảnh hưởng.** Đầy máu hay gần chết đều bị đẩy xa như nhau.
+- **Đánh thường không bao giờ đẩy.** Chiêu nào không ghi "đẩy" thì không đẩy.
+- Phép bổ trợ và trang bị kích hoạt ghi rõ quãng đẩy cũng tính như chiêu.
+- **Kháng Đẩy** chỉ có từ vài món đồ và vài chiêu, rút ngắn quãng bị đẩy theo %. Mặc định mọi tướng là 0%, tối đa 60%.
 
 | Luật | Chi tiết |
 |---|---|
@@ -135,7 +138,7 @@ Hồi của phép tính xuyên hiệp: hiệp sau dùng tiếp phần còn lại
 | Giày Pháp Sư | +15 xuyên phép |
 | Giày Thép | +25 giáp, −10% sát thương đánh thường nhận |
 | Giày Thủy Ngân | +25 kháng phép, +25% kháng hiệu ứng |
-| Giày Đinh | +20 Trọng Lượng, đập tường choáng ngắn hơn 40% |
+| Giày Đinh | +15% Kháng Đẩy, đập tường choáng ngắn hơn 40% |
 
 ### 7.2. Món thường
 **Đấu sĩ, sát thủ**
@@ -145,7 +148,7 @@ Hồi của phép tính xuyên hiệp: hiệp sau dùng tiếp phần còn lại
 | Kiếm Song Sinh | 2900 | +35 SMVL, +15 tăng tốc chiêu | Sau khi dùng chiêu, đòn đánh kế +60% SMVL |
 | Huyết Kiếm | 3000 | +40 SMVL, +15% hút máu | Hút máu dư thành khiên, tối đa 200 |
 | Dao Găm Bóng Đêm | 2800 | +45 SMVL, +15 xuyên giáp | Đứng yên hoặc tàng hình quá 1.5s: đòn kế +70 +8/cấp |
-| Chùy Phá Thành | 2800 | +30 SMVL, +250 máu | Đẩy đối thủ mạnh hơn 20%; đập tường gây thêm 6% máu tối đa |
+| Chùy Phá Thành | 2800 | +30 SMVL, +250 máu | Chiêu của bạn làm địch đập tường thì gây thêm 6% máu tối đa |
 | Lưỡi Hái Tàn Cuộc | 3000 | +45 SMVL, +10 tăng tốc chiêu | Mục tiêu dưới 35% máu: +12% sát thương |
 
 **Xạ thủ**
@@ -174,7 +177,7 @@ Hồi của phép tính xuyên hiệp: hiệp sau dùng tiếp phần còn lại
 | Trái Tim Núi | 3000 | +700 máu | 5s không bị đánh: hồi 3% máu mỗi giây |
 | Áo Choàng Lửa | 2700 | +400 máu, +45 giáp | Đốt quanh người 20 +2/cấp phép mỗi giây |
 | Khiên Phù Thủy | 2700 | +350 máu, +45 kháng phép | Mỗi 25s chặn 1 chiêu |
-| Đai Bàn Thạch | 2700 | +350 máu, +30 giáp, +30 kháng phép | +25 Trọng Lượng; bị đẩy thì nhận khiên 100 +15/cấp |
+| Đai Bàn Thạch | 2700 | +350 máu, +30 giáp, +30 kháng phép | +20% Kháng Đẩy; bị đẩy thì nhận khiên 100 +15/cấp |
 
 ### 7.3. Trang bị kích hoạt *(mang 1 món, 2600 vàng)*
 | Món | Hồi | Chỉ số | Kích hoạt |
@@ -197,7 +200,7 @@ Hồi của phép tính xuyên hiệp: hiệp sau dùng tiếp phần còn lại
 | **Đền Sấm Sét** | 🧱 Tường | Tia sét giáng gần tướng, báo trước 1s |
 | **Đảo Thiên Không** | 🕳 Vực | Bệ mây bật người về giữa sân |
 | **Miệng Hỏa Sơn** | 🕳 Vực | Sàn nhỏ, mạch dung nham phun trào |
-| **Bến Cảng Bão Tố** | 🕳 Vực | Sóng quét ngang, đẩy mọi người 2 đv |
+| **Bến Cảng Bão Tố** | 🕳 Vực | Sóng quét ngang có báo trước: chậm 40% trong 1.5s và nhận 60 sát thương, không đẩy |
 | **Ngai Võ Thần** *(Võ Đài)* | Nửa tường, nửa vực | Ấn Võ Thần: chiếm 2s nhận +15% sát thương trong 8s |
 
 - Kích thước Solo khoảng **22 × 16 đv**; Võ Đài khoảng **30 × 22 đv**.
@@ -216,12 +219,12 @@ Chọn 1 trong 3 trước **vòng 2, 4, 6, 8**; đổi lại được 1 lần m�
 
 | 🥈 Bạc | 🥇 Vàng | 💎 Lăng Kính |
 |---|---|---|
-| **Chân Nhẹ:** +12% tốc chạy | **Vừa Đi Vừa Chém:** đòn đánh giảm 0.4s hồi chiêu | **Khổng Lồ:** to ×1.4, +35% máu, +40 Trọng Lượng |
-| **Da Dày:** +300 máu | **Bóng Bida:** kẻ bị bạn đẩy đập trúng kẻ khác thì cả hai choáng 0.75s | **Song Đấu:** S1 dùng hai lần, lần hai 60% sát thương |
+| **Chân Nhẹ:** +12% tốc chạy | **Vừa Đi Vừa Chém:** đòn đánh giảm 0.4s hồi chiêu | **Khổng Lồ:** to ×1.4, +35% máu, +30% Kháng Đẩy |
+| **Da Dày:** +300 máu | **Bóng Bida:** kẻ bị chiêu của bạn đẩy đập trúng kẻ khác thì cả hai choáng 0.75s | **Song Đấu:** S1 dùng hai lần, lần hai 60% sát thương |
 | **Mở Hàng:** 6s đầu vòng +20% sát thương | **Nhà Giả Kim:** mua đồ rẻ hơn 20% | **Tường Vô Hình:** đẩy kẻ địch 2 đv trở lên thì tính như đập tường |
 | **Hút Nhẹ:** +8% hút máu mọi nguồn | **Tim Sắt:** dưới 30% máu nhận khiên 25% máu tối đa, 1 lần mỗi vòng | **Bất Tử Điểu:** đòn chí tử thì hồi sinh 35% máu, 1 lần mỗi 2 vòng |
 | **Nhanh Tay:** +20 tăng tốc chiêu | **Bom Hẹn Giờ:** chiêu cuối trúng gắn bom, 2s sau nổ 8% máu tối đa | **Hai Phép:** mang thêm 1 phép bổ trợ |
-| **Bám Rễ:** +25 Trọng Lượng, miễn nhiễm địa hình | **Đồng Lòng:** đứng gần đồng đội 4 đv, cả hai +12% sát thương | **Hai Bảo Vật:** mang thêm 1 trang bị kích hoạt |
+| **Bám Rễ:** +20% Kháng Đẩy, miễn nhiễm địa hình | **Đồng Lòng:** đứng gần đồng đội 4 đv, cả hai +12% sát thương | **Hai Bảo Vật:** mang thêm 1 trang bị kích hoạt |
 
 ## 10. Tự Điều Khiển
 | | PC | Điện thoại |
@@ -307,7 +310,7 @@ Trong Võ Đài giảm một nửa rung và bỏ quay chậm. Có tùy chọn t�
 ## 12. Cân bằng
 - **Mục tiêu:** một hiệp giữa hai tướng ngang cấp kéo dài 20–40s, đủ dài để kịp xem chiêu và ra lệnh.
 - **Ước lượng ở cấp 9 với 3 món đồ**, giả định đòn trúng 60–75%: phần lớn cặp rơi vào 15–35s. Nhanh nhất là Elara đấu Elara (14s), lâu nhất là Valerius đấu Valerius (48s). Phép tính này chưa kể khoảng cách, khống chế, đập tường và rớt đài.
-- Đẩy là vũ khí mạnh nhất ở sàn vực. Theo dõi tỉ lệ hiệp kết thúc vì rớt đài: nên ở mức **15–25%**. Cao hơn thì giảm hệ số 0.7 trong công thức đẩy.
+- Đẩy là vũ khí mạnh nhất ở sàn vực. Theo dõi tỉ lệ hiệp kết thúc vì rớt đài: nên ở mức **15–25%**. Cao hơn thì giảm quãng đẩy của từng chiêu gây rớt nhiều nhất.
 - Không tướng nào thắng quá 55% tổng thể; kèo khắc chế được phép tới 60–65%.
 
 ## 13. Thứ tự làm

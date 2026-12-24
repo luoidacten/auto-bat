@@ -1,0 +1,206 @@
+# ĐỢT 3 — NỘ, NỘI NĂNG VÀ SỨC NẶNG: Boran, Wukong, Ariston, Ratok, Kazuki, Tsukiyo
+
+> Tài liệu ý tưởng, **không có code**. Luật chung: `THIET_KE_TONG.md`. Luật AI chung: `AI_CHIEN_DAU.md`.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy.
+> Cột Tài nguyên chỉ ghi "Mana" mà không có số: xạ thủ, sát thủ, đấu sĩ dùng 320 +40; pháp sư dùng 400 +48.
+> Mọi con số là khởi điểm, chưa đấu thử.
+
+| Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Boran** | Đấu sĩ | 1550 +175 | 62 +3.4 | 32 +4.0 | 32 +1.8 | 0.70 +2.5% | 3.55 | 1.6 | Nộ 100 | `#8ad8ff` |
+| **Wukong** | Đấu sĩ | 1500 +170 | 60 +3.3 | 32 +3.9 | 32 +1.8 | 0.70 +2.5% | 3.55 | 2.0 | Côn Thức 100 | `#e0a030` |
+| **Ariston** | Đỡ đòn | 1600 +180 | 64 +3.4 | 35 +4.2 | 33 +2.0 | 0.60 +1.5% | 3.45 | 2.5 | Mana 320 +40 | `#e8c060` |
+| **Ratok** | Đỡ đòn | 1650 +185 | 62 +3.2 | 36 +4.2 | 33 +2.0 | 0.62 +2% | 3.5 | 1.8 | Mana 300 +40 | `#a0582a` |
+| **Kazuki** | Đấu sĩ | 1450 +165 | 60 +3.4 | 30 +3.8 | 31 +1.7 | 0.75 +3% | 3.55 | 1.6 | Ý Niệm 100 | `#9ad0ff` |
+| **Tsukiyo** | Sát thủ | 1450 +165 | 58 +3.2 | 29 +3.7 | 31 +1.6 | 0.72 +2.5% | 3.55 | 5.0 / 1.6 | Nội Năng 100 | `#6b6bd6` |
+
+---
+
+## 1. BORAN — Chiến binh băng cổ
+*Hai rìu không rời tay. Càng chém càng điên, đủ nửa thanh Nộ thì hóa thú.*
+
+| Ô | Chiêu | Hồi | Tác dụng |
+|---|---|---|---|
+| NT | **Huyết Mạch Băng Cổ** | — | Chém trúng +8 Nộ, bị đánh +4; 5s không đánh thì tụt. Mỗi 10 Nộ: +2.5% tốc đánh, +1% tốc chạy. Đủ 100: đòn thường thêm 10% chuẩn và hút máu 10% |
+| S1 | **Song Rìu Phi Phao** | 12→9 | Ném 2 rìu 8 đv, mỗi rìu 45→125 +40% SMVL. Rìu 1 chậm 35% 1.5s; rìu 2 trúng cùng người choáng 0.7s. Bấm lại trong 2.5s: giật xích bay tới, đạp thêm 50% |
+| S2 | **Cuồng Phong** | 11→8 | Xoay 2s vừa đi vừa chém 2.5 đv, 6 nhịp, mỗi nhịp 20→48 +18% SMVL |
+| S3 | **Tuyết Lở** | 14→10 | Nhảy tới 6 đv sau 0.5s báo, vùng 2.5 đv: 80→220 +60% SMVL, hất tung 0.6s, để băng trơn chậm 30% 2.5s |
+| S4 | **Băng Ma** | 90/75/60 | Cần 50 Nộ, tiêu hết. 8s hóa thú băng: miễn khống chế cứng, +20/30/40% xuyên giáp, +150/300/450 máu, đánh thường quét cung |
+
+| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+|---|---|---|---|
+| **3** | **Rìu Cắt Gió:** rìu nhanh hơn 35% | **Tráng Kiện:** +200 máu | **Săn Mồi:** +15% tốc chạy về kẻ dưới 50% máu |
+| **6** | **Lưỡi Rộng:** S2 rộng 3.3 đv | **Ghìm Chân:** S3 trúng cấm lướt 1.5s | **Dâng Trào:** chém trúng +14 Nộ |
+| **9** | **Băng Khôi:** đu tới bằng S1 nhận khiên 12% máu | **Đồ Tể:** mỗi nhịp S2 trúng giảm 0.4s hồi S3 | **Khát Máu:** đủ 100 Nộ hút máu 20% |
+| **12** | **Máy Xay:** S2 hồi nhanh hơn 40% | **Cổ Ma Bất Tử:** đang Băng Ma mà nhận đòn chí tử: bất tử 2.5s (1 lần mỗi hiệp) | **Ngàn Năm:** +25 giáp và kháng phép |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đánh thường | Hai rìu bắt chéo | Chém trái phải, vụn băng | Càng nhiều Nộ, vụn băng càng to và đỏ |
+| S1 | Vung tay sau vai | Hai rìu xoay nối xích băng | Rìu cắm, băng nứt; bấm lại thì xích căng, Boran bay tới |
+| S2 | Hít sâu | Bão tuyết xoắn quanh thân | Tia băng văng theo nhịp |
+| S3 | Gầm, hơi lạnh | Nhảy, bóng lớn trên sàn | Vòng gai băng trồi |
+| S4 | 0.5s, lông băng mọc, sừng nhú | To ×1.3, mắt xanh sáng | Mỗi bước in dấu băng |
+
+**🤖 Tự chơi** — Luôn muốn đứng 1–1.6 đv. Chuỗi: S1 rìu trúng → giật xích → S2 → S3 khi địch lùi. S4 khi đủ 50 Nộ **và** địch còn trên 30% máu, hoặc sắp ăn khống chế. Đang đủ Nộ mà địch chạy thì đuổi ngay, đừng để tụt. Cấm: S3 vào chỗ trống chỉ để di chuyển.
+**👁 Gặp Boran** — Thả diều 5s là hắn mất đà. Bước ngang tránh rìu thứ hai. Dạng thú 8s: chạy, đừng ném choáng.
+
+---
+
+## 2. WUKONG — Hầu vương
+*Tích Côn Thức, chiêu nào cũng có bản mạnh hơn. Hai Khí Ấn là hóa đá.*
+
+| Ô | Chiêu | Hồi | Tác dụng |
+|---|---|---|---|
+| NT | **Côn Thức Vũ** | — | +6 khi đánh trúng, +4 khi bị đánh, +8 khi chiêu trúng. Đủ 50: chiêu kế **cường hóa** (tiêu 50) và gắn 1 Khí Ấn (tối đa 2, 5s) |
+| S1 | **Toàn Phong Côn** | 7→5 | Xoay 0.5s, 2.3 đv, gạt đạn nhỏ: 70→190 +60% SMVL. Cường hóa: hút địch vào |
+| S2 | **Trực Thích** | 9→7 | Thúc 4 đv: 70→190 +60% SMVL, **đẩy 2 đv**. Cường hóa: dài 7 đv, xuyên |
+| S3 | **Kình Thiên Trụ** | 14→10 | Bật lên 0.8s không thể bị chọn, chọn điểm đáp trong 5 đv (lộ 0.3s trước): 80→220 +60% SMVL, hất tung 0.6s. Cường hóa: rộng gấp rưỡi |
+| S4 | **Đại Thánh Hàng Thế** | 100/85/70 | Sóng 3.5 đv: 150/250/350 +60% SMVL, **đẩy 2.5 đv**. Rồi 6s không thể cản phá, +25% tốc chạy, mọi chiêu tự cường hóa |
+| P | **Định Thân Thuật** | 10 | Mục tiêu trong 5 đv có 2 Khí Ấn: hóa đá 1.3s |
+
+| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+|---|---|---|---|
+| **3** | **Nhập Môn:** đánh trúng +9 | **Khỉ Đột:** S3 đáp xa hơn 25% | **Sải Côn:** S1, S2 +20% tầm |
+| **6** | **Cản Đạn:** S1 phá mọi đạn trong 3 đv | **Rung Chấn:** S3 để vùng chậm 40% 3s | **Thúc Gãy Xương:** S2 làm đập tường choáng thêm 0.6s |
+| **9** | **Hoành Tảo:** S2 trúng, dùng lại để trượt tới hất tung 0.4s | **Kim Cang:** S1 chặn 1 đòn bất kỳ | **Côn Khí:** đủ 100 hồi S1–S3 (mỗi 20s) |
+| **12** | **Phân Thân:** S3 để lại phân thân xoay côn 1.5s | **Kim Bổng:** S4 thêm côn khổng lồ 8×3 đv, choáng 0.8s | **Bất Hoại:** trong S4 giảm 25% sát thương |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đánh thường | Côn vắt vai | Hai đầu côn thay nhau | Tia vàng, chữ Hán mờ |
+| S1 | Gãi đầu, cười | Côn thành đĩa tròn vàng | Đạn bật tung |
+| S2 | Rút côn dài ra | Côn vươn 4–7 đv | Vết lõm tròn trên giáp |
+| S3 | Chống côn, côn dài vút | Ngồi trên đầu côn, tay che mắt nhìn | Bổ xuống, sàn vỡ hình sao |
+| S4 | 0.4s, mây vàng, mũ lông | Bóng Đại Thánh khổng lồ | Sóng vàng tròn |
+| P | Kết ấn | Hai ấn ghép lại | Địch hóa đá xám, nứt dần rồi vỡ |
+
+**🤖 Tự chơi** — Cự ly 1.6–2.3 đv. Giữ 50 Côn Thức cho chiêu gắn ấn; được 1 ấn thì tìm ấn thứ hai trong 5s. Chuỗi: S2 cường hóa → S1 cường hóa → P hóa đá → đánh thường → S3. S3 cũng là chiêu né. Cấm: P khi địch đang bị choáng sẵn.
+**👁 Gặp Wukong** — Có **1 Khí Ấn** thì chạy cho hết 5s. Hắn đang trên cột: đi liên tục, đổi hướng khi thấy điểm đáp. Đừng ném đạn nhỏ lúc hắn xoay côn.
+
+---
+
+## 3. ARISTON — Phán quan đại đao
+*Đánh Ariston càng nhiều, cái chết càng gần.*
+
+| Ô | Chiêu | Hồi · Mana | Tác dụng |
+|---|---|---|---|
+| NT | **Đức Tin** | — | Nhận sát thương +4 Đức Tin (+10 nếu đòn trên 8% máu). Mỗi 20: +4% sát thương, +5 giáp và kháng phép. Tụt sau 6s yên |
+| S1 | **Thiết Trảm** | 9→7 · 45 | Quét 160° 3.2 đv: 70→190 +65% SMVL, chậm 30%. Bấm lại trong 2s: nhảy 4 đv bổ đao, 60→180 +50% SMVL, choáng 0.7s |
+| S2 | **Thế Thủ Thánh Quan** | 14→10 · 50 | 1.75s giảm 55% sát thương, không bị đẩy; mỗi đòn trúng +8 Đức Tin; kẻ cận chiến đánh vào bị chậm 30% và nhận lại 15% |
+| S3 | **Lời Nguyện Bất Diệt** | 12 · 30 | Bật tối đa 5s: hồi 1.5→3% máu tối đa mỗi giây, tốn 15 mana mỗi giây |
+| S4 | **Đại Phán Quyết** | 60/50/40 | **Cần 100 Đức Tin**, tiêu hết. Khóa mục tiêu 5 đv, báo 0.6s, chém: 300/450/600 +100% SMVL, cộng chuẩn bằng 25/30/35% sát thương nó đã gây lên Ariston trong 5s |
+
+| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+|---|---|---|---|
+| **3** | **Kiên Cố:** mỗi 20 Đức Tin +7 giáp và kháng phép | **Nặng Trịch:** % tốc đánh thành % sát thương | **Tu Sĩ:** S3 tốn ít hơn 30% mana |
+| **6** | **Chấn Động:** S1 phá khiên | **Phản Kích:** hết S2 quét ngược 25% sát thương đã chặn | **Lan Tỏa:** S3 hồi đồng minh 50% |
+| **9** | **Xuyên Tường:** nhát nhảy S1 qua được cột | **Tẩy Trần:** S3 giải khống chế lúc bật | **Bất Tận:** Đức Tin không tụt |
+| **12** | **Cuồng Tín:** S4 kết liễu kẻ dưới 10% máu | **Pháo Đài:** đang S3 nhận ít hơn 20% sát thương | **Thánh Khí:** +30 giáp và kháng phép |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đánh thường | Đao kéo lê | Cung vàng nặng | Bụi vàng |
+| S1 | Vặn người | Quét rộng; bấm lại thì nhảy cao | Sàn nứt hình thập tự |
+| S2 | Cắm đao | Cổng thánh mờ trước mặt | Mỗi đòn đỡ thêm một ngọn nến sáng (5 nến = 100) |
+| S3 | Quỳ một gối | Cột sáng ấm | Vết nứt giáp liền lại |
+| S4 | 0.6s, cán cân khổng lồ nghiêng về phía địch | Đao ánh sáng rơi thẳng | Trắng màn, tiếng búa tòa |
+
+**🤖 Tự chơi** — Đứng 2–2.5 đv, **chấp nhận ăn đòn** khi trên 50% máu để lấy Đức Tin. S2 bật lúc địch xả chuỗi. Chuỗi: S1 quét → S1 nhảy → đánh thường. S4 dùng ngay khi đủ 100 nếu địch vừa gây nhiều sát thương trong 5s qua. S3 khi dưới 60%. Cấm: S2 khi địch đang lùi.
+**👁 Gặp Ariston** — Đếm nến. Đủ 4 nến thì **ngừng đánh lẻ, lùi 6s** cho tụt, hoặc dồn giết hẳn. Không đánh vào cổng thánh. Đủ 5 nến: đứng ngoài 5 đv.
+
+---
+
+## 4. RATOK — Đao phủ móc sắt
+*Móc trúng một lần là mất nửa thanh máu.*
+
+| Ô | Chiêu | Hồi · Mana | Tác dụng |
+|---|---|---|---|
+| NT | **Thiết Phá** | 12 | Đòn thường kế: +4% máu tối đa mục tiêu, choáng 0.5s. Mỗi đòn trúng giảm 1s hồi. Có địch trong 4 đv: +12 giáp và kháng phép |
+| S1 | **Móc Sắt** | 14→10 · 55 | Móc 8 đv: 60→180 +40% SMVL, giữ địch trong bán kính 8 đv 1s. Bấm lại: kéo về sát, chậm 30% |
+| S2 | **Bộc Phá Húc** | 11→8 · 50 | Lao 3.5 đv: 70→190 +50% SMVL, choáng 0.5s, **đẩy 1.5 đv**. Địch đang bị móc: co xích bay tới, nổ 2.5 đv, choáng 0.9s, không đẩy |
+| S3 | **Tử Xích** | 10→8 · 50 | Quay xích 3 đv: 60→180 +50% SMVL, kéo vào 1.5 đv, **ngắt chiêu** |
+| S4 | **Tàn Phá Thế Giới** | 100/85/70 · 100 | Cắm neo vào điểm 9 đv, báo 0.75s, bay tới: vùng 3.5 đv 300/450/600 +80% SMVL, hất tung 1s |
+
+| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+|---|---|---|---|
+| **3** | **Khí Áp:** đòn thường giảm 1.5s hồi S1 | **Gai Góc:** nội tại +18 giáp và kháng phép | **Thợ Săn:** +20% tốc chạy khi có địch bị móc |
+| **6** | **Xích Nặng:** giữ 1.5s | **Dư Chấn:** S3 để vũng chậm 40% 2s | **Liên Hoàn:** Thiết Phá hồi 8s |
+| **9** | **Khiên Bộc Phá:** bay theo xích nhận khiên 12% máu | **Thịt Dày:** +350 máu | **Đoạt Mệnh:** S1 kéo trúng hoàn 40% hồi |
+| **12** | **Bắt Lẻ:** móc xa 10 đv, trúng cấm lướt 1.5s | **Mở Giao Tranh:** S4 báo 0.45s | **Bền Bỉ:** dưới 30% máu hồi 15% máu đã mất trong 4s (1 lần mỗi hiệp) |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đánh thường | Búa xích gõ sàn | Vung nặng | Thiết Phá: tia lửa cam to |
+| S1 | 0.25s, quay móc bên hông, tiếng xích | Móc gỉ bay thẳng | "Phập", xích căng; kéo thì địch lê trên sàn |
+| S2 | Chúi đầu | Húc vai | Vòng nổ rỉ sét |
+| S3 | Giang tay | Xích thành vòng tròn | Địch bị cuốn vào |
+| S4 | Quay neo tàu trên đầu | Neo cắm, Ratok bay theo như đạn | Hố lõm lớn, đá bay |
+
+**🤖 Tự chơi** — Đứng 5–7.5 đv tìm đường móc **không có cột chắn**; tung S1 lúc địch vừa dùng xong chiêu di chuyển. Chuỗi: S1 → S2 bay theo → Thiết Phá → S3 → đánh thường. Muốn đẩy xuống vực: áp sát bằng đường khác rồi dùng S2 **không móc**. S3 giữ để ngắt chiêu tụ. S4 để nối tầm hoặc sau khi S1 trúng.
+**👁 Gặp Ratok** — Luôn để **một cột giữa mình và hắn**. Nghe xích quay thì bước ngang. S1 hụt thì có 10s để đánh. Bị móc: dùng chiêu lướt hoặc khiên ngay trong 1s giữ xích.
+
+---
+
+## 5. KAZUKI — Song kiếm vô niệm
+*Trái, phải, rồi quyết. Mỗi nhịp ra một thế khác.*
+
+| Ô | Chiêu | Hồi · Ý Niệm | Tác dụng |
+|---|---|---|---|
+| NT | **Song Kiếm** | — | Đánh thường luân phiên tay trái 85% / tay phải 125%. Ý Niệm tự hồi 5/giây. Kiếm Ý (tối đa 5): +1 mỗi S3, +2 mỗi lần chiêu phụ thành công |
+| S1 | **Tả Trảm** *(A)* | 4→3 · 10 | Nón 2.2 đv: 45→125 +40% SMVL, gạt đạn nhỏ |
+| S2 | **Hữu Trảm** *(B)* | 6→4 · 15 | Cung 2.6 đv: 60→160 +55% SMVL |
+| S3 | **Kiếm Thế Quyết** | 7→5 · 25 | Theo 2 nhịp trước: **AA** xoay tròn 2.8 đv · **AB** đâm 4.5 đv choáng 0.7s · **BA** chữ X giảm 40% hồi máu · **BB** lướt xuyên 4 đv. Đều 70→190 +60% SMVL. Đủ 5 Kiếm Ý: **Loạn Vũ** 5 nhát, tổng ×1.8, khóa 0.9s |
+| S4 | **Vạn Cảnh Trảm Vực** | 90/75/60 | Lướt 6 đv, để vùng 3 đv trong 4s: tổng 250/400/550 +100% SMVL, cấm lướt trong vùng |
+| P | **Nghịch Trảm** | 14 | Thủ 0.6s. Đỡ trúng: chặn đòn, choáng 0.8s, lướt xuyên, 60 +10/cấp +40% SMVL, S3 hồi ngay. Hụt: khựng 0.4s |
+
+| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+|---|---|---|---|
+| **3** | **Tĩnh Tâm:** hồi 7 Ý Niệm mỗi giây | **Kéo Dài Nhịp:** nhịp nhớ 3s thay vì 2s | **Kiếm Phong:** S1, S2 +20% tầm |
+| **6** | **Phá Giáp:** AB phá khiên, −15% giáp 3s | **Huyết Trảm:** BA chảy máu 1.2% máu tối đa mỗi giây 3s | **Thấu Thị:** P hồi 10s |
+| **9** | **Trảm Khí:** P thành công phóng chữ X 6 đv | **Quy Nhất:** sau S3 dùng lại để lướt chém thêm 50% | **Trảm Đạn:** S1, S2 chém tan đạn, mỗi viên hồi 8 Ý Niệm |
+| **12** | **Iaido:** S3 không cần nhịp, luôn lướt xuyên 5 đv | **Đoạn Thời Không:** địch dưới 40% máu trong S4 choáng 0.8s (1 lần) | **Hợp Nhất:** mỗi S3 giảm 5s hồi S4 |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đánh thường | Hai kiếm buông | Trái mảnh trắng, phải dày xanh | Hai màu xen kẽ |
+| S1 / S2 | 0.08s / 0.15s | Dưới chân hiện chữ A hoặc B | Vết cắt tương ứng |
+| S3 | Hai chữ nhập lại lóe sáng | Mỗi thế một dáng riêng | Khựng vừa |
+| S4 | 0.3s, mắt nhắm | Lướt, để lại lồng vết kiếm | Không khí nứt như kính |
+| P | Kiếm bắt chéo | Tia lửa, quay chậm 0.15s | Vết chém nổ trễ sau lưng địch |
+
+**🤖 Tự chơi** — Chọn nhịp theo cảnh: xa → BB; địch tụ chiêu → AB; đông → AA; địch hay hồi máu → BA. Không để nhịp quá 2s. Giữ 25 Ý Niệm cho S3. P chỉ bật khi **đã thấy địch vung tay**. S4 đặt khi địch hết chiêu thoát. Cấm: P liên tục khi địch đứng xa.
+**👁 Gặp Kazuki** — Đánh **giả rồi dừng** để hắn thủ hụt, phạt trong 0.4s khựng. Nhìn hai chữ dưới chân để đoán thế: AB thì bước ngang, AA thì lùi. Hắn cạn Ý Niệm thì vào.
+
+---
+
+## 6. TSUKIYO — Nhẫn giả ba nhánh
+*Chọn một nhẫn đạo mỗi hiệp: Kỹ Thuật, Tất Sát hay Ẩn Thân.*
+
+**Cách chọn:** trong pha chuẩn bị chọn **1 nhẫn đạo cho cả S1–S4**. Đây là bản gọn của 3 nhánh game cũ, để AI và người xem đều hiểu.
+
+| Ô | Hồi · Nội Năng | 🔮 Kỹ Thuật *(phép)* | ⚔ Tất Sát *(vật lý)* | 🌪 Ẩn Thân *(cơ động)* |
+|---|---|---|---|---|
+| NT | — | Địch xa: ném phi tiêu; gần 2 đv: song đao +20%. Nội Năng hồi 10/giây, đòn trúng +5 | như bên | như bên |
+| S1 | 8→6 · 35 | **Hỏa Cầu:** 7 đv, nổ 2 đv, 80→220 +60% SMPT, thiêu 3s | **Loạn Vũ Phi Tiêu:** 4s +50% tốc đánh, mỗi đòn thêm 2 phi tiêu 20→44 | **Thuấn Trảm:** lướt 4.5 đv, 60→180 +60% SMVL, 2 lượt |
+| S2 | 11→8 · 40 | **Bẫy Trói:** lùi 3.5 đv, bẫy trói 1.2s, 60→180 +50% SMPT | **Tam Trọng Trảm:** 3 đòn kế: chậm 30%, phá khiên, chí mạng | **Song Nhận:** chữ X nón 3 đv, 50→150 +40% SMVL chuẩn một nửa |
+| S3 | 15→11 · 40 | **Thế Thân:** trong 1.5s trúng đòn thì dời 5 đv, để khói mù 1s | **Yên Mạc:** khói 3 đv 3s, đứng trong tàng hình | **Phản Pháo:** 1.2s phá đạn, giảm 50% sát thương |
+| S4 | 90/75/60 | **Hắc Nguyệt:** sau 1.2s nổ 4 đv, 300/450/600 +90% SMPT, choáng 1s | **Huyền Ảnh:** 6s mỗi đòn có hư ảnh chém thêm 35% | **Song Ảnh:** gọi 1 phân thân 8s, 40/50/60% sát thương |
+
+| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+|---|---|---|---|
+| **3** | **Tuôn Trào:** hồi 14 mỗi giây | **Ám Tiêu:** phi tiêu tầm 6 đv | **Nhẫn Bộ:** +8% tốc chạy |
+| **6** | **Tâm Pháp:** S1 trúng hoàn 15 Nội Năng | **Hậu Thủ:** S3 kích hoạt xong, đòn kế +50% | **Lan Tỏa:** S1 rộng hoặc nhiều hơn 25% |
+| **9** | **Thuấn Niệm:** S4 bung nhanh hơn 40% | **Phá Giáp:** S2 bỏ qua 30% giáp hoặc kháng phép | **Dư Âm:** S4 dài hoặc để lại vùng chậm 2s |
+| **12** | **Vô Song:** đổi nhẫn đạo **giữa hiệp** bằng chiêu phụ (hồi 10s) | **Huyền Thiết:** +12% sát thương mọi loại | **Bất Diệt:** S3 thành công hồi 8% máu |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Kết ấn chung | 0.1–0.15s, tay kết ấn, chữ nổi: tím / đỏ / xanh theo nhẫn đạo | | |
+| Kỹ Thuật | Hít sâu, má phồng | Lửa hoặc rễ gỗ | Nổ tròn, khói gỗ |
+| Tất Sát | Rút 6 phi tiêu | Mưa thép ánh đỏ | Tia nhỏ dồn dập |
+| Ẩn Thân | Khăn che mặt kéo lên | Thành vệt gió xanh | Vết cắt chữ thập |
+| S4 | Trăng đen / hai bóng / hai người | Sân tối 30% | Khựng cực mạnh |
+
+**🤖 Tự chơi** — Chọn nhẫn đạo theo địch: địch nặng, chậm → Kỹ Thuật; địch giòn → Tất Sát; địch bắn đạn → Ẩn Thân. Kỹ Thuật giữ 5 đv: S2 bẫy → S1 → S4. Tất Sát vào khói S3 rồi S1, S2. Ẩn Thân lướt vào bằng S1 thứ nhất, **giữ lượt thứ hai để ra**. Cấm: tiêu Nội Năng xuống dưới 40 khi S3 đã hồi.
+**👁 Gặp Tsukiyo** — Nhìn màu chữ ấn để biết nhẫn đạo ngay đầu hiệp. Kỹ Thuật: áp sát. Tất Sát: giữ xa khi hắn bật S1. Ẩn Thân: giữ khống chế cho lượt lướt thứ hai. Khúc gỗ rơi ra thì quay lưng tìm người.
