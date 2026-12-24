@@ -1,6 +1,6 @@
 # BG — DANH SÁCH TOÀN BỘ TƯỚNG THEO LỐI ĐÁNH
 
-> Tổng hợp **27 tướng**: 6 đã có trong game, 21 đã thiết kế.
+> Tổng hợp **33 tướng**: 25 đã có trong game (bản BG mới nhất), 8 đã thiết kế chờ dựng (6 tướng đợt 4 + 2 phụ lục).
 > Nguồn: `js/heroes.js` của BG (đang có), `TUONG_DOT2.md`, `TUONG_DOT3.md`, `TUONG_MOI.md` (đã thiết kế).
 
 | Trạng thái | Số tướng | Tướng |
@@ -9,6 +9,9 @@
 | 📐 Đợt 2 (`TUONG_DOT2.md`) | 6 | Roxie, Alice, Lyra, Borg, Aria, Zero |
 | 📐 Đợt 3 (`TUONG_DOT3.md`) | 9 | Boran, Wukong, Ariston, Tsukiyo, Kazuki, Kip, Ryoma, Diệp Thanh Phong, Mirage |
 | 📐 Tướng mới (`TUONG_MOI.md`) | 4 | Harika, Hakari, Dracula, Batter |
+| 📐 Đợt 4 (`TUONG_DOT4.md`) | 6 | Tesla, Lôi Minh, Mira, Seren, Rinne, Aurelia |
+
+> Ghi chú: bản BG mới nhất đã dựng xong 25 tướng của các đợt 1–3 và tướng mới; dấu 📐 ở các bảng dưới là trạng thái lúc thiết kế.
 | 🗂 Phụ lục, làm sau (`TUONG_DOT3.md` mục 12) | 2 | Bạch Diệp, Joker |
 
 ---
@@ -36,6 +39,7 @@
 | Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
 |---|---|---|---|---|
 | **Hakari** | Ngàn nhát nhẹ | Chém liên tục khi địch trong vùng trước mặt, tốc chém tăng dần | — | 📐 |
+| **Rinne** | Kiếm sĩ tự hồi, dễ hắc hóa | Ngọc Linh Hồn; hắc hóa thành đại kiếm | 3 kiếm | 📐 Đợt 4 |
 | **Kazuki** | Hai kiếm hai nhịp | **Nội Năng** + nhịp trái/phải; đỡ đòn thì hồi năng lượng | Song kiếm hai tốc độ | 📐 |
 | **Ryoma** | Đòn đổi theo 2 sự kiện gần nhất | **Combo** 4 cặp chạm tường / chạm địch | — | 📐 |
 
@@ -49,12 +53,15 @@
 ### 💥 Một nhát chí mạng — cảnh báo rõ, trúng là đau
 | Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
 |---|---|---|---|---|
+| **Lôi Minh** | Cắm 3 giáo, hóa sét lao qua | Đường sét 3 → 2 → 1 có cảnh báo; tất sát biến mất rồi đáp xuống | — | 📐 Đợt 4 |
 | **Harika** | Đao phủ | Cứ 3s cảnh báo vùng 2s rồi chém ×4 + **Đánh Văng** (đập vật thể mất 10% máu tối đa) | — (đại kiếm phía trước) | 📐 |
 
 ### 🟢 Bắn xa — giữ khoảng cách, không cần va
 | Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
 |---|---|---|---|---|
 | **Elara** | Cung xoay quanh, giòn | Cứ 1.4s bắn theo hướng cung, tên trúng thì Dame tăng | Cung | ✅ |
+| **Mira** | Cung hy vọng, tên tách mưa sáng | Ngọc Linh Hồn (hắc hóa) | Cung ánh sáng | 📐 Đợt 4 |
+| **Seren** | Ngưng thời gian | Ngưng Thời 1.5s, tua lại; Ngọc Linh Hồn | — | 📐 Đợt 4 |
 | **Zero** | Xạ thủ băng đạn chính xác | Luôn tự ngắm, băng 6 viên, chạm tường nạp 1 viên | — (súng) | 📐 |
 
 ### 🟠 Phép và khống chế — vùng, cộng dồn, đổi dạng
@@ -74,6 +81,8 @@
 | Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
 |---|---|---|---|---|
 | **Roxie & T-Zero** | Nhặt bánh răng, dựng ụ pháo | Bánh răng trên sân, ụ pháo tự bắn, cưỡi robot T-Zero | — | 📐 |
+| **Tesla** | Cắm cột thu lôi | Cột tích điện, chạm là giật; lưới điện nối cột đối diện | — | 📐 Đợt 4 |
+| **Aurelia** | Ruy băng trói, hàng súng hỏa mai | Súng cắm trên sân bắn 1 phát; đại pháo; Ngọc Linh Hồn | — | 📐 Đợt 4 |
 | **Aria & Oktava** | Hai bóng nối dây | Oktava đồng hành, 3 nốt nhạc theo sự kiện | — | 📐 |
 
 ### 🗂 Phụ lục (đã thiết kế, làm sau)
@@ -91,6 +100,7 @@
 | **Nội Năng** (xanh lam, tự hồi, tiêu để kích hoạt) | Tsukiyo (thanh hồi nhanh), Kazuki (hồi chậm, đỡ đòn hồi), Kip (3 điểm) |
 | **Combo** (chuỗi sự kiện) | Ryoma (cặp sự kiện), Diệp Thanh Phong (nhịp gió), Mirage (3 bước đúng thứ tự), Bạch Diệp, Joker |
 | **Thanh riêng khác** | Alice (Náo Nhiệt), Borg (theo % máu đã mất), Ignatius (tầng Hỏa Ấn), Koda (tầng Chảy Máu), Lyra (tầng Thủy Triều) |
+| **Ngọc Linh Hồn** (Ô Uế, đầy thì Hắc Hóa) | Mira, Seren, Rinne, Aurelia |
 | Không có thanh | Classic, Elara, Valerius, Florian, Zero, Roxie, Aria, Harika, Hakari, Dracula, Batter |
 
 ## 3. Tướng có vũ khí quay quanh (9)
