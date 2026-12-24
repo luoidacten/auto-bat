@@ -1,6 +1,6 @@
 # BG — TƯỚNG ĐỢT 7: SNIPER & GIẢ KIM SƯ
 
-> Bản hướng dẫn thiết kế, không có code. Thang số theo `js/heroes.js` của BG (máu 80–140, Dame gốc 1.6–3.4, sân 640, bán kính bóng chuẩn 54).
+> Bản hướng dẫn thiết kế, không có code. Riêng dấu cộng của Sniper đã theo sân 1000 đang chạy; các số khoảng cách khác viết theo sân 640, đổi theo bảng ở `TUONG_DOT8.md` mục 9.
 
 | Tướng | Bản sắc | Lối đánh | Ghi chú |
 |---|---|---|---|
@@ -29,9 +29,10 @@
 
 **Nội tại 2 — Dấu Cộng Giữa Sân**
 - Đầu vòng, giữa sân mọc **2 bức tường thật** cắt nhau tại tâm sân:
-  - **1 tường ngang**, dài 360.
-  - **1 tường dọc**, dài 360.
-- Hai đầu mỗi tường cách tường sân 140, nên bóng vẫn đi qua lại giữa 4 ô được.
+  - **1 tường ngang**, dài 560.
+  - **1 tường dọc**, dài 560.
+- Hai đầu mỗi tường cách tường sân 220, nên bóng vẫn đi qua lại giữa 4 ô được.
+- **Co theo bo:** tường luôn dài bằng 56% cạnh bo (bo 400 thì tường dài 224, khe 88, chỉ vừa một bóng chuẩn đường kính 80). Bóng to hơn khe thì được đẩy sang ô rộng hơn; nếu mô phỏng thấy kẹt, cho dấu cộng biến mất khi bo dưới 500.
 - Mọi bóng đều nảy vào dấu cộng. **Sniper bám được** vào dấu cộng như tường sân, nên có chỗ ngắm ngay giữa sân.
 - **Đạn Sniper xuyên qua dấu cộng; đạn và bóng của địch thì không.** Sniper núp sau dấu cộng rồi bắn xuyên qua.
 - Dấu cộng tồn tại tới hết vòng; Sniper chết thì dấu cộng mất.
@@ -43,7 +44,7 @@
 | **B** | **Đổi Ổ Bắn** — cứ 2 lần bị chạm: dịch chuyển tới điểm trên dấu cộng xa địch nhất, bám vào và ngắm ngay (súng nạp đầy) | **Băng Đạn Kép** — cứ 3 phát: phát kế bắn 2 viên liền, cách nhau 0.15s | **Tường Gai** — cứ 4 lần chạm tường: dấu cộng mọc gai 4s, địch chạm vào nhận ×0.6 Dame |
 | **C** | **Phát Bắn Định Mệnh** — mỗi 14s: lần bám kế ngắm 2s (sân tối, tia ngắm dày), rồi bắn ×7 Dame, xuyên luôn cả **tường sân**, ra mép bên kia | **Dấu Cộng Xoay** — sau 6s: dấu cộng bắt đầu xoay quanh tâm (1 vòng / 8s), quét và đẩy bóng địch | **Ngụy Trang** — mỗi 10s: lần bám kế **tàng hình** tới lúc bắn (không hiện tia ngắm đỏ, chỉ hiện tia trắng 0.3s cuối); phát đó chí mạng ×2 |
 
-**P:** `dmg:2.6, aimT:1.2, lockT:.3, bulletSpd:2400, shotX:2, reload:2.5, recoil:450, body:.5, crossLen:360, crossGap:140, boomR:90, boomX:.5, aimT2:.7, shotX2:1.7, pinKnock:500, hopN:2, twinN:3, twinGap:.15, spikeN:4, spikeT:4, spikeX:.6, fateT:14, fateAim:2, fateX:7, spinT:6, spinTurn:8, camoT:10, camoX:2`
+**P:** `dmg:2.6, aimT:1.2, lockT:.3, bulletSpd:2400, shotX:2, reload:2.5, recoil:450, body:.5, crossLen:.56, boomR:90, boomX:.5, aimT2:.7, shotX2:1.7, pinKnock:500, hopN:2, twinN:3, twinGap:.15, spikeN:4, spikeT:4, spikeX:.6, fateT:14, fateAim:2, fateX:7, spinT:6, spinTurn:8, camoT:10, camoX:2`
 
 - **Nguồn:** hai nội tại theo ý tưởng của bạn (bám tường ngắm bắn, đạn xuyên mọi thứ; hai tường ngang và dọc giữa sân). Phần tiến hóa tôi thiết kế.
 - **Khác Raven:**
@@ -100,7 +101,7 @@
 
 - **Nguồn:** tự thiết kế, từ khóa Giả Kim Thuật: ba nguyên chất cổ điển, pha chế theo công thức, hóa vàng, đá triết gia, thuốc trường sinh, lò luyện.
 - **C2 Vàng Ròng cần máy chủ:**
-  - Vàng thưởng phải tính ở `server.py` (nơi chia vàng mỗi vòng), không tính ở máy khách. Như vậy hai bên online luôn khớp và không gian lận được.
+  - Hiện vàng tính ở máy người chơi, còn `server.py` chỉ kiểm tra trang bị không vượt số vàng có thể kiếm được. Phải nới mức trần đó thêm 2 vàng mỗi vòng cho người có Aurum chọn C2, nếu không máy chủ sẽ từ chối.
   - Mô phỏng chỉ cần báo số vàng luyện cuối trận.
 - **Vẽ:**
   - Bóng là một bình cầu thủy tinh có chất lỏng vàng bên trong, 2 viên ngọc nguyên chất lơ lửng trên đỉnh.
@@ -125,6 +126,6 @@
 |---|---|
 | 1 | **Sniper:** bám tường (dùng lại phần bám của Koda) + tia ngắm khóa hướng + đạn xuyên. Dấu cộng là 2 đoạn tường thêm vào hàm va tường của `sim.js`, mọi bóng đều nảy |
 | 2 | **Aurum:** 2 ô nguyên chất + bảng 6 công thức. Các hiệu ứng (Cháy, Nặng Nề, Vết Nứt, vũng, nổ) đều đã có, chỉ cần ghép |
-| 3 | C2 Vàng Ròng: thêm trường "vàng luyện" vào kết quả trận gửi về `server.py` |
+| 3 | C2 Vàng Ròng: cộng vàng luyện ở máy khách và nới trần vàng ở `server.py` |
 
 Mỗi tướng xong: thêm vào `HEROES` ở `server.py`, vẽ mặt trong `art.js`, chạy `bal()`.

@@ -1,6 +1,6 @@
 # BG — DANH SÁCH TOÀN BỘ TƯỚNG THEO LỐI ĐÁNH
 
-> Tổng hợp **45 tướng**: 31 đã có trong game (bản BG mới nhất, gồm cả đợt 4), 14 đã thiết kế chờ dựng (6 tướng đợt 5, 4 tướng đợt 6, 2 tướng đợt 7, 2 phụ lục). Phù thủy (`PHU_THUY.md`) là dạng biến hình, không tính là tướng riêng.
+> Tổng hợp **51 tướng**: 31 đã có trong game (bản BG mới nhất, gồm cả đợt 4), 20 đã thiết kế chờ dựng (6 tướng đợt 5, 4 tướng đợt 6, 2 tướng đợt 7, 6 tướng đợt 8, 2 phụ lục). Phù thủy (`PHU_THUY.md`) là dạng biến hình, không tính là tướng riêng.
 > Nguồn: `js/heroes.js` của BG (đang có), `TUONG_DOT2.md`, `TUONG_DOT3.md`, `TUONG_MOI.md` (đã thiết kế).
 
 | Trạng thái | Số tướng | Tướng |
@@ -13,6 +13,7 @@
 | 📐 Đợt 5 (`TUONG_DOT5.md`) | 6 | Death, Victoria, Gideon, Percy, Dr. Vector, Raven |
 | 📐 Đợt 6 (`TUONG_DOT6.md`) | 4 | Rannata, July, Kurena, Mochi |
 | 📐 Đợt 7 (`TUONG_DOT7.md`) | 2 | Sniper, Aurum |
+| 📐 Đợt 8 (`TUONG_DOT8.md`) | 6 | Jack, Clint, Theron, Galo, Dr. Caelus, Luca |
 
 > Ghi chú: bản BG mới nhất đã dựng xong 25 tướng của các đợt 1–3 và tướng mới; dấu 📐 ở các bảng dưới là trạng thái lúc thiết kế.
 | 🗂 Phụ lục, làm sau (`TUONG_DOT3.md` mục 12) | 2 | Bạch Diệp, Joker |
@@ -107,6 +108,16 @@
 |---|---|---|---|---|
 | **July** | Thổi tù và, đàn sơn dương lao qua | Mỗi 9s 12 đường cảnh báo, 1s sau lần lượt lao | — | 📐 Đợt 6 |
 | **Mochi** | Kèn kẹo, kẹo nằm lại để nhặt | Mỗi 6s 3 đường qua địch; Ngọc Linh Hồn → Phù Thủy Hộp Kẹo | — | 📐 Đợt 6 |
+
+### 🎲 Sáu lối chơi riêng của đợt 8 *(từ game cũ)*
+| Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
+|---|---|---|---|---|
+| **Jack** | May rủi | Mỗi băng gieo xúc xắc, 6 mặt là 6 loại đạn | — | 📐 Đợt 8 |
+| **Clint** | Giật súng để bay | Súng ghém 2 viên, càng sát càng đau | — | 📐 Đợt 8 |
+| **Theron** | Ủi và ghim | Xiên địch trên mũi thương, ủi vào tường | — (thương phía trước) | 📐 Đợt 8 |
+| **Galo** | Hai dạng | Trả máu gài độc, hóa thú ngoạm lại | — | 📐 Đợt 8 |
+| **Dr. Caelus** | Đoán trước | Đặt vòng nổ ở chỗ địch sắp bay tới, tua ngược địch | — | 📐 Đợt 8 |
+| **Luca** | Cải trang | Lừa đòn, đủ Náo Nhiệt thì biến thành đối thủ | — | 📐 Đợt 8 |
 
 ### 🗂 Phụ lục (đã thiết kế, làm sau)
 | Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh |
