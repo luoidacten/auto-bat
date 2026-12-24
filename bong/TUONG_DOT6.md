@@ -148,23 +148,7 @@
 ---
 
 ## 6. Dạng phù thủy của 2 thiếu nữ
-Luật chung theo đợt 4 (mục 1.4): 8s, kết giới bán kính 230, nội tại và tiến hóa dạng người tạm tắt, nhận ít hơn 20% sát thương, mất 3% máu tối đa mỗi giây, mỗi vòng 1 lần. Tên và hình tự đặt.
-
-### 6.1. Kurena → **Phù Thủy Giáo Xích Hỏa Ngục**
-| Phần | Nội dung |
-|---|---|
-| Hình | Bóng thành kỵ sĩ giáp đỏ cháy rực, giáo đốt dài gấp đôi bốc lửa |
-| Kết giới | **Đấu trường xích:** 4 sợi xích căng ngang dọc trong kết giới (tia nối). Địch chạm xích bị đẩy văng và nhận ×0.5 Dame |
-| Nội tại phù thủy — **Móc Không Ngừng** | Ném móc **mỗi 1s**, không cần chạm tường; mỗi cú lao móc ×2 Dame |
-| Sức mạnh phù thủy — **Mưa Giáo Lửa** | Mỗi 2.5s: 3 ngọn giáo lửa rơi theo vị trí địch (cảnh báo 0.4s), mỗi ngọn ×1 Dame |
-
-### 6.2. Mochi → **Phù Thủy Hộp Kẹo**
-| Phần | Nội dung |
-|---|---|
-| Hình | Bóng thành hộp kẹo khổng lồ có nắp mở, kẹo tràn ra quanh |
-| Kết giới | **Tiệm bánh:** mỗi 0.5s một viên kẹo rơi từ trên xuống chỗ ngẫu nhiên trong kết giới (cảnh báo nhỏ 0.3s), ×0.5 Dame |
-| Nội tại phù thủy — **Kẹo Khổng Lồ** | Mọi con kẹo gọi ra to ×1.5 và tự đuổi địch |
-| Sức mạnh phù thủy — **Hội Tụ Ngọt Ngào** | Mỗi 2s gọi 6 con kẹo từ 6 hướng cùng lao vào chỗ địch |
+> **Đã thay bằng `PHU_THUY.md`:** Kurena → Kỵ Sĩ Đèn Lồng, Mochi → Rắn Bánh Ngọt (bóng mới, A/B/C riêng).
 
 ---
 

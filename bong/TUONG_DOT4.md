@@ -42,18 +42,7 @@ Lôi Minh. Bóng thành tia sét: **miễn sát thương, không va chạm**, la
   - **Hạt Thanh Tẩy** mọc trên sân mỗi 8s (chỉ bóng có Ngọc Linh Hồn nhặt được): −30.
   - Một số tiến hóa có ghi thanh tẩy.
 
-**Đầy 100 Ô Uế → HÓA PHÙ THỦY** (mỗi vòng tối đa 1 lần):
-1. **Biến hình 0.8s:** ngọc vỡ, bóng đứng yên và miễn sát thương, màn hình tối lại.
-2. **Kết giới:** một vòng tường tròn bán kính 230 hiện quanh tâm sân. Cả hai bóng bị nhốt bên trong; bóng đang ở ngoài thì bị kéo vào. Mỗi phù thủy có kết giới với hiệu ứng riêng.
-3. **Dạng phù thủy 8s:**
-   - Bóng to ×1.4, đổi hình và màu.
-   - **Nội tại và cả 3 tiến hóa A/B/C của dạng người tạm tắt.** Thay bằng **nội tại phù thủy** và **sức mạnh phù thủy** (chiêu tự kích hoạt theo nhịp).
-   - Nhận ít hơn 20% sát thương. **Mất 3% máu tối đa mỗi giây.**
-4. **Kết thúc:** kết giới vỡ, trở về dạng người, Ô Uế về 30, **kiệt sức 0.6s** (chậm 50%). Sau đó Ô Uế dừng ở 99 tới hết vòng (không hóa lần nữa).
-
-- Đây là đánh đổi rủi ro / phần thưởng: 8s phù thủy rất mạnh, nhưng tự mất khoảng 24% máu tối đa và để lộ khoảng kiệt sức. Người chơi chọn tiến hóa **thanh tẩy** (an toàn), **chủ động hóa phù thủy** (liều), hoặc **từ chối hóa phù thủy**.
-- Chi tiết 4 dạng phù thủy ở **mục 8**.
-- Vẽ: biến hình có vết mực loang và tiếng chuông vỡ; kết giới mỗi phù thủy một họa tiết riêng.
+**Đầy 100 Ô Uế → HÓA PHÙ THỦY:** luật mới và 6 phù thủy ở `PHU_THUY.md`.
 
 ### 1.5. Ngưng Thời
 Seren.
@@ -236,44 +225,7 @@ Seren B2 / C3. Lưu **vị trí và máu** của bóng trong 3s gần nhất (m�
 ---
 
 ## 8. Dạng Phù Thủy
-Luật chung ở mục 1.4: 8s, kết giới bán kính 230, nội tại và tiến hóa dạng người tạm tắt, nhận ít hơn 20% sát thương, mất 3% máu tối đa mỗi giây, mỗi vòng 1 lần. Tên và hình phù thủy đều tự đặt.
-
-### 8.1. Mira → **Phù Thủy Ánh Sáng Đảo Ngược**
-| Phần | Nội dung |
-|---|---|
-| Hình | Bóng trắng thành đen, quầng sáng thành vòng gai; cung hóa thành đôi cánh kính vỡ |
-| Kết giới | **Giáo đường kính màu:** tường kết giới là kính, mũi tên chạm tường **nảy lại** (tối đa 2 lần) |
-| Nội tại phù thủy — **Tia Tuyệt Vọng** | Mỗi tên tách 8 tia đen thay vì 4. Địch trúng 3 tia trong 2s bị **Tuyệt Vọng**: gây ít hơn 30% sát thương trong 3s |
-| Sức mạnh phù thủy — **Vòng Gai Sáng** | Mỗi 2s bắn một vòng 10 tên đen quanh 360°, mỗi tên ×0.4 Dame (nảy trên tường kính) |
-
-### 8.2. Seren → **Phù Thủy Đồng Hồ Vỡ**
-| Phần | Nội dung |
-|---|---|
-| Hình | Bóng thành mặt đồng hồ nứt, các bánh răng lơ lửng quanh |
-| Kết giới | **Mặt đồng hồ:** kim giờ (dài 200) và kim phút (dài 150) quay quanh tâm kết giới như hai vũ khí quay khổng lồ. Địch chạm kim nhận ×1 Dame và bị đẩy 300 |
-| Nội tại phù thủy — **Thời Gian Riêng** | Seren và đạn của Seren nhanh ×1.6. Mọi đạn địch trong kết giới chậm 50% |
-| Sức mạnh phù thủy — **Giật Lùi** | Mỗi 2.5s: địch bị **tua về vị trí 1s trước** (mục 1.6) và choáng 0.3s. Tiếng tích tắc ngược báo trước 0.5s |
-
-### 8.3. Rinne → **Phù Thủy Kiếm Mộ**
-| Phần | Nội dung |
-|---|---|
-| Hình | Bóng thành giáp sắt đen, kiếm thành đại kiếm dài gấp đôi, áo choàng rách |
-| Kết giới | **Nghĩa địa kiếm:** tường kết giới cắm đầy kiếm. Bóng địch chạm tường kết giới nhận ×1 Dame |
-| Nội tại phù thủy — **Đại Kiếm Không Ngừng** | Chạm tường là chém xuyên ngay, **không khựng**, tốc ×4. Mỗi lần chạm tường tự mọc một tường kiếm sau lưng địch (không cần hồi). Ngừng tự hồi máu; thay bằng **hút máu 30%** sát thương gây ra |
-| Sức mạnh phù thủy — **Mộ Kiếm Trồi** | Mỗi 3s: cảnh báo 0.5s, 6 thanh kiếm trồi lên từ sàn quanh địch, mỗi thanh ×0.8 Dame |
-
-### 8.4. Aurelia → **Phù Thủy Tiệc Trà**
-| Phần | Nội dung |
-|---|---|
-| Hình | Bóng thành ấm trà vàng khổng lồ, ruy băng tung bay thành tua rua |
-| Kết giới | **Phòng tiệc ruy băng:** 12 khẩu súng hỏa mai mọc quanh tường kết giới, **bắn tuần tự** vào địch, mỗi 0.4s một phát ×0.5 Dame |
-| Nội tại phù thủy — **Ruy Băng Siết** | Chạm địch: trói 1s (hồi 2s thay 4s), mỗi lần trói gắn **Vết Nứt** 3s |
-| Sức mạnh phù thủy — **Mời Ngồi** | Mỗi 3s: ruy băng kéo địch về giữa phòng tiệc (lực 600), ngay vào tầm hàng súng |
-
-### 8.5. Cân bằng dạng phù thủy
-- 8s phù thủy tự mất ≈ 24% máu tối đa, cộng 0.6s kiệt sức lúc kết thúc. Đối thủ có cách đáp trả: **né trong kết giới 8s** rồi phản công lúc phù thủy kiệt sức.
-- Kết giới nhốt cả hai, nên bóng bắn xa của đối thủ không thả diều được nữa. Đó là điểm mạnh cố ý của dạng phù thủy.
-- Nếu mô phỏng thấy quá mạnh: giảm thời gian dạng phù thủy (8s → 6s) trước, giữ mức mất máu.
+> **Đã thay bằng `PHU_THUY.md`:** mỗi phù thủy giờ là một bóng mới có chỉ số, nội tại và bảng A/B/C riêng, ở nguyên dạng phù thủy tới hết vòng.
 
 ---
 
