@@ -1,6 +1,6 @@
 # BG — DANH SÁCH TOÀN BỘ TƯỚNG THEO LỐI ĐÁNH
 
-> Tổng hợp **33 tướng**: 25 đã có trong game (bản BG mới nhất), 8 đã thiết kế chờ dựng (6 tướng đợt 4 + 2 phụ lục).
+> Tổng hợp **39 tướng**: 25 đã có trong game (bản BG mới nhất), 14 đã thiết kế chờ dựng (6 tướng đợt 4, 6 tướng đợt 5, 2 phụ lục).
 > Nguồn: `js/heroes.js` của BG (đang có), `TUONG_DOT2.md`, `TUONG_DOT3.md`, `TUONG_MOI.md` (đã thiết kế).
 
 | Trạng thái | Số tướng | Tướng |
@@ -10,6 +10,7 @@
 | 📐 Đợt 3 (`TUONG_DOT3.md`) | 9 | Boran, Wukong, Ariston, Tsukiyo, Kazuki, Kip, Ryoma, Diệp Thanh Phong, Mirage |
 | 📐 Tướng mới (`TUONG_MOI.md`) | 4 | Harika, Hakari, Dracula, Batter |
 | 📐 Đợt 4 (`TUONG_DOT4.md`) | 6 | Tesla, Lôi Minh, Mira, Seren, Rinne, Aurelia |
+| 📐 Đợt 5 (`TUONG_DOT5.md`) | 6 | Death, Victoria, Gideon, Percy, Dr. Vector, Raven |
 
 > Ghi chú: bản BG mới nhất đã dựng xong 25 tướng của các đợt 1–3 và tướng mới; dấu 📐 ở các bảng dưới là trạng thái lúc thiết kế.
 | 🗂 Phụ lục, làm sau (`TUONG_DOT3.md` mục 12) | 2 | Bạch Diệp, Joker |
@@ -22,6 +23,7 @@
 | Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
 |---|---|---|---|---|
 | **Classic** | Càng chạm càng đau | Mỗi lần chạm, Dame tăng dồn | — | ✅ |
+| **Death** | Móc hồn kéo về, chém bằng mũi lưỡi | Lưỡi hái điểm ngọt, móc kéo, Gọi Hồn lặp sát thương | Lưỡi hái | 📐 Đợt 5 |
 | **Borg** | Càng ít máu càng đau, nhốt địch | Huyết Chiến (×1.5 khi thấp máu), Đấm Móc, Đấu Trường La Mã | — | 📐 |
 | **Boran** | Càng đánh càng điên | **Nộ** tích khi đánh trúng; đầy Nộ thì gây sát thương chuẩn, có tiến hóa hóa dã thú | 2 rìu | 📐 |
 | **Wukong** | Tích Côn Thức, hóa đá | **Nộ** tích khi đánh và bị đánh; đủ 2 Khí Ấn thì hóa đá | Gậy hai đầu (chặn đạn nhỏ) | 📐 |
@@ -47,6 +49,7 @@
 | Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
 |---|---|---|---|---|
 | **Valerius** | To, nặng, trâu | Khiên chặn đạn, kiếm chém, Phản Kích | Khiên + kiếm | ✅ |
+| **Gideon** | Đặt địch vào mũi kiếm rồi chém văng | Điểm ngọt mũi kiếm, Đánh Văng, Cán Kiếm, Khai Thiên Lập Địa | Đại kiếm | 📐 Đợt 5 |
 | **Ariston** | Càng bị đánh càng nguy hiểm | **Nộ** tích khi bị đánh; đầy thì Đại Phán Quyết | Đại đao quay chậm | 📐 |
 | **Batter** | Bị chạm thì vào thế gậy | Thế Gậy 5s rồi vung ×4 + **Đánh Văng** | — (gậy phía trước) | 📐 |
 
@@ -62,6 +65,9 @@
 | **Elara** | Cung xoay quanh, giòn | Cứ 1.4s bắn theo hướng cung, tên trúng thì Dame tăng | Cung | ✅ |
 | **Mira** | Cung hy vọng, tên tách mưa sáng | Ngọc Linh Hồn (hắc hóa) | Cung ánh sáng | 📐 Đợt 4 |
 | **Seren** | Ngưng thời gian | Ngưng Thời 1.5s, tua lại; Ngọc Linh Hồn | — | 📐 Đợt 4 |
+| **Percy** | Nỏ dồn dập, neo trận địa | Dồn Dập +10%/phát; neo đứng yên bắn nhanh gấp 4 | — | 📐 Đợt 5 |
+| **Dr. Vector** | Laser tức thời xuyên thẳng hàng | Tia không có đạn bay, bom từ tính, pháo laser | — | 📐 Đợt 5 |
+| **Raven** | Tỉa càng xa càng mạnh, quạ đánh dấu | Súng tỉa + quạ Oca đồng hành, bom khói, Màn Đêm | — | 📐 Đợt 5 |
 | **Zero** | Xạ thủ băng đạn chính xác | Luôn tự ngắm, băng 6 viên, chạm tường nạp 1 viên | — (súng) | 📐 |
 
 ### 🟠 Phép và khống chế — vùng, cộng dồn, đổi dạng
@@ -83,6 +89,7 @@
 | **Roxie & T-Zero** | Nhặt bánh răng, dựng ụ pháo | Bánh răng trên sân, ụ pháo tự bắn, cưỡi robot T-Zero | — | 📐 |
 | **Tesla** | Cắm cột thu lôi | Cột tích điện, chạm là giật; lưới điện nối cột đối diện | — | 📐 Đợt 4 |
 | **Aurelia** | Ruy băng trói, hàng súng hỏa mai | Súng cắm trên sân bắn 1 phát; đại pháo; Ngọc Linh Hồn | — | 📐 Đợt 4 |
+| **Victoria** | 3 lính đổi thế Cờ / AR / Lục | Lính đồng hành; thế Cờ lính quay quanh như vũ khí | Lính (thế Cờ) | 📐 Đợt 5 |
 | **Aria & Oktava** | Hai bóng nối dây | Oktava đồng hành, 3 nốt nhạc theo sự kiện | — | 📐 |
 
 ### 🗂 Phụ lục (đã thiết kế, làm sau)
