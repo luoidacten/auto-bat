@@ -12,7 +12,7 @@
 | **Galo** | 🧪 Hai dạng | Dạng người gài độc bằng máu mình, dạng thú ăn lại số độc đó |
 | **Dr. Caelus** | 🔮 Đoán trước | Tính điểm địch sẽ bay tới, đặt bẫy ở đó, tua ngược địch |
 | **Luca** | 🎭 Cải trang | Lừa đòn để đầy thanh, rồi biến thành chính đối thủ |
-| **Dahlia** | 🥀 Thược dược đen | Gieo hoa đen, bị đánh thì đổi chỗ với hoa để hoa ngậm kẻ tấn công |
+| **Dahlia** | 🥀 Màn diễn chết người | Cài thược dược đen lên nạn nhân, biến mất ra sau lưng, diễn ba màn rồi kết liễu |
 
 ---
 
@@ -196,48 +196,52 @@
 
 ---
 
-## 7. DAHLIA — 🥀 Thược dược đen
+## 7. DAHLIA — 🥀 Màn trình diễn chết người
 | title | role | cost | hp | spd | bounce | knock | size | màu |
 |---|---|---|---|---|---|---|---|---|
-| Ảo thuật gia thược dược đen | Đánh trúng cô, chỉ trúng một bông hoa | 3 | 90 | 1.05 | 1 | 0.8 | 0.9 | `#4a1030` / `#120610` |
+| Sát thủ thược dược đen | Biến mất, hiện ra sau lưng, diễn ba màn rồi hạ màn | 3 | 85 | 1.15 | 1 | 0.8 | 0.85 | `#4a1030` / `#120610` |
 
-**Ý tưởng:** bạn diễn của Luca. Luca là hoa hồng đỏ, thích được nhìn; Dahlia là **thược dược đen**, đẹp nhưng phản trắc. Thược dược có rất nhiều lớp cánh xếp chồng, nên sức mạnh của cô là **đếm từng lớp cánh** rồi cho nở rộ một lần.
+**Nhân vật:** sát thủ tàn nhẫn, làm một mình. Ảo thuật với cô không phải để mua vui mà là cách giết người. Cô cài một bông **thược dược đen** lên nạn nhân như tấm vé mời, rồi bắt họ làm "người tình nguyện" cho tới màn cuối. Lạnh lùng, đúng giờ, cúi chào khi hạ màn.
 
-**Nội tại 1 — Vườn Thược Dược Đen**
-- Mỗi lần chạm tường, gieo 1 củ hoa ở cách tường 100 về phía trong sân (tối đa 4, bông thứ 5 thay bông cũ nhất). Sau 1.5s thì nở, bán kính 38.
-- Địch chạm hoa đã nở: hoa **khép cánh**, ngậm địch 0.4s, ×1 Dame, gắn 3 lớp Cánh Đen, rồi hoa tàn. Mỗi địch chỉ bị ngậm 1 lần mỗi 2s.
-- Củ chưa nở thì địch đè lên là hỏng. Hoa nằm ngoài bo thì héo.
+**Nội tại 1 — Vé Mời Đen**
+- Dahlia chạm địch: ×0.7 Dame, cài **1 bông thược dược đen** lên người nó (tối đa 5, không tự rụng).
+- **Biến Mất:** chạm tường khi địch đang mang ít nhất 1 bông (hồi 3.5s): Dahlia tan thành cánh hoa đen 0.4s (không trúng đòn), hiện ra **sau lưng địch**, đâm ×1.2 Dame và diễn màn kế tiếp.
+- Nơi cô sắp hiện ra có cánh hoa đen xoáy suốt 0.4s đó, nên đối thủ thấy trước được.
 
-**Nội tại 2 — Hoán Vị**
-- Khi Dahlia bị địch chạm mà trên sân có hoa đã nở (hồi 4s): cô **đổi chỗ với bông hoa xa địch nhất**. Cú chạm đó bị xóa, còn bông hoa hiện ra đúng chỗ cô vừa đứng và **khép cánh ngay vào kẻ tấn công**.
-- Hết hoa thì không đổi chỗ được. Phá vườn trước rồi mới bắt được Dahlia.
+**Nội tại 2 — Ba Màn Diễn** (luôn đúng thứ tự, số màn hiện trên đầu nạn nhân)
 
-**Nội tại 3 — Nở Rộ**
-- **Cánh Đen** là các lớp cánh mọc dần trên người địch, tối đa 8, mỗi lần gắn thêm thì tính lại 6s. Dahlia chạm địch: ×0.7 Dame, gắn 1 lớp.
-- Đủ 8 lớp: một bông thược dược đen khổng lồ **nở tung trên người địch**, ×2.6 Dame, xóa hết lớp cánh, và gieo 1 củ hoa mới ngay tại đó.
+| Màn | Tên | Diễn ra |
+|---|---|---|
+| I | **Vòng Phi Dao** | 6 con dao treo lơ lửng quanh nạn nhân, bay theo nó 0.5s rồi cùng lao vào, mỗi dao ×0.25 Dame |
+| II | **Tủ Kiếm** | Tủ đen sập xuống nhốt nạn nhân 0.8s, 3 thanh kiếm lần lượt xuyên qua, mỗi thanh ×0.55 Dame |
+| III | **Hạ Màn** | Đèn tắt, một bông thược dược đen khổng lồ nở dưới chân nạn nhân (cảnh báo 0.6s, bán kính 120) rồi khép lại: ×1.8 Dame, cộng ×0.35 cho **mỗi bông** đang cài. Nạn nhân còn dưới 15% máu sau đòn đó thì **chết ngay** |
+
+- Sau Hạ Màn, hoa rụng hết và quay về màn I.
+- **Hỏng Màn:** địch chạm được Dahlia trong 1s sau khi cô hiện ra thì lùi lại một màn. Đây là cách phản công chính.
 
 | | 1 | 2 | 3 |
 |---|---|---|---|
-| **A** | **Cánh Dao** — chạm địch: 5 cánh hoa đen bắn hình quạt, mỗi cánh ×0.2 Dame; có ít nhất 3 cánh trúng thì +1 lớp | **Gậy Đen** — chạm tường: bông hoa gần địch nhất trườn về phía địch 180 | **Phấn Độc** — mỗi lần chạm địch: phấn đen làm chậm 25% trong 1.5s; đang có từ 4 lớp thì thêm **Mù** 0.6s |
-| **B** | **Màn Ảo Thuật** — cứ 2 lần Hoán Vị: bông thế chỗ là **Mũ Cao Đen**, úp trọn kẻ tấn công 1s, kiếm đâm xuyên mũ ×2 Dame | **Đôi Ảnh** — cứ 3 lần chạm tường: một bông đã nở đứng dậy thành ảnh Dahlia 4s, bay nảy, chạm địch gắn 2 lớp rồi tan thành cánh hoa | **Hoa Nở Sớm** — cứ 3 lần chạm tường: mọi củ nở ngay lập tức |
-| **C** | **Sân Khấu Chết Chóc** — mỗi 15s: rèm nhung đen quây vòng bán kính 240 quanh địch trong 4s, 6 bông thược dược nở sẵn dọc theo rèm. Địch chạm rèm thì nảy vào; Dahlia đi xuyên rèm | **Vườn Đêm** — sau 6s: tối đa 6 hoa, Hoán Vị hồi 2.8s | **Chiếc Mũ Thoát Hiểm** — lần đầu dưới 25% máu: mũ úp xuống rồi nổ, choáng địch gần đó 0.8s; Dahlia hiện ra ở góc xa, cả vườn nở lại đủ 4 bông |
+| **A** | **Gai Ngược** — chạm địch: cài 2 bông thay vì 1 | **Cửa Sập** — chạm tường: để lại một cửa sập ở cách tường 120 (tối đa 2, 6s). Địch bay qua thì sụp chân, choáng 0.35s, bị cài 1 bông | **Không Nương Tay** — chạm địch đang dưới 50% máu: ×1.8 Dame thay vì ×0.7 |
+| **B** | **Mũ Cao Đen** — cứ 3 lần bị chạm: mũ khổng lồ úp kẻ vừa chạm 0.8s, kiếm đâm xuyên ×1.8 Dame, Dahlia hiện ra ở xa | **Đôi Ảnh** — cứ 2 màn diễn: 2 ảnh Dahlia lao chéo qua nạn nhân thành hình chữ X, mỗi ảnh ×0.6 Dame và cài 1 bông | **Diễn Dồn** — cứ 5 lần chạm tường: lần Biến Mất kế diễn **hai màn liền nhau** |
+| **C** | **Sân Khấu Chết Chóc** — mỗi 15s: rèm nhung đen nhốt cả hai trong vòng bán kính 240, 4s. Trong rèm, Biến Mất hồi 1.5s và không bị Hỏng Màn | **Đêm Diễn Cuối** — sau 10s: Hạ Màn giết ngay từ dưới 22% máu, và mỗi bông cộng ×0.45 | **Chiếc Mũ Thoát Hiểm** — lần đầu dưới 25% máu: để lại chiếc mũ phát nổ, choáng 0.8s; Dahlia tàng hình 1.5s rồi Biến Mất ngay, không chờ hồi |
 
-**P:** `dmg:3.6, touch:.7, bulbMax:4, bulbIn:100, bloomT:1.5, bloomR:38, shutT:.4, shutX:1, shutK:3, shutCd:2, swapCd:4, petalMax:8, petalT:6, fullX:2.6, knifeN:5, knifeX:.2, knifeNeed:3, creep:180, dustSl:.25, dustT:1.5, dustNeed:4, dustBlind:.6, hatN:2, hatT:1, hatX:2, twinN:3, twinT:4, twinK:2, earlyN:3, stageT:15, stageR:240, stageDur:4, stageK:6, nightT:6, bulbMax2:6, swapCd2:2.8, escAt:.25, escStun:.8`
+**P:** `dmg:3.4, touch:.7, tagMax:5, vanCd:3.5, vanT:.4, stabX:1.2, knifeN:6, knifeT:.5, knifeX:.25, boxT:.8, boxN:3, boxX:.55, endWarn:.6, endR:120, endX:1.8, endTag:.35, killAt:.15, failT:1, tag2:2, trapIn:120, trapMax:2, trapT:6, trapStun:.35, lowAt:.5, lowX:1.8, hatN:3, hatT:.8, hatX:1.8, twinN:2, twinX:.6, rushN:5, stageT:15, stageR:240, stageDur:4, stageCd:1.5, lastT:10, killAt2:.22, endTag2:.45, escAt:.25, escStun:.8, escHide:1.5`
 
 - **Vẽ:**
-  - Bóng đỏ rượu gần như đen, mũ cao cài một bông thược dược đen, gậy phép có đầu là nụ hoa.
-  - Hoa vẽ nhiều vòng cánh nhọn xếp xoắn, viền tím đỏ để nổi trên nền sân. Lớp Cánh Đen trên người địch là vòng cánh dày dần, nhìn là biết sắp nở.
-  - Khi vỡ: Dahlia tan thành cánh hoa đen.
-- **Nguồn:** Hoán Vị & Màn Ảo Thuật, Thoát Nguy (đổi chỗ với vật khác), Đôi Ảnh Quấy Nhiễu, Sân Khấu Chết Chóc, Chiếc Mũ Thoát Hiểm, Gậy Đen. Bản cũ không có hoa; phần thược dược đen là mới. Thanh Náo Nhiệt bỏ, vì Alice và Luca đã dùng.
+  - Bóng đỏ rượu gần như đen, nửa mặt che mạng, mũ cao cài một bông thược dược đen, một tay cầm dao.
+  - Hoa có nhiều vòng cánh nhọn xếp xoắn, viền tím đỏ để nổi trên nền sân.
+  - Hạ Màn: rèm đen kéo ngang, chỉ còn một vệt đèn rọi vào nạn nhân; xong thì Dahlia cúi chào. Vẽ theo kiểu sân khấu cách điệu, không có máu me.
+- **Nguồn:** Hoán Vị & Màn Ảo Thuật (mũ và kiếm), Thoát Nguy, Đôi Ảnh Quấy Nhiễu, Sân Khấu Chết Chóc, Chiếc Mũ Thoát Hiểm. Thược dược đen và cách diễn ba màn là mới.
 - **Khác các tướng gần giống:**
-  - **Alice:** bóng giả bay lung tung rồi nổ. Dahlia có hoa **cố định**, và chỉ né được khi có hoa.
-  - **Florian:** hoa là đồ cho mình nhặt. Hoa của Dahlia là **bẫy và chỗ đổi vị trí**.
-  - **Luca:** chủ động tạo dáng chờ địch mắc lừa. Dahlia lừa đòn **bị động**, trả giá bằng hoa.
-- **Khắc chế:** Aurum (Hóa Vàng phá hoa), Vector (đạn không tính là chạm nên không kích Hoán Vị), Kính Thật. **Dahlia khắc chế** bóng húc thẳng: Borg, Boran, Theron.
+  - **Alice và Luca** dùng ảo thuật để đùa và lừa. Dahlia dùng ảo thuật để **kết liễu**.
+  - **Mirage** phải tự làm đủ 3 bước đúng thứ tự. Dahlia diễn lần lượt, đối thủ mới là người phải phá màn.
+  - **Vesper** (chưa làm) là sát thủ rình trong bóng tối. Dahlia giết giữa ánh đèn.
+- **Khắc chế:** bóng có vũ khí quay hoặc phản đòn (Valerius, Batter) dễ làm Hỏng Màn; bóng hồi máu tốt thoát được ngưỡng kết liễu. **Dahlia khắc chế** bóng mỏng bắn xa: Jack, Caelus, Percy, Elara.
 
-### Luca và Dahlia gặp nhau
-- **Luca cải trang thành Dahlia:** gieo được hoa của riêng mình, hoa đổi sang màu đỏ để phân biệt; hết giờ thì hoa tan.
-- **Dahlia chạm Luca đang tạo dáng:** Luca lừa được đòn trước, dịch chuyển ra sau và đâm. Cú đâm đó tính là chạm, nên Dahlia lại Hoán Vị và để hoa ngậm Luca. Mỗi bên chỉ lừa 1 lần trong một lượt, để không lặp vô hạn.
+### Cặp đôi Alice và Luca
+- **Alice và Luca là một cặp**: cùng dùng thanh Náo Nhiệt, cùng phong cách vui nhộn. Dahlia không thuộc cặp này.
+- **Vẽ cho ra cặp:** Luca có một lá bài tím của Alice cài trên mũ, Alice có một bông hồng đỏ của Luca cài trên tóc.
+- **Khi gặp nhau:** Luca cải trang thành Alice thì bóng giả của Luca mang ria mép, để người xem phân biệt.
 
 ---
 
@@ -250,7 +254,7 @@
 | Galo | Luca (độc không bị tạo dáng chặn) | Theron, Jack |
 | Caelus | Theron (đường lao rất dễ đoán) | Clint (đổi hướng liên tục) |
 | Luca | Theron | Galo |
-| Dahlia | Theron, Clint (phải áp sát) | Jack, Caelus (đánh không cần chạm) |
+| Dahlia | Jack, Caelus (mỏng, bắn xa) | Theron, Clint (dễ làm Hỏng Màn) |
 
 Đây là dự đoán từ thiết kế, cần kiểm lại bằng mô phỏng.
 
@@ -262,7 +266,7 @@
 | 3 | **Theron** | Dùng lại phần bám của Dracula, thêm ghim tường |
 | 4 | **Caelus** | Hàm đoán đường bay + `rewind` của Seren |
 | 5 | **Galo** | Hai dạng, tầng độc |
-| 6 | **Dahlia** | Dùng lại vật thể cắm, đổi chỗ của Alice và Mirage, vòng tường của Borg |
+| 6 | **Dahlia** | Dịch chuyển ra sau lưng của Kip, nhốt trong hộp của Mirage, vòng tường của Borg |
 | 7 | **Luca** | Cần hàm đổi sang bóng khác; làm cùng lúc với phù thủy mới |
 
 Mỗi tướng xong: thêm vào `HEROES` ở `server.py`, vẽ mặt trong file `art`, chạy `bal()`.

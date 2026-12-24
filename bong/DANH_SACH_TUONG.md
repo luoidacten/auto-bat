@@ -118,7 +118,7 @@
 | **Galo** | Hai dạng | Trả máu gài độc, hóa thú ngoạm lại | — | 📐 Đợt 8 |
 | **Dr. Caelus** | Đoán trước | Đặt vòng nổ ở chỗ địch sắp bay tới, tua ngược địch | — | 📐 Đợt 8 |
 | **Luca** | Cải trang | Lừa đòn, đủ Náo Nhiệt thì biến thành đối thủ | — | 📐 Đợt 8 |
-| **Dahlia** | Vườn thược dược đen | Bị chạm thì đổi chỗ với hoa; đủ 8 lớp Cánh Đen thì nở rộ | — | 📐 Đợt 8 |
+| **Dahlia** | Sát thủ, màn diễn chết người | Cài thược dược đen, biến mất ra sau lưng, Phi Dao → Tủ Kiếm → Hạ Màn kết liễu | — | 📐 Đợt 8 |
 
 ### 🗂 Phụ lục (đã thiết kế, làm sau)
 | Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh |
