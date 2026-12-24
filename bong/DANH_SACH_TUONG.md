@@ -1,6 +1,6 @@
 # BG — DANH SÁCH TOÀN BỘ TƯỚNG THEO LỐI ĐÁNH
 
-> Tổng hợp **43 tướng**: 31 đã có trong game (bản BG mới nhất, gồm cả đợt 4), 12 đã thiết kế chờ dựng (6 tướng đợt 5, 4 tướng đợt 6, 2 phụ lục).
+> Tổng hợp **45 tướng**: 31 đã có trong game (bản BG mới nhất, gồm cả đợt 4), 14 đã thiết kế chờ dựng (6 tướng đợt 5, 4 tướng đợt 6, 2 tướng đợt 7, 2 phụ lục). Phù thủy (`PHU_THUY.md`) là dạng biến hình, không tính là tướng riêng.
 > Nguồn: `js/heroes.js` của BG (đang có), `TUONG_DOT2.md`, `TUONG_DOT3.md`, `TUONG_MOI.md` (đã thiết kế).
 
 | Trạng thái | Số tướng | Tướng |
@@ -12,6 +12,7 @@
 | 📐 Đợt 4 (`TUONG_DOT4.md`) | 6 | Tesla, Lôi Minh, Mira, Seren, Rinne, Aurelia |
 | 📐 Đợt 5 (`TUONG_DOT5.md`) | 6 | Death, Victoria, Gideon, Percy, Dr. Vector, Raven |
 | 📐 Đợt 6 (`TUONG_DOT6.md`) | 4 | Rannata, July, Kurena, Mochi |
+| 📐 Đợt 7 (`TUONG_DOT7.md`) | 2 | Sniper, Aurum |
 
 > Ghi chú: bản BG mới nhất đã dựng xong 25 tướng của các đợt 1–3 và tướng mới; dấu 📐 ở các bảng dưới là trạng thái lúc thiết kế.
 | 🗂 Phụ lục, làm sau (`TUONG_DOT3.md` mục 12) | 2 | Bạch Diệp, Joker |
@@ -67,6 +68,8 @@
 | **Elara** | Cung xoay quanh, giòn | Cứ 1.4s bắn theo hướng cung, tên trúng thì Dame tăng | Cung | ✅ |
 | **Mira** | Cung hy vọng, tên tách mưa sáng | Ngọc Linh Hồn (hắc hóa) | Cung ánh sáng | 📐 Đợt 4 |
 | **Seren** | Ngưng thời gian | Ngưng Thời 1.5s, tua lại; Ngọc Linh Hồn | — | 📐 Đợt 4 |
+| **Sniper** | Bám tường ngắm bắn, đạn xuyên mọi thứ | Ngắm 1.2s rồi bắn xuyên; dấu cộng 2 tường giữa sân | — | 📐 Đợt 7 |
+| **Aurum** | Giả kim: gom nguyên chất, pha bình theo công thức | 3 nguyên chất → 6 công thức; Hóa Vàng phá vật thể; Đá Triết Gia | — | 📐 Đợt 7 |
 | **Percy** | Nỏ dồn dập, neo trận địa | Dồn Dập +10%/phát; neo đứng yên bắn nhanh gấp 4 | — | 📐 Đợt 5 |
 | **Dr. Vector** | Laser tức thời xuyên thẳng hàng | Tia không có đạn bay, bom từ tính, pháo laser | — | 📐 Đợt 5 |
 | **Raven** | Tỉa càng xa càng mạnh, quạ đánh dấu | Súng tỉa + quạ Oca đồng hành, bom khói, Màn Đêm | — | 📐 Đợt 5 |
