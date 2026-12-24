@@ -1,6 +1,6 @@
 # BG — DANH SÁCH TOÀN BỘ TƯỚNG THEO LỐI ĐÁNH
 
-> Tổng hợp **39 tướng**: 25 đã có trong game (bản BG mới nhất), 14 đã thiết kế chờ dựng (6 tướng đợt 4, 6 tướng đợt 5, 2 phụ lục).
+> Tổng hợp **43 tướng**: 31 đã có trong game (bản BG mới nhất, gồm cả đợt 4), 12 đã thiết kế chờ dựng (6 tướng đợt 5, 4 tướng đợt 6, 2 phụ lục).
 > Nguồn: `js/heroes.js` của BG (đang có), `TUONG_DOT2.md`, `TUONG_DOT3.md`, `TUONG_MOI.md` (đã thiết kế).
 
 | Trạng thái | Số tướng | Tướng |
@@ -11,6 +11,7 @@
 | 📐 Tướng mới (`TUONG_MOI.md`) | 4 | Harika, Hakari, Dracula, Batter |
 | 📐 Đợt 4 (`TUONG_DOT4.md`) | 6 | Tesla, Lôi Minh, Mira, Seren, Rinne, Aurelia |
 | 📐 Đợt 5 (`TUONG_DOT5.md`) | 6 | Death, Victoria, Gideon, Percy, Dr. Vector, Raven |
+| 📐 Đợt 6 (`TUONG_DOT6.md`) | 4 | Rannata, July, Kurena, Mochi |
 
 > Ghi chú: bản BG mới nhất đã dựng xong 25 tướng của các đợt 1–3 và tướng mới; dấu 📐 ở các bảng dưới là trạng thái lúc thiết kế.
 | 🗂 Phụ lục, làm sau (`TUONG_DOT3.md` mục 12) | 2 | Bạch Diệp, Joker |
@@ -24,6 +25,7 @@
 |---|---|---|---|---|
 | **Classic** | Càng chạm càng đau | Mỗi lần chạm, Dame tăng dồn | — | ✅ |
 | **Death** | Móc hồn kéo về, chém bằng mũi lưỡi | Lưỡi hái điểm ngọt, móc kéo, Gọi Hồn lặp sát thương | Lưỡi hái | 📐 Đợt 5 |
+| **Kurena** | Ném móc kéo mình lao vào, giáo đốt quay quanh | Móc xích, rào xích, Ngọc Linh Hồn → Phù Thủy Giáo Xích Hỏa Ngục | Giáo đốt | 📐 Đợt 6 |
 | **Borg** | Càng ít máu càng đau, nhốt địch | Huyết Chiến (×1.5 khi thấp máu), Đấm Móc, Đấu Trường La Mã | — | 📐 |
 | **Boran** | Càng đánh càng điên | **Nộ** tích khi đánh trúng; đầy Nộ thì gây sát thương chuẩn, có tiến hóa hóa dã thú | 2 rìu | 📐 |
 | **Wukong** | Tích Côn Thức, hóa đá | **Nộ** tích khi đánh và bị đánh; đủ 2 Khí Ấn thì hóa đá | Gậy hai đầu (chặn đạn nhỏ) | 📐 |
@@ -92,6 +94,17 @@
 | **Victoria** | 3 lính đổi thế Cờ / AR / Lục | Lính đồng hành; thế Cờ lính quay quanh như vũ khí | Lính (thế Cờ) | 📐 Đợt 5 |
 | **Aria & Oktava** | Hai bóng nối dây | Oktava đồng hành, 3 nốt nhạc theo sự kiện | — | 📐 |
 
+### 🛤 Thiết Lập — bày công trình bằng đường bay *(lối đánh mới, đợt 6)*
+| Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
+|---|---|---|---|---|
+| **Rannata** | Chạm tường chốt đường ray, đủ 3 ray có tàu | Quãng bay giữa 2 lần chạm tường thành ray; tàu chạy dọc tuyến đánh thay | — | 📐 Đợt 6 |
+
+### 📯 Gọi — gọi đàn chạy qua sân theo đường cảnh báo *(lối đánh mới, đợt 6)*
+| Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
+|---|---|---|---|---|
+| **July** | Thổi tù và, đàn sơn dương lao qua | Mỗi 9s 12 đường cảnh báo, 1s sau lần lượt lao | — | 📐 Đợt 6 |
+| **Mochi** | Kèn kẹo, kẹo nằm lại để nhặt | Mỗi 6s 3 đường qua địch; Ngọc Linh Hồn → Phù Thủy Hộp Kẹo | — | 📐 Đợt 6 |
+
 ### 🗂 Phụ lục (đã thiết kế, làm sau)
 | Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh |
 |---|---|---|---|
@@ -107,7 +120,7 @@
 | **Nội Năng** (xanh lam, tự hồi, tiêu để kích hoạt) | Tsukiyo (thanh hồi nhanh), Kazuki (hồi chậm, đỡ đòn hồi), Kip (3 điểm) |
 | **Combo** (chuỗi sự kiện) | Ryoma (cặp sự kiện), Diệp Thanh Phong (nhịp gió), Mirage (3 bước đúng thứ tự), Bạch Diệp, Joker |
 | **Thanh riêng khác** | Alice (Náo Nhiệt), Borg (theo % máu đã mất), Ignatius (tầng Hỏa Ấn), Koda (tầng Chảy Máu), Lyra (tầng Thủy Triều) |
-| **Ngọc Linh Hồn** (Ô Uế, đầy thì hóa phù thủy 8s) | Mira, Seren, Rinne, Aurelia |
+| **Ngọc Linh Hồn** (Ô Uế, đầy thì hóa phù thủy 8s) | Mira, Seren, Rinne, Aurelia, Kurena, Mochi |
 | Không có thanh | Classic, Elara, Valerius, Florian, Zero, Roxie, Aria, Harika, Hakari, Dracula, Batter |
 
 ## 3. Tướng có vũ khí quay quanh (9)
