@@ -12,7 +12,7 @@
 | **Galo** | 🧪 Hai dạng | Dạng người gài độc bằng máu mình, dạng thú ăn lại số độc đó |
 | **Dr. Caelus** | 🔮 Đoán trước | Tính điểm địch sẽ bay tới, đặt bẫy ở đó, tua ngược địch |
 | **Luca** | 🎭 Cải trang | Lừa đòn để đầy thanh, rồi biến thành chính đối thủ |
-| **Dahlia** | 🥀 Màn diễn chết người | Cài thược dược đen lên nạn nhân, biến mất ra sau lưng, diễn ba màn rồi kết liễu |
+| **Dahlia** | 🥀 Cướp sân khấu | Khắc chế triệu hồi: đầu độc, câm lặng, cướp ảo ảnh địch thành đồng minh |
 
 ---
 
@@ -196,52 +196,65 @@
 
 ---
 
-## 7. DAHLIA — 🥀 Màn trình diễn chết người
+## 7. DAHLIA — 🥀 Kẻ cướp sân khấu
 | title | role | cost | hp | spd | bounce | knock | size | màu |
 |---|---|---|---|---|---|---|---|---|
-| Sát thủ thược dược đen | Biến mất, hiện ra sau lưng, diễn ba màn rồi hạ màn | 3 | 85 | 1.15 | 1 | 0.8 | 0.85 | `#4a1030` / `#120610` |
+| Sát thủ thược dược đen | Đầu độc, câm lặng, cướp ảo ảnh của địch | 3 | 95 | 1.15 | 1 | 0.9 | 0.9 | `#4a1030` / `#120610` |
 
-**Nhân vật:** sát thủ tàn nhẫn, làm một mình. Ảo thuật với cô không phải để mua vui mà là cách giết người. Cô cài một bông **thược dược đen** lên nạn nhân như tấm vé mời, rồi bắt họ làm "người tình nguyện" cho tới màn cuối. Lạnh lùng, đúng giờ, cúi chào khi hạ màn.
+**Nhân vật:** sát thủ tàn nhẫn, làm một mình, dùng ảo thuật để dựng những màn trình diễn chết người. Cô săn những kẻ thích biểu diễn: chiếm sân khấu, bịt miệng nạn nhân, rồi bắt chính ảo ảnh của họ quay lại giết họ.
 
-**Nội tại 1 — Vé Mời Đen**
-- Dahlia chạm địch: ×0.7 Dame, cài **1 bông thược dược đen** lên người nó (tối đa 5, không tự rụng).
-- **Biến Mất:** chạm tường khi địch đang mang ít nhất 1 bông (hồi 3.5s): Dahlia tan thành cánh hoa đen 0.4s (không trúng đòn), hiện ra **sau lưng địch**, đâm ×1.2 Dame và diễn màn kế tiếp.
-- Nơi cô sắp hiện ra có cánh hoa đen xoáy suốt 0.4s đó, nên đối thủ thấy trước được.
+**Vai trò:** tướng **khắc chế triệu hồi và ảo ảnh**. Mục tiêu chính là **Alice, Luca, Mirage**, sau đó là mọi tướng có lính, quạ, ụ pháo, cột.
 
-**Nội tại 2 — Ba Màn Diễn** (luôn đúng thứ tự, số màn hiện trên đầu nạn nhân)
+**Nội tại 1 — Độc Thược Dược Đen** *(độc + câm lặng)*
+- Dahlia chạm địch: ×0.7 Dame, gắn 1 tầng độc. Mỗi tầng gây ×0.05 Dame mỗi 0.5s, tối đa 5 tầng, tồn tại 5s.
+- Đủ 5 tầng: bông thược dược đen **nở ngay cổ họng** nạn nhân, ×1 Dame, xóa hết tầng và **Câm Lặng 1.8s**. Sau đó địch miễn Câm Lặng của Dahlia 4s.
+- **Câm Lặng** (dùng `sil` có sẵn): nội tại và tiến hóa ngừng chạy, không gọi thêm được vật mới. Bóng vẫn bay, nảy và va chạm bình thường.
 
-| Màn | Tên | Diễn ra |
-|---|---|---|
-| I | **Vòng Phi Dao** | 6 con dao treo lơ lửng quanh nạn nhân, bay theo nó 0.5s rồi cùng lao vào, mỗi dao ×0.25 Dame |
-| II | **Tủ Kiếm** | Tủ đen sập xuống nhốt nạn nhân 0.8s, 3 thanh kiếm lần lượt xuyên qua, mỗi thanh ×0.55 Dame |
-| III | **Hạ Màn** | Đèn tắt, một bông thược dược đen khổng lồ nở dưới chân nạn nhân (cảnh báo 0.6s, bán kính 120) rồi khép lại: ×1.8 Dame, cộng ×0.35 cho **mỗi bông** đang cài. Nạn nhân còn dưới 15% máu sau đòn đó thì **chết ngay** |
+**Nội tại 2 — Cướp Sân Khấu** *(ảo ảnh địch thành đồng minh)*
+- Dahlia chạm vật triệu hồi hoặc ảo ảnh của địch: nó **đổi phe ngay**, mọc thược dược đen trên đầu và thành **Rối Đen** trong 8s (tối đa 3 rối). Hiệu ứng nổ hay choáng của nó không kích lên Dahlia.
+- Rối vẫn làm việc cũ, nhưng nhắm vào chủ cũ. Mỗi lần rối đánh trúng thì gắn thêm 1 tầng độc.
+- **Rối vẫn chiếm chỗ của chủ cũ:** Alice có tối đa 2 bóng giả mà bị cướp 1 thì chỉ gọi thêm được 1. Hết 8s rối tan thành cánh hoa, lúc đó mới trả chỗ.
+- Mỗi vật chỉ đổi phe 1 lần.
 
-- Sau Hạ Màn, hoa rụng hết và quay về màn I.
-- **Hỏng Màn:** địch chạm được Dahlia trong 1s sau khi cô hiện ra thì lùi lại một màn. Đây là cách phản công chính.
+**Nội tại 3 — Bóng Rối** *(để không vô dụng trước địch không triệu hồi)*
+- Mỗi lần Câm Lặng thành công, cô xé cái bóng của nạn nhân thành 1 Rối Đen mang hình chính nó: 14 máu, sống 6s, bay nảy, chạm nạn nhân ×0.35 Dame và gắn 1 tầng độc.
+
+### Cướp được gì từ ai
+| Đối thủ | Khi bị cướp |
+|---|---|
+| **Alice** | Bóng giả đổi phe, chạm Alice thì nổ vào Alice. Vụ nổ đó không cho Alice Náo Nhiệt |
+| **Mirage** | Ảo ảnh đổi phe, không dùng được cho nhịp **Đổi**, nên combo 3 nhịp gãy. Có Gương Vỡ thì nổ vào Mirage. Gương phản đạn vô ích vì Dahlia không bắn đạn |
+| **Luca** | Chạm Luca đang tạo dáng: không mắc lừa, gắn luôn 2 tầng độc. Câm Lặng khi Luca đang cải trang: **lột mặt nạ**, Luca trở lại hình thật, và Bóng Rối sinh ra mang hình cải trang đó |
+| **Roxie, Tesla, Aurelia** | Ụ pháo, cột, súng quay sang đánh chủ cũ. Tia nối của Tesla cần 2 cột cùng phe nên lưới điện đứt |
+| **Victoria, Wukong, Kip** | Lính, khỉ, tàn ảnh đổi phe, giữ số máu còn lại |
+| **Raven** | Quạ Oca đánh dấu chính Raven: lần Dahlia chạm Raven kế tiếp ×1.3 |
+| **Aria** | Hộ Vệ là nửa thân của Aria nên chỉ mượn được 3s, sau đó trả lại |
+| **Đoàn Rước Đêm** (phù thủy) | Búp bê bị cướp thì rời đoàn, không đỡ đòn thay cho phù thủy nữa |
+| Vật phẩm tạo ảo ảnh | Ảo ảnh từ trang bị cũng bị cướp |
 
 | | 1 | 2 | 3 |
 |---|---|---|---|
-| **A** | **Gai Ngược** — chạm địch: cài 2 bông thay vì 1 | **Cửa Sập** — chạm tường: để lại một cửa sập ở cách tường 120 (tối đa 2, 6s). Địch bay qua thì sụp chân, choáng 0.35s, bị cài 1 bông | **Không Nương Tay** — chạm địch đang dưới 50% máu: ×1.8 Dame thay vì ×0.7 |
-| **B** | **Mũ Cao Đen** — cứ 3 lần bị chạm: mũ khổng lồ úp kẻ vừa chạm 0.8s, kiếm đâm xuyên ×1.8 Dame, Dahlia hiện ra ở xa | **Đôi Ảnh** — cứ 2 màn diễn: 2 ảnh Dahlia lao chéo qua nạn nhân thành hình chữ X, mỗi ảnh ×0.6 Dame và cài 1 bông | **Diễn Dồn** — cứ 5 lần chạm tường: lần Biến Mất kế diễn **hai màn liền nhau** |
-| **C** | **Sân Khấu Chết Chóc** — mỗi 15s: rèm nhung đen nhốt cả hai trong vòng bán kính 240, 4s. Trong rèm, Biến Mất hồi 1.5s và không bị Hỏng Màn | **Đêm Diễn Cuối** — sau 10s: Hạ Màn giết ngay từ dưới 22% máu, và mỗi bông cộng ×0.45 | **Chiếc Mũ Thoát Hiểm** — lần đầu dưới 25% máu: để lại chiếc mũ phát nổ, choáng 0.8s; Dahlia tàng hình 1.5s rồi Biến Mất ngay, không chờ hồi |
+| **A** | **Gai Độc** — chạm địch gắn 2 tầng độc | **Cướp Vai** — chạm địch: lấy hết giáp và Bùa Chắn đang có của địch về mình (hồi 4s). Địch không có gì để lấy thì lấy 10% tốc của nó trong 3s | **Giật Dây** — chạm tường: mọi Rối Đen lao thẳng vào địch với tốc ×1.6 trong 0.8s |
+| **B** | **Thế Mạng** — cứ 2 lần bị chạm: Dahlia đổi chỗ với một con rối, hoặc với ảo ảnh của địch (đổi xong nó thành rối). Chỗ cũ nổ khói độc bán kính 110, gắn 2 tầng | **Tủ Kiếm** — cứ 2 lần Câm Lặng: tủ đen sập nhốt nạn nhân 0.8s, 3 thanh kiếm xuyên qua, mỗi thanh ×0.7 Dame | **Nuốt Khán Giả** — cứ 2 con rối tan hoặc vỡ: hồi 5 máu và +8% sát thương tới hết trận (tối đa +40%) |
+| **C** | **Sân Khấu Chết Chóc** — mỗi 15s: rèm nhung đen bán kính 240 quanh địch trong 4s. Mọi vật triệu hồi của địch trên sân bị kéo vào rèm và **đổi phe** (tối đa 3); địch bị Câm Lặng 1s | **Đêm Thược Dược** — sau 6s: tối đa 5 rối, rối sống 12s, độc tối đa 5 tầng nhưng tồn tại 8s | **Hạ Màn** — khi địch dưới 20% máu và đang dính ít nhất 3 tầng độc: mọi con rối cùng nổ vào địch, mỗi con ×0.8 Dame, tối đa 1 lần mỗi 10s |
 
-**P:** `dmg:3.4, touch:.7, tagMax:5, vanCd:3.5, vanT:.4, stabX:1.2, knifeN:6, knifeT:.5, knifeX:.25, boxT:.8, boxN:3, boxX:.55, endWarn:.6, endR:120, endX:1.8, endTag:.35, killAt:.15, failT:1, tag2:2, trapIn:120, trapMax:2, trapT:6, trapStun:.35, lowAt:.5, lowX:1.8, hatN:3, hatT:.8, hatX:1.8, twinN:2, twinX:.6, rushN:5, stageT:15, stageR:240, stageDur:4, stageCd:1.5, lastT:10, killAt2:.22, endTag2:.45, escAt:.25, escStun:.8, escHide:1.5`
+**P:** `dmg:3.4, touch:.7, poiMax:5, poiT:5, poiTick:.05, burstX:1, silT:1.8, silImm:4, pupT:8, pupMax:3, pupPoi:1, okT:3, markX:1.3, shadHp:14, shadT:6, shadX:.35, poseTrap:2, tag2:2, robCd:4, robSpd:.1, robT:3, yankM:1.6, yankT:.8, subN:2, subR:110, subK:2, boxN:2, boxT:.8, boxX:.7, eatN:2, eat:5, eatX:.08, eatMax:.4, stageT:15, stageR:240, stageDur:4, stageSil:1, nightT:6, pupMax2:5, pupT2:12, poiT2:8, endAt:.2, endNeed:3, endX:.8, endCd:10`
 
 - **Vẽ:**
-  - Bóng đỏ rượu gần như đen, nửa mặt che mạng, mũ cao cài một bông thược dược đen, một tay cầm dao.
-  - Hoa có nhiều vòng cánh nhọn xếp xoắn, viền tím đỏ để nổi trên nền sân.
-  - Hạ Màn: rèm đen kéo ngang, chỉ còn một vệt đèn rọi vào nạn nhân; xong thì Dahlia cúi chào. Vẽ theo kiểu sân khấu cách điệu, không có máu me.
-- **Nguồn:** Hoán Vị & Màn Ảo Thuật (mũ và kiếm), Thoát Nguy, Đôi Ảnh Quấy Nhiễu, Sân Khấu Chết Chóc, Chiếc Mũ Thoát Hiểm. Thược dược đen và cách diễn ba màn là mới.
-- **Khác các tướng gần giống:**
-  - **Alice và Luca** dùng ảo thuật để đùa và lừa. Dahlia dùng ảo thuật để **kết liễu**.
-  - **Mirage** phải tự làm đủ 3 bước đúng thứ tự. Dahlia diễn lần lượt, đối thủ mới là người phải phá màn.
-  - **Vesper** (chưa làm) là sát thủ rình trong bóng tối. Dahlia giết giữa ánh đèn.
-- **Khắc chế:** bóng có vũ khí quay hoặc phản đòn (Valerius, Batter) dễ làm Hỏng Màn; bóng hồi máu tốt thoát được ngưỡng kết liễu. **Dahlia khắc chế** bóng mỏng bắn xa: Jack, Caelus, Percy, Elara.
+  - Bóng đỏ rượu gần như đen, nửa mặt che mạng, mũ cao cài một bông thược dược đen, tay điều khiển dây rối.
+  - Vật bị cướp nhuộm tím đen, có hoa trên đầu và sợi dây mảnh nối về tay Dahlia, để người xem biết nó đã đổi phe.
+  - Câm Lặng: cánh hoa đen bịt ngang miệng nạn nhân. Vẽ cách điệu, không máu me.
+- **Nguồn:** bản cũ vốn sống nhờ vật triệu hồi: Thoát Nguy đổi chỗ với quái, vật triệu hồi, ảo ảnh; Cuồng Nhiệt **chụp Mũ Đen biến chúng thành bản sao Dahlia**; ảo ảnh gây độc; khói độc câm lặng; Sân Khấu Chết Chóc; Màn Ảo Thuật dùng kiếm xuyên. Thược dược đen là mới.
+- **Dựng:**
+  - Đổi phe là đổi `team` và chủ của vật, nhưng phải nhớ **chủ gốc** để tính giới hạn số lượng, và giữ bảng `P` gốc vì rối vẫn chạy theo luật của tướng cũ.
+  - Vật cần có một hàm chung "đổi phe" trước khi dựng Dahlia; từng loại vật chỉ khai báo ngoại lệ (như Aria).
+- **Cân bằng:** nhắm thắng **60–65%** trước Alice, Luca, Mirage và khoảng **45–48%** trước tướng không triệu hồi. Nếu vượt 65%: giảm thời gian rối (8s → 6s) trước, giữ Câm Lặng.
+- **Khắc chế Dahlia:** bóng không gọi gì và đánh từ xa (Zero, Sniper, Jack); trang bị xóa hiệu ứng xấu (Khăn Thanh Tẩy) và Bùa Tỉnh Táo; bóng một nhát mạnh như Harika không cần nội tại chạy liên tục.
 
-### Cặp đôi Alice và Luca
-- **Alice và Luca là một cặp**: cùng dùng thanh Náo Nhiệt, cùng phong cách vui nhộn. Dahlia không thuộc cặp này.
-- **Vẽ cho ra cặp:** Luca có một lá bài tím của Alice cài trên mũ, Alice có một bông hồng đỏ của Luca cài trên tóc.
-- **Khi gặp nhau:** Luca cải trang thành Alice thì bóng giả của Luca mang ria mép, để người xem phân biệt.
+### Alice và Luca là một cặp
+- Cùng thanh Náo Nhiệt, cùng phong cách vui nhộn. Dahlia là **kẻ săn cả hai**, không thuộc cặp này.
+- **Vẽ cho ra cặp:** Luca cài lá bài tím của Alice trên mũ, Alice cài hoa hồng đỏ của Luca trên tóc.
+- **Khi Alice gặp Luca:** Luca cải trang thành Alice thì bóng giả của Luca mang ria mép, để người xem phân biệt.
 
 ---
 
@@ -253,8 +266,8 @@
 | Theron | Clint, Galo | Luca (ủi trúng lúc tạo dáng là mắc lừa) |
 | Galo | Luca (độc không bị tạo dáng chặn) | Theron, Jack |
 | Caelus | Theron (đường lao rất dễ đoán) | Clint (đổi hướng liên tục) |
-| Luca | Theron | Galo |
-| Dahlia | Jack, Caelus (mỏng, bắn xa) | Theron, Clint (dễ làm Hỏng Màn) |
+| Luca | Theron | Dahlia, Galo |
+| Dahlia | **Luca**, cùng Alice, Mirage và mọi tướng triệu hồi | Jack (bắn xa, không gọi gì) |
 
 Đây là dự đoán từ thiết kế, cần kiểm lại bằng mô phỏng.
 
@@ -266,7 +279,7 @@
 | 3 | **Theron** | Dùng lại phần bám của Dracula, thêm ghim tường |
 | 4 | **Caelus** | Hàm đoán đường bay + `rewind` của Seren |
 | 5 | **Galo** | Hai dạng, tầng độc |
-| 6 | **Dahlia** | Dịch chuyển ra sau lưng của Kip, nhốt trong hộp của Mirage, vòng tường của Borg |
+| 6 | **Dahlia** | Câm Lặng có sẵn (`sil`); cần thêm hàm chung cho vật triệu hồi đổi phe |
 | 7 | **Luca** | Cần hàm đổi sang bóng khác; làm cùng lúc với phù thủy mới |
 
 Mỗi tướng xong: thêm vào `HEROES` ở `server.py`, vẽ mặt trong file `art`, chạy `bal()`.
