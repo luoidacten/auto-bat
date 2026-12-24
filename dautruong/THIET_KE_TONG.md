@@ -245,8 +245,9 @@ Chọn 1 trong 3 trước **vòng 2, 4, 6, 8**; đổi lại được 1 lần m�
 ## 11. Đồ họa và hoạt ảnh
 
 ### 11.1. Phong cách chung: "Truyện tranh mực và ánh màu"
+- **Đã chốt:** nhân vật và sàn 3D tô kiểu truyện tranh, hiệu ứng chiêu 2D, chạy trên web bằng Three.js. Hướng dẫn làm hình: `DO_HOA.md`. Mẫu tạo hình: `TAO_HINH_VALERIUS_ELARA.md`.
 - **Góc nhìn:** xiên từ trên khoảng 50°, thấy rõ mặt sàn, mép vực và cả vũ khí của tướng.
-- **Tướng:** tỉ lệ khoảng 3 đầu, đầu và vũ khí to hơn thật. Viền mực đậm, tô 2 tông sáng tối, không dùng bóng mờ phức tạp.
+- **Tướng:** tỉ lệ khoảng 3,5 đầu, đầu và vũ khí to hơn thật. Viền mực đậm, tô 2 tông sáng tối, không dùng bóng mờ phức tạp.
 - **Hiệu ứng:** nét cọ quét, đầu nhọn đuôi xơ, lõi trắng rồi tới màu tướng.
 - **Sàn đấu:** màu trầm, bão hòa thấp hơn tướng và chiêu khoảng 40%, để chiêu luôn nổi nhất.
 - **Nhận ra trong 1 giây:** mỗi tướng có một dáng bóng đen riêng và **một màu chủ** duy nhất.
@@ -300,10 +301,10 @@ Trong Võ Đài giảm một nửa rung và bỏ quay chậm. Có tùy chọn t�
 | Máu dưới 25% | Thở gấp, ôm vết thương, viền thanh máu đập theo nhịp |
 | Thắng / thua | Mỗi tướng 1 dáng thắng riêng; thua thì quỵ gối, vũ khí rơi |
 
-### 11.4. Danh sách hình cần vẽ cho mỗi tướng
-Đứng, chạy, đánh thường 1 và 2, S1, S2, S3, S4, chiêu phụ (nếu có), trúng đòn, bị đẩy bay, choáng, gục, thắng, và 1 ảnh chân dung. Vẽ **3 hướng** (trước, bên, sau), lật ngang để đủ 5 góc.
+### 11.4. Danh sách động tác cho mỗi tướng
+Đứng, chạy, đánh thường 1 và 2, S1, S2, S3, S4, chiêu phụ (nếu có), trúng đòn, bay lùi, choáng, hất tung, gục, thắng. Ảnh chân dung chụp từ mẫu 3D.
 
-**Cách tiết kiệm:** dựng tướng từ các mảnh rời (đầu, thân, tay, vũ khí, áo) rồi cho mảnh chuyển động. Chỉ vẽ tay từng khung cho chiêu cuối.
+**Cách tiết kiệm:** mẫu 3D tự xoay mọi hướng nên không vẽ nhiều góc. Tướng dáng người dùng chung bộ xương và các động tác trúng đòn, bay lùi, choáng, hất tung, gục. Chỉ làm riêng S1–S4, chiêu phụ và dáng thắng.
 
 ---
 
