@@ -1,6 +1,6 @@
 # BG — TƯỚNG ĐỢT 7: SNIPER & GIẢ KIM SƯ
 
-> Bản hướng dẫn thiết kế, không có code. Riêng dấu cộng của Sniper đã theo sân 1000 đang chạy; các số khoảng cách khác viết theo sân 640, đổi theo bảng ở `TUONG_DOT8.md` mục 9.
+> Bản hướng dẫn thiết kế, không có code. Riêng dấu cộng của Sniper đã theo sân 1000 đang chạy; các số khoảng cách khác viết theo sân 640, đổi theo bảng ở `TUONG_DOT8.md` mục 10.
 
 | Tướng | Bản sắc | Lối đánh | Ghi chú |
 |---|---|---|---|
