@@ -1,6 +1,6 @@
 # BG — DANH SÁCH TOÀN BỘ TƯỚNG THEO LỐI ĐÁNH
 
-> Tổng hợp **57 tướng**: 31 đã có trong game (bản BG mới nhất, gồm cả đợt 4), 26 đã thiết kế chờ dựng (6 tướng đợt 5, 4 tướng đợt 6, 2 tướng đợt 7, 7 tướng đợt 8, 5 tướng đợt 9, 2 phụ lục). Phù thủy (`PHU_THUY.md`) là dạng biến hình, không tính là tướng riêng.
+> Tổng hợp **57 tướng**: 48 đã có trong game (bản BG mới nhất, gồm đợt 4, 5, 6, 8), 9 đã thiết kế chờ dựng (2 tướng đợt 7, 5 tướng đợt 9, 2 phụ lục). Phù thủy (`PHU_THUY.md`) là dạng biến hình, không tính là tướng riêng.
 > Nguồn: `js/heroes.js` của BG (đang có), `TUONG_DOT2.md`, `TUONG_DOT3.md`, `TUONG_MOI.md` (đã thiết kế).
 
 | Trạng thái | Số tướng | Tướng |
@@ -93,7 +93,7 @@
 ### 🔵 Triệu hồi và công trình — đánh bằng thứ khác ngoài thân
 | Tướng | Lối đánh | Cơ chế chính | Vũ khí quay quanh | Trạng thái |
 |---|---|---|---|---|
-| **Roxie & T-Zero** | Nhặt bánh răng, dựng ụ pháo | Bánh răng trên sân, ụ pháo tự bắn, cưỡi robot T-Zero | — | 📐 |
+| **Roxie & T-Zero** | Nhặt bánh răng, dựng ụ pháo, lắp robot | T-Zero là bóng riêng, làm lớp giáp cho Roxie; 3 cách dùng: tự lái, tự hành, Cyborg (`ROXIE.md`) | — | 📐 |
 | **Tesla** | Cắm cột thu lôi | Cột tích điện, chạm là giật; lưới điện nối cột đối diện | — | 📐 Đợt 4 |
 | **Aurelia** | Ruy băng trói, hàng súng hỏa mai | Súng cắm trên sân bắn 1 phát; đại pháo; Ngọc Linh Hồn | — | 📐 Đợt 4 |
 | **Victoria** | 3 lính đổi thế Cờ / AR / Lục | Lính đồng hành; thế Cờ lính quay quanh như vũ khí | Lính (thế Cờ) | 📐 Đợt 5 |

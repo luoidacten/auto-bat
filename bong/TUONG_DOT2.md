@@ -35,6 +35,8 @@ Roxie và Alice đi trước vì hai hệ "ụ pháo" và "bóng giả" dùng l�
 ---
 
 ## 2. ROXIE & T-ZERO — Thợ máy bánh răng
+> **Đã làm lại ở `ROXIE.md`:** T-Zero là bóng riêng và là lớp giáp của Roxie. Phần dưới là bản cũ, giữ để tham khảo.
+
 | title | role | cost | hp | spd | bounce | knock | size | màu |
 |---|---|---|---|---|---|---|---|---|
 | Thợ máy bánh răng | Nhặt bánh răng, dựng ụ pháo | 3 | 95 | 1.0 | 1 | 1 | 0.95 | `#ffb347` / `#8a4b12` |
