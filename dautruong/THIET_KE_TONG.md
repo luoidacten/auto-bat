@@ -1,7 +1,7 @@
 # AUTO BATTLE — THIẾT KẾ TỔNG
 
 > Bản ý tưởng và số liệu, **không có code**. Dựng lại từ bản Legacy: giữ đẩy lùi, đập tường, rớt đài, mệnh lệnh HLV; thay điểm văng % bằng **máu, giáp và bộ chỉ số MOBA**.
-> 6 tướng mẫu và hoạt ảnh từng chiêu: `6_TUONG_MAU.md`. 54 tướng còn lại: `DOT_2.md` đến `DOT_11.md` (danh sách đủ 60 tướng ở cuối `DOT_11.md`). Luật cho AI: `AI_CHIEN_DAU.md`. Cách tạo tướng mới và đưa nhân vật truyện vào game: `HUONG_DAN_TAO_TUONG.md`.
+> 6 tướng mẫu và hoạt ảnh từng chiêu: `6_TUONG_MAU.md`. 54 tướng còn lại: `DOT_2.md` đến `DOT_11.md` (danh sách đủ 60 tướng ở cuối `DOT_11.md`). Luật cho AI: `AI_CHIEN_DAU.md`; phối hợp 2v2 và lệnh đội: `AI_VO_DAI.md`. Cách tạo tướng mới và đưa nhân vật truyện vào game: `HUONG_DAN_TAO_TUONG.md`.
 > Mọi con số là khởi điểm. Tôi mới ước lượng thời gian hạ gục bằng phép tính tay ở cấp 9 (mục 12), chưa thử trong trận thật.
 
 ## 1. Ba chế độ
@@ -216,7 +216,9 @@ Hồi của phép tính xuyên hiệp: hiệp sau dùng tiếp phần còn lại
 - **4 đội × 2 tướng**, mỗi đội 100 **máu đội**. Chơi một mình: bạn quản **cả 2 tướng**. Chơi online: mỗi người quản 1 tướng.
 - Mỗi vòng ghép cặp 2 trận 2v2. Đội thua mất máu đội: vòng 1–3 mất **15**, vòng 4–6 mất **25**, từ vòng 7 mất **35**. Còn 3 đội thì đội lẻ gặp **Bóng Ma** của một đội khác: thắng không được gì, thua vẫn mất máu.
 - Bắt đầu cấp 3, mỗi vòng +2 cấp, tối đa 18. Mỗi vòng mỗi tướng nhận 2000 vàng, vòng đầu 3000.
-- **Hồi sinh đồng đội:** ngã xuống để lại vòng hồn 10s. Đồng đội đứng trong vòng đủ 3s thì cứu dậy với 30% máu, mỗi tướng 1 lần mỗi vòng. **Rớt vực thì không cứu được.**
+- **Hồi sinh đồng đội:** ngã xuống để lại vòng hồn 10s. Đồng đội đứng trong vòng đủ 3s thì cứu dậy với 30% máu, mỗi tướng 1 lần mỗi vòng. **Rớt vực thì không cứu được.** Người cứu bị choáng thì tạm dừng, bị đẩy ra thì tụt dần, địch đứng trong vòng thì dừng hẳn.
+- **Lệnh đội và chiến thuật đội:** mang 4 lệnh (ít nhất 2 lệnh đội), 5 lượt mỗi vòng, chọn 1 trong 6 chiến thuật trước mỗi vòng. Chi tiết: `AI_VO_DAI.md`.
+- **Chống khóa cứng:** bị choáng, trói, ngủ, hất tung cộng lại 3s trong 5s thì 2s kế miễn những thứ đó.
 - **Hoa hồi máu:** từ giây 15, 2 bông mọc ở hai bên sân, chạm vào hồi 10% máu.
 - Giây 40 sàn bắt đầu thu hẹp.
 

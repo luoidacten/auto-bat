@@ -180,6 +180,7 @@ Luật riêng: chỉ khi có cơ chế lạ
 Bảng nhánh: cấp 3 / 6 / 9 / 12 × 3 cột
 Bảng hoạt ảnh: lấy đà / tung / trúng
 🤖 Tự chơi: cự ly, chuỗi chính, khi bị áp sát, khi nào S4, Cấm
+🤝 Võ Đài: vai trong cặp (Mở / Sát thương / Bảo kê), chiêu dùng để cứu bạn
 👁 Gặp tướng này: dấu hiệu nhận biết, lúc nên vào, thứ nên mang
 Tạo hình: khung thân, 4 màu, 3 điểm 🔑, điệu bộ
 Bản gốc: năng lực nào thành chiêu nào, đã bỏ gì, đã tự bù gì

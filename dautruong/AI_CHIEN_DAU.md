@@ -1,6 +1,6 @@
 # AUTO BATTLE — HƯỚNG DẪN AI ĐÁNH KHÔNG NGU
 
-> Tài liệu ý tưởng, **không có code**. Đọc cùng `THIET_KE_TONG.md`.
+> Tài liệu ý tưởng, **không có code**. Đọc cùng `THIET_KE_TONG.md`. Phối hợp hai người trong Võ Đài: `AI_VO_DAI.md`.
 > Mục 1–8 là luật chung cho mọi tướng. Mục 9 là sổ tay của 6 tướng đợt 1. Các đợt sau (`DOT_2.md` … `DOT_11.md`) ghi sổ tay ngay dưới từng tướng, gồm 2 phần:
 > - **🤖 Tự chơi:** AI cầm tướng này đánh thế nào.
 > - **👁 Gặp tướng này:** AI ở phía đối diện phải làm gì.
