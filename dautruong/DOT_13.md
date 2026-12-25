@@ -15,7 +15,7 @@
 ## 1. ANTONY — Quân Vương Hoàng Kim
 > **Đấu Sĩ Hỗn Hợp** là vai trò đặc biệt, hiện chỉ Antony có: **ba vũ khí vật lý** (⚔ Trường Kiếm, 🪓 Rìu, 🛡 Kiếm Khiên) và **ba vũ khí phép** (🏹 Cung, 🔱 Thương, 🗡 Dao Găm).
 
-*Sáu vũ khí, một người cầm. Dùng chiêu, đổi vũ khí, dùng chiêu tiếp: chuỗi không đứt thì địch không kịp thở.*
+*Sáu vũ khí, một người cầm. Không biết món nào sẽ ra, nhưng món nào ra cũng giết được. Dùng chiêu, đổi vũ khí, dùng chiêu tiếp: chuỗi không đứt thì địch không kịp thở.*
 
 ### Nội tại 1 — Đại Tội: Kiêu Ngạo
 - **Càng đánh càng cứng:** mỗi 3s giao tranh nhận 1 tầng, tối đa 10. Mỗi tầng: +2 +0.2/cấp **giáp và kháng phép**. Rời giao tranh 5s thì mất 1 tầng mỗi giây.
@@ -66,9 +66,10 @@ Cầm vũ khí nào, cơ thể Antony **tự dồn chỉ số** sang thứ vũ k
 ### Chiêu phụ — Biến Chuyển
 | Ô | Hồi | Tác dụng |
 |---|---|---|
-| P | 2 | Đổi sang vũ khí **kế tiếp trong vòng**, tung ngay **Đòn Xuất Trận** của vũ khí đó. **Dùng S1, S2 hoặc S3 thì P hồi ngay** |
+| P | 2 | Đổi sang vũ khí **kế tiếp**, tung ngay **Đòn Xuất Trận** của vũ khí đó. **Dùng S1, S2 hoặc S3 thì P hồi ngay** |
 
-- **Vòng vũ khí** xếp sẵn trước mỗi hiệp. Mặc định: 🏹 Cung → 🔱 Thương → 🪓 Rìu → ⚔ Trường Kiếm → 🛡 Kiếm Khiên → 🗡 Dao Găm → về Cung.
+- **Vũ khí kế tiếp là ngẫu nhiên**, bốc ngay khi vũ khí trước vừa ra. Không bao giờ ra lại món đang cầm hoặc món vừa cất. Món nào vắng mặt 8 lần đổi liên tiếp thì lần sau chắc chắn ra.
+- **Muốn chọn thì dùng S2:** nhấn giữ để chọn vũ khí ra trận kế tiếp.
 - Trên màn hình luôn hiện vũ khí **đang cầm** và vũ khí **kế tiếp**, cả hai bên đều thấy.
 
 **Vết Vàng — thứ nối các vũ khí với nhau.** S1, S2, S3 trúng địch thì để lại **Vết Vàng** 3s. Đòn Xuất Trận trúng kẻ có Vết Vàng thì **Nối Đòn**: có thêm hiệu ứng ở cột cuối và xóa vết.
@@ -77,7 +78,7 @@ Mọi Đòn Xuất Trận gây 30 +6/cấp +35% SMVL. Vũ khí phép (🏹 🔱 
 
 | Rút ra | Đòn Xuất Trận | ✨ Nối Đòn thêm |
 |---|---|---|
-| ⚔ Trường Kiếm | Lướt chém 2.5 đv | +50% sát thương đòn này, chiêu vừa dùng giảm 1s hồi |
+| ⚔ Trường Kiếm | Lướt chém 2.5 đv | +50% sát thương đòn này, S1 đang hồi giảm 1s |
 | 🏹 Cung | Nhảy lùi 2.5 đv, bắn một tên 7 đv | Trói 0.6s |
 | 🔱 Thương | Đâm dài 4 đv | Kéo địch lại 1.5 đv |
 | 🪓 Rìu | Nhảy bổ xuống trong 3 đv, trúng vùng 1.5 đv | Hất tung 0.4s |
@@ -85,19 +86,29 @@ Mọi Đòn Xuất Trận gây 30 +6/cấp +35% SMVL. Vũ khí phép (🏹 🔱 
 | 🗡 Dao Găm | Hiện ra sau lưng địch trong 4 đv, đâm một nhát | Câm lặng 0.5s |
 
 ### Ba chiêu, mỗi chiêu sáu bản
-**Hồi chiêu dùng chung:** S1 của sáu vũ khí là một đồng hồ, S2 và S3 cũng vậy. Mỗi vòng hồi chỉ dùng được một S1, một S2, một S3, nên câu hỏi luôn là **dùng ô nào ở vũ khí nào**.
+**Sáu vũ khí dùng chung lượt và hồi chiêu** của từng ô: dùng S1 bằng Cung là mất một lượt S1 của cả bộ.
 
-**S1 — Vương Lệnh** *(hồi 7→5 · 35 mana)*: đòn chính của vũ khí.
+| Ô | Lượt tích trữ *(theo cấp chiêu 1→5)* | Hồi mỗi lượt | Mana |
+|---|---|---|---|
+| **S1** | **3 / 3 / 4 / 4 / 5** | 6→4.5s | 25. Riêng Thương: **40, tăng dần** |
+| **S2** | **1 / 1 / 2 / 2 / 2** | 11→8s | 40 |
+| **S3** | 1 | 13→10s | 40 |
+
+**S1 — Vương Lệnh:** đòn chính của vũ khí. Đầu hiệp đầy lượt, hai lần dùng cách nhau ít nhất 0.4s. **Dùng lại cùng một vũ khí** lên cùng một địch trong 3s: chỉ còn 75% sát thương *(trừ Thương)*, nên xen kẽ vũ khí luôn đau hơn.
 | Vũ khí | Tác dụng |
 |---|---|
-| ⚔ | **Trảm Vương:** chém thẳng dài 4 đv, rộng 1.2 đv: 75→195 +70% SMVL. Trúng ở 1 đv cuối: +25% |
-| 🏹 | **Xuyên Vân:** kéo cung 0.4s, tên xuyên 9 đv: 65→185 **+36% SMPT**, sát thương phép, càng xa càng đau, tối đa +25% ở 7 đv |
-| 🔱 | **Kim Thương:** ném 1 cây giáo 7 đv: 60→160 **+30% SMPT**, sát thương phép. **Trúng thì lần ném sau thêm 1 cây**, tối đa 4; mỗi cây thêm gây 35%. Trượt hết thì về 1 cây |
-| 🪓 | **Bổ Núi:** báo 0.4s, bổ vùng 2 đv trước mặt: 85→215 +75% SMVL, hất tung 0.5s |
-| 🛡 | **Khiên Xung:** lao 3 đv, dừng ở địch đầu tiên: 55→145 +45% SMVL, **đẩy 2 đv** |
-| 🗡 | **Bão Dao:** ném 5 dao hình quạt 4.5 đv: tổng 60→170 **+33% SMPT**, sát thương phép. Từ sau lưng địch: +30% |
+| ⚔ | **Trảm Vương:** chém thẳng dài 4 đv, rộng 1.2 đv: 50→135 +48% SMVL. Trúng ở 1 đv cuối: +25% |
+| 🏹 | **Xuyên Vân:** kéo cung 0.4s, tên xuyên 9 đv: 45→130 **+25% SMPT**, sát thương phép, càng xa càng đau, tối đa +25% ở 7 đv |
+| 🔱 | **Kim Thương:** ném giáo 7 đv: cây đầu 42→112 **+21% SMPT**, mỗi cây thêm gây 25% cây đầu, sát thương phép. **Trúng từ một nửa số giáo trở lên:** trả lại ngay lượt vừa dùng, và lần sau ném thêm 1 cây, tối đa 4. **Rất hao mana:** 40, mỗi lần ném tiếp trong 4s tốn thêm 20 |
+| 🪓 | **Bổ Núi:** báo 0.4s, bổ vùng 2 đv trước mặt: 60→150 +52% SMVL, hất tung 0.5s |
+| 🛡 | **Khiên Xung:** lao 3 đv, dừng ở địch đầu tiên: 38→100 +32% SMVL, **đẩy 2 đv** |
+| 🗡 | **Bão Dao:** ném 5 dao hình quạt 4.5 đv: tổng 42→120 **+23% SMPT**, sát thương phép. Từ sau lưng địch: +30% |
 
-**S2 — Ấn Vũ Khí** *(hồi 11→8 · 40 mana)*: cường hóa **3 đòn đánh thường kế** trong 5s. **Đổi vũ khí thì ấn vẫn giữ**, nên lấy được sức của vũ khí này đánh bằng vũ khí kia. Hệ số ghi theo SMVL; đánh ra bằng vũ khí phép (🏹 🔱 🗡) thì **nhân 0.6 và tính theo SMPT**, là sát thương phép. Ví dụ +20% SMVL thành +12% SMPT.
+**S2 — Ấn Vũ Khí:** một chiêu làm hai việc.
+1. **Chạm hoặc giữ đều cường hóa 3 đòn đánh thường kế** trong 5s, theo vũ khí **đang cầm**. **Đổi vũ khí thì ấn vẫn giữ**, nên lấy được sức của vũ khí này đánh bằng vũ khí kia.
+2. **Nhấn giữ để chọn vũ khí kế tiếp:** năm vũ khí không cầm lần lượt sáng lên, **mỗi món sáng 0.75s**. **Buông ra lúc món nào đang sáng thì món đó ra trận kế tiếp**, rồi bấm P để rút. Chạm nhanh thì giữ nguyên món ngẫu nhiên.
+
+Hệ số ghi theo SMVL; đánh ra bằng vũ khí phép (🏹 🔱 🗡) thì **nhân 0.6 và tính theo SMPT**, là sát thương phép. Ví dụ +20% SMVL thành +12% SMPT.
 | Bấm khi cầm | Mỗi đòn trong 3 đòn kế |
 |---|---|
 | ⚔ | Thêm 25→65 +20% SMVL, chậm 25% 1s |
@@ -135,34 +146,49 @@ Mọi Đòn Xuất Trận gây 30 +6/cấp +35% SMVL. Vũ khí phép (🏹 🔱 
 | P Biến Chuyển | 2s | 1s |
 | S1, S2, S3 | — | +10/15/20% sát thương, hồi nhanh hơn 25% |
 
-### Các chuỗi nối sẵn
-Mỗi vũ khí đưa địch vào đúng cự ly của vũ khí kế, nên theo vòng mặc định là liền mạch.
+### Nối đòn: món nào ra cũng dùng được
+Vũ khí kế ngẫu nhiên, nên **mỗi Đòn Xuất Trận tự đưa Antony về đúng cự ly của vũ khí đó**. Không cần đúng thứ tự.
 
-| Từ → sang | Vì sao khớp |
-|---|---|
-| 🏹 → 🔱 | Tên ghim từ xa, Thương đâm 4 đv kéo địch lại gần |
-| 🔱 → 🪓 | Địch vừa bị kéo tới, Rìu nhảy bổ hất tung |
-| 🪓 → ⚔ | Địch đang bay, Trường Kiếm lướt chém +50% |
-| ⚔ → 🛡 | Đổi đòn xong thì có khiên, đẩy địch ra hoặc vào tường |
-| 🛡 → 🗡 | Địch bị đẩy đi, Dao Găm hiện ngay sau lưng |
-| 🗡 → 🏹 | Đâm xong nhảy lùi, trói địch lại, về thế bắn xa |
+| Món ra | Tự đưa về cự ly | Đánh tiếp bằng |
+|---|---|---|
+| ⚔ Trường Kiếm | Lướt vào sát | S1 Trảm Vương |
+| 🏹 Cung | Nhảy ra xa, trói địch | S1 Xuyên Vân vào kẻ đang bị trói |
+| 🔱 Thương | Kéo địch vào tầm trung | S1 Kim Thương, khó trượt vì địch vừa bị kéo |
+| 🪓 Rìu | Nhảy vào, hất tung | S1 Bổ Núi ngay khi địch rơi xuống |
+| 🛡 Kiếm Khiên | Ủi vào, đẩy địch ra | S1 Khiên Xung nếu sau lưng địch là tường hoặc vực |
+| 🗡 Dao Găm | Ra sau lưng địch | S1 Bão Dao, +30% vì từ sau lưng |
 
+**Khi có thời gian chọn bằng S2, đây là các cặp mạnh nhất:**
 | Chuỗi | Các bước |
 |---|---|
-| **Vào trận** | 🏹 S1 Xuyên Vân → P 🔱 *(kéo)* → S2 Ấn Thương → P 🪓 *(hất tung)* → 3 đòn Rìu có vòng quét → S3 Gầm Vang |
-| **Dứt điểm** | 🪓 S2 Ấn Rìu → P ⚔ → S1 Trảm Vương → P 🛡 *(đẩy 1.5 đv)* → S3 Khiên Vàng → P 🗡 ra sau lưng, 3 đòn dao nhanh mang ấn Rìu |
-| **Thoát thân** | 🗡 S3 Bóng Vàng → đâm một nhát để lại vết → P 🏹 nhảy lùi trói → S1 Xuyên Vân |
+| **Vào trận** | 🏹 S1 Xuyên Vân → S2 giữ, chọn 🔱 → P *(kéo)* → S1 Kim Thương, trúng thì ném tiếp |
+| **Dứt điểm** | 🪓 S1 Bổ Núi → S2 giữ, chọn 🗡 → P ra sau lưng → 3 đòn dao nhanh mang ấn Rìu → S1 Bão Dao |
+| **Đẩy xuống vực** | S1 bất kỳ để lại vết → S2 giữ, chọn 🛡 → P đẩy 1.5 đv → S1 Khiên Xung đẩy thêm |
+| **Thoát thân** | S2 giữ, chọn 🏹 → S1 để lại vết → P nhảy lùi trói → S3 Bật Lùi |
 
 ### Luật chạy
 1. **P cắt đoạn thu chiêu:** S1–S3 đã ra đòn thì bấm P được ngay, bỏ phần thu tay về. Không cắt được đoạn lấy đà. Đây là chỗ làm chuỗi mượt, phải làm đúng.
 2. Đổi vũ khí mất 0.15s, Đòn Xuất Trận ra trong 0.1s sau đó. Không có địch trong tầm: vẫn đổi, vẫn di chuyển theo hướng đang quay.
-3. **P hồi ngay** khi S1–S3 **bắt đầu tung**, không cần trúng. Bị ngắt lúc lấy đà thì không được hồi.
+3. **P hồi ngay** khi S1, S3 **bắt đầu tung** hoặc S2 **buông ra**, không cần trúng. Bị ngắt lúc lấy đà thì không được hồi.
 4. Đòn Xuất Trận không tính là S1–S3: không tạo Vết Vàng, không làm P hồi. Mana 0.
 5. **Vết Vàng:** một địch chỉ có một vết, trúng thêm thì làm mới 3s. S2 để lại vết ở **mỗi đòn cường hóa**. S3 Gầm Vang không gây sát thương nên không để lại vết.
 6. Đòn Xuất Trận trúng nhiều người: ai có vết thì người đó chịu Nối Đòn.
-7. **Ấn Vũ Khí:** chỉ có một ấn cùng lúc, bấm lại là thay ấn cũ. Đòn trượt không mất lượt. Ấn không tính là chiêu với trang bị.
+7. **S2 nhấn giữ:**
+    - Giữ quá 0.2s là vào chế độ chọn. Vẫn đi và đánh thường được; không dùng S1, S3, S4, P cho tới khi buông.
+    - Thứ tự sáng luôn cố định để dễ nhớ: ⚔ → 🪓 → 🛡 → 🏹 → 🔱 → 🗡, bỏ qua món đang cầm, bắt đầu từ ⚔. Mỗi món đổi có một tiếng "tách".
+    - Hết một lượt năm món (3.75s) mà chưa buông thì tự chọn món đang sáng cuối cùng.
+    - Mana, lượt, ấn và việc làm P hồi đều tính **lúc buông**. Bị choáng, hất tung, câm lặng khi đang giữ: hủy, không mất gì, món kế vẫn như cũ.
+    - Món đã chọn thay cho món ngẫu nhiên, và **không bị luật "không ra lại món vừa cất"**. Rút xong thì món sau lại ngẫu nhiên.
+    - Địch thấy vòng vũ khí đang chạy và thấy món được chọn.
+    - **Ấn:** chỉ có một ấn cùng lúc, bấm lại là thay ấn cũ. Đòn trượt không mất lượt. Ấn không tính là chiêu với trang bị.
 8. **Nhịp 3s** của Rìu và Dao: đếm khi đang cầm, đầy thì chờ tới đòn kế; đổi đi rồi đổi lại thì đếm tiếp chỗ cũ. Tầm cộng thêm của Cung mất khi cất cung.
-9. **Kim Thương:** số giáo nhớ suốt hiệp dù đổi vũ khí, hiện bằng giáo nhỏ sau lưng. Tính trúng nếu có ít nhất một cây trúng tướng. Ném lần lượt cách nhau 0.12s. 15s không ném thì về 1 cây.
+9. **Kim Thương:**
+    - "Từ một nửa" làm tròn lên: 1 cây cần trúng 1, 2 cần 1, 3 cần 2, 4 cần 2. Chỉ tính trúng **tướng**; vật triệu hồi, ảo ảnh không tính.
+    - Trúng ít nhất 1 nhưng chưa đủ nửa: không trả lượt, số giáo giữ nguyên. Trượt hết: không trả lượt, về 1 cây.
+    - Trả lượt ngay khi cây quyết định vừa trúng. Các cây ném cách nhau 0.12s, xòe nhẹ 6° để không tự động trúng hết.
+    - Mana: 40 → 60 → 80 → 100… không có trần. Sau 4s không ném thì về 40. **Không đủ mana thì không ném được**, đây là thứ duy nhất chặn chuỗi ném.
+    - Số giáo nhớ khi đổi vũ khí, hiện bằng giáo nhỏ sau lưng. 15s không ném thì về 1 cây.
+    - **Khống chế và đẩy của S1:** mỗi địch chỉ bị hất tung bởi Bổ Núi và bị đẩy bởi Khiên Xung **1 lần mỗi 4s** cho mỗi loại; những lần sau chỉ có sát thương. Nhờ vậy không thể dùng 5 lượt đẩy liền ra vực.
 10. Chiêu đang bay (tên, giáo, dao) giữ bản đã bắn, dù Antony đã đổi vũ khí.
 11. **Trần khống chế:** choáng, trói, hất tung, câm lặng từ Antony lên một địch cộng lại tối đa **2s trong mỗi 5s**. Vượt thì đổi thành chậm 30% cùng thời lượng. Kéo và đẩy vẫn chạy.
 12. **Chuyển chỉ số:**
@@ -189,14 +215,15 @@ Mỗi vũ khí đưa địch vào đúng cự ly của vũ khí kế, nên theo 
 |---|---|---|---|
 | **3** | **Rút Gươm Nhanh:** sau khi đổi vũ khí +20% tốc chạy 1s | **Vết Sâu:** Vết Vàng kéo dài 4.5s | **Ngạo Khí:** vào hiệp với 3 tầng Kiêu Ngạo |
 | **6** | **Tay Quen:** thưởng của vũ khí vừa cất còn 2s | **Đòn Nặng:** Nối Đòn gây thêm 40% sát thương | **Không Thèm Né:** đủ tầng tối đa thì giảm 8% sát thương nhận |
-| **9** | **Giáo Vô Tận:** Kim Thương bắt đầu từ 2 cây, tối đa 5 | **Ấn Kép:** Ấn Vũ Khí cường hóa 5 đòn | **Vua Không Lùi:** thấp máu hơn địch thì vẫn còn một nửa Khinh Kẻ Yếu |
-| **12** | **Mở Kho:** giữ P để chọn **bất kỳ** vũ khí nào trong vòng | **Song Vũ:** Đòn Xuất Trận kèm bóng vàng của vũ khí kế, 40% sát thương, không có Nối Đòn | **Ngai Vàng:** trong Vương Quốc Antony không chịu mức 5%; đổi lại mức của địch còn 7% |
+| **9** | **Giáo Vô Tận:** Kim Thương bắt đầu từ 2 cây, tối đa 5; mỗi lần ném tiếp chỉ tốn thêm 12 mana | **Ấn Kép:** Ấn Vũ Khí cường hóa 5 đòn | **Vua Không Lùi:** thấp máu hơn địch thì vẫn còn một nửa Khinh Kẻ Yếu |
+| **12** | **Mở Kho:** một lần giữ S2 chọn được **hai món**: buông chọn món kế, giữ lại trong 1s để chọn món sau nữa | **Song Vũ:** Đòn Xuất Trận kèm bóng vàng của vũ khí kế, 40% sát thương, không có Nối Đòn | **Ngai Vàng:** trong Vương Quốc Antony không chịu mức 5%; đổi lại mức của địch còn 7% |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
 | Đổi vũ khí | Buông tay, vũ khí cũ hóa bụi vàng | Tay chộp vũ khí mới từ vòng sau lưng, xoay người theo đà | Tiếng kim loại khác nhau cho mỗi loại |
 | Đánh thường | Mỗi vũ khí một dáng đứng: kiếm thẳng lưng, rìu hạ thấp, dao khom | Vệt vàng mảnh theo lưỡi | Tia vàng nhỏ |
 | S1 | Vũ khí sáng viền vàng | ⚔ một nét dọc · 🏹 vệt thẳng xuyên sân · 🔱 hàng giáo nối đuôi · 🪓 nét cong bổ xuống · 🛡 vòng cung khiên · 🗡 quạt dao | Khựng vừa, ký hiệu Vết Vàng hiện trên người địch |
+| S2 giữ | Vòng vũ khí sau lưng xoay, từng món sáng 0.75s | Buông: món được chọn bật lên đỉnh, chớp vàng hoặc tím | — |
 | S2 | Vuốt tay dọc vũ khí | Hình vũ khí nhỏ hiện trên vai, đếm 3 | Đòn cường hóa có vệt dày gấp đôi |
 | S3 | Mắt liếc địch | Động tác riêng từng vũ khí | Thế Thủ đỡ trúng: chớp vàng, khựng mạnh |
 | Nối Đòn | — | Vết Vàng vỡ thành mảnh kính vàng | Tiếng "keng" cao dần theo số lần nối liên tiếp |
@@ -222,16 +249,19 @@ Mỗi vũ khí đưa địch vào đúng cự ly của vũ khí kế, nên theo 
 - **Chọn vũ khí theo cự ly.** Trên 5 đv: Cung. 3–5 đv: Thương, Rìu. Dưới 3 đv: Trường Kiếm, Dao Găm. Địch sắp xả chiêu hoặc bắn xa dày: Kiếm Khiên.
 - **Chọn theo giáp của địch.** Địch nhiều giáp, ít kháng phép: ưu tiên S1 và ấn ở **Cung, Thương, Dao Găm**. Địch nhiều kháng phép: ưu tiên **Trường Kiếm, Rìu, Kiếm Khiên**. Hai bên đều dày: Dao Găm, vì có sát thương chuẩn. **Đừng cầm Dao Găm hoặc Cung lúc địch sắp xả chiêu vật lý lớn**, vì đang mất nhiều giáp nhất; P sang Kiếm Khiên.
 - **Mua đồ:** trộn cả SMVL và SMPT đều được. Gợi ý theo thứ tự: giày Thép hoặc Thủy Ngân → Ma Vực Chùy → Kiếm Song Sinh → Giáp Phù Văn → Giáp Cuồng Chiến; kích hoạt Rìu Lốc.
-- **Nhịp chính:** S → P → 1–2 đòn thường → S → P. Còn chiêu hồi thì **luôn chen P ở giữa**, vì P hồi ngay sau mỗi chiêu.
-- Vũ khí kế không hợp cự ly: P qua luôn khi P hồi, không dùng S1 ở vũ khí sai tầm.
-- **S2 trước khi đổi sang Dao Găm** hoặc Cung, vì đánh nhanh xả ấn nhanh. Ấn Rìu khi địch dưới 50% máu hoặc mình dưới 50%.
+- **Nhịp chính:** S1 → P → S1 → P, chen 1 đòn thường ở giữa. Mỗi chiêu làm P hồi, nên **đừng dùng hai S1 liền ở cùng vũ khí**, trừ Thương.
+- **Giữ 1 lượt S1** làm dự phòng khi địch còn trên 40% máu; dưới mức đó thì xả hết.
+- **Chạm S2** khi món ngẫu nhiên đã hợp với cự ly và giáp địch. **Giữ S2** khi không hợp, hoặc khi cần đúng một món: 🛡 lúc địch sát vực hoặc sắp xả chiêu, 🗡 để dứt điểm, 🏹 để thoát.
+- Giữ S2 khi đang ở ngoài tầm địch hoặc địch đang bị khống chế. AI cũng phải **chờ món sáng lên rồi mới buông**, có độ trễ phản xạ như mọi hành động khác, không được chọn tức thì.
+- Món ngẫu nhiên không hợp mà S2 đang hồi: vẫn P để lấy Đòn Xuất Trận, rồi P tiếp.
+- Ấn Rìu khi địch dưới 50% máu hoặc mình dưới 50%.
 - **S3 giữ lại** cho lúc bị dồn: Trường Kiếm chống cận chiến, Khiên chống đạn, Rìu chống khống chế, Dao và Cung để thoát.
-- **Kim Thương:** đang có 3–4 cây thì chỉ ném khi địch bị kéo, trói hoặc hất tung.
+- **Kim Thương:** ném tiếp khi vừa được trả lượt và còn mana. **Luôn chừa 100 mana cho S4** nếu S4 sắp hồi, và 40 cho S3. Từ 3 cây trở lên thì ném lúc địch bị kéo, trói hoặc hất tung. Trượt hai lần liền thì đổi vũ khí.
 - **S4** khi địch còn **25–55% máu** và Antony có % máu cao hơn; hoặc sàn có vực mà mình đang sát mép; hoặc cần chặn địch chạy.
 - **Cấm:** S4 khi Antony dưới 25% máu, trừ khi địch dưới 15%; nhảy lùi bằng Cung khi sau lưng là góc tường; dùng cả ba chiêu ở cùng một vũ khí.
 
 **🤝 Võ Đài** — Vai Sát thương, phụ Mở. Nhốt **một** tướng chủ lực địch vào Vương Quốc để tách khỏi đồng đội. Cứu bạn bằng Khiên Xung.
-**👁 Gặp Antony** — Nhìn món trên cùng sau lưng để biết đòn sắp tới. **Giữ % máu cao hơn Antony** là tắt nửa nội tại: cấu trước, đừng đổi đòn khi đang thấp. Antony cầm **Cung hoặc Dao Găm là lúc mềm nhất**, dồn sát thương vật lý vào đó; cầm Khiên thì đợi. Nửa kho vũ khí gây phép (ánh tím), nửa gây vật lý (ánh vàng), nên **mua chống cả hai**, mua lệch một bên là bị đánh vào bên kia. Có Vết Vàng trên người thì lùi 3s. Đánh mạnh lúc cả ba chiêu vừa hết, khi đó P chậm lại còn 2s. Trong Vương Quốc: dồn sát thương lớn, vì Antony chết ở 5% máu; dưới 20% máu thì giữ chiêu thủ và khiên hồi để không chạm 10%.
+**👁 Gặp Antony** — Nhìn món trên cùng sau lưng để biết đòn sắp tới. **Giữ % máu cao hơn Antony** là tắt nửa nội tại: cấu trước, đừng đổi đòn khi đang thấp. Antony cầm **Cung hoặc Dao Găm là lúc mềm nhất**, dồn sát thương vật lý vào đó; cầm Khiên thì đợi. Nửa kho vũ khí gây phép (ánh tím), nửa gây vật lý (ánh vàng), nên **mua chống cả hai**, mua lệch một bên là bị đánh vào bên kia. Có Vết Vàng trên người thì lùi 3s. **Thương là lúc phải né nhất:** bước ngang để Antony trúng dưới một nửa số giáo là chuỗi ném đứt; ném càng lâu Antony càng cạn mana. Vòng vũ khí đang chạy nghĩa là Antony không dùng được chiêu: lao vào lúc đó. Hết lượt S1 thì P chậm lại còn 2s, đó là lúc phản công. Trong Vương Quốc: dồn sát thương lớn, vì Antony chết ở 5% máu; dưới 20% máu thì giữ chiêu thủ và khiên hồi để không chạm 10%.
 
 ---
 
@@ -346,26 +376,28 @@ Nhận đòn chí tử khi bể còn từ 10% máu tối đa: Morvath đỡ Cass
 ## 3. Bài thử
 **Antony**
 1. Bấm S1 rồi P ngay khi đòn vừa ra: không có đoạn đứng khựng, P hồi lại ngay.
-2. Đi hết một vòng 6 vũ khí bằng P, không dùng chiêu: mỗi lần cách 2s, đúng thứ tự vòng.
-3. Dùng S1 bằng Cung rồi đổi sang Rìu: ô S1 vẫn đang hồi.
+2. Bấm P 60 lần: không lần nào ra lại món đang cầm hoặc vừa cất, món nào cũng xuất hiện, không món nào vắng quá 8 lần.
+3. S1 cấp 5 có 5 lượt. Dùng 1 lượt bằng Cung rồi đổi sang Rìu: còn 4 lượt.
 4. S2 bằng Rìu, đổi sang Dao Găm: 3 đòn dao có hút máu và sát thương theo máu đã mất.
-5. Kim Thương trúng 3 lần liên tiếp: lần thứ tư ném 4 cây. Trượt hết: lần sau 1 cây.
-6. Antony 60% máu, địch 70%: không có thưởng Khinh Kẻ Yếu. Địch xuống 59%: có ngay.
-7. Trong Vương Quốc, địch 11% máu nhận 2% sát thương: quỳ rồi chết. Antony còn 5%: Antony chết.
-8. Nối Đòn liên tục 5s: tổng thời gian địch bị khống chế không quá 2s.
-9. Đúng số trong bảng ví dụ ở Nội tại 3. Đổi hết 3 vòng vũ khí rồi về Trường Kiếm: SMVL vẫn 220, giáp vẫn 76.
-10. Địch 200 giáp, 30 kháng phép: đánh thường và S1 của Cung, Thương, Dao Găm giảm theo kháng phép; của Trường Kiếm, Rìu, Kiếm Khiên giảm theo giáp.
-11. Bắn Xuyên Vân rồi đổi sang Kiếm Khiên lúc tên đang bay: tên vẫn gây sát thương phép với số lúc bắn.
+5. Kim Thương trúng 3 lần liên tiếp: số lượt S1 không giảm, lần thứ tư ném 4 cây, mana đã tốn 40 + 60 + 80. Ném 4 trúng 1: mất lượt, lần sau vẫn 4 cây. Trượt hết: lần sau 1 cây.
+6. Đang cầm Cung, giữ S2: sáng ⚔ 0.75s → 🪓 0.75s → 🛡… Buông ở giây thứ 1: món kế là Rìu, P rút ra Rìu. Bị choáng lúc đang giữ: không mất lượt, không mất mana.
+7. Dùng Khiên Xung 3 lần liên tiếp vào một địch trong 4s: chỉ lần đầu đẩy 2 đv.
+8. Antony 60% máu, địch 70%: không có thưởng Khinh Kẻ Yếu. Địch xuống 59%: có ngay.
+9. Trong Vương Quốc, địch 11% máu nhận 2% sát thương: quỳ rồi chết. Antony còn 5%: Antony chết.
+10. Nối Đòn liên tục 5s: tổng thời gian địch bị khống chế không quá 2s.
+11. Đúng số trong bảng ví dụ ở Nội tại 3. Đổi vũ khí 20 lần rồi về Trường Kiếm: SMVL vẫn 220, giáp vẫn 76.
+12. Địch 200 giáp, 30 kháng phép: đánh thường và S1 của Cung, Thương, Dao Găm giảm theo kháng phép; của Trường Kiếm, Rìu, Kiếm Khiên giảm theo giáp.
+13. Bắn Xuyên Vân rồi đổi sang Kiếm Khiên lúc tên đang bay: tên vẫn gây sát thương phép với số lúc bắn.
 
 **Cassia**
-12. Bể dưới 6%: S1 ra bản thường, không trừ bể.
-13. Chưa bị ai đánh, bấm S4 với bể đầy cấp 1/2/3: hết dạng sau khoảng 8.4 / 10.3 / 11.9s. Bị đánh nhiều: hết sớm hơn.
-14. S4 kiểu chưa đầy với 30% máu, bể 0, không trúng ai: chết vì tự đốt ở khoảng giây thứ 6.
-15. Chết khi bể 40%: hồi sinh với 40% máu tối đa; S4 và P khóa tới hết hiệp. Chết lần nữa: chết hẳn.
-16. Chết khi bể 5%: chết hẳn. Bị đẩy xuống vực khi bể đầy hoặc khi đang hóa quỷ: chết hẳn.
-17. Ném thương rồi bấm S2: bị từ chối. Bấm lại S3: lao tới, đẩy đúng 2 đv.
-18. Cassia đang hóa quỷ trong Vương Quốc của Antony, máu 8%: chưa bị phán quyết. Hết dạng: bị phán quyết ngay, bể đã cạn nên không hồi sinh.
+14. Bể dưới 6%: S1 ra bản thường, không trừ bể.
+15. Chưa bị ai đánh, bấm S4 với bể đầy cấp 1/2/3: hết dạng sau khoảng 8.4 / 10.3 / 11.9s. Bị đánh nhiều: hết sớm hơn.
+16. S4 kiểu chưa đầy với 30% máu, bể 0, không trúng ai: chết vì tự đốt ở khoảng giây thứ 6.
+17. Chết khi bể 40%: hồi sinh với 40% máu tối đa; S4 và P khóa tới hết hiệp. Chết lần nữa: chết hẳn.
+18. Chết khi bể 5%: chết hẳn. Bị đẩy xuống vực khi bể đầy hoặc khi đang hóa quỷ: chết hẳn.
+19. Ném thương rồi bấm S2: bị từ chối. Bấm lại S3: lao tới, đẩy đúng 2 đv.
+20. Cassia đang hóa quỷ trong Vương Quốc của Antony, máu 8%: chưa bị phán quyết. Hết dạng: bị phán quyết ngay, bể đã cạn nên không hồi sinh.
 
 **Trận đấu**
-19. AI cầm Antony dùng đủ 6 vũ khí trong mỗi hiệp dài trên 20s.
-20. Đấu mỗi tướng 50 trận với 6 tướng mẫu, báo tỉ lệ thắng và thời gian trung bình mỗi hiệp.
+21. AI cầm Antony dùng ít nhất 5 vũ khí khác nhau, cả chạm lẫn giữ S2, trong mỗi hiệp dài trên 20s.
+22. Đấu mỗi tướng 50 trận với 6 tướng mẫu, báo tỉ lệ thắng và thời gian trung bình mỗi hiệp.

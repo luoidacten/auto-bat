@@ -8,7 +8,7 @@
 **Lời nhắn kèm:**
 ```
 Thêm 2 tướng mới: Antony và Cassia. Mọi thứ cần biết nằm trong DOT_13.md.
-Làm Cassia trước, Antony sau. Với Antony: làm khung đổi vũ khí, chuyển chỉ số, Đòn Xuất Trận và Vết Vàng trước,
+Làm Cassia trước, Antony sau. Với Antony: làm khung bốc vũ khí ngẫu nhiên, giữ S2 để chọn, chuyển chỉ số, Đòn Xuất Trận và Vết Vàng trước,
 rồi mới thêm từng vũ khí một. Xong mỗi tướng thì chạy bài thử ở mục 3 và báo bài nào chưa đạt.
 Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
 ```
