@@ -459,37 +459,7 @@ Khung **Vạm vỡ**, nữ. Màu `#c83c50` / `#f2ead8` (ngà) / `#2a2226` (ô đ
 ---
 
 ## ĐỢT 12 — TỪ TRUYỆN
-
-### Khan — Cơn Thịnh Nộ của Lửa
-Khung **Vạm vỡ**, cao hơn khung chuẩn 5%, nam. Màu `#9a1f24` / `#17141a` / `#f0b43c` (xích vàng kim) / tóc đỏ `#c22a22`.
-- 🔑 **Tóc đỏ dựng đứng** to như ngọn lửa · **đại kiếm 2 đv có xích quấn chuôi**, đuôi xích lơ lửng 〰 · hai cánh tay quấn băng trắng
-- **Đầu:** mặt dữ, mắt sắc. **Đồ:** áo khoác đen dài tới gối 〰, túi vải đeo chéo, ba lô vàng nhạt.
-- **Theo Nộ:** xích xám → đỏ rực → trắng chói. **Viêm Hình:** băng tay cháy hết, vạt áo thành lửa, hai dao lửa 0,8 đv; đại kiếm cắm giữa sân, sợi xích dài nối vào cổ tay.
-- **Điệu bộ:** vác kiếm trên vai, đứng dạng chân. "Im.", "Không."
-- **Trang phục vui:** tạp dề gà con.
-
-### Lan — Lời Nguyện Vô Danh
-Khung **Nhỏ** nhưng tỉ lệ người lớn, nữ. Màu `#a8623e` / `#6a1f28` (đỏ đô) / `#e6d29a` (vàng kim nhạt) / tóc đen buộc thấp `#1e1a1c`.
-- 🔑 **Gương tròn viền đồng** đeo bên hông, to bằng mặt · **túi vải ôm trước ngực** thò thước kẻ và compa · **các lá bùa bay quanh người**, đếm được số lá
-- **Đầu:** mặt hiền, mắt nâu sẫm. **Đồ:** áo khoác dạ nâu; sổ ghi chép cầm tay.
-- **Ánh sáng phép:** vàng kim nhạt, vòng tròn trơn, không vẽ biểu tượng nào bên trong.
-- **Điệu bộ:** ghi chép khi đứng yên, cúi đầu xin lỗi sau khi ném trúng. "Dạ.", "Em biết rồi."
-- **Trang phục Xa Viêm:** kimono ngắn đỏ đô, thắt lưng đen, bảng tên gỗ "LAN".
-
-### Yuki — Công Chúa của Tuyết
-Khung **Gọn**, mảnh, nữ 17 tuổi, đồ kín đáo. Màu `#5ad8d0` / `#f4f8fb` / `#ff9ab8` (túi hồng) / tóc đen dài 〰 `#1a1c28`.
-- 🔑 **Đại cung băng cao gần bằng người**, tên tự tụ từ hơi lạnh · **mũ len có tai gấu** · áo phao trắng phồng
-- **Đầu:** mắt xanh thẫm, kẹp tóc mặt trăng. **Đồ:** túi xách hồng đựng bùa đung đưa 〰.
-- **Rồng tuyết (S4):** nét cọ trắng và lam ngọc, dài 6 đv, uốn sau lưng rồi quấn theo mũi tên.
-- **Điệu bộ:** nhảy chân sáo, hay chỉ trỏ. "Đồ bốn mắt!", "Anh hai!"
-- **Trang phục vui:** áo in hình Remi, dáng thắng ôm gối Remi.
-
-### Minh — Wisdom, số 10
-Khung **Gọn**, gầy, cao vừa, nam. Màu `#2f6b52` / `#b8c0c8` (xám bạc) / `#e0343c` (huy hiệu) / tóc nâu đen gọn `#2a2624`.
-- 🔑 **Kính gọng bạc** lóe sáng · **máy tính bảng** nổi trên tay trái · **huy hiệu con mắt hồng tâm đỏ, số 10** to trên ngực áo
-- **Đồ:** áo khoác dài lục đậm 〰, túi đeo chéo đựng máy đo và súng.
-- **Điệu bộ:** đẩy gọng kính, mặt thản nhiên hơi cười, không bao giờ chạy hết sức. "Trừ lương.", "Lợi ích bản thân."
-- **Thua trận:** say xe, nằm bẹp ôm túi.
+Khan, Lan, Yuki, Minh nằm ở file riêng: `TAO_HINH_DOT_12.md`.
 
 ---
 

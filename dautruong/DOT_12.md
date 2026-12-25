@@ -4,6 +4,7 @@
 > **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy.
 > Cột Tài nguyên chỉ ghi "Mana" mà không có số: 320 +40.
 > Mọi con số là khởi điểm, chưa đấu thử.
+> **Đi kèm:** ngoại hình `TAO_HINH_DOT_12.md`, thứ tự xử lý và trường hợp dễ sai `LOGIC_DOT_12.md`.
 > **Suy Yếu:** gây ít hơn 25% sát thương và chậm 15%.
 > Bốn nhân vật lấy từ truyện của chủ dự án. Mỗi tướng có dòng **Bản gốc** ghi năng lực nào thành chiêu nào và phần nào do người thiết kế tự bù. Vài chi tiết truyện chưa công bố được giữ riêng, không ghi trong tài liệu này.
 
@@ -69,7 +70,7 @@
 **🤝 Võ Đài** — Vai Mở. Cứu bằng Hỏa Ảnh hút địch khỏi bạn. Khan vừa hết Viêm Hình: bạn phải **che cho Khan 5s**. Bạn của Khan không trông vào Khan lúc 100 Nộ.
 **👁 Gặp Khan** — Nhìn màu xích. Gần 100: **lùi và thả diều 4s**, lúc đó Khan không né, không dùng chiêu, rất dễ bị khống chế và đẩy. Viêm Hình: ra ngoài **6 đv quanh đại kiếm** và để Khan tự cháy; phải quay lại thì tránh lúc đã đủ 10s. **Khan vừa về dạng thường là lúc phản công:** Suy Yếu 5s, sau Ràng Buộc còn choáng 1s ngay tại đại kiếm, nên đứng gần kiếm mà chờ. Dao vừa ném: áp vào.
 
-**Tạo hình** — xem `TAO_HINH_TUONG.md`. **Bản gốc** — Giữ đủ: thanh Nộ, hai mốc, 4 chiêu, Viêm Hình. **Tự bù:** mọi con số, tên Liên Thích, 12 nhánh, giới hạn 15s. Xích trói và kéo **Khan**; Khan suy yếu khi trở về dạng thường. Tự bù thêm: địch bị giữ chân trong 1.2s loạn trảm.
+**Bản gốc** — Giữ đủ: thanh Nộ, hai mốc, 4 chiêu, Viêm Hình. **Tự bù:** mọi con số, tên Liên Thích, 12 nhánh, giới hạn 15s. Xích trói và kéo **Khan**; Khan suy yếu khi trở về dạng thường. Tự bù thêm: địch bị giữ chân trong 1.2s loạn trảm.
 
 ---
 
