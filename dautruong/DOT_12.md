@@ -6,7 +6,7 @@
 > Mọi con số là khởi điểm, chưa đấu thử.
 > **Đi kèm:** ngoại hình `TAO_HINH_DOT_12.md`, thứ tự xử lý và trường hợp dễ sai `LOGIC_DOT_12.md`.
 > **Suy Yếu:** gây ít hơn 25% sát thương và chậm 15%.
-> Bốn nhân vật lấy từ truyện của chủ dự án. Mỗi tướng có dòng **Bản gốc** ghi năng lực nào thành chiêu nào và phần nào do người thiết kế tự bù. Vài chi tiết truyện chưa công bố được giữ riêng, không ghi trong tài liệu này.
+> Bốn tướng: Khan, Lan, Yuki, Minh. Luật chạy chi tiết ở `LOGIC_DOT_12.md`, ngoại hình ở `TAO_HINH_DOT_12.md`.
 
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -70,8 +70,6 @@
 
 **🤝 Võ Đài** — Vai Mở. Cứu bằng Hỏa Ảnh hút địch khỏi bạn. Khan vừa hết Viêm Hình: bạn phải **che cho Khan 5s**. Bạn của Khan không trông vào Khan lúc 100 Nộ.
 **👁 Gặp Khan** — Kiếm khí bay thẳng: bước ngang, đừng lùi theo đường bay; cột chắn được. Nhìn màu xích. Gần 100: **lùi và thả diều 4s**, lúc đó Khan không né, không dùng chiêu, rất dễ bị khống chế và đẩy. Viêm Hình: ra ngoài **6 đv quanh đại kiếm** và để Khan tự cháy; phải quay lại thì tránh lúc đã đủ 10s. **Khan vừa về dạng thường là lúc phản công:** Suy Yếu 5s, sau Ràng Buộc còn choáng 1s ngay tại đại kiếm, nên đứng gần kiếm mà chờ. Dao vừa ném: áp vào.
-
-**Bản gốc** — Giữ đủ: thanh Nộ, hai mốc, 4 chiêu, Viêm Hình. **Tự bù:** mọi con số, tên Liên Thích, 12 nhánh, giới hạn 15s. Xích trói và kéo **Khan**; Khan suy yếu khi trở về dạng thường. Tự bù thêm: địch bị giữ chân trong 1.2s loạn trảm.
 
 ---
 
@@ -142,8 +140,6 @@ Luôn giữ **1 lá dự phòng** khi trên 40% máu. S4 khi dưới 2 lá bùa 
 **🤝 Võ Đài** — Vai Bảo kê. Bạn đang an toàn thì ưu tiên T T S lên bạn để có Trợ Lực, tung **ngay trước** chuỗi chính của bạn. Cứu mức 2: T K S lên bạn. Cứu mức 3: S4. Vòng hồn: S S S đặt ngay lên vòng rồi đứng cứu.
 **👁 Gặp Lan** — Đếm lá bùa và nhìn chữ: K K thì đừng dùng chiêu tụ, T T thì đừng đứng sát tường. **Hết bùa là lúc vào**; Lan không có chiêu lướt nào. Phá cây dưới 3 đòn. Sát thủ tàng hình: đừng ở trong 5 đv quanh Lan quá lâu.
 
-**Bản gốc** — Giữ đủ: không mana, bùa dùng chung, 3 chữ T K S, cả 10 công thức, công thức có cả T và S tăng sát thương cho đồng minh. **Tự bù:** S4 (gương tròn và compa trong truyện, cùng ý "đứng gần thì đồng đội không bị khống chế"), tên công thức, giới hạn khống chế 4s để bùa không hồi chiêu không khóa cứng địch.
-
 ---
 
 ## 3. YUKI — Công Chúa của Tuyết
@@ -177,8 +173,6 @@ Luôn giữ **1 lá dự phòng** khi trên 40% máu. S4 khi dưới 2 lá bùa 
 **🤖 Tự chơi** — Cự ly 5.5–6.2 đv, vừa lùi vừa bắn. S2 trượt **ngang hoặc ra xa** để giữ cự ly, rồi đánh thường trên Đường Băng; địch cận chiến đuổi theo thì trượt sao cho đường băng nằm giữa hai người. Chuỗi: S2 choáng → S1 → đánh thường tới 5 Tên. **Chọn dạng S3:** địch bắn đạn hoặc tôi đang bị xả từ xa thì Khiên Băng; địch cận chiến lao tới, hoặc địch gần vực, tường thì Trụ Băng. S4 tụ đầy chỉ khi địch đang choáng, dính 4–5 Tên, hoặc cách trên 7 đv và đã hết chiêu lướt; còn lại tụ 0.8–1.2s. Sau S4 lùi cho hết Suy Yếu. Cấm: S4 lướt lùi hoặc S2 trượt về phía vực dưới 4 đv; Trụ Băng khi địch đang có chiêu ngắt sẵn.
 **🤝 Võ Đài** — Vai Sát thương. Trụ Băng để gỡ kẻ bám bạn. Xin bạn khống chế trước khi tụ S4.
 **👁 Gặp Yuki** — Dính 3–4 Tên thì lùi 4s cho rơi hết. Đừng đuổi dọc Đường Băng, đi vòng bên cạnh; sát vực mà đứng trên băng thì rất dễ rớt. S2 vừa dùng: Yuki hết đường trượt. Lá bùa dưới chân Yuki: ra khỏi 2 đv trong 1s. Rồng hiện: **bước ngang** vuông góc, hoặc choáng ngay, vì Yuki đứng yên. Vừa bắn xong là lúc áp sát: Yuki đang Suy Yếu.
-
-**Bản gốc** — Giữ đủ. **Tự bù:** tên chiêu cuối mới *(kẹp tóc mặt trăng và con rồng)*, số tầng, thời gian. S4 mạnh theo ý chủ dự án: 1000 ở cấp chiêu 3, tụ đầy, trúng tâm. Tự bù ở S2: giữ mũi tên choáng, địch bị đẩy trên băng thì trượt thêm.
 
 ---
 
@@ -240,4 +234,3 @@ Minh nhìn xem địch gây **vật lý hay phép** nhiều hơn rồi đổi gi
 **🤝 Võ Đài** — Vai Sát thương, kiêm nối khống chế. Đặt bẫy quanh bạn đánh xa. Chặn cứu: đặt bẫy lên vòng hồn. Từ 50% Dữ Liệu, chia sẻ hồi chiêu địch cho bạn.
 **👁 Gặp Minh** — **Đánh nhanh, đừng cho thời gian đọc.** Đừng dùng chiêu vô ích, mỗi chiêu là 5% Dữ Liệu. Đi theo đường Minh vừa đi qua, tránh cột và lối hẹp. Lớp chắn cam thì đánh phép, tím thì đánh vật lý; chỉ có một loại thì chờ 4s cho nó tan. Giữ Minh không bắn trúng để lớp chắn hồi chậm. S4: **đổi hướng liên tục**, đứng khựng rồi quay lại. Dùng hết 3 lượt lướt thì Minh rất mỏng.
 
-**Bản gốc** — Giữ đủ: 50% chí mạng, bẫy, lưới, lựu đạn. Giáp Thích Ứng theo ý chủ dự án. **Tự bù:** Phân Tích Kẻ Thù (4 mốc) và S4, dựa trên "gọi người hỗ trợ", "đọc luật trận" và câu cửa miệng. "Tối đa 5–7" được hiểu là **số bẫy trên sân**.

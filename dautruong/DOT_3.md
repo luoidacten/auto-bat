@@ -177,7 +177,7 @@
 ## 6. TSUKIYO — Nhẫn giả ba nhánh
 *Chọn một nhẫn đạo mỗi hiệp: Kỹ Thuật, Tất Sát hay Ẩn Thân.*
 
-**Cách chọn:** trong pha chuẩn bị chọn **1 nhẫn đạo cho cả S1–S4**. Đây là bản gọn của 3 nhánh game cũ, để AI và người xem đều hiểu.
+**Cách chọn:** trong pha chuẩn bị chọn **1 nhẫn đạo cho cả S1–S4**.
 
 | Ô | Hồi · Nội Năng | 🔮 Kỹ Thuật *(phép)* | ⚔ Tất Sát *(vật lý)* | 🌪 Ẩn Thân *(cơ động)* |
 |---|---|---|---|---|

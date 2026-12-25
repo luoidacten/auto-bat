@@ -2,22 +2,20 @@
 
 > Mỗi khi có thay đổi, cập nhật bảng này. **Chưa chắc AI kia đang có gì thì gửi theo cột "Gửi từ đầu".**
 
-## 0. Mới nhất: chỉ gửi 1 file
-| File | Nội dung |
+## 0. Mới nhất
+| Gửi | Nội dung |
 |---|---|
-| **`BAN_DAY_DU_1.md`** | 10 tướng đầy đủ (chỉ số, chiêu, luật chạy, nhánh, hoạt ảnh, ngoại hình, AI), luật hồi máu và khiên, 12 trang bị, bài thử |
-
-File này **tự đủ**, AI kia không cần có tài liệu nào khác. 10 tướng: Olivia, Khan, Harika, Hakari, Yuki, Sniper, Luca, Alice, Chrono & Neo, Lôi Minh.
+| **`THAY_DOI_1.md`** | Chỉ những gì thay đổi; 4 tướng đổi lớn được giải thích đủ |
+| **`6_TUONG_MAU.md`** *(đợt 1)*, **`DOT_2.md` … `DOT_12.md`** | Bộ chiêu đầy đủ của 64 tướng, đã có số mới |
+| **`LOGIC_DOT_12.md`**, **`TAO_HINH_DOT_12.md`** | Luật chạy và ngoại hình của 4 tướng đợt 12 |
 
 **Lời nhắn kèm:**
 ```
-Đây là tài liệu đầy đủ cho 10 tướng, luật hồi máu và khiên, và 12 trang bị.
-File tự đủ, không cần tài liệu nào khác. Code hiện tại khác chỗ nào thì sửa theo file này.
-Làm theo thứ tự ghi ở đầu file, từng tướng một. Xong mỗi tướng thì chạy bài thử của tướng đó ở Phần F
-và báo bài nào đạt, bài nào chưa. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
+Các file DOT là bộ chiêu đầy đủ của mọi tướng, đã cập nhật số mới nhất.
+THAY_DOI_1.md ghi những gì vừa đổi. Đọc file này trước, sửa code theo từng mục 1 → 4.
+Cần xem phần không đổi của tướng nào thì mở file DOT của tướng đó.
+Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
 ```
-
-**AI kia chưa có gì cả** (làm lại từ đầu): dùng mục 2 trước, rồi gửi file này.
 
 ## 1. Chỉ gửi đợt 12
 | File | Cho ai | Nội dung |

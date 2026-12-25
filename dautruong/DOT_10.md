@@ -90,7 +90,7 @@
 ## 3. CLASSIC — Quả bóng đầu tiên
 *Không có gì đặc biệt. Chỉ là đánh càng lâu càng đau. Tướng dễ nhất, dành cho người mới.*
 
-Tạo hình: võ sĩ mặc đồ trắng trơn, mặt nạ tròn có hai chấm mắt, để nhớ tới quả bóng Classic trong BG.
+Tạo hình: võ sĩ mặc đồ trắng trơn, mặt nạ tròn có hai chấm mắt.
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
