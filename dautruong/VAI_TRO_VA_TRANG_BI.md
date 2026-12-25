@@ -1,6 +1,6 @@
 # AUTO BATTLE — 10 VAI TRÒ, ĐÒN PHÉP VÀ TRANG BỊ MỚI
 
-> Tài liệu ý tưởng, **không có code**. Bổ sung cho `THIET_KE_TONG.md` mục 3 (chỉ số) và mục 7 (trang bị). Trang bị cũ vẫn giữ nguyên.
+> Tài liệu ý tưởng, **không có code**. Bổ sung cho `THIET_KE_TONG.md` mục 3 (chỉ số) và mục 7 (trang bị). 22 món thường, 8 món kích hoạt và 5 giày ở `THIET_KE_TONG.md` vẫn dùng cùng lúc.
 > Mọi con số là khởi điểm, chưa đấu thử. VL = vật lý, PT = phép thuật. SMVL / SMPT = sức mạnh vật lý / phép.
 
 ## 1. Mười vai trò
@@ -78,12 +78,12 @@ Tướng mới phải nằm trong khung này. 64 tướng hiện có giữ số 
 | **Joker** | — | Đòn kế sau khi ném bài (mỗi 2s): 25 +5/cấp +40% SMPT |
 | **Mochi** | — | Địch đang bị chậm hoặc bọc bong bóng (mỗi 2s): 20 +4/cấp +35% SMPT |
 | **Rannata** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT; địch đứng trên ray ×1.3 |
-| **Ignatius** | Hỏa Ấn: 1 tầng cháy | Đủ 6 tầng nổ Hỏa Bạo *(giữ như cũ)* |
+| **Ignatius** | Hỏa Ấn: 1 tầng cháy | Đủ 6 tầng nổ Hỏa Bạo |
 | **Roxie** | 6 +1/cấp +12% SMPT | Có ụ trong 4 đv quanh Roxie: ×1.5 |
 | **Tesla** | 5 +1/cấp +8% SMPT, kèm 1 Điện | Đủ 4 Điện: giật 40 +8/cấp +30% SMPT |
 | **July** | 6 +1/cấp +12% SMPT | Địch đứng trong bụi Lối Mòn: ×2 |
-| **Aurum** | 5 +1/cấp +10% SMPT | Bình pha *(giữ như cũ)* thay cho Đòn Phép ở đòn đó |
-| **Olivia** | 25% SMPT *(giữ như cũ)* | Mỗi 3 đòn hồi 2.5% máu tối đa |
+| **Aurum** | 5 +1/cấp +10% SMPT | Bình pha thay cho Đòn Phép ở đòn đó |
+| **Olivia** | 25% SMPT | Mỗi 3 đòn hồi 2.5% máu tối đa |
 | **Lan** | 5 +1/cấp +12% SMPT | — |
 | **Aria** | 4 +1/cấp +8% SMPT | Oktava đang sát địch: ×1.5 |
 | **Justus** | 6 +1/cấp +12% SMPT | Địch đứng trong S4: ×1.5 |
@@ -107,7 +107,7 @@ Tướng mới phải nằm trong khung này. 64 tướng hiện có giữ số 
 | 💥 **Pháp Sư Dồn Dame** | 5 | Bạch Diệp, Dr. Caelus, Joker, Mochi, Rannata |
 | 🔥 **Pháp Sư Cấu Rỉa** | 5 | Ignatius, Roxie, Tesla, July, Aurum |
 
-**Năm tướng in đậm đổi từ VL sang PT**, để vai trò phép có đủ người. Chiêu giữ nguyên cách đánh, chỉ đổi loại sát thương và hệ số:
+**Năm tướng in đậm gây sát thương phép:**
 - **Dr. Vector:** laser là năng lượng. **Seren:** đạn thời gian. **Death:** hắc ám. **Dracula:** huyết thuật. **Galo dạng thú:** axit và độc.
 
 **Lối phụ qua nhánh hoặc trang bị:**
@@ -126,7 +126,7 @@ Tướng mới phải nằm trong khung này. 64 tướng hiện có giữ số 
 ---
 
 ## 4. Trang bị mới
-Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các món dưới đây.
+Ngoài 22 món thường, 8 món kích hoạt và 5 giày ở `THIET_KE_TONG.md` mục 7, game có thêm các món dưới đây.
 
 **Luật chống chồng:**
 - Nhóm **"đòn kế sau chiêu"** (Kiếm Song Sinh, Kiếm Phù Phép): chỉ mang 1 món.
@@ -182,12 +182,12 @@ Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các m�
 | Chén Thánh | 2500 | +45 SMPT, +40 kháng phép | Hồi máu và khiên **tạo ra** +18% |
 | Cờ Lệnh | 2700 | +300 máu; +30 SMVL **hoặc** +60 SMPT tùy tướng | Vật triệu hồi +25% máu và +20% sát thương |
 | Dây Đồng Tâm | 2500 | +350 máu, +15 tăng tốc chiêu | Võ Đài: nhận thay đồng đội 12% sát thương. Solo: khi có khiên giảm thêm 8% sát thương nhận |
-| **Chuông Ban Mai** *(mới)* | 2700 | +50 SMPT, +250 máu | Hồi máu và khiên từ chiêu của bạn cộng thêm **3% máu tối đa** người nhận (mỗi người 1 lần mỗi 4s) |
-| **Vương Miện Tràn Đầy** *(mới)* | 2700 | +45 SMPT, +15 tăng tốc chiêu, +150 máu | Hồi máu **dư** thành khiên 4s, tối đa 10% máu tối đa người nhận. Khiên tự hết giờ mà chưa vỡ: hồi lại 30% phần còn |
-| **Áo Choàng Hộ Giới** *(mới)* | 2600 | +350 máu, +25 giáp, +25 kháng phép | Người nhận khiên của bạn: +15 giáp và kháng phép, kháng hiệu ứng +20% khi khiên còn |
-| **Gương Trả Lễ** *(mới)* | 2800 | +70 SMPT, +10 tăng tốc chiêu | Tích 25% lượng hồi và khiên bạn tạo ra, tối đa 80 +14/cấp. Chiêu hoặc đòn thường kế trúng tướng xả hết thành sát thương phép (mỗi 6s) |
-| 🕯 **Đồng Hồ Ân Huệ** *(mới, kích hoạt, hồi 45s)* | 2600 | +45 SMPT, +250 máu | Chọn mình hoặc bạn trong 7 đv. 2.5s sau hồi lại **45% lượng máu người đó vừa mất** trong khoảng đó, ít nhất 7% máu tối đa. Không cứu được nếu đã chết |
-| 📯 **Tù Và Dẫn Lối** *(mới, kích hoạt, hồi 40s)* | 2600 | +300 máu, +20 tăng tốc chiêu | Mình và đồng đội trong 6 đv: xóa làm chậm và trói, +35% tốc chạy 2s, khiên 60 +10/cấp +6% máu tối đa trong 2.5s |
+| **Chuông Ban Mai** | 2700 | +50 SMPT, +250 máu | Hồi máu và khiên từ chiêu của bạn cộng thêm **3% máu tối đa** người nhận (mỗi người 1 lần mỗi 4s) |
+| **Vương Miện Tràn Đầy** | 2700 | +45 SMPT, +15 tăng tốc chiêu, +150 máu | Hồi máu **dư** thành khiên 4s, tối đa 10% máu tối đa người nhận. Khiên tự hết giờ mà chưa vỡ: hồi lại 30% phần còn |
+| **Áo Choàng Hộ Giới** | 2600 | +350 máu, +25 giáp, +25 kháng phép | Người nhận khiên của bạn: +15 giáp và kháng phép, kháng hiệu ứng +20% khi khiên còn |
+| **Gương Trả Lễ** | 2800 | +70 SMPT, +10 tăng tốc chiêu | Tích 25% lượng hồi và khiên bạn tạo ra, tối đa 80 +14/cấp. Chiêu hoặc đòn thường kế trúng tướng xả hết thành sát thương phép (mỗi 6s) |
+| 🕯 **Đồng Hồ Ân Huệ** *(kích hoạt, hồi 45s)* | 2600 | +45 SMPT, +250 máu | Chọn mình hoặc bạn trong 7 đv. 2.5s sau hồi lại **45% lượng máu người đó vừa mất** trong khoảng đó, ít nhất 7% máu tối đa. Không cứu được nếu đã chết |
+| 📯 **Tù Và Dẫn Lối** *(kích hoạt, hồi 40s)* | 2600 | +300 máu, +20 tăng tốc chiêu | Mình và đồng đội trong 6 đv: xóa làm chậm và trói, +35% tốc chạy 2s, khiên 60 +10/cấp +6% máu tối đa trong 2.5s |
 
 ### 4.8. SP Tank
 | Món | Vàng | Chỉ số | Nội tại |
@@ -214,7 +214,7 @@ Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các m�
 | Đao Cắt Mạch | 2700 | +40 SMVL, +10 tăng tốc chiêu | Gây sát thương vật lý: giảm 40% hồi máu mục tiêu 3s |
 | Sách Nguyền | 2700 | +65 SMPT, +200 máu | Chiêu và Đòn Phép giảm 40% hồi máu mục tiêu 3s |
 
-**Bốn món giảm hồi máu mới** *(cho các vai chưa có món hợp)*
+**Bốn món giảm hồi máu khác** *(cho các vai chưa có món hợp)*
 | Món | Vàng | Hợp với | Chỉ số | Nội tại |
 |---|---|---|---|---|
 | **Nỏ Tẩm Độc** | 2800 | Xạ Thủ VL, PT | +30% tốc đánh, +15% chí mạng; +25 SMVL **hoặc** +45 SMPT tùy tướng | Đòn thường giảm 40% hồi máu 3s; trúng 4 đòn liền thì thành **55%** |

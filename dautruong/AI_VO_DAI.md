@@ -33,11 +33,11 @@ Chèn thêm hai tầng vào bảng ở mục 1 của `AI_CHIEN_DAU.md`:
 
 | Tầng | |
 |---|---|
-| 1. Sống còn | Như cũ |
-| *Mệnh lệnh của người chơi* | Như cũ |
-| 2. Luật cấm | Như cũ |
+| 1. Sống còn | Giống Solo |
+| *Mệnh lệnh của người chơi* | Giống Solo |
+| 2. Luật cấm | Giống Solo |
 | **2b. Cứu đồng đội** | Có kêu cứu mức 2–3 và tôi cứu được không? |
-| 3. Kết liễu | Như cũ, nhưng xem đã có ai đặt chỗ chưa |
+| 3. Kết liễu | Giống Solo, nhưng xem đã có ai đặt chỗ chưa |
 | **3b. Việc của đội** | Thế và chiến thuật đang chọn bảo tôi làm gì? |
 | 4–6 | Cơ hội, chuỗi chiêu, cự ly |
 

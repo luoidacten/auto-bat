@@ -178,7 +178,7 @@ Luôn giữ **1 lá dự phòng** khi trên 40% máu. S4 khi dưới 2 lá bùa 
 **🤝 Võ Đài** — Vai Sát thương. Trụ Băng để gỡ kẻ bám bạn. Xin bạn khống chế trước khi tụ S4.
 **👁 Gặp Yuki** — Dính 3–4 Tên thì lùi 4s cho rơi hết. Đừng đuổi dọc Đường Băng, đi vòng bên cạnh; sát vực mà đứng trên băng thì rất dễ rớt. S2 vừa dùng: Yuki hết đường trượt. Lá bùa dưới chân Yuki: ra khỏi 2 đv trong 1s. Rồng hiện: **bước ngang** vuông góc, hoặc choáng ngay, vì Yuki đứng yên. Vừa bắn xong là lúc áp sát: Yuki đang Suy Yếu.
 
-**Bản gốc** — Giữ đủ. **Tự bù:** tên chiêu cuối mới *(kẹp tóc mặt trăng và con rồng)*, số tầng, thời gian. S4 bản đầu là 600 ở cấp chiêu 3, tụ đầy, trúng tâm; đã tăng lên 1000 theo ý chủ dự án. Tự bù ở S2: giữ mũi tên choáng, địch bị đẩy trên băng thì trượt thêm.
+**Bản gốc** — Giữ đủ. **Tự bù:** tên chiêu cuối mới *(kẹp tóc mặt trăng và con rồng)*, số tầng, thời gian. S4 mạnh theo ý chủ dự án: 1000 ở cấp chiêu 3, tụ đầy, trúng tâm. Tự bù ở S2: giữ mũi tên choáng, địch bị đẩy trên băng thì trượt thêm.
 
 ---
 

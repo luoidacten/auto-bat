@@ -45,7 +45,7 @@
 | S4 | Sân tối, tiếng tim đập, chỉ còn tia ngắm | Im lặng 0.1s rồi nổ | Khựng cực mạnh, vỏ đạn rơi |
 
 **🤖 Tự chơi** — Luôn tìm chỗ bám **xa địch nhất nhưng còn thấy đường đạn**. **Nhịp chính:** tàng hình → đổi chỗ dọc tường → S1 → chờ 6s rồi lặp lại; không bắn hai lần liền ở một chỗ. Sàn vực hoặc giữa sân không có tường: P tạo bụi, hoặc S2 dựng tường rồi nấp. S2 đặt giữa mình và địch, hoặc trước mặt kẻ đang lao tới. S1 khi địch bị vướng tường, đang niệm, hoặc đi thẳng. S3 khi bị áp dưới 2.5 đv. S4 khi địch bị chậm hoặc kẹt góc chữ thập. Cấm: ngắm khi địch cách dưới 4 đv; bám tường sát mép vực.
-**👁 Gặp Sniper** — **Cột không che được Phát Xuyên.** Mất dấu: đừng đứng yên, đi ngang và tiến về bức tường gần chỗ thấy lần cuối; vào trong 2.5 đv là thấy bóng. Bụi cây: ném chiêu diện rộng vào giữa bụi hoặc bước vào trong. Vừa bắn xong: có 6s Sniper không tàng hình được. Nhìn tia: đỏ thì cứ đi, **vừa hóa trắng thì đổi hướng**. Lao vào lúc hắn đang ngắm; một cú choáng hoặc đẩy là hắn mất phát.
+**👁 Gặp Sniper** — **Cột không che được Phát Xuyên.** Mất dấu: đừng đứng yên, đi ngang và tiến về bức tường gần chỗ thấy lần cuối; vào trong 2.5 đv là thấy bóng. Bụi cây: ném chiêu diện rộng vào giữa bụi hoặc bước vào trong. Vừa bắn xong: có 6s Sniper không tàng hình được. Nhìn tia: đỏ thì cứ đi, **vừa hóa trắng thì đổi hướng**. Lao vào lúc Sniper đang ngắm; một cú choáng hoặc đẩy là mất phát.
 
 ---
 

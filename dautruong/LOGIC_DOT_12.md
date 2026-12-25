@@ -7,8 +7,8 @@ Nếu bản đang làm chưa có các luật dưới đây thì thêm trước.
 
 | Luật | Nội dung |
 |---|---|
-| **Suy Yếu** *(mới)* | Gây ít hơn 25% sát thương, chậm 15%. Không cộng dồn, lấy thời gian dài hơn. Xóa được bằng thanh tẩy, **trừ** Suy Yếu do chính tướng tự chịu (Khan, Yuki) |
-| **Làm chậm** *(ghi rõ thêm)* | Nhiều nguồn chậm không cộng nhau, lấy mức mạnh nhất |
+| **Suy Yếu** | Gây ít hơn 25% sát thương, chậm 15%. Không cộng dồn, lấy thời gian dài hơn. Xóa được bằng thanh tẩy, **trừ** Suy Yếu do chính tướng tự chịu (Khan, Yuki) |
+| **Làm chậm** | Nhiều nguồn chậm không cộng nhau, lấy mức mạnh nhất |
 | **Đòn Phép** | Sát thương phép kèm đánh thường. Không chí mạng, mỗi lần đánh chỉ tính 1 lần trên mỗi mục tiêu, không tính là chiêu |
 | **Đánh thường toàn phép** | Lan, Yuki: cả phần SMVL gốc cũng là sát thương phép, giảm theo kháng phép |
 | **Đẩy** | Chỉ từ chiêu, quãng cố định, không theo máu |
@@ -90,16 +90,16 @@ Ném T T S, T K S vào địch: **không ai** nhận. Không cộng dồn, lấy
 1. **Tên Băng:** tầng riêng trên từng địch, tối đa 5; găm thêm thì làm mới cả 4s. Chậm 5% mỗi tầng (tối đa 25%); có nguồn chậm khác thì lấy mức mạnh hơn.
 2. Tăng 5% mỗi Tên áp vào **toàn bộ đòn thường** (gốc và Đòn Phép), tính theo số Tên **trước** khi đòn đó găm thêm.
 3. **Thế Cung:** 3 đòn đánh, mỗi đòn 3 mũi; cả loạt +2 Tên dù trúng mấy mũi, miễn trúng ít nhất 1. Nội tại trang bị và Đòn Phép tính 1 lần mỗi loạt.
-   **S2 theo thứ tự:** trượt (dừng ở mép vực, tường) → Đường Băng hiện dọc đoạn vừa đi → tự bắn tên vào địch gần nhất trong 8 đv, không có ai thì bắn theo hướng trượt. Bị choáng giữa lúc trượt: băng chỉ có ở đoạn đã đi, không bắn tên. Đang bị trói thì không trượt, chỉ bắn tên.
-   **Đường Băng:** tối đa 1 đường. Địch bị **chiêu** đẩy từ 1 đv trở lên mà điểm xuất phát nằm trên băng thì quãng đẩy +1 đv, không tính gấp khi có hai đường. Trụ Băng cũng được hưởng.
-4. **S3 có hai dạng, chung hồi chiêu.** Người chơi chạm hoặc giữ trên 0.25s; AI chọn thẳng.
-5. **Khiên Băng** chặn mọi đạn bay từ địch, kể cả đạn của chiêu cuối: sát thương trừ vào khiên, **hiệu ứng kèm của đạn đó bị hủy**. Phần dư khi khiên vỡ trúng Yuki, không kèm hiệu ứng. Không chặn cận chiến, tia tức thời, vùng dưới chân.
-6. **Trụ Băng:** lá bùa đặt tại chỗ Yuki lúc bấm. Sau 1s mới xét ai trong vùng 2 đv.
+4. **S2 theo thứ tự:** trượt (dừng ở mép vực, tường) → Đường Băng hiện dọc đoạn vừa đi → tự bắn tên vào địch gần nhất trong 8 đv, không có ai thì bắn theo hướng trượt. Bị choáng giữa lúc trượt: băng chỉ có ở đoạn đã đi, không bắn tên. Đang bị trói thì không trượt, chỉ bắn tên.
+5. **Đường Băng:** tối đa 1 đường. Địch bị **chiêu** đẩy từ 1 đv trở lên mà điểm xuất phát nằm trên băng thì quãng đẩy +1 đv, không tính gấp khi có hai đường. Trụ Băng cũng được hưởng.
+6. **S3 có hai dạng, chung hồi chiêu.** Người chơi chạm hoặc giữ trên 0.25s; AI chọn thẳng.
+7. **Khiên Băng** chặn mọi đạn bay từ địch, kể cả đạn của chiêu cuối: sát thương trừ vào khiên, **hiệu ứng kèm của đạn đó bị hủy**. Phần dư khi khiên vỡ trúng Yuki, không kèm hiệu ứng. Không chặn cận chiến, tia tức thời, vùng dưới chân.
+8. **Trụ Băng:** lá bùa đặt tại chỗ Yuki lúc bấm. Sau 1s mới xét ai trong vùng 2 đv.
    - Yuki trong vùng: bay 1.6s, không thể bị chọn, không trúng gì; bắn mỗi 0.4s một mũi vào địch gần nhất trong 5 đv, 50% đòn thường, mỗi mũi +1 Tên.
    - Yuki ngoài vùng, bị choáng hay bị đẩy ra: trụ vẫn mọc và đánh địch, Yuki không bay.
    - Điểm đáp phải ở trên sàn; nếu không thì lấy điểm hợp lệ gần nhất.
    - Địch bị đẩy theo hướng từ tâm trụ ra; đúng tâm thì đẩy ra xa Yuki.
-7. **S4:** lướt lùi dừng ở mép vực. Tụ tối đa 2.5s, thả lúc nào cũng được; hết 2.5s tự bắn. Hướng xoay được khi tụ, tối đa 60° mỗi giây.
+9. **S4:** lướt lùi dừng ở mép vực. Tụ tối đa 2.5s, thả lúc nào cũng được; hết 2.5s tự bắn. Hướng xoay được khi tụ, tối đa 60° mỗi giây.
    - Sát thương, hệ số, bề rộng tăng đều theo thời gian tụ. Cộng 6% mỗi Tên Băng đếm lúc mũi tên chạm.
    - **Tâm** là nửa trong của bề rộng; còn lại là rìa, 60%. Xuyên địch, không xuyên tường và cột.
    - Suy Yếu = 1s + 2s × (thời gian tụ / 2.5s), bắt đầu ngay sau khi bắn.

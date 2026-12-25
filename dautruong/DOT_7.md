@@ -192,7 +192,7 @@ Hai người tựa lưng, **hợp nhất 5/5.5/6s**. Mỗi 0.5s xả **hai vòng
 | S4 | 1.2s, sân tối, một đường sáng xuyên sân | Bổ dọc | Đường nứt chạy hết sân, khựng cực mạnh |
 
 **🤖 Tự chơi** — Áp 2.5–3 đv. **Không bao giờ dùng S1 trần:** S2 chậm trước, hoặc chờ địch vừa dùng chiêu lướt. Đứng sao cho sau lưng địch là tường hoặc vực. S3 bật lúc bắt đầu vung S1. **P giữ lại cho lúc đang nâng đao:** địch vừa lướt hoặc vòng ra sau thì P theo, để vùng đỏ phủ lại chỗ địch và sau lưng địch là tường, vực. Chỉ dùng P để thoát khi không có S1. S4 khi địch bị khống chế, dồn góc, hoặc chạy thẳng ra xa.
-**👁 Gặp Harika** — Thấy vùng đỏ: vòng ra sau lưng Harika để **nhử P** trước, còn chiêu lướt thì chờ 0.35s cuối khóa hướng mới dùng. P vừa dùng: 6s tới né như cũ. Bị chậm bởi S2: dùng chiêu thoát ngay. S1 vừa trượt: có 5s đánh thoải mái.
+**👁 Gặp Harika** — Thấy vùng đỏ: vòng ra sau lưng Harika để **nhử P** trước, còn chiêu lướt thì chờ 0.35s cuối khóa hướng mới dùng. P vừa dùng: trong 6s tới chỉ cần vòng ra sau lưng là đủ. Bị chậm bởi S2: dùng chiêu thoát ngay. S1 vừa trượt: có 5s đánh thoải mái.
 
 ---
 

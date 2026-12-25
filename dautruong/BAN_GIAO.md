@@ -2,31 +2,22 @@
 
 > Mỗi khi có thay đổi, cập nhật bảng này. **Chưa chắc AI kia đang có gì thì gửi theo cột "Gửi từ đầu".**
 
-## 0. Mới nhất: Cân Bằng Đợt 1
-AI kia **đã có bản cũ** thì gửi các file này, gửi đè lên bản cũ:
-
-| File | Vì sao |
+## 0. Mới nhất: chỉ gửi 1 file
+| File | Nội dung |
 |---|---|
-| `CAN_BANG_1.md` | **Đọc trước.** Đổi gì, trường hợp dễ sai, bài thử |
-| `THIET_KE_TONG.md` | Luật hồi máu, khiên, phá khiên |
-| `VAI_TRO_VA_TRANG_BI.md` | 12 trang bị mới, máu của SP, bộ đồ mới |
-| `DOT_5.md` | Alice, Luca |
-| `DOT_6.md` | Olivia, Lyra, Justus |
-| `DOT_7.md` | Chrono & Neo, Harika, Hakari, Aria, Victoria |
-| `DOT_9.md` | Lôi Minh làm lại |
-| `DOT_10.md` | Sniper |
-| `DOT_12.md`, `LOGIC_DOT_12.md`, `TAO_HINH_DOT_12.md` | Yuki, Khan, Lan |
-| `DOT_2.md`, `DOT_3.md`, `DOT_4.md`, `DOT_8.md`, `DOT_11.md`, `6_TUONG_MAU.md` | Chỉ đổi số hồi máu và khiên; Ariston và Regina giảm máu |
-| `AI_CHIEN_DAU.md`, `AI_VO_DAI.md` | Cách AI đối phó với các thay đổi |
-| `TAO_HINH_TUONG.md` | Lôi Minh 5 thương, bụi của Sniper, hộp của Alice, sen của Chrono & Neo |
+| **`BAN_DAY_DU_1.md`** | 10 tướng đầy đủ (chỉ số, chiêu, luật chạy, nhánh, hoạt ảnh, ngoại hình, AI), luật hồi máu và khiên, 12 trang bị, bài thử |
+
+File này **tự đủ**, AI kia không cần có tài liệu nào khác. 10 tướng: Olivia, Khan, Harika, Hakari, Yuki, Sniper, Luca, Alice, Chrono & Neo, Lôi Minh.
 
 **Lời nhắn kèm:**
 ```
-Đây là bản cân bằng đợt 1, thay cho các file cùng tên đã gửi trước.
-Đọc CAN_BANG_1.md trước, rồi sửa theo thứ tự: luật hồi máu và khiên, máu của SP, 12 trang bị,
-sau đó từng tướng: Olivia, Khan, Harika, Hakari, Yuki, Sniper, Luca, Alice, Chrono & Neo, Lôi Minh.
-Bộ chiêu lấy theo file DOT. Xong thì chạy các bài thử ở mục 6. Chỗ nào mâu thuẫn thì hỏi lại.
+Đây là tài liệu đầy đủ cho 10 tướng, luật hồi máu và khiên, và 12 trang bị.
+File tự đủ, không cần tài liệu nào khác. Code hiện tại khác chỗ nào thì sửa theo file này.
+Làm theo thứ tự ghi ở đầu file, từng tướng một. Xong mỗi tướng thì chạy bài thử của tướng đó ở Phần F
+và báo bài nào đạt, bài nào chưa. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
 ```
+
+**AI kia chưa có gì cả** (làm lại từ đầu): dùng mục 2 trước, rồi gửi file này.
 
 ## 1. Chỉ gửi đợt 12
 | File | Cho ai | Nội dung |
