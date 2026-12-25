@@ -114,6 +114,7 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 **Lối phụ qua nhánh hoặc trang bị:**
 | Tướng | Lối phụ |
 |---|---|
+| Antony | Đổi SMVL và SMPT qua lại theo vũ khí, nên mang được cả đồ vật lý lẫn đồ phép. Cầm Cung thì mọi sát thương là phép |
 | Tsukiyo | Nhẫn đạo Kỹ Thuật thành **Sát Thủ PT**; chọn nhẫn đạo trước, rồi mới mua đồ. Không có Đòn Phép gốc, nên dùng Kiếm Phù Phép |
 | Lyra | Lên SMPT và xuyên phép thành **Pháp Sư Cấu Rỉa** |
 | Justus | Lên máu và kháng thành **SP Tank** |

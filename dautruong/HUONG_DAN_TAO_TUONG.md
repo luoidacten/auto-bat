@@ -198,7 +198,7 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Cơ chế | Đã có ở |
 |---|---|
 | Đổi vũ khí, đổi dạng | Raven, Chrono & Neo, Galo, Tsukiyo |
-| Vòng 6 vũ khí, nối đòn khi đổi, nhốt địch vào đấu trường riêng | Antony |
+| Vòng 6 vũ khí, chỉ số tự chuyển theo vũ khí, nối đòn khi đổi, nhốt địch vào đấu trường riêng | Antony |
 | Bể máu dự trữ, tự hiến máu, hóa quỷ không chết rồi tự cháy | Cassia |
 | Biến thân mất kiểm soát | 6 tướng phù thủy đợt 8 |
 | Ảo ảnh, đổi chỗ, lừa đòn | Alice, Mirage, Luca, Joker |

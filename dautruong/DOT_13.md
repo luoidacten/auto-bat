@@ -26,13 +26,38 @@
 | Vũ khí | Tầm | Sát thương mỗi đòn | Tốc đánh | Chuỗi đánh thường | Thưởng khi cầm |
 |---|---|---|---|---|---|
 | ⚔ **Trường Kiếm** | 2.0 | 100% SMVL | ×1.0 | Chém → đâm → chém | +8% sát thương, giảm 8% sát thương nhận |
-| 🏹 **Cung** | 5.5 | 75% SMVL | ×1.2 | Bắn tên | Cứ 3s cầm cung: +0.5 tầm, tối đa **7.0**. +5% sát thương |
+| 🏹 **Cung** | 5.5 | 45% SMPT *(phép)* | ×1.2 | Bắn tên | Cứ 3s cầm cung: +0.5 tầm, tối đa **7.0**. +5% sát thương |
 | 🔱 **Thương** | 2.8 | 95% SMVL | ×1.0 | Đâm → xoay → quét | +10% tốc chạy, +12% sát thương **chiêu** |
 | 🪓 **Rìu** | 2.0 | 125% SMVL | ×0.8 | Bổ → bổ → vung ngang | Cứ 3s: đòn kế **lao tới** địch trong 4 đv. Hút máu 10%, giảm 10% sát thương nhận |
 | 🛡 **Kiếm Khiên** | 1.8 | 85% SMVL | ×1.0 | Chém → ủi → quét | +15 +1.5/cấp giáp và kháng phép, giảm 20% sát thương từ kẻ ở xa hơn 4 đv |
 | 🗡 **Dao Găm** | 1.5 | 70% SMVL | ×1.3 | Đâm liên tục | Cứ 3s: đòn kế **dịch chuyển ra sau lưng** địch trong 4 đv. +12% tốc chạy; mỗi đòn thêm 6 +1/cấp +8% SMVL sát thương **chuẩn** |
 
 Đòn thứ ba của Thương (quét) và Kiếm Khiên (quét) trúng mọi địch trong tầm. Đòn ủi làm chậm 20% trong 0.5s, **không** đẩy.
+
+### Nội tại 3 — Thân Theo Binh Khí: chỉ số tự chuyển
+Cầm vũ khí nào, cơ thể Antony **tự dồn chỉ số** sang thứ vũ khí đó cần. Đánh thường, Đòn Xuất Trận và cả bộ chiêu đều dùng chỉ số **sau khi chuyển**.
+
+| Vũ khí | Loại sát thương | Mất | Nhận |
+|---|---|---|---|
+| ⚔ **Trường Kiếm** | Vật lý | 25% giáp, **toàn bộ SMPT** | SMPT thành SMVL. Mỗi 1 giáp mất: **+0.5 SMVL** |
+| 🏹 **Cung** | **Phép**, kể cả đánh thường | 35% giáp, **toàn bộ SMVL** | SMVL thành SMPT. Mỗi 10 giáp mất: **+2% tốc chạy**, tối đa 15% |
+| 🔱 **Thương** | Vật lý | 25% giáp, toàn bộ SMPT | SMPT thành SMVL. Mỗi 1 giáp mất: **+0.5 tăng tốc chiêu** |
+| 🪓 **Rìu** | Vật lý | 30% kháng phép, toàn bộ SMPT | SMPT thành SMVL. Mỗi 10 kháng phép mất: **+1.5% hút máu**, tối đa 8% |
+| 🛡 **Kiếm Khiên** | Vật lý | Toàn bộ SMPT, rồi 25% SMVL | SMPT thành SMVL trước. Sau đó mỗi 1 SMVL mất: **+0.5 giáp và +0.5 kháng phép** |
+| 🗡 **Dao Găm** | Vật lý, kèm chuẩn | 40% giáp, toàn bộ SMPT | SMPT thành SMVL. Mỗi 1 giáp mất: **+0.5% tốc đánh**, tối đa 25% |
+
+**Tỉ lệ đổi:** 1 SMPT = **0.6 SMVL** · 1 SMVL = **1.6 SMPT**. Mua đồ vật lý hay phép đều không phí.
+**Cầm Cung** thì hút máu thành hút máu phép, xuyên giáp thành xuyên phép; năm vũ khí kia thì ngược lại.
+
+**Ví dụ** *(cấp 9, đồ cho +75 SMVL, +70 SMPT, +40 giáp; làm tròn)*:
+| | SMVL | SMPT | Giáp | Kháng phép | Nhận thêm |
+|---|---|---|---|---|---|
+| Chỉ số gốc | 165 | 70 | 101 | 45 | — |
+| ⚔ Trường Kiếm | **220** | 0 | 76 | 45 | — |
+| 🏹 Cung | 0 | **334** | 66 | 45 | +7% tốc chạy |
+| 🛡 Kiếm Khiên | 155 | 0 | **127** | **71** | — |
+
+*(Bảng chưa cộng tầng Kiêu Ngạo và thưởng khi cầm.)*
 
 ### Chiêu phụ — Biến Chuyển
 | Ô | Hồi | Tác dụng |
@@ -44,7 +69,7 @@
 
 **Vết Vàng — thứ nối các vũ khí với nhau.** S1, S2, S3 trúng địch thì để lại **Vết Vàng** 3s. Đòn Xuất Trận trúng kẻ có Vết Vàng thì **Nối Đòn**: có thêm hiệu ứng ở cột cuối và xóa vết.
 
-Mọi Đòn Xuất Trận gây 30 +6/cấp +35% SMVL.
+Mọi Đòn Xuất Trận gây 30 +6/cấp +35% SMVL. Riêng Cung: 30 +6/cấp **+21% SMPT**, sát thương phép.
 
 | Rút ra | Đòn Xuất Trận | ✨ Nối Đòn thêm |
 |---|---|---|
@@ -62,13 +87,13 @@ Mọi Đòn Xuất Trận gây 30 +6/cấp +35% SMVL.
 | Vũ khí | Tác dụng |
 |---|---|
 | ⚔ | **Trảm Vương:** chém thẳng dài 4 đv, rộng 1.2 đv: 75→195 +70% SMVL. Trúng ở 1 đv cuối: +25% |
-| 🏹 | **Xuyên Vân:** kéo cung 0.4s, tên xuyên 9 đv: 65→185 +60% SMVL, càng xa càng đau, tối đa +25% ở 7 đv |
+| 🏹 | **Xuyên Vân:** kéo cung 0.4s, tên xuyên 9 đv: 65→185 **+36% SMPT**, sát thương phép, càng xa càng đau, tối đa +25% ở 7 đv |
 | 🔱 | **Kim Thương:** ném 1 cây giáo 7 đv: 60→160 +50% SMVL. **Trúng thì lần ném sau thêm 1 cây**, tối đa 4; mỗi cây thêm gây 35%. Trượt hết thì về 1 cây |
 | 🪓 | **Bổ Núi:** báo 0.4s, bổ vùng 2 đv trước mặt: 85→215 +75% SMVL, hất tung 0.5s |
 | 🛡 | **Khiên Xung:** lao 3 đv, dừng ở địch đầu tiên: 55→145 +45% SMVL, **đẩy 2 đv** |
 | 🗡 | **Bão Dao:** ném 5 dao hình quạt 4.5 đv: tổng 60→170 +55% SMVL. Từ sau lưng địch: +30% |
 
-**S2 — Ấn Vũ Khí** *(hồi 11→8 · 40 mana)*: cường hóa **3 đòn đánh thường kế** trong 5s. **Đổi vũ khí thì ấn vẫn giữ**, nên lấy được sức của vũ khí này đánh bằng vũ khí kia.
+**S2 — Ấn Vũ Khí** *(hồi 11→8 · 40 mana)*: cường hóa **3 đòn đánh thường kế** trong 5s. **Đổi vũ khí thì ấn vẫn giữ**, nên lấy được sức của vũ khí này đánh bằng vũ khí kia. Hệ số ghi theo SMVL; đánh ra bằng Cung thì đổi thành **SMPT × 0.6** và là sát thương phép.
 | Bấm khi cầm | Mỗi đòn trong 3 đòn kế |
 |---|---|
 | ⚔ | Thêm 25→65 +20% SMVL, chậm 25% 1s |
@@ -82,7 +107,7 @@ Mọi Đòn Xuất Trận gây 30 +6/cấp +35% SMVL.
 | Vũ khí | Tác dụng |
 |---|---|
 | ⚔ | **Thế Thủ:** giơ kiếm 0.8s, giảm 60% sát thương nhận. Bị đánh trúng thì chém trả ngay 2.5 đv: 60→160 +50% SMVL, choáng 0.5s |
-| 🏹 | **Bật Lùi:** nhảy lùi 4 đv, rải tên xuống chỗ cũ vùng 2 đv: 45→125 +35% SMVL, chậm 35% 1.5s |
+| 🏹 | **Bật Lùi:** nhảy lùi 4 đv, rải tên xuống chỗ cũ vùng 2 đv: 45→125 **+21% SMPT**, sát thương phép, chậm 35% 1.5s |
 | 🔱 | **Chống Thương:** chống giáo nhảy qua đầu địch 4.5 đv, trong lúc nhảy không thể cản phá; đáp xuống 1.5 đv: 45→125 +35% SMVL |
 | 🪓 | **Gầm Vang:** miễn khống chế 1.2s, hồi 4% máu tối đa + 12% máu đã mất; địch trong 3 đv chậm 30% 1.5s |
 | 🛡 | **Khiên Vàng:** giơ khiên 1.5s, chặn mọi đạn bay từ 120° trước mặt, giảm 50% sát thương cận chiến từ phía đó. Đi được, chậm 30%. Kết thúc: đập khiên 2 đv, 45→125 +35% SMVL |
@@ -91,7 +116,7 @@ Mọi Đòn Xuất Trận gây 30 +6/cấp +35% SMVL.
 ### S4 — Khai Mở Giới Luật: Vương Quốc Hoàng Kim
 | Hồi · Mana | Tác dụng |
 |---|---|
-| 110/95/80 · 100 | Báo 0.7s, kéo mọi tướng trong 5 đv vào **Vương Quốc**: đấu trường tròn bán kính 6 đv, tồn tại **12/14/16s**. Lúc mở: 180/270/360 +70% SMVL lên địch |
+| 110/95/80 · 100 | Báo 0.7s, kéo mọi tướng trong 5 đv vào **Vương Quốc**: đấu trường tròn bán kính 6 đv, tồn tại **12/14/16s**. Lúc mở: 180/270/360 +70% SMVL lên địch *(bấm khi cầm Cung: +42% SMPT, sát thương phép)* |
 
 **Luật của Vương Quốc:**
 - **Phán quyết:** địch còn **10% máu trở xuống** thì bị áp chế, quỳ xuống và **chết**. **Antony cũng chịu luật này, ở mức 5%.**
@@ -102,6 +127,7 @@ Mọi Đòn Xuất Trận gây 30 +6/cấp +35% SMVL.
 | Tầng Kiêu Ngạo | 3s một tầng, tối đa 10 | 1.5s một tầng, tối đa 15 |
 | Khinh kẻ yếu | 10% / 10% | 18% / 18% |
 | Thưởng vũ khí | ×1 | **×1.5** *(tầm, sát thương mỗi đòn và nhịp 3s giữ nguyên)* |
+| Phần chỉ số bị mất khi chuyển | Mất đủ | **Chỉ mất một nửa**, phần nhận giữ nguyên *(SMVL, SMPT vẫn đổi hết)* |
 | P Biến Chuyển | 2s | 1s |
 | S1, S2, S3 | — | +10/15/20% sát thương, hồi nhanh hơn 25% |
 
@@ -135,8 +161,17 @@ Mỗi vũ khí đưa địch vào đúng cự ly của vũ khí kế, nên theo 
 9. **Kim Thương:** số giáo nhớ suốt hiệp dù đổi vũ khí, hiện bằng giáo nhỏ sau lưng. Tính trúng nếu có ít nhất một cây trúng tướng. Ném lần lượt cách nhau 0.12s. 15s không ném thì về 1 cây.
 10. Chiêu đang bay (tên, giáo, dao) giữ bản đã bắn, dù Antony đã đổi vũ khí.
 11. **Trần khống chế:** choáng, trói, hất tung, câm lặng từ Antony lên một địch cộng lại tối đa **2s trong mỗi 5s**. Vượt thì đổi thành chậm 30% cùng thời lượng. Kéo và đẩy vẫn chạy.
-12. Mọi lần lướt, nhảy, kéo đều dừng ở mép vực và tường. Riêng **đẩy** thì đưa địch xuống vực được.
-13. **Vương Quốc:**
+12. **Chuyển chỉ số:**
+    - Luôn tính lại từ **chỉ số gốc** = tướng + cấp + trang bị *(đã nhân các món tăng theo %)*. **Không** tính từ kết quả của vũ khí trước, nếu không đổi vài vòng là số phình ra.
+    - Tầng Kiêu Ngạo, giáp thưởng của Kiếm Khiên, tăng giảm tạm thời cộng **sau** khi chuyển, không bị lấy đi.
+    - Đổi ngay lúc vũ khí mới vào tay, **trước** Đòn Xuất Trận. Máu tối đa và mana không bao giờ bị chuyển.
+    - Tên, giáo, dao đang bay giữ chỉ số và loại sát thương lúc bắn ra. Nhát phụ của ấn 🏹 tính theo vũ khí **đang cầm** lúc đánh.
+    - Hồi chiêu chốt theo tăng tốc chiêu **lúc bấm**. Bấm chiêu bằng Thương thì hồi nhanh hơn, đổi vũ khí sau đó không làm đổi.
+    - Sát thương chuẩn của Dao Găm vẫn là chuẩn. Ấn 🗡 đánh ra bằng Cung cũng vẫn là chuẩn.
+    - Đòn thường bằng Cung là phép nhưng **vẫn chí mạng được** và vẫn kích nội tại đánh trúng của trang bị.
+    - Bảng chỉ số trên màn hình phải đổi theo vũ khí, số tăng màu xanh, số giảm màu đỏ.
+13. Mọi lần lướt, nhảy, kéo đều dừng ở mép vực và tường. Riêng **đẩy** thì đưa địch xuống vực được.
+14. **Vương Quốc:**
     - Viền là tường vàng: không ai ra vào, đạn không xuyên qua. Va vào viền tính là **đập tường**. Bên trong **không có vực**; cột và vật cản của sàn biến mất tạm thời.
     - Bị choáng trong 0.7s báo: hủy, hoàn nửa hồi. Không có địch nào trong 5 đv: không cho bấm.
     - Phán quyết xét **máu thật**, không tính khiên, mỗi 0.1s. Áp chế lúc này không xóa được bằng thanh tẩy. Quỳ 0.8s rồi chết.
@@ -172,6 +207,7 @@ Mỗi vũ khí đưa địch vào đúng cự ly của vũ khí kế, nên theo 
 | Dựng khối | Giáp ngực hộp vát, vai trái một mảng tròn; áo choàng 〰 vai phải tới gót; găng sắt to |
 | Vũ khí | Sáu món khác hẳn nhau khi tô đen: kiếm thẳng dài 1,3 · cung cong 1,4 · thương 2,2 · rìu lưỡi rộng 0,7 · khiên tròn 0,9 kèm kiếm ngắn · hai dao 0,4 |
 | Vòng sau lưng | Năm vũ khí không cầm, cỡ 60%, xòe quạt nửa vòng. **Món kế tiếp ở trên cùng và sáng hơn** |
+| Chuyển chỉ số | Nét sáng trên giáp chảy về nơi được dồn: ⚔ hai cánh tay · 🏹 mắt và đầu tên, đổi sang ánh tím · 🔱 chân trụ và bàn tay · 🪓 ngực · 🛡 toàn thân giáp dày thêm · 🗡 hai chân. Phần giáp bị lấy bớt thì mờ đi |
 | Tầng Kiêu Ngạo | Nét vàng lan dần trên giáp; đủ 10 tầng thì cả bộ giáp sáng |
 | Thấp máu hơn địch | Nét vàng tắt, mặt cau lại |
 
@@ -179,6 +215,8 @@ Mỗi vũ khí đưa địch vào đúng cự ly của vũ khí kế, nên theo 
 
 **🤖 Tự chơi**
 - **Chọn vũ khí theo cự ly.** Trên 5 đv: Cung. 3–5 đv: Thương, Rìu. Dưới 3 đv: Trường Kiếm, Dao Găm. Địch sắp xả chiêu hoặc bắn xa dày: Kiếm Khiên.
+- **Chọn theo giáp của địch.** Địch nhiều giáp, ít kháng phép: ưu tiên S1 và ấn ở **Cung**. Địch nhiều kháng phép: ưu tiên Trường Kiếm, Rìu. Hai bên đều dày: Dao Găm. **Đừng cầm Dao Găm hoặc Cung lúc địch sắp xả chiêu vật lý lớn**, vì đang mất nhiều giáp nhất; P sang Kiếm Khiên.
+- **Mua đồ:** SMVL là chính; món SMPT cũng dùng được. Ưu tiên máu, tăng tốc chiêu, và giáp *(giáp được chuyển thành thứ khác khi cần)*.
 - **Nhịp chính:** S → P → 1–2 đòn thường → S → P. Còn chiêu hồi thì **luôn chen P ở giữa**, vì P hồi ngay sau mỗi chiêu.
 - Vũ khí kế không hợp cự ly: P qua luôn khi P hồi, không dùng S1 ở vũ khí sai tầm.
 - **S2 trước khi đổi sang Dao Găm** hoặc Cung, vì đánh nhanh xả ấn nhanh. Ấn Rìu khi địch dưới 50% máu hoặc mình dưới 50%.
@@ -188,7 +226,7 @@ Mỗi vũ khí đưa địch vào đúng cự ly của vũ khí kế, nên theo 
 - **Cấm:** S4 khi Antony dưới 25% máu, trừ khi địch dưới 15%; nhảy lùi bằng Cung khi sau lưng là góc tường; dùng cả ba chiêu ở cùng một vũ khí.
 
 **🤝 Võ Đài** — Vai Sát thương, phụ Mở. Nhốt **một** tướng chủ lực địch vào Vương Quốc để tách khỏi đồng đội. Cứu bạn bằng Khiên Xung.
-**👁 Gặp Antony** — Nhìn món trên cùng sau lưng để biết đòn sắp tới. **Giữ % máu cao hơn Antony** là tắt nửa nội tại: cấu trước, đừng đổi đòn khi đang thấp. Có Vết Vàng trên người thì lùi 3s. Đánh mạnh lúc cả ba chiêu vừa hết, khi đó P chậm lại còn 2s. Trong Vương Quốc: dồn sát thương lớn, vì Antony chết ở 5% máu; dưới 20% máu thì giữ chiêu thủ và khiên hồi để không chạm 10%.
+**👁 Gặp Antony** — Nhìn món trên cùng sau lưng để biết đòn sắp tới. **Giữ % máu cao hơn Antony** là tắt nửa nội tại: cấu trước, đừng đổi đòn khi đang thấp. Antony cầm **Cung hoặc Dao Găm là lúc mềm nhất**, dồn sát thương vật lý vào đó; cầm Khiên thì đợi. Cung gây phép, nên chỉ mua giáp là chưa đủ. Có Vết Vàng trên người thì lùi 3s. Đánh mạnh lúc cả ba chiêu vừa hết, khi đó P chậm lại còn 2s. Trong Vương Quốc: dồn sát thương lớn, vì Antony chết ở 5% máu; dưới 20% máu thì giữ chiêu thủ và khiên hồi để không chạm 10%.
 
 ---
 
@@ -311,15 +349,19 @@ Nhận đòn chí tử khi bể còn từ 10% máu tối đa: Morvath đỡ Cass
 7. Trong Vương Quốc, địch 11% máu nhận 2% sát thương: quỳ rồi chết. Antony còn 5%: Antony chết.
 8. Nối Đòn liên tục 5s: tổng thời gian địch bị khống chế không quá 2s.
 
+9. Đúng số trong bảng ví dụ ở Nội tại 3. Đổi hết 3 vòng vũ khí rồi về Trường Kiếm: SMVL vẫn 220, giáp vẫn 76.
+10. Địch 200 giáp, 30 kháng phép: tên của Cung và Xuyên Vân giảm theo kháng phép, không theo giáp.
+11. Bắn Xuyên Vân rồi đổi sang Kiếm Khiên lúc tên đang bay: tên vẫn gây sát thương phép với số lúc bắn.
+
 **Cassia**
-9. Bể dưới 6%: S1 ra bản thường, không trừ bể.
-10. Chưa bị ai đánh, bấm S4 với bể đầy cấp 1/2/3: hết dạng sau khoảng 8.4 / 10.3 / 11.9s. Bị đánh nhiều: hết sớm hơn.
-11. S4 kiểu chưa đầy với 30% máu, bể 0, không trúng ai: chết vì tự đốt ở khoảng giây thứ 6.
-12. Chết khi bể 40%: hồi sinh với 40% máu tối đa; S4 và P khóa tới hết hiệp. Chết lần nữa: chết hẳn.
-13. Chết khi bể 5%: chết hẳn. Bị đẩy xuống vực khi bể đầy hoặc khi đang hóa quỷ: chết hẳn.
-14. Ném thương rồi bấm S2: bị từ chối. Bấm lại S3: lao tới, đẩy đúng 2 đv.
-15. Cassia đang hóa quỷ trong Vương Quốc của Antony, máu 8%: chưa bị phán quyết. Hết dạng: bị phán quyết ngay, bể đã cạn nên không hồi sinh.
+12. Bể dưới 6%: S1 ra bản thường, không trừ bể.
+13. Chưa bị ai đánh, bấm S4 với bể đầy cấp 1/2/3: hết dạng sau khoảng 8.4 / 10.3 / 11.9s. Bị đánh nhiều: hết sớm hơn.
+14. S4 kiểu chưa đầy với 30% máu, bể 0, không trúng ai: chết vì tự đốt ở khoảng giây thứ 6.
+15. Chết khi bể 40%: hồi sinh với 40% máu tối đa; S4 và P khóa tới hết hiệp. Chết lần nữa: chết hẳn.
+16. Chết khi bể 5%: chết hẳn. Bị đẩy xuống vực khi bể đầy hoặc khi đang hóa quỷ: chết hẳn.
+17. Ném thương rồi bấm S2: bị từ chối. Bấm lại S3: lao tới, đẩy đúng 2 đv.
+18. Cassia đang hóa quỷ trong Vương Quốc của Antony, máu 8%: chưa bị phán quyết. Hết dạng: bị phán quyết ngay, bể đã cạn nên không hồi sinh.
 
 **Trận đấu**
-16. AI cầm Antony dùng đủ 6 vũ khí trong mỗi hiệp dài trên 20s.
-17. Đấu mỗi tướng 50 trận với 6 tướng mẫu, báo tỉ lệ thắng và thời gian trung bình mỗi hiệp.
+19. AI cầm Antony dùng đủ 6 vũ khí trong mỗi hiệp dài trên 20s.
+20. Đấu mỗi tướng 50 trận với 6 tướng mẫu, báo tỉ lệ thắng và thời gian trung bình mỗi hiệp.
