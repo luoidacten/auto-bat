@@ -1,4 +1,4 @@
-# TẠO HÌNH ĐỦ 57 TƯỚNG — DỰNG THẲNG TRONG GAME
+# TẠO HÌNH ĐỦ 60 TƯỚNG — DỰNG THẲNG TRONG GAME
 
 > Bản mô tả để AI làm code dựng nhân vật **trực tiếp bằng khối 3D trong Three.js**. Không cần Tripo, Meshy hay Blender. Tài liệu này không có code.
 > Phong cách, camera, hiệu ứng: `DO_HOA.md`. Diễn biến từng chiêu: bảng Hoạt ảnh trong `6_TUONG_MAU.md` và `DOT_2.md` … `DOT_10.md`.
@@ -46,7 +46,7 @@ Một ảnh 2D vẽ bằng nét cọ dán lên nửa trước của đầu: lôn
 
 ---
 
-# PHẦN B — 57 TƯỚNG
+# PHẦN B — 60 TƯỚNG
 
 ## ĐỢT 1
 
@@ -434,12 +434,35 @@ Khung **Gọn**, tay chân tròn. Màu `#f0f0f0` / `#3a3a44` / `#ff5a4a` (khi nh
 
 ---
 
+### Helsa — Thợ săn ác ma
+Khung **Cao**, nữ. Màu `#a0305a` / `#1c1420` / `#dfe4f0` (bạc) / tóc trắng bạc buộc đuôi dài 〰 `#e4e0ec`.
+- 🔑 **Súng lục bạc nòng dài 0,9 đv** khắc chữ thập · áo khoác dài xẻ tà đỏ rượu, xòe tròn khi lộn 〰 · **chuỗi ấn giấy đỏ** quấn quanh hông
+- **Đầu:** mũ chóp thấp nghiêng, khăn che nửa mặt, mắt sắc hóa đỏ khi có S4. **Đồ:** giày cao cổ, đai lựu đạn bạc.
+- **Điệu bộ:** đi chậm, lên đạn dứt khoát; không nhìn lại kẻ vừa ngã.
+
+### Gorm — Kẻ phàm ăn
+Khung **Đồ sộ**, không phải người: thân quả lê, tay ngắn, chân ngắn, **đuôi dài 2 đv**. Cần bộ khớp riêng cho hàm và đuôi. Màu `#8a3f7a` / `#3a1a3a` / `#b8e04a` (nhầy) / không tóc, gai lưng `#d8c8a0`.
+- 🔑 **Miệng ngang bụng** mở được tới 1,2 đv, hai hàng răng hộp · **chót đuôi là cái miệng thứ hai** · bụng căng, sọc sáng dần khi ăn
+- **Đầu:** thấp, liền vai, bốn mắt tròn nhỏ. Cả người phóng to dần tới ×1.25; người bị nuốt hiện thành khối lồi đạp trên bụng.
+- **Điệu bộ:** liếm mép, xoa bụng, nghiêng đầu ngửi đối thủ; thắng thì ợ.
+
+### Regina — Nữ tướng giữ cờ
+Khung **Vạm vỡ**, nữ. Màu `#c83c50` / `#f2ead8` (ngà) / `#2a2226` (ô đen) / tóc đen búi cao `#241a1e`.
+- 🔑 **Giáo cờ 2,6 đv** với lá cờ đỏ rách mép 〰 · giáp vai hình **quân Xe**, vạt giáp caro ngà đen · vương miện nhỏ kiểu quân Hậu
+- **Đồ:** áo choàng ngắn, sợi chỉ đỏ quấn cổ tay trái. **Cờ Hiệu:** cột 1,8 đv cắm trên đế quân cờ, càng mất máu lá cờ càng rách.
+- **Điệu bộ:** đứng thẳng, chống cờ; gục thì quỳ một gối, không bao giờ buông cán cờ.
+
+---
+
 # PHẦN C — TRÁNH NHẦM NHAU
 | Cặp dễ lẫn | Phân biệt bằng |
 |---|---|
 | Ryoma, Kazuki, Hakari | Khăn đỏ và nón · bịt mắt, hai kiếm · kiếm cực dài, áo trắng |
 | Valerius, Theron, Ariston | Khiên to xanh · mào đỏ và thương · hào quang nến và râu trắng |
 | Ariston, Justus, Olivia (đều vàng) | Đồ sộ cầm đao · sách bay · khăn trùm và chuông |
+| Regina, Valerius (kỵ sĩ) | Giáo cờ đỏ, giáp caro ngà đen · khiên to xanh |
+| Helsa, Kurena (đỏ, dùng vũ khí dài) | Mũ nghiêng, súng bạc, áo đỏ rượu · áo đỏ tươi, giáo xích |
+| Gorm, Galo dạng thú | Bụng tròn tím, đuôi có miệng · gù, vuốt, xanh axit |
 | Gideon, Harika | Trọc, mũi kiếm vàng · tóc trắng, đao đầu vuông |
 | Alice, Mirage, Luca, Dahlia (ảo thuật) | Mũ chóp tím · mặt gương · vest hồng · váy hoa đen |
 | Raven, Sniper, Zero | Mũ rộng và quạ · áo lá rêu · áo khoác xám, súng ngắn |

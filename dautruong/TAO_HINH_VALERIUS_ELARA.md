@@ -1,6 +1,6 @@
 # TẠO HÌNH — VALERIUS VÀ ELARA
 
-> **Cách làm chính hiện nay là dựng thẳng trong game** theo `TAO_HINH_57_TUONG.md`; các lời nhắc và phần Meshy, Tripo, Mixamo, file `.glb` dưới đây chỉ là phương án dự phòng. Phần tạo hình, màu, dáng và hiệu ứng vẫn dùng.
+> **Cách làm chính hiện nay là dựng thẳng trong game** theo `TAO_HINH_60_TUONG.md`; các lời nhắc và phần Meshy, Tripo, Mixamo, file `.glb` dưới đây chỉ là phương án dự phòng. Phần tạo hình, màu, dáng và hiệu ứng vẫn dùng.
 > Dùng cùng `DO_HOA.md`. Chiêu và số liệu: `6_TUONG_MAU.md`. Lời nhắc viết bằng tiếng Anh vì đa số công cụ AI hiểu tốt hơn; mỗi khối chép nguyên vào công cụ.
 
 ## Cách dùng lời nhắc

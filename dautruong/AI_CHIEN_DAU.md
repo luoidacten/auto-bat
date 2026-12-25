@@ -65,6 +65,11 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Vật của mình sắp bị cướp** | Dahlia S2 | Cho vật tự nổ hoặc thu về nếu làm được |
 | **Đạn xuyên cột** | Sniper S1/S4, Raven cầm súng ngắm khi mình có Dấu Quạ | Không nấp cột. Đổi hướng lúc tia ngắm khóa |
 | **Địch đổi vũ khí** | Raven, Chrono & Neo | Đọc vũ khí đang cầm rồi đổi cự ly: súng tầm xa thì áp sát, súng tầm gần thì lùi ra ngoài tầm. Lượt đổi vừa dùng là lúc vào |
+| **Hồi sinh có hạn giờ** | Regina S4 (6s) | Sàn vực: đẩy xuống. Không đẩy được thì dừng đánh, chạy đủ 6s. Võ Đài: chuyển sang người không được bảo vệ |
+| **Bị khiêu khích** | Regina S3 | Chạy ra quá 6 đv; tầm xa thì vừa lùi vừa bắn. Không đứng yên đổi đòn |
+| **Sắp bị nuốt** | Gorm S3 | Thấy há miệng thì bước ngang, ngừng bắn đạn. Đã bị nuốt: chuẩn bị Tốc Biến hoặc Neo Trọng Lực cho lúc bị phun |
+| **Đang mang dấu cộng dồn** | Helsa S1 | Lùi và thủ 5s; dùng khiên trong lúc này, không đổi đòn |
+| **Địch có kết liễu** | Helsa, Gorm S4, Galo S4 | Coi ngưỡng kết liễu là 0 máu: tính lui sớm hơn đúng bằng ngưỡng đó |
 | **Bị đổi chỗ** | Mirage, Alice, Joker | Địch sát mép mà mình ở giữa sân: dịch sang để chỗ địch đứng không còn là chỗ chết. Giữ chiêu lướt |
 | **Bị trả về chỗ cũ** | Dr. Caelus | Trước khi lao vào, không xuất phát từ sát mép |
 | **Tài nguyên hiện ra ngoài** (đạn, xúc xắc, lá bài, quạt, kiếm, giáo, bình) | Zero, Clint, Jack, Joker, Thanh Phong, Bạch Diệp, Lôi Minh, Aurum | AI được đọc, vì người chơi cũng thấy. Vào lúc địch cạn, lùi lúc địch đầy |

@@ -1,7 +1,7 @@
 # AUTO BATTLE — THIẾT KẾ TỔNG
 
 > Bản ý tưởng và số liệu, **không có code**. Dựng lại từ bản Legacy: giữ đẩy lùi, đập tường, rớt đài, mệnh lệnh HLV; thay điểm văng % bằng **máu, giáp và bộ chỉ số MOBA**.
-> 6 tướng mẫu và hoạt ảnh từng chiêu: `6_TUONG_MAU.md`. 51 tướng còn lại: `DOT_2.md` đến `DOT_10.md` (danh sách đủ 57 tướng ở cuối `DOT_10.md`). Luật cho AI: `AI_CHIEN_DAU.md`.
+> 6 tướng mẫu và hoạt ảnh từng chiêu: `6_TUONG_MAU.md`. 54 tướng còn lại: `DOT_2.md` đến `DOT_10.md` (danh sách đủ 60 tướng ở cuối `DOT_10.md`). Luật cho AI: `AI_CHIEN_DAU.md`.
 > Mọi con số là khởi điểm. Tôi mới ước lượng thời gian hạ gục bằng phép tính tay ở cấp 9 (mục 12), chưa thử trong trận thật.
 
 ## 1. Ba chế độ
@@ -32,7 +32,7 @@ Cả ba dùng **chung** tướng, chỉ số, trang bị và sàn đấu. Làm �
 
 ## 3. Chỉ số
 
-> 10 vai trò, khung chỉ số từng vai trò, **Đòn Phép** (đánh thường kèm sát thương phép) và xếp vai cho 57 tướng: `VAI_TRO_VA_TRANG_BI.md`.
+> 10 vai trò, khung chỉ số từng vai trò, **Đòn Phép** (đánh thường kèm sát thương phép) và xếp vai cho 60 tướng: `VAI_TRO_VA_TRANG_BI.md`.
 
 | Chỉ số | Tác dụng |
 |---|---|
@@ -68,6 +68,7 @@ Cả ba dùng **chung** tướng, chỉ số, trang bị và sàn đấu. Làm �
 | **Rớt đài** | Bị đẩy ra ngoài mép ở sàn có vực: **chết ngay**, còn bao nhiêu máu cũng thua hiệp |
 | **Đi bộ và tự lướt** | Không bao giờ tự rơi; tới mép thì dừng |
 | **Trụ Vững** | Vừa bị đẩy từ 2 đv trở lên thì 2s kế lực đẩy còn một nửa, để không bị đẩy liên hoàn |
+| **Kết liễu, bất tử, hồi sinh** | Kết liễu không giết được kẻ đang bất tử; kẻ có hồi sinh vẫn hồi sinh. Rớt vực thì cả hai đều vô dụng |
 | **Vừa vào hiệp** | 5s đầu không ai rớt được: mép có rào sáng, rồi rào tắt |
 | **Cứu mình** | Đang bay ra ngoài vẫn dùng được Tốc Biến hoặc Neo Trọng Lực, nếu còn hồi và không bị choáng |
 
@@ -249,7 +250,7 @@ Chọn 1 trong 3 trước **vòng 2, 4, 6, 8**; đổi lại được 1 lần m�
 ## 11. Đồ họa và hoạt ảnh
 
 ### 11.1. Phong cách chung: "Truyện tranh mực và ánh màu"
-- **Đã chốt:** nhân vật và sàn 3D tô kiểu truyện tranh, hiệu ứng chiêu 2D, chạy trên web bằng Three.js. Hướng dẫn làm hình: `DO_HOA.md`. Tướng dựng thẳng bằng khối trong game, mô tả đủ 57 tướng: `TAO_HINH_57_TUONG.md`.
+- **Đã chốt:** nhân vật và sàn 3D tô kiểu truyện tranh, hiệu ứng chiêu 2D, chạy trên web bằng Three.js. Hướng dẫn làm hình: `DO_HOA.md`. Tướng dựng thẳng bằng khối trong game, mô tả đủ 60 tướng: `TAO_HINH_60_TUONG.md`.
 - **Góc nhìn:** xiên từ trên khoảng 50°, thấy rõ mặt sàn, mép vực và cả vũ khí của tướng.
 - **Tướng:** tỉ lệ khoảng 3,5 đầu, đầu và vũ khí to hơn thật. Viền mực đậm, tô 2 tông sáng tối, không dùng bóng mờ phức tạp.
 - **Hiệu ứng:** nét cọ quét, đầu nhọn đuôi xơ, lõi trắng rồi tới màu tướng.

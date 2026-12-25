@@ -18,14 +18,14 @@
 | 🔥 **Pháp Sư Cấu Rỉa** | Bào máu từ xa bằng nhiều chiêu nhỏ, để lại vùng và vệt cháy | Bị áp sát nhanh, hồi máu nhiều | SMPT, tăng tốc chiêu |
 
 ### Khung chỉ số *(cấp 1, mức tăng mỗi cấp)*
-Tướng mới phải nằm trong khung này. 57 tướng hiện có giữ số riêng ở từng file đợt.
+Tướng mới phải nằm trong khung này. 60 tướng hiện có giữ số riêng ở từng file đợt.
 
 | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm |
 |---|---|---|---|---|---|---|---|
 | Xạ Thủ VL | 1350–1450 +155–165 | 56–62 +3.0–3.5 | 23–27 +3.7 | 30 +1.4 | 0.55–0.80 +2.5% | 3.3–3.6 | 5.8–7 *(Raven 5.5 hoặc 8.5 tùy súng)* |
 | Xạ Thủ PT | 1350–1400 +155–160 | 50–54 +2.6–2.9 | 24–25 +3.6 | 30–31 +1.5 | 0.64–0.68 +2.5% | 3.3–3.45 | 5.5–6.5 |
 | Đấu Sĩ VL | 1450–1650 +165–180 | 56–70 +3.1–3.9 | 29–33 +3.9 | 31–32 +1.8 | 0.55–0.80 +2.5% | 3.3–3.65 | 1.4–2.4 |
-| Đấu Sĩ PT | 1480–1550 +168–170 | 52–56 +2.8–3.0 | 28–31 +3.8 | 31–32 +1.8 | 0.65–0.72 +2.5% | 3.5–3.6 | 1.5–2.2 |
+| Đấu Sĩ PT | 1480–1550 +168–170 | 52–56 +2.8–3.0 | 28–31 +3.8 | 31–32 +1.8 | 0.65–0.72 +2.5% | 3.4–3.6 | 1.5–2.2 |
 | Sát Thủ VL | 1450–1500 +165–170 | 58–64 +3.2–3.6 | 28–30 +3.6 | 30–31 +1.6 | 0.68–0.78 +2.8% | 3.55–3.7 | 1.3–2.3 |
 | Sát Thủ PT | 1380–1420 +160 | 52–54 +2.8–2.9 | 24–26 +3.6 | 30–31 +1.6 | 0.65–0.72 +2% | 3.45–3.5 | 4.8–5.5 |
 | SP Buff | 1300–1500 +150–170 | 50–56 +2.6–3.0 | 24–31 +3.8 | 30–34 +1.8 | 0.63–0.65 +1.5% | 3.35 | 5–5.5 |
@@ -49,23 +49,25 @@ Tướng mới phải nằm trong khung này. 57 tướng hiện có giữ số 
 
 **Luật:**
 1. Đòn Phép cộng **thêm** vào đánh thường. Phần SMVL gốc vẫn là vật lý, phần Đòn Phép giảm theo kháng phép.
-2. Đòn Phép **không chí mạng**, trừ Dr. Vector.
+2. Đòn Phép **không chí mạng**, trừ Dr. Vector và đòn đầu sau Nhào Lộn của Helsa.
 3. Một lần đánh thường chỉ kèm 1 Đòn Phép lên mỗi mục tiêu, dù bắn ra nhiều viên.
 4. Đòn Phép hưởng xuyên phép và hút máu phép. Nó **không** tính là chiêu, nên không kích các món ghi "chiêu trúng".
 5. Ảo ảnh, lính, ụ, robot không có Đòn Phép.
 6. "Đòn kế" giữ được 4s; dùng thêm chiêu thì không cộng dồn.
 
-### Bảng Đòn Phép của 26 tướng
+### Bảng Đòn Phép của 28 tướng
 | Tướng | Mỗi đòn thường | Khi đạt điều kiện |
 |---|---|---|
 | **Mira** | 10 +2/cấp +22% SMPT | Đòn thứ 3 tách 4 tia: thêm 20 +4/cấp +25% SMPT |
 | **Dr. Vector** | 12 +2/cấp +30% SMPT | Đòn Phép **chí mạng được**, ×1.5 |
 | **Seren** | 12 +2/cấp +28% SMPT | Địch đang bị ngưng thời: ×1.5 |
 | **Aurelia** | 8 +1.5/cấp +15% SMPT | Súng gần nhất bắn theo: thêm 25 +5/cấp +20% SMPT |
+| **Helsa** | 8 +1/cấp +15% SMPT, cộng 2% máu đã mất của mục tiêu (+0.8% mỗi 100 SMPT) | Đòn đầu sau Nhào Lộn: ×1.5 |
 | **Luca** | 10 +2/cấp +18% SMPT | Đang đứng trong Sân Khấu: ×1.4 |
 | **Death** | 12 +2/cấp +20% SMPT | Trúng bằng lưỡi liềm: ×1.3 |
 | **Dracula** | 10 +2/cấp +20% SMPT | Địch đang bị bám: ×1.3 |
 | **Galo** | Người: 8 +1.5/cấp +12% SMPT | Thú: 14 +2.5/cấp +25% SMPT |
+| **Gorm** | 8 +1.5/cấp +10% SMPT +0.8% máu tối đa của Gorm | — |
 | **Alice** | 8 +1/cấp +12% SMPT | Đánh từ sau lưng: ×2.5 |
 | **Mirage** | 5 +1/cấp +10% SMPT | Đòn kế sau khi lướt hoặc đổi chỗ: 40 +7/cấp +55% SMPT |
 | **Dahlia** | 8 +1/cấp +12% SMPT, kèm 1 tầng Độc | Địch đang câm lặng: ×2 |
@@ -89,17 +91,17 @@ Tướng mới phải nằm trong khung này. 57 tướng hiện có giữ số 
 
 ---
 
-## 3. Xếp 57 tướng
+## 3. Xếp 60 tướng
 | Vai trò | Số | Tướng |
 |---|---|---|
 | 🏹 **Xạ Thủ VL** | 7 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper |
-| 🔮 **Xạ Thủ PT** | 4 | Mira, **Dr. Vector**, **Seren**, Aurelia |
+| 🔮 **Xạ Thủ PT** | 5 | Mira, **Dr. Vector**, **Seren**, Aurelia, Helsa |
 | ⚔ **Đấu Sĩ VL** | 13 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic |
-| 🩸 **Đấu Sĩ PT** | 4 | Luca, **Death**, **Dracula**, **Galo** |
+| 🩸 **Đấu Sĩ PT** | 5 | Luca, **Death**, **Dracula**, **Galo**, Gorm |
 | 🗡 **Sát Thủ VL** | 6 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh |
 | 🌘 **Sát Thủ PT** | 4 | Alice, Mirage, Dahlia, Thanh Phong |
 | 💚 **SP Buff** | 5 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)* |
-| 🛡 **SP Tank** | 4 | Valerius, Gideon, Ariston, Ratok |
+| 🛡 **SP Tank** | 5 | Valerius, Gideon, Ariston, Ratok, Regina |
 | 💥 **Pháp Sư Dồn Dame** | 5 | Bạch Diệp, Dr. Caelus, Joker, Mochi, Rannata |
 | 🔥 **Pháp Sư Cấu Rỉa** | 5 | Ignatius, Roxie, Tesla, July, Aurum |
 
@@ -117,7 +119,7 @@ Tướng mới phải nằm trong khung này. 57 tướng hiện có giữ số 
 | Roxie | Nhánh Cyborg thành **Đấu Sĩ PT** |
 | Victoria | Lên Cờ Lệnh thành tướng dồn lính, lên chí mạng thành **Xạ Thủ VL** ở thế Lục |
 
-**Chỗ còn mỏng:** Đấu Sĩ VL có 13 người, trong khi Xạ Thủ PT, Đấu Sĩ PT, Sát Thủ PT và SP Tank chỉ có 4. Tướng mới nên ưu tiên bốn vai trò này.
+**Chỗ còn mỏng:** Đấu Sĩ VL có 13 người, trong khi Sát Thủ PT chỉ có 4 và các vai trò còn lại có 5–7. Tướng mới nên ưu tiên Sát Thủ PT.
 
 ---
 
@@ -228,6 +230,9 @@ Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các m�
 - **Gideon, Clint:** không tự hưởng tốc đánh, nhưng đổi được thành sát thương. Bỏ Súng Bão, ưu tiên SMVL trước.
 - **Raven:** Vô Cực Cung → Tên Xuyên Tâm → Cung Diệt Khổng Lồ → Lưỡi Hái Tàn Cuộc, hợp cả hai súng. Đi Nhánh Trường thì đổi Lưỡi Hái Tàn Cuộc lấy Súng Bão.
 - **Sniper:** đánh thường chậm; thay Súng Bão bằng Cung Diệt Khổng Lồ hoặc Lưỡi Hái Tàn Cuộc.
+- **Helsa:** đi Nhánh Bóng đêm thì đổi Kính Nguyệt lấy Dao Nguyệt Thực.
+- **Gorm:** Giáp Phù Văn trước, rồi Huyết Thư; món 4 là Trái Tim Núi thay Quyền Trượng nếu địch ít kháng phép.
+- **Regina:** Võ Đài mua Dây Đồng Tâm sớm; Solo ưu tiên Áo Choàng Tinh Linh vì hồi máu và khiên nhiều.
 - **Aria, Victoria, Roxie:** món 1 là Cờ Lệnh. Victoria lấy bản SMVL và bỏ các món SMPT.
 
 **AI đổi món khi thấy:**

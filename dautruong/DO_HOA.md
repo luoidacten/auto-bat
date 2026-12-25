@@ -1,7 +1,7 @@
 # AUTO BATTLE — HƯỚNG DẪN ĐỒ HỌA
 
 > Tài liệu cho người làm hình, **không có code**. Đã chốt: **web trước, nhân vật 3D tô kiểu truyện tranh, hiệu ứng chiêu 2D, chạy bằng Three.js**.
-> **Cách làm chính:** dựng tướng thẳng trong game bằng khối 3D đơn giản, theo `TAO_HINH_57_TUONG.md`. Không cần Tripo hay Blender.
+> **Cách làm chính:** dựng tướng thẳng trong game bằng khối 3D đơn giản, theo `TAO_HINH_60_TUONG.md`. Không cần Tripo hay Blender.
 > `TAO_HINH_VALERIUS_ELARA.md` là bản kỹ hơn cho 2 tướng đầu, kèm lời nhắc nếu muốn tạo ảnh. Diễn biến từng chiêu: bảng Hoạt ảnh trong `6_TUONG_MAU.md` và `DOT_2.md` … `DOT_10.md`.
 > Các mức dung lượng và kích thước là mục tiêu khởi điểm, sẽ chỉnh lại sau khi thử trên điện thoại thật.
 
@@ -40,7 +40,7 @@
 **Sàn đầu tiên, Đấu Trường Đá:** đá xám xanh `#5b6472`, khe mạch `#3d4452`, viền tường sáng `#8d97a8`, cờ vải đỏ rượu trầm `#6e3040`, 4 cột đá tròn. Nắng chiều xiên từ góc trên trái.
 
 ## 4. Quy trình làm một tướng
-Dựng trực tiếp trong game, không qua công cụ 3D nào khác. Quy tắc ghép khối, 5 khung thân và mặt: phần A của `TAO_HINH_57_TUONG.md`.
+Dựng trực tiếp trong game, không qua công cụ 3D nào khác. Quy tắc ghép khối, 5 khung thân và mặt: phần A của `TAO_HINH_60_TUONG.md`.
 
 | Bước | Việc | Xong khi |
 |---|---|---|
@@ -82,7 +82,7 @@ Dựng trực tiếp trong game, không qua công cụ 3D nào khác. Quy tắc 
 - Tướng nặng chuyển trọng tâm trước khi đánh; tướng nhẹ bật ngay.
 - Áo choàng, tóc, khăn tự đung đưa theo chuyển động.
 
-**Thân không phải người, cần bộ khớp riêng:** T-Zero, Oktava, Galo dạng thú, quạ Oca, tàu của Rannata, sơn dương của July và 6 phù thủy.
+**Thân không phải người, cần bộ khớp riêng:** T-Zero, Oktava, Galo dạng thú, quạ Oca, tàu của Rannata, sơn dương của July, Gorm và 6 phù thủy.
 
 ## 7. Hiệu ứng chiêu
 Nét cọ 2D đặt vào cảnh 3D, vẽ thẳng bằng code. Mỗi chiêu ghép từ 5 lớp:
@@ -125,6 +125,6 @@ Nét cọ 2D đặt vào cảnh 3D, vẽ thẳng bằng code. Mỗi chiêu ghép
 | **2** | Valerius chạy, đánh thường, S3 húc vào tường | Đòn có nặng tay không? |
 | **3** | Elara chạy, bắn, S2 kéo căng dây | Hai tướng đặt cạnh nhau có hợp không? |
 | **4** | Đủ 4 chiêu và chiêu phụ của cả hai, đánh trọn một hiệp | Nhìn có rối không? Điện thoại có mượt không? |
-| **5** | 4 tướng còn lại của đợt 1, thêm Đảo Thiên Không | Mỗi tướng mất bao lâu để tính cho cả 57 |
+| **5** | 4 tướng còn lại của đợt 1, thêm Đảo Thiên Không | Mỗi tướng mất bao lâu để tính cho cả 60 |
 
-**Không làm sang tướng thứ ba khi mốc 4 chưa ưng.** Sửa phong cách ở 2 tướng thì nhẹ, ở 57 tướng thì phải làm lại hết.
+**Không làm sang tướng thứ ba khi mốc 4 chưa ưng.** Sửa phong cách ở 2 tướng thì nhẹ, ở 60 tướng thì phải làm lại hết.
