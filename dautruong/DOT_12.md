@@ -1,7 +1,7 @@
 # ĐỢT 12 — TƯỚNG TỪ TRUYỆN: Khan, Lan, Yuki, Minh
 
 > Tài liệu ý tưởng, **không có code**. Luật chung: `THIET_KE_TONG.md`. Luật AI chung: `AI_CHIEN_DAU.md`, phối hợp 2v2: `AI_VO_DAI.md`.
-> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy. Khiên và hồi máu ghi "+5% máu tối đa" là máu tối đa của **người nhận**.
 > Cột Tài nguyên chỉ ghi "Mana" mà không có số: 320 +40.
 > Mọi con số là khởi điểm, chưa đấu thử.
 > **Đi kèm:** ngoại hình `TAO_HINH_DOT_12.md`, thứ tự xử lý và trường hợp dễ sai `LOGIC_DOT_12.md`.
@@ -11,7 +11,7 @@
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Khan** | Đấu Sĩ VL | 1560 +176 | 64 +3.6 | 31 +3.9 | 32 +1.8 | 0.66 +2.5% | 3.5 | 2.2 | Thịnh Nộ 0–100 | `#9a1f24` |
-| **Lan** | SP Buff | 1350 +155 | 48 +2.6 | 23 +3.6 | 31 +1.7 | 0.64 +1.6% | 3.35 | 5.2 | 3–9 lá bùa | `#a8623e` |
+| **Lan** | SP Buff | 1200 +136 | 48 +2.6 | 23 +3.6 | 31 +1.7 | 0.64 +1.6% | 3.35 | 5.2 | 3–9 lá bùa | `#a8623e` |
 | **Yuki** | Xạ Thủ PT | 1350 +155 | 50 +2.6 | 23 +3.6 | 30 +1.5 | 0.66 +2.5% | 3.4 | 6.2 | Mana | `#5ad8d0` |
 | **Minh** | Xạ Thủ VL | 1380 +158 | 50 +2.8 | 24 +3.6 | 30 +1.4 | 0.60 +2% | 3.35 | 6.3 | Mana | `#2f6b52` |
 
@@ -24,9 +24,9 @@
 | Ô | Hồi | 🌪 Phong *(dưới 50 Nộ)* | 🔥 Hỏa *(từ 50 Nộ)* |
 |---|---|---|---|
 | NT | — | **Thịnh Nộ Trong Tâm:** đòn trúng +5 Nộ, chiêu trúng +8, bị đánh +3. 5s không giao tranh thì tụt 5 mỗi giây. Mỗi 10 Nộ: +2% chí mạng, +2% tốc đánh, +0.8% tốc chạy, +1% sát thương | Mọi đòn và chiêu gây **Cháy** 3s: mỗi giây 8 +1.5/cấp +5% SMVL (phép), không cộng dồn |
-| S1 | 7→5 | **Phong Trảm:** chém ngang rộng 120°, xa 3 đv: 70→200 +70% SMVL | **Hỏa Trảm:** thêm nhát dọc hẹp xa 4.5 đv, 50% sát thương |
+| S1 | 7→5 | **Phong Trảm:** chém ngang rộng 120°, xa 3 đv: 70→200 +70% SMVL, rồi **kiếm khí** hình lưỡi liềm bay tiếp tới 7 đv, rộng 2 đv, xuyên địch: 50→150 +50% SMVL. Đã dính nhát chém thì kiếm khí chỉ còn 40% | **Hỏa Trảm:** kiếm khí thành **hình chữ thập lửa** bay tới 8.5 đv, 65→185 +60% SMVL (đã dính nhát chém: 40%) |
 | S2 | 14→11 | **Phá Phong:** ① đập kiếm quanh 2 đv, 40→110 +35% SMVL, hất tung 0.4s, Khan bật lên 0.8s. ② Chọn điểm đáp trong 5 đv: 60→170 +50% SMVL trong 2 đv, hất tung 0.5s | **Hỏa Diệt:** đáp xuống thì cắm kiếm, rút ra xoay 360° rộng 3 đv, thêm 50→140 +40% SMVL |
-| S3 | 13→10 | **Phong Bộ:** lướt 4 đv, khiên 60→180 +30% SMVL trong 2s | **Hỏa Ảnh:** hút địch trong 3 đv phía trước, lướt vào xoay kiếm choáng 0.6s; cùng khiên đó và **miễn khống chế 1s** |
+| S3 | 13→10 | **Phong Bộ:** lướt 4 đv, khiên 60→180 +30% SMVL +5% máu tối đa, trong 2s | **Hỏa Ảnh:** hút địch trong 3 đv phía trước, lướt vào xoay kiếm choáng 0.6s; cùng khiên đó và **miễn khống chế 1s** |
 | S4 | 120/105/90 | **Thẩm Phán:** cần từ 30 Nộ. Báo 0.5s, cắm đại kiếm xuống đất: 150/225/300 +60% SMVL trong 2.5 đv, rồi vào **Viêm Hình** | như bên |
 
 **100 Nộ: Mất Kiểm Soát.** Khan tự lao vào đánh địch gần nhất, **không dùng được chiêu, phép, trang bị**, không nghe lệnh. Trong lúc đó +30% tốc đánh, giảm 15% sát thương nhận. Nộ tụt 15 mỗi giây, về 40 thì tỉnh lại (4s). Khan không tự chạy xuống vực, nhưng vẫn bị đẩy xuống được.
@@ -47,14 +47,14 @@
 | Cấp | Nhánh 1 *(Kiềm Chế)* | Nhánh 2 *(Bùng Nổ)* | Nhánh 3 *(Xiềng Xích)* |
 |---|---|---|---|
 | **3** | **Hít Sâu:** S3 trúng địch giảm 15 Nộ, hồi 4% máu | **Dễ Nổi Giận:** mỗi hiệp bắt đầu với 30 Nộ | **Xích Dài:** tầm đánh dạng thường +0.4 |
-| **6** | **Giữ Lửa:** từ 50 tới 80 Nộ giảm 8% sát thương nhận | **Hỏa Ngục:** Cháy cộng dồn 2 tầng | **Móc Xích:** nhát dọc Hỏa Trảm kéo địch lại 1.5 đv |
+| **6** | **Giữ Lửa:** từ 50 tới 80 Nộ giảm 8% sát thương nhận | **Hỏa Ngục:** Cháy cộng dồn 2 tầng | **Móc Xích:** kiếm khí Hỏa Trảm kéo địch lại 1.5 đv |
 | **9** | **Vì Gia Đình:** đồng minh trong 5 đv dưới 35% máu thì Khan +15% sát thương và tốc chạy. Solo: tính khi chính Khan dưới 35% | **Cuồng Nộ:** Mất Kiểm Soát hút máu 15% | **Xích Níu:** đang ở Viêm Hình mà rớt vực thì xích kéo lên 1 lần, mất 20% máu, hết Viêm Hình |
 | **12** | **Tỉnh Táo:** không bao giờ Mất Kiểm Soát, Nộ dừng ở 95; thưởng của Nộ còn 80% | **Lửa Thật:** Viêm Hình không giới hạn 15s, mất 3.5% máu mỗi giây | **Thẩm Phán Kép:** Ràng Buộc mở sau 7s, chém cả địch thứ hai trong 3 đv; Khan bị choáng còn 0.5s |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
 | Thanh Nộ | 0: xích xám | 50: xích đỏ rực, tóc dựng thêm, tàn lửa | 100: mắt trắng, thở khói, viền người rung |
-| S1 | Kéo kiếm lê đất | Vệt gió ngang trắng / vệt lửa hình chữ thập | Khựng mạnh, xích leng keng |
+| S1 | Kéo kiếm lê đất | Kiếm quét, lưỡi liềm gió trắng tách khỏi kiếm bay đi / chữ thập lửa bay xoay chậm | Khựng mạnh, xích leng keng |
 | S2 | Hai tay giơ quá đầu | Đất nứt, người bật theo xích | Hố lửa, vòng xoay đỏ |
 | S3 | Hạ vai | Vệt gió / bóng lửa để lại phía sau | Địch bị cuốn vào vòng kiếm |
 | S4 | Quỳ một gối, cắm kiếm | Xích bung khỏi chuôi quấn tay, băng trắng cháy rụi | Hai dao lửa hiện trong tay |
@@ -63,12 +63,13 @@
 
 **🤖 Tự chơi**
 - **Giữ Nộ ở 50–90** là lúc mạnh nhất. Từ 85 Nộ mà chiêu còn đủ thì xả chiêu ngay trước khi chạm 100.
+- Địch ở 4–7 đv, hoặc đang lùi: **S1 bắn kiếm khí** để cấu và nạp Nộ, ngắm vào chỗ địch sắp tới. Sát người thì S1 trúng cả hai phần.
 - Chuỗi: S3 vào → S1 → đánh thường tới 50 Nộ → S2 Hỏa → S1 Hỏa. Cố ý để tới 100 khi chiêu đã hồi hết lượt và địch cận chiến đang dưới 40% máu.
 - **S4:** khi trên 55% máu, địch trong 5 đv, cắm kiếm **giữa sân**. Viêm Hình: S1 khi địch cách 4–5 đv, S3 bám đuổi, S2 để hồi máu. Đủ 10s thì Ràng Buộc khi **đủ giết**, hoặc khi địch đã hết chiêu mạnh. Không đủ giết và địch còn chiêu: đánh tiếp tới gần hết giờ. Nên chém lúc cách đại kiếm 4–6 đv, để bị kéo về là thoát khỏi tầm địch. Đang Suy Yếu: lùi, giữ S3 để thủ.
 - **Cấm:** S4 khi dưới 35% máu, trừ khi đủ giết; cắm kiếm cách mép vực dưới 7 đv nếu còn chỗ khác; ném dao khi địch cận chiến đang sát người.
 
 **🤝 Võ Đài** — Vai Mở. Cứu bằng Hỏa Ảnh hút địch khỏi bạn. Khan vừa hết Viêm Hình: bạn phải **che cho Khan 5s**. Bạn của Khan không trông vào Khan lúc 100 Nộ.
-**👁 Gặp Khan** — Nhìn màu xích. Gần 100: **lùi và thả diều 4s**, lúc đó Khan không né, không dùng chiêu, rất dễ bị khống chế và đẩy. Viêm Hình: ra ngoài **6 đv quanh đại kiếm** và để Khan tự cháy; phải quay lại thì tránh lúc đã đủ 10s. **Khan vừa về dạng thường là lúc phản công:** Suy Yếu 5s, sau Ràng Buộc còn choáng 1s ngay tại đại kiếm, nên đứng gần kiếm mà chờ. Dao vừa ném: áp vào.
+**👁 Gặp Khan** — Kiếm khí bay thẳng: bước ngang, đừng lùi theo đường bay; cột chắn được. Nhìn màu xích. Gần 100: **lùi và thả diều 4s**, lúc đó Khan không né, không dùng chiêu, rất dễ bị khống chế và đẩy. Viêm Hình: ra ngoài **6 đv quanh đại kiếm** và để Khan tự cháy; phải quay lại thì tránh lúc đã đủ 10s. **Khan vừa về dạng thường là lúc phản công:** Suy Yếu 5s, sau Ràng Buộc còn choáng 1s ngay tại đại kiếm, nên đứng gần kiếm mà chờ. Dao vừa ném: áp vào.
 
 **Bản gốc** — Giữ đủ: thanh Nộ, hai mốc, 4 chiêu, Viêm Hình. **Tự bù:** mọi con số, tên Liên Thích, 12 nhánh, giới hạn 15s. Xích trói và kéo **Khan**; Khan suy yếu khi trở về dạng thường. Tự bù thêm: địch bị giữ chân trong 1.2s loạn trảm.
 
@@ -84,8 +85,8 @@
 | NT | **Linh Cảm Tuyệt Đối** | Kẻ tàng hình trong 5 đv hiện thành bóng mờ với Lan và đồng đội: ném bùa vào được, chưa đánh thường được |
 | S1 | **Bùa Nổ** · +1 **T** | 6.5 đv, nổ 1.2 đv: 40→110 +35% SMPT |
 | S2 | **Bùa Trói** · +1 **K** | 6.5 đv: 30→80 +25% SMPT, trói 0.5→0.9s, giảm tầm nhìn còn 3 đv trong 1.5s |
-| S3 | **Bùa Hồi Phục** · +1 **S** | **Lên bạn hoặc mình:** hồi 25→75 +20% SMPT, +8→16 giáp và kháng phép 3s; ném liền trong 4s thì lần sau chỉ hồi 60%. **Lên địch:** 25→65 +20% SMPT, −8→16 giáp và kháng phép, giảm 40% hồi máu 3s |
-| S4 | **Lời Nguyện Không Tên** *(hồi 110/95/80)* | Giơ gương tròn, compa vẽ pháp trận 5 đv trong 0.6s. **Hồi đầy bùa ngay.** Trong 6s, đứng trong trận: bùa hồi nhanh gấp ba; đồng minh và Lan được xóa khống chế một lần khi vào và **miễn choáng, trói, câm lặng 3s đầu** (vẫn bị đẩy). Hết giờ, trận khép lại: địch bên trong nhận 200/300/400 +80% SMPT, phe mình hồi bằng 40% số đó |
+| S3 | **Bùa Hồi Phục** · +1 **S** | **Lên bạn hoặc mình:** hồi 30→85 +22% SMPT +3% máu tối đa, +8→16 giáp và kháng phép 3s; ném liền trong 4s thì lần sau chỉ hồi 60%. **Lên địch:** 25→65 +20% SMPT, −8→16 giáp và kháng phép, giảm 40% hồi máu 3s |
+| S4 | **Lời Nguyện Không Tên** *(hồi 110/95/80)* | Giơ gương tròn, compa vẽ pháp trận 5 đv trong 0.6s. **Hồi đầy bùa ngay.** Trong 6s, đứng trong trận: bùa hồi nhanh gấp ba; đồng minh và Lan được xóa khống chế một lần khi vào và **miễn choáng, trói, câm lặng 3s đầu** (vẫn bị đẩy). Hết giờ, trận khép lại: địch bên trong nhận 200/300/400 +80% SMPT, phe mình hồi bằng 40% số đó +8% máu tối đa |
 | P | **Ứng Biến** *(không tốn bùa, không hồi chiêu)* | Đủ **3 chữ** thì ghép thành một bùa lớn theo bảng dưới. Thứ tự chữ không quan trọng. Chữ hiện quanh Lan, địch thấy được |
 
 **Luật:** một địch chỉ bị choáng hoặc trói bởi Lan **1 lần mỗi 4s**; lần thừa thành chậm 30%. Cây có 300 +40/cấp máu, tối đa 2 cây cùng lúc.
@@ -100,14 +101,14 @@
 |---|---|---|---|
 | **T T T** | **Bùa Nén** | Quả bom năm hình vuông: nổ 2.5 đv, X ×1.6 | — |
 | **T T K** | **Bùa Chấn** | X ×1.1, choáng 0.6s, **đẩy 2 đv** | — |
-| **T T S** | **Bùa Phản** | X ×0.9; 2.5s **không nhận được khiên và hồi máu** | Khiên bằng X trong 4s; vỡ hoặc hết giờ nổ 2.5 đv, X ×0.8. *Trợ Lực +12%* |
-| **T K S** | **Bùa Tam Hợp** | X ×0.8, choáng 0.5s, giảm 50% hồi máu 4s | Khiên X ×0.9, miễn khống chế 1.5s; khi vỡ **đẩy 2 đv** và choáng 0.5s. *Trợ Lực +6%* |
+| **T T S** | **Bùa Phản** | X ×0.9; 2.5s **không nhận được khiên và hồi máu** | Khiên X +6% máu tối đa, trong 4s; vỡ hoặc hết giờ nổ 2.5 đv, X ×0.8. *Trợ Lực +12%* |
+| **T K S** | **Bùa Tam Hợp** | X ×0.8, choáng 0.5s, giảm 50% hồi máu 4s | Khiên X ×0.9 +6% máu tối đa, miễn khống chế 1.5s; khi vỡ **đẩy 2 đv** và choáng 0.5s. *Trợ Lực +6%* |
 | **K K K** | **Bùa Phong Ấn** | X ×0.5, choáng **1.2s**, sau đó câm lặng 1s; tầm nhìn còn 3 đv trong 3s | — |
 | **K K T** | **Bùa Mù** | Nổ nhỏ X ×0.7, choáng 0.8s, tầm nhìn còn 3 đv trong 2s | — |
 | **K K S** | **Song Rễ** | 2 rễ cây tự bò tìm địch trong 5s, mỗi rễ X ×0.4 và trói 0.8s | — |
-| **S S S** | **Cổ Thụ** | Cây 8s, vùng 3 đv: địch chậm 25% | Trong vùng: +15 giáp và kháng phép, khiên X ×0.6 một lần, hồi 1.2% máu mỗi giây, xóa hiệu ứng xấu một lần |
+| **S S S** | **Cổ Thụ** | Cây 8s, vùng 3 đv: địch chậm 25% | Trong vùng: +15 giáp và kháng phép, khiên X ×0.6 +5% máu tối đa một lần, hồi 1.8% máu tối đa mỗi giây, xóa hiệu ứng xấu một lần |
 | **S S K** | **Cây Canh** | Cây 5s, tự trói 0.9s kẻ tới gần 2.5 đv, mỗi địch 1 lần. Phá được | — |
-| **S S T** | **Cây Bắn** | Cây 6s, mỗi 1.5s bắn 1 viên trong 6 đv: X ×0.3, nổ nhỏ, **không hồi máu được 1s** | Nếu bạn yếu máu hơn thì viên đó bay về hồi X ×0.25. *Trợ Lực +6%* quanh cây |
+| **S S T** | **Cây Bắn** | Cây 6s, mỗi 1.5s bắn 1 viên trong 6 đv: X ×0.3, nổ nhỏ, **không hồi máu được 1s** | Nếu bạn yếu máu hơn thì viên đó bay về hồi X ×0.25 +2% máu tối đa. *Trợ Lực +6%* quanh cây |
 
 | Cấp | Nhánh 1 *(Tấn công)* | Nhánh 2 *(Trận pháp)* | Nhánh 3 *(Sinh mệnh)* |
 |---|---|---|---|
@@ -152,15 +153,15 @@ Luôn giữ **1 lá dự phòng** khi trên 40% máu. S4 khi dưới 2 lá bùa 
 |---|---|---|---|
 | NT | **Tên Băng** | — | Đánh thường **gây sát thương phép**. Đòn và chiêu găm 1 Tên (tối đa 5, 4s): mỗi Tên chậm 5% và khiến đòn thường của Yuki đau hơn 5%. **Đòn Phép:** mỗi đòn thường thêm 8 +1.2/cấp +18% SMPT |
 | S1 | **Thế Cung** | 10→7 · 45 | Trong 5s, 3 đòn thường kế bắn **3 mũi liên tiếp**, mỗi mũi 45→60% sát thương đòn; cả loạt găm 2 Tên, Đòn Phép tính 1 lần |
-| S2 | **Băng Hóa** | 13→10 · 55 | Tên 8 đv: 80→220 +55% SMPT, choáng 0.6→0.9s, −12→24% kháng phép 4s |
-| S3 | **Khiên Băng** *(chạm)* | 14→11 · 50 *(chung)* | Khiên 70→200 +40% SMPT trong 3s, quả cầu băng **chặn đạn**: đạn vỡ trên khiên và trừ vào khiên. Khiên hết thì cầu tan |
+| S2 | **Băng Hóa** | 12→9 · 55 | **Trượt** 3.5 đv theo hướng chọn (dừng ở mép vực), để lại **Đường Băng** rộng 1.2 đv trong 4s: Yuki và đồng minh trên đó +30% tốc chạy; địch trên đó chậm 30%, **bị chiêu đẩy thì trượt xa thêm 1 đv**. Cuối đường trượt bắn tên 8 đv vào địch gần nhất: 80→220 +55% SMPT, choáng 0.6→0.9s, −12→24% kháng phép 4s |
+| S3 | **Khiên Băng** *(chạm)* | 14→11 · 50 *(chung)* | Khiên 70→200 +40% SMPT +5% máu tối đa, trong 3s, quả cầu băng **chặn đạn**: đạn vỡ trên khiên và trừ vào khiên. Khiên hết thì cầu tan |
 | S3 | **Trụ Băng** *(giữ)* | | Dán bùa xuống chân, báo 1s, vùng 2 đv. **Yuki còn trong vùng:** được đẩy lên trời 1.6s, nhào lộn, **không thể bị chọn**, tự bắn tối đa 4 mũi 50% xuống địch trong 5 đv, đáp trong 3 đv. **Địch trong vùng:** 70→190 +50% SMPT, hất tung 0.6s, **đẩy 2 đv** |
-| S4 | **Băng Long Vọng Nguyệt** | 110/95/80 · 100 | Lướt lùi 3 đv rồi tụ tối đa 2.5s; quanh Yuki 4 đv là bão tuyết, địch chậm 40%. Bắn đường 16 đv, rộng dần 1.2→2.4 đv theo lúc tụ. **Trúng tâm:** 200/250/300 +70% SMPT khi chưa tụ, tới **400/500/600 +130% SMPT** khi tụ đầy. Trúng rìa: 60%. Bắn xong Yuki **Suy Yếu** 1–3s theo thời gian tụ. Bị choáng hoặc đẩy khi đang tụ: mất phát, hoàn nửa hồi |
+| S4 | **Băng Long Vọng Nguyệt** | 110/95/80 · 100 | Lướt lùi 3 đv rồi tụ tối đa 2.5s; quanh Yuki 4 đv là bão tuyết, địch chậm 40%. Bắn đường 16 đv, rộng dần 1.2→2.4 đv theo lúc tụ. **Trúng tâm:** 280/360/440 +90% SMPT khi chưa tụ, tới **600/800/1000 +170% SMPT** khi tụ đầy, **thêm 6% mỗi Tên Băng** trên địch (tối đa 30%). Trúng rìa: 60%. Bắn xong Yuki **Suy Yếu** 1–3s theo thời gian tụ. Bị choáng hoặc đẩy khi đang tụ: mất phát, hoàn nửa hồi |
 
 | Cấp | Nhánh 1 *(Mưa tên)* | Nhánh 2 *(Vũ điệu tuyết)* | Nhánh 3 *(Bão tuyết)* |
 |---|---|---|---|
 | **3** | **Tên Nhọn:** Tên găm giữ 6s | **Chân Sáo:** +10% tốc chạy khi có địch dính từ 3 Tên | **Lạnh Thấu:** mỗi Tên chậm 7% |
-| **6** | **Bốn Đòn:** Thế Cung cường hóa 4 đòn | **Cầu Tuyết:** Khiên Băng vỡ thì chậm 40% quanh 2.5 đv | **Trụ Đứng:** Trụ Băng ở lại 3s làm vật cản |
+| **6** | **Bốn Đòn:** Thế Cung cường hóa 4 đòn | **Sân Trượt:** Đường Băng 6s; đánh thường khi đứng trên đó +20% tốc đánh | **Trụ Đứng:** Trụ Băng ở lại 3s làm vật cản |
 | **9** | **Xuyên Băng:** đủ 5 Tên, đòn thường xuyên 20% kháng phép | **Lộn Thêm:** trên không bắn 6 mũi, đáp trong 5 đv | **Đóng Băng:** đủ 5 Tên thì trói 0.7s (mỗi mục tiêu 8s) |
 | **12** | **Ngàn Mũi:** S1 không giới hạn số đòn trong 5s, mỗi mũi còn 40% | **Hai Lá Bùa:** S3 giữ 2 lượt, mỗi dạng 1 lượt riêng | **Rồng Quay Đầu:** mũi tên S4 tới cuối đường bay ngược lại, 50% sát thương |
 
@@ -168,16 +169,16 @@ Luôn giữ **1 lá dự phòng** khi trên 40% máu. S4 khi dưới 2 lá bùa 
 |---|---|---|---|
 | Đánh thường | Kéo dây cung băng, tên tự tụ | Vệt lam ngọc | Mũi tên băng cắm lại trên người địch, đếm được |
 | S1 | Xoay cung ngang, chân dạng | Ba vệt song song | Ba tiếng "tách" liền |
-| S2 | Ngậm mũi tên, ngắm | Tên trắng to | Địch đóng băng trong khối, nứt vỡ |
+| S2 | Lấy đà, ngậm mũi tên | Trượt một chân như trượt băng, sàn đông lại phía sau; xoay người bắn tên trắng to | Địch đóng băng trong khối, nứt vỡ |
 | S3 chạm | Vẫy tay | Cầu băng trong suốt quay | Đạn hóa bụi tuyết |
 | S3 giữ | Dậm lá bùa từ túi hồng | Trụ băng trồi, Yuki lộn vòng | Tên rơi như mưa đá |
 | S4 | Nhảy lùi, quỳ kéo cung hết cỡ | Rồng tuyết cuộn sau lưng, trăng tròn hiện; bắn: rồng bay theo tên | Khựng cực mạnh, đường băng phủ sàn 2s |
 
-**🤖 Tự chơi** — Cự ly 5.5–6.2 đv, vừa lùi vừa bắn. Chuỗi: S2 choáng → S1 → đánh thường tới 5 Tên. **Chọn dạng S3:** địch bắn đạn hoặc tôi đang bị xả từ xa thì Khiên Băng; địch cận chiến lao tới, hoặc địch gần vực, tường thì Trụ Băng. S4 tụ đầy chỉ khi địch đang choáng, dính 4–5 Tên, hoặc cách trên 7 đv và đã hết chiêu lướt; còn lại tụ 0.8–1.2s. Sau S4 lùi cho hết Suy Yếu. Cấm: S4 lướt lùi về phía vực dưới 4 đv; Trụ Băng khi địch đang có chiêu ngắt sẵn.
+**🤖 Tự chơi** — Cự ly 5.5–6.2 đv, vừa lùi vừa bắn. S2 trượt **ngang hoặc ra xa** để giữ cự ly, rồi đánh thường trên Đường Băng; địch cận chiến đuổi theo thì trượt sao cho đường băng nằm giữa hai người. Chuỗi: S2 choáng → S1 → đánh thường tới 5 Tên. **Chọn dạng S3:** địch bắn đạn hoặc tôi đang bị xả từ xa thì Khiên Băng; địch cận chiến lao tới, hoặc địch gần vực, tường thì Trụ Băng. S4 tụ đầy chỉ khi địch đang choáng, dính 4–5 Tên, hoặc cách trên 7 đv và đã hết chiêu lướt; còn lại tụ 0.8–1.2s. Sau S4 lùi cho hết Suy Yếu. Cấm: S4 lướt lùi hoặc S2 trượt về phía vực dưới 4 đv; Trụ Băng khi địch đang có chiêu ngắt sẵn.
 **🤝 Võ Đài** — Vai Sát thương. Trụ Băng để gỡ kẻ bám bạn. Xin bạn khống chế trước khi tụ S4.
-**👁 Gặp Yuki** — Dính 3–4 Tên thì lùi 4s cho rơi hết. Lá bùa dưới chân Yuki: ra khỏi 2 đv trong 1s. Rồng hiện: **bước ngang** vuông góc, hoặc choáng ngay, vì Yuki đứng yên. Vừa bắn xong là lúc áp sát: Yuki đang Suy Yếu.
+**👁 Gặp Yuki** — Dính 3–4 Tên thì lùi 4s cho rơi hết. Đừng đuổi dọc Đường Băng, đi vòng bên cạnh; sát vực mà đứng trên băng thì rất dễ rớt. S2 vừa dùng: Yuki hết đường trượt. Lá bùa dưới chân Yuki: ra khỏi 2 đv trong 1s. Rồng hiện: **bước ngang** vuông góc, hoặc choáng ngay, vì Yuki đứng yên. Vừa bắn xong là lúc áp sát: Yuki đang Suy Yếu.
 
-**Bản gốc** — Giữ đủ. **Tự bù:** tên chiêu cuối mới *(kẹp tóc mặt trăng và con rồng)*, số tầng, thời gian. "600" được hiểu là sát thương gốc ở cấp chiêu 3, tụ đầy, trúng tâm, chưa cộng SMPT.
+**Bản gốc** — Giữ đủ. **Tự bù:** tên chiêu cuối mới *(kẹp tóc mặt trăng và con rồng)*, số tầng, thời gian. S4 bản đầu là 600 ở cấp chiêu 3, tụ đầy, trúng tâm; đã tăng lên 1000 theo ý chủ dự án. Tự bù ở S2: giữ mũi tên choáng, địch bị đẩy trên băng thì trượt thêm.
 
 ---
 

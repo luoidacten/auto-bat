@@ -143,7 +143,7 @@ Mỗi 0.5s chấm điểm từng địch, ai cao hơn là mục tiêu.
 2. **Che đường đạn:** tướng có khiên trước mặt hoặc tường đứng vào giữa.
 3. **Khiên, giảm sát thương:** bấm **trước** khi đòn lớn chạm.
 4. **Hồi máu:** chỉ khi địch chưa đủ sát thương giết xuyên qua lượng hồi.
-5. **Kéo bạn đi:** Olivia S1, hoặc làm chậm kẻ đuổi.
+5. **Kéo bạn đi:** Olivia S1, Tù Và Dẫn Lối, hoặc làm chậm kẻ đuổi.
 6. **Phản công:** đánh người gây sát thương của địch để nó phải quay về.
 
 **Phép và trang bị dành cho bạn:** Kiệt Sức lên kẻ đang xả vào bạn · Lời Nguyện, Thành Lũy khi cả hai trong 5 đv · Sóng Xung Lực đẩy kẻ bám · Găng Từ Trường kéo kẻ đang đuổi bạn về phía mình.

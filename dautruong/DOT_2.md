@@ -1,7 +1,7 @@
 # ĐỢT 2 — CẬN CHIẾN THUẦN: Theron, Florian, Gideon, Koda, Borg, Death
 
 > Tài liệu ý tưởng, **không có code**. Luật chung: `THIET_KE_TONG.md`. Luật AI chung: `AI_CHIEN_DAU.md`.
-> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy. Khiên và hồi máu ghi "+5% máu tối đa" là máu tối đa của **người nhận**.
 > Cột Tài nguyên chỉ ghi "Mana" mà không có số: xạ thủ, sát thủ, đấu sĩ dùng 320 +40; pháp sư dùng 400 +48.
 > Mọi con số là khởi điểm, chưa đấu thử.
 
@@ -185,7 +185,7 @@ Máu càng thấp, da Borg càng đỏ và nét viền càng rung.
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Lưỡi Hái** | — | Đánh thường quét cung. Trúng bằng lưỡi (nửa ngoài tầm): +15% sát thương, hồi 8 +2/cấp máu. **Đòn Phép:** mỗi đòn thường thêm 12 +2/cấp +20% SMPT. Trúng bằng lưỡi liềm: ×1.3 |
+| NT | **Lưỡi Hái** | — | Đánh thường quét cung. Trúng bằng lưỡi (nửa ngoài tầm): +15% sát thương, hồi 8 +2/cấp +0.6% máu tối đa. **Đòn Phép:** mỗi đòn thường thêm 12 +2/cấp +20% SMPT. Trúng bằng lưỡi liềm: ×1.3 |
 | S1 | **Đoạt Mệnh** | 13→9 · 50 | Quăng liềm 7 đv, kéo kẻ đầu tiên về sát: 70→190 +40% SMPT |
 | S2 | **Phán Quyết** | 8→6 · 45 | Bổ trước mặt và phóng cầu hắc ám 6 đv: 80→220 +55% SMPT; +40% lên kẻ dưới 30% máu |
 | S3 | **Xoay Liềm** | 13→10 · 55 | Thả liềm xoay trong 6 đv, 2s: tổng 80→240 +45% SMPT, chậm 25%. Bấm lại: dịch tới liềm |

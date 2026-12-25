@@ -53,6 +53,12 @@ Cả ba dùng **chung** tướng, chỉ số, trang bị và sàn đấu. Làm �
 
 `1 đv` ≈ bề ngang một tướng. Sát thương **chuẩn** bỏ qua mọi giáp.
 
+### Hồi máu và khiên
+- Hồi máu và khiên từ chiêu gồm 3 phần: **số gốc + % SMPT hoặc SMVL + % máu tối đa của người nhận**. Buff cho người trâu thì được nhiều hơn.
+- Tổng khiên trên một người tối đa **50% máu tối đa** của họ. Nhiều khiên thì cái sắp hết giờ bị trừ trước.
+- **Giảm hồi máu:** lấy mức cao nhất, không cộng dồn, trần **60%** *(trừ hiệu ứng ghi "không hồi máu được")*. Áp dụng cho hồi máu và hút máu, không áp dụng cho khiên và máu lúc hồi sinh.
+- **Phá Khiên:** khiên **mới nhận** ít đi theo % ghi, và sát thương lên khiên đang có tăng theo % ghi. Lấy mức cao nhất, không cộng dồn.
+
 ## 4. Đẩy lùi, đập tường, rớt đài
 
 **Đẩy lùi chỉ đến từ chiêu.** Mỗi chiêu ghi sẵn quãng đẩy của nó, ví dụ "đẩy 2.5 đv" là đẩy đúng 2.5 đv.
@@ -87,7 +93,7 @@ Cả ba dùng **chung** tướng, chỉ số, trang bị và sàn đấu. Làm �
 - **Pha chuẩn bị 30s:** mua đồ, chọn nhánh, chọn lối đánh, chọn 3 mệnh lệnh.
 - **Pha đấu:** máu và mana đầy, hồi chiêu về 0. Riêng chiêu cuối vào hiệp còn hồi 8s.
 - **Giây 45:** sàn thu hẹp dần. Sàn có vực thì rìa vỡ từng mảng; sàn có tường thì vòng lửa khép lại (3% máu tối đa mỗi giây, chuẩn).
-- **Giây 75:** mọi sát thương +10% mỗi 3s, hồi máu −60%.
+- **Giây 75:** mọi sát thương +10% mỗi 3s, hồi máu và khiên mới −60%.
 - Cùng chết trong 0.1s: hòa hiệp, đánh lại, không cộng vàng.
 
 ### Bạn điều khiển AI bằng gì
@@ -121,8 +127,8 @@ Cả ba dùng **chung** tướng, chỉ số, trang bị và sàn đấu. Làm �
 |---|---|---|
 | 🌀 **Tốc Biến** | 60s | Dịch chuyển 4 đv; dùng được khi đang bị đẩy bay |
 | ⚓ **Neo Trọng Lực** | 40s | 1.5s không thể bị đẩy, kéo hay hất tung; dùng giữa không trung thì rơi thẳng xuống sàn nếu còn trong 2 đv quanh mép |
-| 💚 **Hồi Máu** | 60s | Hồi 12% máu tối đa, +30% tốc chạy 1s |
-| 🛡 **Lá Chắn** | 45s | Khiên 150 +25/cấp trong 2.5s |
+| 💚 **Hồi Máu** | 60s | Hồi 15% máu tối đa, +30% tốc chạy 1s |
+| 🛡 **Lá Chắn** | 45s | Khiên 150 +20/cấp +7% máu tối đa, trong 2.5s |
 | 🔥 **Thiêu Đốt** | 50s | 80 +20/cấp sát thương chuẩn trong 5s, giảm 40% hồi máu |
 | 🥀 **Kiệt Sức** | 50s | Trong 2.5s mục tiêu chậm 30% và gây ít hơn 35% sát thương |
 | ✊ **Thanh Tẩy** | 50s | Xóa khống chế, 1s kế miễn khống chế |
@@ -152,7 +158,7 @@ Hồi của phép tính xuyên hiệp: hiệp sau dùng tiếp phần còn lại
 |---|---|---|---|
 | Rìu Đồ Tể | 2900 | +35 SMVL, +300 máu | Đánh trúng: giảm 4% giáp mục tiêu, tối đa 6 lần, 6s |
 | Kiếm Song Sinh | 2900 | +35 SMVL, +15 tăng tốc chiêu | Sau khi dùng chiêu, đòn đánh kế +60% SMVL |
-| Huyết Kiếm | 3000 | +40 SMVL, +15% hút máu | Hút máu dư thành khiên, tối đa 200 |
+| Huyết Kiếm | 3000 | +40 SMVL, +15% hút máu | Hút máu dư thành khiên, tối đa 200 +4% máu tối đa |
 | Dao Găm Bóng Đêm | 2800 | +45 SMVL, +15 xuyên giáp | Đứng yên hoặc tàng hình quá 1.5s: đòn kế +70 +8/cấp |
 | Chùy Phá Thành | 2800 | +30 SMVL, +250 máu | Chiêu của bạn làm địch đập tường thì gây thêm 6% máu tối đa |
 | Lưỡi Hái Tàn Cuộc | 3000 | +45 SMVL, +10 tăng tốc chiêu | Mục tiêu dưới 35% máu: +12% sát thương |
@@ -183,7 +189,7 @@ Hồi của phép tính xuyên hiệp: hiệp sau dùng tiếp phần còn lại
 | Trái Tim Núi | 3000 | +700 máu | 5s không bị đánh: hồi 3% máu mỗi giây |
 | Áo Choàng Lửa | 2700 | +400 máu, +45 giáp | Đốt quanh người 20 +2/cấp phép mỗi giây |
 | Khiên Phù Thủy | 2700 | +350 máu, +45 kháng phép | Mỗi 25s chặn 1 chiêu |
-| Đai Bàn Thạch | 2700 | +350 máu, +30 giáp, +30 kháng phép | +20% Kháng Đẩy; bị đẩy thì nhận khiên 100 +15/cấp |
+| Đai Bàn Thạch | 2700 | +350 máu, +30 giáp, +30 kháng phép | +20% Kháng Đẩy; bị đẩy thì nhận khiên 100 +15/cấp +3% máu tối đa |
 
 ### 7.3. Trang bị kích hoạt *(mang 1 món, 2600 vàng)*
 | Món | Hồi | Chỉ số | Kích hoạt |
@@ -193,7 +199,7 @@ Hồi của phép tính xuyên hiệp: hiệp sau dùng tiếp phần còn lại
 | 🚀 **Đai Tên Lửa** | 25s | +60 SMPT, +250 máu | Lướt 3 đv, bắn 5 tia lửa hình quạt, tổng 120 +30% SMPT |
 | 🌪 **Rìu Lốc** | 12s | +35 SMVL, +300 máu | Xoay rìu 2.2 đv: 90% SMVL, hồi máu 15% máu đã mất |
 | 🧲 **Găng Từ Trường** | 30s | +350 máu, +40 giáp | Kéo mục tiêu trong 5 đv lại 2.5 đv |
-| 🕊 **Lời Nguyện** | 45s | +350 máu, +20 tăng tốc chiêu | Hồi 100 +15/cấp cho bản thân và đồng minh trong 5 đv |
+| 🕊 **Lời Nguyện** | 45s | +350 máu, +20 tăng tốc chiêu | Hồi 100 +15/cấp +7% máu tối đa cho bản thân và đồng minh trong 5 đv |
 | 🩸 **Khăn Thủy Ngân** | 45s | +35 SMVL, +40 kháng phép | Xóa mọi khống chế, kể cả áp chế |
 | 🏹 **Cung Phong Thần** | 40s | +30 SMVL, +20% chí mạng | Lướt 3 đv rồi bắn 3 mũi tên, mỗi mũi 60% SMVL |
 

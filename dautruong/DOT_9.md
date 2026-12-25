@@ -1,7 +1,7 @@
 # ĐỢT 9 — BÁM, PHẢN ĐÒN, CÔNG TRÌNH VÀ GỌI: Dracula, Batter, Tesla, Lôi Minh, Rannata, July
 
 > Tài liệu ý tưởng, **không có code**. Luật chung: `THIET_KE_TONG.md`. Luật AI chung: `AI_CHIEN_DAU.md`.
-> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy. Khiên và hồi máu ghi "+5% máu tối đa" là máu tối đa của **người nhận**.
 > Cột Tài nguyên chỉ ghi "Mana" mà không có số: xạ thủ, sát thủ, đấu sĩ dùng 320 +40; pháp sư dùng 400 +48.
 > Mọi con số là khởi điểm, chưa đấu thử.
 
@@ -110,33 +110,37 @@ Quãng đẩy của S1 lớn dần theo **số Lực**, không theo máu của a
 ---
 
 ## 4. LÔI MINH — Lôi Phong Thương
-*Ba ngọn thương, một tia sét. Bạn biết nó sẽ đi đường nào, vẫn không kịp tránh.*
+*Năm ngọn thương trên lưng. Ném đi là hiểm, thu về còn hiểm hơn.*
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Lôi Phong Thương** | — | Mỗi chiêu cắm 1 giáo đánh số 1–2–3 (12s). Đủ 3: S1 thành **Lôi Tốc** |
-| S1 | **Phi Thương** | 6→4 · 40 | Ném 7 đv: 65→185 +60% SMVL, cắm chỗ rơi. **Lôi Tốc:** báo 0.5s, hóa sét bất tử lao 3 → 2 → 1, mỗi đoạn 80→220 +60% SMVL, mỗi địch tối đa 2 đoạn |
-| S2 | **Lôi Bộ** | 12→9 · 45 | Lướt 4 đv, cắm giáo ở **điểm xuất phát**; đòn kế +40→100, chậm 30% |
-| S3 | **Thu Thương** | 10→8 · 45 | Mọi giáo bay về mình, xuyên địch 40→110 +35% SMVL mỗi giáo (tối đa 2); hoặc nếu chưa có giáo: cắm 1 giáo dưới chân, choáng 0.4s quanh 2 đv |
-| S4 | **Thiên Lôi Giáng Thế** | 100/85/70 · 100 | Biến mất 1.2s, vòng 2.5 đv bám địch, khóa 0.4s cuối: 400/575/750 +140% SMVL, choáng 0.9s; mỗi giáo đang cắm phóng sét về +10% |
+| NT | **Lôi Phong Thương Tách** | — | Mang **5 thương** trên người. Chiêu có dấu ⚡ tốn 1 thương và cắm nó xuống sân; **hết thương thì không dùng được chiêu ⚡**. Thương cắm 12s rồi tự tan về người; chạm vào là nhặt lại ngay |
+| S1 | **Lôi Tốc** *(chạm)* | **2 lượt**, mỗi lượt 8→6 · 35 | **Không tốn thương.** Đường sét hiện 0.35s, rồi hóa sét (không nhận sát thương) lao qua các thương đang cắm trong 10 đv, từ thương mới nhất về cũ nhất, tối đa 3 thương. Mỗi đoạn 70→190 +55% SMVL, mỗi địch tối đa 2 đoạn. Cần ít nhất 1 thương trên sân |
+| S1 | **Phi Thương** ⚡ *(giữ)* | *(chung lượt)* | Ném 8 đv: 65→185 +60% SMVL. Trúng tướng thì cắm **ngay sau lưng** nó, trượt thì cắm ở cuối đường |
+| S2 | **Lôi Bộ** ⚡ | 11→8 · 45 | **Có thương:** lướt 4 đv rồi đâm tới 2 đv: 70→200 +60% SMVL, chậm 30% 1s, thương cắm ở cuối đường. **Hết thương:** vẫn dùng được, chỉ lướt 4 đv |
+| S3 | **Lôi Vũ** ⚡ | 14→10 · 55 | Chọn vùng 2 đv trong 7 đv, ném thương lên trời. 0.5s sau rơi xuống: 80→220 +65% SMVL, **choáng 0.7→1s**, thương cắm giữa vùng |
+| S4 | **Thiên Lôi Giáng Thế** ⚡ | 100/85/70 · 100 | Biến mất 1.2s, vòng 2.5 đv bám địch, khóa 0.4s cuối: 400/575/750 +140% SMVL, choáng 0.9s, cắm thương tại chỗ rơi; mỗi thương đang cắm phóng sét về, +8%, tối đa +32% |
+| P | **Thu Thương** | 8 | **Mọi thương trên sân** rung và hiện đường bay 0.25s, rồi bay ngược về Lôi Minh, xuyên địch: 35 +7/cấp +30% SMVL mỗi thương. Thương thứ hai trở đi lên cùng một địch còn 50%. Về tới người là dùng lại được ngay |
 
-| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+| Cấp | Nhánh 1 *(Nhiều thương)* | Nhánh 2 *(Sấm sét)* | Nhánh 3 *(Đi săn)* |
 |---|---|---|---|
-| **3** | **Phi Nhanh:** S1 9 đv | **Thương Bền:** giáo 18s | **Lôi Khí:** +10% tốc chạy khi có 2 giáo |
-| **6** | **Lôi Ấn:** dính 2 đoạn tê liệt 0.5s | **Từ Thương:** S3 kéo địch 1.5 đv | **Thân Sét:** Lôi Bộ qua người gây 50 +8/cấp |
-| **9** | **Dư Chấn:** đường sét để điện 1.5s, chậm 40% | **Thu Hồi Khẩn:** dưới 30% máu, S2 dịch tới giáo xa nhất | **Mài Thương:** giáo gần địch 2 đv giảm 10% giáp |
-| **12** | **Tứ Thương:** 4 giáo, tối đa 3 đoạn trúng | **Lôi Thần:** Lôi Tốc chạy 2 vòng, vòng sau 50% | **Trời Phạt:** S4 kết liễu thì hồi mọi chiêu |
+| **3** | **Lục Thương:** mang 6 thương | **Lôi Khí:** +4% tốc chạy mỗi thương đang cắm, tối đa 12% | **Phi Nhanh:** Phi Thương 10 đv, bay nhanh hơn 25% |
+| **6** | **Từ Thương:** Thu Thương kéo địch trúng 1.5 đv theo hướng bay | **Lôi Ấn:** dính 2 đoạn Lôi Tốc thì tê liệt 0.5s | **Mài Thương:** địch cách thương cắm 2 đv bị −10% giáp |
+| **9** | **Thất Thương:** thêm 1 thương; nhặt thương hồi 1s cho Thu Thương | **Dư Chấn:** đường Lôi Tốc để điện 1.5s, chậm 40% | **Thu Hồi Khẩn:** dưới 30% máu, S2 dịch tới thương xa nhất |
+| **12** | **Vạn Thương Quy Tông:** thêm 1 thương; Thu Thương về tới người thì phóng tiếp một vòng quanh 4 đv, 60% sát thương | **Lôi Thần:** Lôi Tốc đi qua tối đa 5 thương, mỗi địch tối đa 3 đoạn | **Trời Phạt:** S4 kết liễu thì mọi thương về người và hồi mọi chiêu |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
-| S1 | Ngả người | Thương vàng | Cắm rung, số 1–2–3 sáng trên cán |
-| Lôi Tốc | Đường sét mờ nối 3 giáo 0.5s | Người thành tia gấp khúc | Khựng ở mỗi góc, vết cháy hình chữ Z |
-| S2 | Nhún | Vệt điện | Giáo ở lại |
-| S3 | Mở tay | Giáo bay về "vút vút" | |
+| Số thương | 5 thương xòe quạt sau lưng, vơi từng cây | | Hết thương: lưng trống, tay không |
+| S1 chạm | Đường sét mờ nối các thương 0.35s | Người thành tia gấp khúc | Khựng ở mỗi góc, vết cháy gấp khúc |
+| S1 giữ | Ngả người, tay kéo ra sau | Thương vàng vút đi | Xuyên qua, cắm rung sau lưng địch |
+| S2 | Nhún | Vệt điện, mũi thương đâm tới | Thương ở lại, người lướt qua |
+| S3 | Ném thẳng lên trời, vòng vàng hiện | Bóng thương to dần trong vòng | Thương cắm "ẦM", sét lan theo vòng |
+| P | Mở tay, mọi thương rung, đường bay sáng 0.25s | Thương nhổ khỏi đất bay ngược "vút vút" | Xòe lại thành quạt sau lưng |
 | S4 | Nhảy, sân tối, mây cuộn | Một cột sét vàng | Trắng màn, sàn nứt |
 
-**🤖 Tự chơi** — Cắm giáo để **đoạn nối đi qua chỗ địch**: S1 cắm sau lưng địch, S2 để giáo bên này, S3 cắm giáo thứ ba. Chỉ kích Lôi Tốc khi ít nhất 1 đoạn đi qua địch. S4 khi địch vừa dùng chiêu lướt. Cấm: S3 thu giáo khi đã có đủ 3 mà Lôi Tốc sắp hồi.
-**👁 Gặp Lôi Minh** — Nhìn số giáo. Có 2 giáo: đứng **ngoài đường nối**. Vòng S4: chạy đều, đổi hướng ở 0.4s cuối. Giáo hết hạn sau 12s, hãy câu giờ.
+**🤖 Tự chơi** — Luôn **giữ lại 1 thương** cho S3 hoặc S2, trừ khi đủ giết. Cắm thương sao cho **địch nằm giữa thương và mình**. Chuỗi chính: S3 choáng → S2 đâm → giữ S1 ném ra sau lưng địch → P thu về xuyên người địch → chạm S1 nếu còn thương cắm. Lôi Tốc trước rồi mới Thu Thương, vì thu xong thì không còn gì để lao tới. Bị dí: chạm S1 tới thương ở xa. Thương trên người còn 0–1 và P sẵn sàng: P ngay khi đường bay cắt qua địch. S4 khi địch vừa dùng chiêu lướt. Cấm: P khi không thương nào bay qua địch mà trên người còn từ 3 thương.
+**👁 Gặp Lôi Minh** — **Đếm thương trên lưng.** Hết thương và P vừa dùng: 8s tới Lôi Minh chỉ còn đánh thường, lao vào. Thương cắm sau lưng bạn nghĩa là sắp bị xuyên: **đừng đứng trên đường nối giữa thương và Lôi Minh**. Thương rung 0.25s: bước ngang. Đứng cạnh thương cắm để Lôi Minh khó nhặt. Vòng S3: ra khỏi 2 đv trong 0.5s. Vòng S4: chạy đều, đổi hướng ở 0.4s cuối.
 
 ---
 

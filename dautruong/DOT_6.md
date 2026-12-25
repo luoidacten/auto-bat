@@ -1,19 +1,19 @@
 # ĐỢT 6 — PHÉP VÀ THÁNH ĐƯỜNG: Lyra, Diệp Thanh Phong, Bạch Diệp, Dr. Caelus, Justus, Olivia
 
 > Tài liệu ý tưởng, **không có code**. Luật chung: `THIET_KE_TONG.md`. Luật AI chung: `AI_CHIEN_DAU.md`.
-> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy. Khiên và hồi máu ghi "+5% máu tối đa" là máu tối đa của **người nhận**.
 > Cột Tài nguyên chỉ ghi "Mana" mà không có số: xạ thủ, sát thủ, đấu sĩ dùng 320 +40; pháp sư dùng 400 +48.
 > Mọi con số là khởi điểm, chưa đấu thử.
 > Tướng có hiệu ứng cho đồng minh (Justus, Olivia, Lyra): khi Solo thì tự dùng cho mình; khi Võ Đài thì chia theo luật ghi ở từng chiêu.
 
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Lyra** | SP Buff | 1400 +162 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.5 | Mana 420 +50 | `#4ab8e8` |
+| **Lyra** | SP Buff | 1260 +142 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.5 | Mana 420 +50 | `#4ab8e8` |
 | **Thanh Phong** | Sát Thủ PT | 1420 +163 | 54 +2.9 | 26 +3.7 | 31 +1.6 | 0.68 +2% | 3.45 | 4.8 | Thước Gió | `#7ad0b0` |
 | **Bạch Diệp** | Pháp Sư Dồn Dame | 1380 +160 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.72 +2.2% | 3.45 | 4.8 | Mana 420 +50 | `#bfe8ff` |
 | **Dr. Caelus** | Pháp Sư Dồn Dame | 1380 +160 | 52 +2.8 | 24 +3.6 | 31 +1.5 | 0.62 +1.5% | 3.35 | 5.8 | Mana 420 +50 | `#4ad0ff` |
-| **Justus** | SP Buff | 1500 +170 | 54 +2.9 | 30 +3.9 | 34 +2.0 | 0.63 +1.5% | 3.35 | 5.0 | Đức Tin 100 | `#f0d27a` |
-| **Olivia** | SP Buff | 1450 +165 | 52 +2.8 | 27 +3.8 | 32 +1.8 | 0.63 +1.5% | 3.35 | 5.5 | Mana 400 +48 | `#ffe9a0` |
+| **Justus** | SP Buff | 1320 +148 | 54 +2.9 | 30 +3.9 | 34 +2.0 | 0.63 +1.5% | 3.35 | 5.0 | Đức Tin 100 | `#f0d27a` |
+| **Olivia** | SP Buff | 1250 +140 | 52 +2.8 | 27 +3.8 | 32 +1.8 | 0.63 +1.5% | 3.35 | 5.5 | Mana 400 +48 | `#ffe9a0` |
 
 ---
 
@@ -25,12 +25,12 @@
 | NT | **Thủy Triều** | — | Đòn thường chậm 12% 1s. Chiêu trúng gắn 1 tầng (4s); đủ 3 tầng: trói 0.75s (mỗi mục tiêu 6s). **Đòn Phép:** mỗi đòn thường thêm 6 +1/cấp +12% SMPT. Địch có 2 tầng Thủy Triều: ×1.5 |
 | S1 | **Bong Bóng Nước** | 6→4 · 50 | 8 đv: 70→210 +55% SMPT, chậm 25%. Mục tiêu đang bị chậm bởi **chiêu**: choáng 0.7s (mỗi 6s) |
 | S2 | **Sóng Dâng** | 11→8 · 60 | Sóng 7 đv rộng 1.4: 60→180 +45% SMPT, **đẩy 1.5→3 đv** theo hướng sóng |
-| S3 | **Dòng Chảy** | 14→10 · 60 | Khiên 80→240 +40% SMPT 2.5s, +30% tốc chạy 2s. Võ Đài: thêm cho đồng minh thấp máu nhất |
+| S3 | **Dòng Chảy** | 14→10 · 60 | Khiên 90→260 +45% SMPT +8% máu tối đa, 2.5s, +30% tốc chạy 2s. Võ Đài: thêm cho đồng minh thấp máu nhất |
 | S4 | **Đại Hồng Thủy** | 100/85/70 · 100 | Báo 0.8s, điểm trong 9 đv, 3.5 đv: 280/420/560 +90% SMPT, hất tung 0.8s; vực xoáy 4s chậm 35%, hút nhẹ, mỗi giây 1 tầng |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
-| **3** | **Bật Nảy:** S1 nảy lại mục tiêu sau 0.6s, 35% sát thương | **Tốc Hành:** đòn trúng +4% tốc chạy, tối đa 3 | **Mạch Ngầm:** S3 hồi thêm 8% máu đã mất |
+| **3** | **Bật Nảy:** S1 nảy lại mục tiêu sau 0.6s, 35% sát thương | **Tốc Hành:** đòn trúng +4% tốc chạy, tối đa 3 | **Mạch Ngầm:** S3 hồi thêm 4% máu tối đa và 8% máu đã mất |
 | **6** | **Cắt Góc:** S2 rộng 2.6 đv | **Chắn Lối:** khiên S3 vỡ để 3 bẫy trói 0.6s | **Giữ Chân:** trói 3 tầng dài 1.1s |
 | **9** | **Xuyên Phá:** S2 làm đập tường choáng thêm 0.5s | **Niệm Chú:** đang niệm S4 có khiên 20% máu | **Tử Địa:** vực xoáy cấm lướt |
 | **12** | **Thủy Trụ:** S4 thêm 4 cột nước quanh Lyra, **đẩy 2 đv** kẻ áp sát | **Đại Dương:** S4 rộng 5 đv | **Nước Mắt:** đòn chí tử vào bong bóng 2s rồi hồi 25% máu (1 lần mỗi trận) |
@@ -62,7 +62,7 @@
 | | | 60→180 +45% SMPT, quanh 3 đv | như bên | như bên |
 | S3 **Mê Tung** | 14→10 | Vùng 3.5 đv 3s, chậm 35%, địch trong vùng giảm tầm nhìn | Lướt 4 đv, tàng hình 1s | Lướt 5 đv, sét gió 80→220 +60% SMPT |
 | S4 **Gió Đưa Giấc** | 100/85/70 | Vùng 4 đv 5s: chậm 40%; ở trong 1.8s thì ngủ 1.2s; đòn đánh thức +40%. 200/300/400 +70% SMPT chia đều | như bên | như bên |
-| P **Nghịch Chuyển** | 14 | Nhảy sang Nghịch, lướt tới 3 đv | Xóa khống chế, **đẩy 1.5 đv** | Về Thuận, lướt lùi 3 đv, khiên 80 +12/cấp |
+| P **Nghịch Chuyển** | 14 | Nhảy sang Nghịch, lướt tới 3 đv | Xóa khống chế, **đẩy 1.5 đv** | Về Thuận, lướt lùi 3 đv, khiên 80 +12/cấp +5% máu tối đa |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -92,7 +92,7 @@
 | NT | **Vạn Kiếm** | — | Mỗi 4 đòn thường trúng hoặc mỗi chiêu trúng: +1 Kiếm (tối đa 20 trong hiệp). Mỗi Kiếm +1.5% sát thương phép. Ngoài giao tranh 5s mất 1 mỗi giây. **Đòn Phép:** Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT |
 | S1 | **Loạn Trảm** | 0.6 · 25, tăng +20 mỗi lần liên tiếp trong 2s | Bắn 1/2/3/4 kiếm tùy lần liên tiếp, 7.5 đv, mỗi kiếm 20→48 +14% SMPT, kiếm sau cùng mục tiêu 60% |
 | S2 | **Kiếm Trận** | 12→9 · 60 | Vùng 3 đv trong 8 đv, 3s: tổng 90→270 +70% SMPT, chậm 25% |
-| S3 | **Kiếm Hộ Pháp** | 15→11 · 50 | Lướt lùi 4 đv; khiên 50→150 +6 mỗi Kiếm, 2.5s |
+| S3 | **Kiếm Hộ Pháp** | 15→11 · 50 | Lướt lùi 4 đv; khiên 50→150 +6 mỗi Kiếm +4% máu tối đa, 2.5s |
 | S4 | **Thiên Kiếm Trận** | 100/85/70 · 100 | Báo 0.7s, vùng 4 đv: mọi Kiếm rơi, 200/300/400 +60% SMPT, +2.5% mỗi Kiếm, choáng 0.7s. **Mất nửa số Kiếm** |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
@@ -153,9 +153,9 @@
 |---|---|---|---|
 | NT | **Ý Chí Kiên Định** | 25 | Đức Tin tự hồi 4/giây. Chặn chiêu đầu tiên trúng mình, rồi chậm 35% quanh 3.5 đv 1.5s. **Đòn Phép:** mỗi đòn thường thêm 6 +1/cấp +12% SMPT. Địch đứng trong S4: ×1.5 |
 | S1 | **Kiếm Trừng Phạt** | 8→6 · 20 | Đánh dấu địch trong 7 đv, 0.5s sau kiếm rơi 1.5 đv: 75→215 +55% SMPT, choáng 0.6s |
-| S2 | **Thánh Quang Hộ Thể** | 15→11 · 25 | Khiên 90→250 +40% SMPT 3s, xóa khống chế. Khiên bị phá sớm: hoàn 20 Đức Tin. Võ Đài: cả đồng minh trong 5 đv, 60% |
+| S2 | **Thánh Quang Hộ Thể** | 15→11 · 25 | Khiên 100→270 +45% SMPT +9% máu tối đa, 3s, xóa khống chế. Khiên bị phá sớm: hoàn 20 Đức Tin. Võ Đài: cả đồng minh trong 5 đv, 60% |
 | S3 | **Tia Phán Quyết** | 11→8 · 10 + 8/giây | Chiếu 8 đv tối đa 3s, đi chậm 30%: mỗi 0.5s 22→62 +16% SMPT, mỗi nhịp trúng liên tiếp +10% |
-| S4 | **Trận Địa Thanh Tẩy** | 100/85/70 · 40 | Pháp trận 5 đv 5s: tổng 250/375/500 +90% SMPT, −20% kháng phép; mỗi 1.5s Justus và đồng minh nhận khiên 5% máu |
+| S4 | **Trận Địa Thanh Tẩy** | 100/85/70 · 40 | Pháp trận 5 đv 5s: tổng 250/375/500 +90% SMPT, −20% kháng phép; mỗi 1.5s Justus và đồng minh nhận khiên 7% máu tối đa |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -178,15 +178,15 @@
 ---
 
 ## 6. OLIVIA — Nữ tu ban phước
-*Solo thì lì, có đồng đội thì gần như không chết.*
+*Người mỏng, phép dày. Muốn thắng phải cắt được dòng máu.*
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Thánh Ý** | 15 | Tự nhận khiên phép 60 +10/cấp. **Đòn Phép:** đòn thường là tia sáng, thêm 25% SMPT. Mỗi 3 đòn trúng: hồi 1.5% máu |
-| S1 | **Dây Dẫn Thánh Linh** | 12→9 · 55 | Lên địch 7 đv: 75→215 +55% SMPT, trói 0.9→1.3s. Lên đồng minh: hồi 60→180 +35% SMPT và kéo về cạnh |
-| S2 | **Thánh Hộ Thể** | 14→10 · 60 | Khiên 60→180 +35% SMPT, cộng 10% máu đã mất, 3s; vỡ hoặc hết giờ nổ 2.5 đv 50→150 +35% SMPT. Võ Đài: cả đồng minh trong 5 đv |
-| S3 | **Thánh Lễ** | 13→10 · 60 | Vùng 3.5 đv 4s: hồi 1→1.8% máu mỗi giây, +15% sát thương; địch bên trong **mất khiên và tăng tốc**, nhận 80→240 +60% SMPT |
-| S4 | **Ban Phước** | 110/95/80 · 100 | Hồi 200/300/400 +60% SMPT (+40% nếu dưới 40% máu), +30% tốc chạy 3s, không thể cản phá 1.5s. Võ Đài: cả đội |
+| NT | **Thánh Ý** | 15 | Tự nhận khiên phép 60 +10/cấp +5% máu tối đa. **Đòn Phép:** đòn thường là tia sáng, thêm 25% SMPT. Mỗi 3 đòn trúng: hồi 2.5% máu tối đa. **Ân Huệ Tràn:** phần hồi máu dư thành khiên 3s, tối đa 12% máu tối đa |
+| S1 | **Dây Dẫn Thánh Linh** | 12→9 · 55 | Lên địch 7 đv: 75→215 +55% SMPT, trói 0.9→1.3s, và **Olivia hồi một nửa** lượng hồi bên. Lên đồng minh: hồi 80→220 +45% SMPT +6% máu tối đa và kéo về cạnh |
+| S2 | **Thánh Hộ Thể** | 14→10 · 60 | Khiên 80→220 +45% SMPT +8% máu tối đa, cộng 10% máu đã mất, 3s; vỡ hoặc hết giờ nổ 2.5 đv 50→150 +35% SMPT, **cộng 25% lượng khiên đã đỡ**. Võ Đài: cả đồng minh trong 5 đv |
+| S3 | **Thánh Lễ** | 13→10 · 60 | Vùng 3.5 đv 4s: hồi 2→3.2% máu tối đa mỗi giây, +15% sát thương; địch bên trong **mất khiên và tăng tốc**, nhận 80→240 +60% SMPT |
+| S4 | **Ban Phước** | 110/95/80 · 100 | Hồi 220/330/440 +65% SMPT +12/15/18% máu tối đa (tổng +30% nếu dưới 40% máu), +30% tốc chạy 3s, không thể cản phá 1.5s. Võ Đài: cả đội |
 | P | **Ý Chí Thần Quan** | 20 | Cầu nguyện tối đa 2.5s: mỗi giây hồi 4% máu, 8% mana. Bị tướng đánh là ngắt |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
@@ -204,5 +204,5 @@
 | S3 | Rung chuông | Thảm nến tròn mọc | Khiên địch bong như giấy |
 | S4 | 0.4s, cánh sáng mở | Cột sáng ấm | Mưa lông vũ |
 
-**🤖 Tự chơi** — Cự ly 5 đv, đánh **trong vùng S3 của mình**. Chuỗi: S1 trói → S3 đặt giữa hai người → đánh thường. S2 khi dưới 70% và địch xả chuỗi. P chỉ khi địch ở xa trên 8 đv hoặc bị trói. S4 khi dưới 40%, không chờ dưới 15%. Võ Đài: đứng sau đồng đội 3 đv, ưu tiên cứu.
-**👁 Gặp Olivia** — Mang Thiêu Đốt hoặc giảm hồi máu. Kéo giao tranh **ra ngoài thảm nến**. Thấy quỳ cầu nguyện: ngắt ngay bằng bất cứ đòn gì. Võ Đài: giết Olivia trước.
+**🤖 Tự chơi** — Cự ly 5 đv, đánh **trong vùng S3 của mình**. Chuỗi: S1 trói → S3 đặt giữa hai người → đánh thường. S2 khi dưới 70% và địch xả chuỗi, đứng gần để vụ nổ trúng địch. S1 lên địch cũng là chiêu hồi máu, đừng để dành. P chỉ khi địch ở xa trên 8 đv hoặc bị trói. S4 khi dưới 40%, không chờ dưới 15%. Võ Đài: đứng sau đồng đội 3 đv, ưu tiên cứu.
+**👁 Gặp Olivia** — Olivia **máu gốc thấp**, sống nhờ hồi và khiên: mang Thiêu Đốt, đồ giảm hồi máu hoặc phá khiên. Dồn sát thương lúc S2 và S4 vừa dùng xong. Kéo giao tranh **ra ngoài thảm nến**. Thấy quỳ cầu nguyện: ngắt ngay bằng bất cứ đòn gì. Võ Đài: giết Olivia trước.

@@ -33,7 +33,7 @@ Mana hồi 6 mỗi giây.
 |---|---|---|---|
 | **3** | **Phản Xạ Binh Nghiệp:** khiên đỡ được đòn thì S1, S2 giảm 1s hồi | **Xung Kích:** +20% tốc chạy khi tiến về phía địch | **Khiên Gai:** đang giơ khiên thì phản 40% sát thương đã chặn |
 | **6** | **Khiên Húc Phá Trận:** S1 thành lướt húc 4 đv, đẩy 1.6 đv | **Khiên Phản Kích:** cú húc cộng 30% sát thương đã chặn | **Hộ Vệ:** đồng minh sau lưng 3 đv nhận ít hơn 15% sát thương |
-| **9** | **Áp Chế Tuyệt Đối:** cú húc đẩy thêm 1.5 đv, đập tường thì câm lặng thêm 1.5s | **Bất Khuất:** dưới 25% máu nhận khiên 150 +20/cấp (hồi 45s) | **Chiến Ý:** trong chiêu cuối, đòn đánh choáng 0.4s (mỗi 1.5s) |
+| **9** | **Áp Chế Tuyệt Đối:** cú húc đẩy thêm 1.5 đv, đập tường thì câm lặng thêm 1.5s | **Bất Khuất:** dưới 25% máu nhận khiên 150 +20/cấp +6% máu tối đa (hồi 45s) | **Chiến Ý:** trong chiêu cuối, đòn đánh choáng 0.4s (mỗi 1.5s) |
 | **12** | **Địa Chấn:** chiêu phụ nện khiên, vết nứt 4.5 đv hất tung 0.75s | **Đấu Sĩ Trảm Sát:** vứt khiên, kiếm hai tay: +25% tốc đánh, +15% sát thương; S3 thành lướt chém 4 đv, mất giảm sát thương | **Ý Chí Bất Diệt:** đòn chí tử thì giữ 1 máu, miễn sát thương 1s (1 lần mỗi hiệp) |
 
 **Hoạt ảnh**

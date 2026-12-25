@@ -1,7 +1,7 @@
 # ĐỢT 5 — ẢO THUẬT VÀ LỪA LỌC: Alice, Mirage, Luca, Dahlia, Joker, Kip
 
 > Tài liệu ý tưởng, **không có code**. Luật chung: `THIET_KE_TONG.md`. Luật AI chung: `AI_CHIEN_DAU.md`.
-> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy. Khiên và hồi máu ghi "+5% máu tối đa" là máu tối đa của **người nhận**.
 > Cột Tài nguyên chỉ ghi "Mana" mà không có số: xạ thủ, sát thủ, đấu sĩ dùng 320 +40; pháp sư dùng 400 +48.
 > Mọi con số là khởi điểm, chưa đấu thử.
 > **Luật ảo ảnh chung:** ảo ảnh trông giống hệt bản thật với phe địch; phe mình thấy mờ 60%. Ảo ảnh không bao giờ có thanh hồi chiêu, và **bóng dưới chân nhạt hơn**: đó là dấu để người xem tinh mắt và AI Khó nhận ra. AI Dễ và Vừa bị lừa theo tỉ lệ 70% và 45%.
@@ -22,19 +22,30 @@
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Náo Nhiệt** | — | Đòn thường trúng +6 Náo Nhiệt; ảo ảnh bị phá +25 và nổ 1.8 đv: 40 +8/cấp +25% SMPT. **Đòn Phép:** mỗi đòn thường thêm 8 +1/cấp +12% SMPT. Đánh từ sau lưng: ×2.5 |
-| S1 | **Phi Dao** | 7→5 · 45 | Dao 7 đv: 70→210 +55% SMPT. Có 15 Náo Nhiệt: thành 6 dao quạt, trúng nhiều chỉ thêm 30% mỗi dao |
-| S2 | **Lướt Đâm** | 12→9 · 50 | Lướt 4 đv: 70→190 +50% SMPT, từ sau lưng ×1.4. Có 25 Náo Nhiệt: tàng hình 1.2s, để lại ảo ảnh |
-| S3 | **Ảo Ảnh** | 14→10 · 55 | Tạo ảo ảnh chạy về phía địch 8s (máu 25%). Có 50 Náo Nhiệt: **đổi chỗ với địch** trong 7 đv, 4 ảo ảnh vây nó, chậm 30% |
-| S4 | **Rực Rỡ, Vui Nào!** | 100/85/70 · 100 | Hộp Ảo Thuật rơi trúng địch trong 7 đv sau 0.5s: nhốt 1.2s, kiếm đâm 300/450/600 +90% SMPT. Alice hiện ở **sau lưng hộp**, tàng hình 1s |
+| NT | **Náo Nhiệt** | — | Thanh 0–100. Đòn thường trúng +6 Náo Nhiệt; ảo ảnh bị phá +25 và nổ 1.8 đv: 40 +8/cấp +25% SMPT. **Đòn Phép:** mỗi đòn thường thêm 8 +1/cấp +12% SMPT. Đánh từ sau lưng: ×2.5 |
+| S1 | **Phi Dao** | 7→5 · 45 | Dao 7 đv: 70→210 +55% SMPT. Có 15 Náo Nhiệt: **tỏa 360°** 8/10/12/14/16 dao, mỗi dao 60% sát thương, một địch trúng tối đa 2 dao |
+| S2 | **Lướt Đâm** | 12→9 · 50 | Lướt 4 đv: 70→190 +50% SMPT, từ sau lưng ×1.4. Có 25 Náo Nhiệt: tàng hình 1.2s, để lại ảo ảnh; đâm từ sau lưng ×1.7 và **choáng 0.6s** |
+| S3 | **Ảo Ảnh** | 14→10 · 55 | Tạo ảo ảnh chạy về phía địch 8s (máu 25%), Alice tàng hình 1s và lướt nhẹ 2 đv. Có 50 Náo Nhiệt: **đổi chỗ với địch** trong 7 đv, 4→7 ảo ảnh vây nó, chậm 30%, 2s sau chúng chạy loạn; Alice tàng hình 1.5s |
+| S4 | **Rực Rỡ, Vui Nào!** | 100/85/70 · 100 | **Ba tiết mục, mỗi lần dùng ra một** (bảng dưới). AI tự chọn theo tình huống; người chơi chọn sẵn được một tiết mục trước hiệp |
 | P | **Tẩu Thoát** | 14 | Đổi chỗ với ảo ảnh xa địch nhất |
+
+### S4 — Rực Rỡ, Vui Nào!: ba tiết mục
+| Tiết mục | AI chọn khi | Tác dụng |
+|---|---|---|
+| 🎪 **Chương Trình Thoát Hiểm** | Dưới 40% máu và có địch trong 6 đv | 6/8/10 Alice chạy tán loạn 4s, Alice thật **tàng hình 3s**, +50% tốc chạy. +40 +8/cấp SMPT trong 5s |
+| 🎁 **Hộp Mạo Hiểm** | Bị áp sát hoặc có địch trong 6.5 đv | Ném dao đánh dấu địch, rồi **tự chui vào hộp 1.5s**. **Địch đánh trúng hộp:** đổi chỗ, địch bị nhốt thay, nhận gấp đôi sát thương đòn đó (tối đa 250/375/500 +80% SMPT), **đẩy 2.5 đv**, choáng 1s. **Không ai đánh:** Alice hiện sau lưng kẻ bị đánh dấu, kiếm đâm 300/450/600 +90% SMPT, choáng 1.2s |
+| 🃏 **Vạn Biến** | Từ 2 chiêu đang hồi và địch còn trên 50% máu | **Mọi chiêu hồi ngay**, Náo Nhiệt tràn lên **200**. Trong 5/7/9s: +40 +8/cấp SMPT; ảo ảnh nổ mạnh hơn 50%, choáng 0.5s (mỗi địch 3s); mỗi lần Alice dùng S1 hoặc S2, **mọi ảo ảnh làm theo** với 30% sát thương |
+
+- Hộp: chỉ **đòn đơn** của tướng tính là trúng hộp; vùng cháy, độc, vật triệu hồi thì không. Alice trong hộp không nhận sát thương, không bị đẩy.
+- Đổi chỗ luôn đặt cả hai lên sàn. Kẻ bị nhốt vẫn bị đẩy xuống vực được.
+- Hết Vạn Biến, Náo Nhiệt trên 100 mất phần dư.
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
 | **3** | **Khán Giả:** ảo ảnh bị phá +35 | **Sắc Lẹm:** S1 xa, nhanh hơn 25% | **Bền Bỉ:** ảo ảnh máu +50% |
 | **6** | **Bẫy Hoa Lửa:** ảo ảnh nổ mạnh +40%, choáng 0.4s | **Khói Ảo Thuật:** đổi chỗ thả khói chậm 40% | **Hoán Vị:** S1 trúng, dùng lại để hiện chỗ dao |
 | **9** | **Bồ Câu:** S2 thả đàn chim câm lặng 0.8s | **Phản Kích:** ảo ảnh bị phá đâm trả một nhát | **Chân Thực:** ảo ảnh đánh 30% sát thương |
-| **12** | **Phân Thân:** giữ 3 ảo ảnh, P hồi 6s | **Nụ Cười:** ảo ảnh nổ trúng giảm 8s hồi S4 | **Thoát Hiểm:** đòn chí tử thì đổi mạng với 1 ảo ảnh đang sống, còn 10% máu (1 lần mỗi hiệp) |
+| **12** | **Phân Thân:** giữ 3 ảo ảnh, P hồi 6s | **Nụ Cười:** ảo ảnh nổ trúng giảm 8s hồi S4 | **Đổi Mạng:** đòn chí tử thì đổi mạng với 1 ảo ảnh đang sống, còn 10% máu (1 lần mỗi hiệp) |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
@@ -42,10 +53,12 @@
 | S2 | Nhún chào | Áo choàng quét qua | Từ sau lưng: hoa giấy đỏ |
 | S3 | Mũ úp xuống sàn | Alice thứ hai bước ra | Đổi chỗ: hai người thành hai làn khói đổi màu |
 | Ảo ảnh vỡ | — | Phồng như bóng bay | "Bụp", chữ "BỊ LỪA RỒI!" |
-| S4 | 0.5s, trống dồn, đèn rọi vào địch | Hộp rơi, kiếm cắm từng thanh | Nắp bật, pháo giấy, khựng cực mạnh |
+| S4 Thoát Hiểm | Búng tay, pháo khói | Mười Alice túa ra từ một chiếc mũ | Mỗi người chạy một kiểu ngốc nghếch |
+| S4 Hộp | 0.3s, trống dồn, dao dính ruy băng vào địch | Hộp sọc tím sập quanh Alice, lắc lư mời gọi | Bị đánh: nắp bật, địch ở trong. Không ai đánh: hộp rỗng, kiếm cắm từ sau lưng, pháo giấy |
+| S4 Vạn Biến | Tung cả bộ bài lên trời | Đèn sân khấu đủ màu, thanh Náo Nhiệt phát sáng tràn ra ngoài | Mọi ảo ảnh cùng vung tay một nhịp |
 
-**🤖 Tự chơi** — Cự ly 5 đv, **luôn có 1 ảo ảnh** trên sân. Chuỗi: S3 → chờ địch quay sang ảo ảnh → S2 sau lưng → S1. Đủ 50 Náo Nhiệt và địch đứng ở vị trí tốt hơn mình (giữa sân) còn mình sát mép: **đổi chỗ**. S4 khi địch hết chiêu lướt. P là *Thoát*. Cấm: P khi ảo ảnh đứng gần địch hơn mình.
-**👁 Gặp Alice** — Không đánh cận chiến vào ảo ảnh; phá từ xa. Đánh kẻ **đang ra chiêu**. Nghe trống S4 thì lướt ngay. Thanh Náo Nhiệt trên 50: đừng đứng giữa sân trong khi Alice ở mép.
+**🤖 Tự chơi** — Cự ly 5 đv, **luôn có 1 ảo ảnh** trên sân. Chuỗi: S3 → chờ địch quay sang ảo ảnh → S2 sau lưng → S1. Đủ 50 Náo Nhiệt và địch đứng ở vị trí tốt hơn mình (giữa sân) còn mình sát mép: **đổi chỗ**. **S4 theo bảng trên.** Thích nhất là Hộp ngay lúc địch cận chiến **đang vung đòn lớn**. Vạn Biến chỉ khi đã xả ít nhất 2 chiêu và có từ 1 ảo ảnh trên sân; dùng xong thì S3 → S1 → S2 liền tay. P là *Thoát*. Cấm: P khi ảo ảnh đứng gần địch hơn mình.
+**👁 Gặp Alice** — Không đánh cận chiến vào ảo ảnh; phá từ xa. Đánh kẻ **đang ra chiêu**. **Thấy hộp sọc tím: đừng đánh vào**, đừng đứng quay lưng ra vực; cứ 1.5s thì lướt hoặc bật khiên vì Alice sẽ hiện sau lưng kẻ có ruy băng. Có thể ném đòn yếu nhất vào hộp để lĩnh ít sát thương trả lại. Đèn sân khấu bật (Vạn Biến): lùi và phá ảo ảnh từ xa. Thanh Náo Nhiệt trên 50: đừng đứng giữa sân trong khi Alice ở mép.
 
 ---
 
@@ -89,7 +102,7 @@
 | S1 | **Sân Khấu Mở Ra** | 16→12 · 50 | Vùng 5 đv 5s. Trong vùng, S1 thành **Bước Nhảy**: 25 mana, hồi 1.2s, lướt 2.5 đv, 35→95 +25% SMPT |
 | S2 | **Rọi Vào Tôi!** | 14→10 · 45 | Tạo dáng 1.2s: đòn đầu tiên bị vô hiệu, Luca hiện sau lưng kẻ đánh, câm lặng 1s, 70→190 +50% SMPT |
 | S3 | **Hoán Vị Ảnh Hồng** | 12→9 · 50 | Để đóa hồng 5s rồi lao 4.5 đv: 70→190 +50% SMPT, choáng 0.6s. Bấm lại: về đóa hồng |
-| S4 | **Cải Trang Tuyệt Đỉnh** | 90/75/60 | Cần 100 Náo Nhiệt, tiêu hết. Lá bài 8 đv: 150/250/350 +60% SMPT; hóa thành nạn nhân **10s**: dùng S1–S3 của nó ở cấp S4 tương ứng (3/4/5), sát thương theo chỉ số cao hơn của Luca |
+| S4 | **Cải Trang Tuyệt Đỉnh** | 90/75/60 | Cần 100 Náo Nhiệt, tiêu hết. Lá bài 8 đv: 150/250/350 +60% SMPT; hóa thành nạn nhân **16/20/24s**: dùng S1–S3 của nó ở cấp S4 tương ứng (3/4/5), sát thương theo chỉ số cao hơn của Luca. **2s đầu bấm lại: đổi chỗ với nạn nhân.** Hồi chiêu S4 bắt đầu khi hết cải trang |
 | P | **Đổi Bộ Chiêu** | 1 | Chỉ khi cải trang: lật giữa hai bộ chiêu |
 
 Nạn nhân có nhiều dạng (Galo, Victoria, Chrono & Neo, Tsukiyo): lấy bộ chiêu của dạng đang dùng lúc trúng bài. Phù thủy thì lấy bộ **thiếu nữ**. Không sao chép robot, Oktava hay lính.
@@ -98,7 +111,7 @@ Nạn nhân có nhiều dạng (Galo, Victoria, Chrono & Neo, Tsukiyo): lấy b�
 |---|---|---|---|
 | **3** | **Cuồng Nhiệt:** đòn thường +8 | **Vạt Áo:** S2 thành công +30% tốc chạy 2s | **Gai Góc:** Bước Nhảy gây chảy máu |
 | **6** | **Chói Mắt:** S2 thành công làm mù 1s | **Hồng Vĩnh Cửu:** đóa hồng 8s | **Bão Tố:** mỗi Bước Nhảy liên tiếp +10%, tối đa 3 |
-| **9** | **Mở Rộng:** sân khấu 6.5 đv | **Lật Tẩy:** bắt đầu cải trang choáng nạn nhân 0.7s | **Nổ Tung:** về đóa hồng để vụ nổ 60 +10/cấp |
+| **9** | **Mở Rộng:** sân khấu 6.5 đv | **Lật Tẩy:** đổi chỗ bằng S4 thì choáng nạn nhân 0.8s | **Nổ Tung:** về đóa hồng để vụ nổ 60 +10/cấp |
 | **12** | **Đạo Diễn:** được dùng **1 lần chiêu cuối** của nạn nhân, 60% sức mạnh | **Tử Thần:** Bước Nhảy miễn phí mana | **Đào Thoát:** dưới 10% máu tàng hình 1.2s, lùi 4 đv (1 lần mỗi hiệp) |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
@@ -108,8 +121,8 @@ Nạn nhân có nhiều dạng (Galo, Victoria, Chrono & Neo, Tsukiyo): lấy b�
 | S3 | Hôn đóa hồng | Lao, vệt cánh hoa | Địch xoay vòng vì choáng |
 | S4 | Lá bài mạ vàng có mặt địch | Màn sân khấu che 0.3s | Mở ra: hình địch nhưng **đeo nơ hồng**, để người xem phân biệt |
 
-**🤖 Tự chơi** — Mở S1 ở giữa sân rồi đánh trong vùng. S2 bật khi địch **sắp vung đòn đơn mạnh**, không bật trước loạt đòn nhỏ. S3 lao vào, giữ lượt về để thoát. Đủ 100 thì S4 ngay nếu bộ chiêu địch hợp cận chiến; khi cải trang, dùng sổ tay 🤖 của tướng đó. Cấm: S2 khi địch chỉ còn đánh thường tầm xa yếu.
-**👁 Gặp Luca** — Đèn rọi: ném **đòn yếu nhất** từ xa để phá thế, hoặc chờ 1.2s. Ra khỏi sân khấu 5 đv. Thanh sắp đầy 100: giữ chiêu né cho lá bài.
+**🤖 Tự chơi** — Mở S1 ở giữa sân rồi đánh trong vùng. S2 bật khi địch **sắp vung đòn đơn mạnh**, không bật trước loạt đòn nhỏ. S3 lao vào, giữ lượt về để thoát. Đủ 100 thì S4 ngay nếu bộ chiêu địch hợp cận chiến; đổi chỗ khi mình sát mép còn nạn nhân ở giữa sân, hoặc nạn nhân cách trên 4 đv. Hai bộ chiêu hồi riêng: **xả hết bộ mượn rồi P về bộ Luca**, xả tiếp, lại P sang; đừng dùng một bộ suốt 16s. Khi cải trang, dùng sổ tay 🤖 của tướng đó. Cấm: S2 khi địch chỉ còn đánh thường tầm xa yếu.
+**👁 Gặp Luca** — Đèn rọi: ném **đòn yếu nhất** từ xa để phá thế, hoặc chờ 1.2s. Ra khỏi sân khấu 5 đv. Thanh sắp đầy 100: giữ chiêu né cho lá bài, và đừng đứng gần mép mà để Luca ở giữa. Đã bị cải trang: 16s trở lên là quá lâu để chờ, hãy đánh như gặp **chính tướng mình** cộng thêm bộ Luca.
 
 ---
 
@@ -188,7 +201,7 @@ Nạn nhân có nhiều dạng (Galo, Victoria, Chrono & Neo, Tsukiyo): lấy b�
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
 | **3** | **Hư Ảo:** tối đa 4 điểm | **Tốc Hành:** +8% tốc chạy | **Xuyên Dày:** S1 7 đv, qua mọi vật cản |
-| **6** | **Điểm Mù:** hiện sau lưng luôn chí mạng | **Nuốt Đạn:** mỗi viên hồi 20 +3/cấp máu | **Nổ Chậm:** vết nứt tan nổ 60 +8/cấp |
+| **6** | **Điểm Mù:** hiện sau lưng luôn chí mạng | **Nuốt Đạn:** mỗi viên hồi 20 +3/cấp +0.8% máu tối đa | **Nổ Chậm:** vết nứt tan nổ 60 +8/cấp |
 | **9** | **Khe Nứt Bất Tận:** điểm hồi 4.5s | **Vết Cắt:** đòn sau dịch xuyên 40% giáp | **Đổi Pha:** dịch chuyển xóa làm chậm |
 | **12** | **Vô Ảnh:** kết giới 9s | **Nghịch Trọng Trường:** mở S4 hất tung địch trong 4 đv 0.7s | **Phản Xạ:** đòn đầu tiên mỗi hiệp nhận vào bị vô hiệu |
 

@@ -85,6 +85,12 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Bị trả về chỗ cũ** | Dr. Caelus | Trước khi lao vào, không xuất phát từ sát mép |
 | **Tài nguyên hiện ra ngoài** (đạn, xúc xắc, lá bài, quạt, kiếm, giáo, bình) | Zero, Clint, Jack, Joker, Thanh Phong, Bạch Diệp, Lôi Minh, Aurum | AI được đọc, vì người chơi cũng thấy. Vào lúc địch cạn, lùi lúc địch đầy |
 
+| **Địch hồi và khiên rất lớn** | Olivia, Lan, Justus, Lyra, Aria, Regina | Máu gốc của họ thấp. **Đừng rỉa đều**, rỉa thì họ hồi lại hết. Giữ chiêu, chờ họ vừa dùng chiêu hồi lớn rồi dồn trong 2–3s. Phủ giảm hồi máu **trước** khi dồn |
+| **Đường trơn trên sàn** | Yuki S2 | Đi vòng cạnh, không đi dọc. Không đứng trên băng khi sau lưng là vực và địch còn chiêu đẩy |
+| **Thương cắm sau lưng mình** | Lôi Minh | Rời khỏi đường nối thương và Lôi Minh. Hết thương trên lưng mà Thu Thương vừa dùng: lao vào |
+| **Mời mình đánh vào** | Alice S4 (hộp sọc tím) | Ngừng đánh 1.5s, xoay mặt vào giữa sân, giữ chiêu né cho lúc hộp mở |
+| **Địch tàng hình cạnh tường, trong bụi** | Sniper | Tiến về chỗ thấy lần cuối theo đường chéo, quét chiêu diện rộng. AI **không** được biết vị trí thật |
+
 ### 3.2. Phá đi
 | Địch đang… | AI làm |
 |---|---|
@@ -152,6 +158,8 @@ Phản xạ 0.2–0.35s theo độ khó. Mức Dễ bỏ lỡ khoảng 50% đòn
 | Cung Phong Thần | Đổi góc bắn hoặc né ngang | Lướt về phía địch cận chiến |
 | Súng Ma Thuật | Địch đang chạy, hoặc nối tầm cho xạ thủ phép | Địch đang có khiên dày |
 | Thành Lũy | Địch vừa tung chuỗi chính, hoặc đồng đội sắp gục | Trước khi giao tranh |
+| Đồng Hồ Ân Huệ | **Ngay khi** chuỗi lớn của địch bắt đầu chạm người, lúc còn trên 40% máu | Dưới 15% máu (chết trước khi hồi), hoặc địch đã xả xong |
+| Tù Và Dẫn Lối | Bị trói hoặc chậm, cần đuổi, cần rút, hoặc né vùng lớn | Không ai bị gì |
 
 **Chen đòn thường:** tướng có Đòn Phép đánh một đòn thường giữa hai chiêu khi địch trong tầm. Bỏ qua khi địch sắp thoát, khi đủ giết, hoặc khi phải né.
 

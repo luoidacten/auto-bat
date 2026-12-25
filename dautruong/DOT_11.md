@@ -1,7 +1,7 @@
 # ĐỢT 11 — TƯỚNG MỚI: Helsa, Gorm, Regina
 
 > Tài liệu ý tưởng, **không có code**. Luật chung: `THIET_KE_TONG.md`. Luật AI chung: `AI_CHIEN_DAU.md`.
-> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy. Khiên và hồi máu ghi "+5% máu tối đa" là máu tối đa của **người nhận**.
 > Cột Tài nguyên chỉ ghi "Mana" mà không có số: xạ thủ, sát thủ, đấu sĩ dùng 320 +40; pháp sư dùng 400 +48.
 > Mọi con số là khởi điểm, chưa đấu thử.
 > Ba tướng mới hoàn toàn, không có trong bản Legacy hay BG. Đợt này còn 3 chỗ trống.
@@ -10,7 +10,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Helsa** | Xạ Thủ PT | 1360 +156 | 52 +2.7 | 24 +3.6 | 30 +1.5 | 0.67 +2.5% | 3.4 | 5.8 | Mana | `#a0305a` |
 | **Gorm** | Đấu Sĩ PT | 1550 +170 | 55 +2.9 | 31 +3.8 | 32 +1.8 | 0.65 +2% | 3.4 | 1.8 | Mana | `#8a3f7a` |
-| **Regina** | SP Tank | 1600 +180 | 62 +3.2 | 36 +4.2 | 33 +2.0 | 0.62 +1.5% | 3.4 | 2.0 | Mana | `#c83c50` |
+| **Regina** | SP Tank | 1460 +162 | 62 +3.2 | 36 +4.2 | 33 +2.0 | 0.62 +1.5% | 3.4 | 2.0 | Mana | `#c83c50` |
 
 ---
 
@@ -58,7 +58,7 @@
 | NT | **Cơ Thể Bất Diệt** | — | Mỗi 1 SMPT cho 1.5 máu tối đa. 4s không nhận sát thương: mỗi giây hồi 1.5% máu tối đa, +0.6% mỗi 100 SMPT |
 | S1 | **Dịch Nhầy** | 9→7 · 45 | Phun 7 đv theo hướng: 60→180 +45% SMPT. Trong 4s địch −15→25% giáp và kháng phép, −12% sát thương, −20% tốc đánh, mất 1% máu tối đa mỗi giây (phép). Gorm +20% tốc chạy 2s |
 | S2 | **Nghiền Nát** | 13→10 · 55 | Nhảy tới điểm trong 5 đv, báo trước 0.5s, đáp 2 đv: 80→220 +55% SMPT +3% máu tối đa của Gorm, choáng 0.7→1s |
-| S3 | **Hấp Thụ** | 17→13 · 60 | Há miệng 0.35s, nhận khiên 80→220 +4% máu tối đa 3s rồi lao 5 đv, **nuốt** mọi đạn, vật triệu hồi nhỏ và tướng đầu tiên đụng phải. Giữ tướng tối đa 1.2s. **Dùng lại:** phun theo hướng chọn, 70→210 +50% SMPT, **đẩy 3 đv** |
+| S3 | **Hấp Thụ** | 17→13 · 60 | Há miệng 0.35s, nhận khiên 80→220 +6% máu tối đa 3s rồi lao 5 đv, **nuốt** mọi đạn, vật triệu hồi nhỏ và tướng đầu tiên đụng phải. Giữ tướng tối đa 1.2s. **Dùng lại:** phun theo hướng chọn, 70→210 +50% SMPT, **đẩy 3 đv** |
 | S4 | **Ăn!** | 110/95/80 · 100 | Báo 0.5s, phóng đuôi 7 đv (cột chặn được). Trúng: kéo sát miệng rồi ngoạm 300/425/550 +80% SMPT +4% máu tối đa của Gorm. Sau cú ngoạm, địch dưới 10/13/16% máu bị **kết liễu**. Hạ gục thì hoàn 50% hồi |
 
 **Luật nuốt**
@@ -96,8 +96,8 @@
 |---|---|---|---|---|
 | NT | **Liên Kết Sinh Mệnh** | — | Regina và đồng minh gần nhất trong 6 đv: +10 +1.2/cấp giáp và kháng phép | Regina nhận gấp rưỡi khi đứng trong 6 đv quanh Cờ Hiệu |
 | NT | **Liên Kết Vĩnh Hằng** | — | Gắn với 1 đồng minh trong 12 đv: nhận thay 15% sát thương của họ, hồi máu bằng 12% sát thương họ gây ra | **Cờ Hiệu** (400 +60/cấp máu) nhận thay Regina 15% sát thương; Regina hồi bằng 12% sát thương **chính mình** gây ra |
-| S1 | **Bảo Hộ** | 13→10 · 50 | Cả hai nhận khiên 80→200 +5% máu tối đa của Regina. Sau 2s hoặc khi vỡ: nổ 2.2 đv, 50→150 +50% giáp (phép), choáng 0.6→0.9s | Khiên cho Regina và cờ, **nổ ở hai nơi** |
-| S2 | **Phục Sinh** | 14→11 · 60 | Cả hai hồi 12→20% máu đã mất, +25% tốc chạy 2s | Regina hồi 18→28% máu đã mất; cờ đầy máu lại |
+| S1 | **Bảo Hộ** | 13→10 · 50 | Cả hai nhận khiên 90→220 +8% máu tối đa. Sau 2s hoặc khi vỡ: nổ 2.2 đv, 50→150 +50% giáp (phép), choáng 0.6→0.9s | Khiên cho Regina và cờ, **nổ ở hai nơi** |
+| S2 | **Phục Sinh** | 14→11 · 60 | Cả hai hồi 4→6% máu tối đa và 12→20% máu đã mất, +25% tốc chạy 2s | Regina hồi 5→8% máu tối đa và 18→28% máu đã mất; cờ đầy máu lại |
 | S3 | **Bảo Vệ** | 15→12 · 50 | Lướt tới đồng minh, tối đa 7 đv, **khiêu khích** địch trong 3 đv 3s. Trong 3s đó Regina giảm 25→37% sát thương nhận | Lướt tới cờ, hoặc tới địch trong 5 đv |
 | S4 | **Bất Diệt** | 120/105/90 · 100 | 6s cho cả hai, +20/30/40 giáp và kháng phép. Máu về 0 thì **hồi sinh ngay** với 30% máu tối đa, mỗi người 1 lần. Hết 6s mà chưa ai phải hồi sinh: cả hai hồi 30% máu tối đa | Chỉ Regina, tác dụng như bên |
 | P | **Gắn Kết** | 12 | **Chưa gắn:** chọn đồng minh trong 8 đv. **Đã gắn:** lao 4 đv, choáng 0.6s kẻ đầu tiên trước mặt | **Chưa có cờ:** cắm cờ trong 4 đv. **Có cờ:** lao như bên, cờ cách trên 8 đv thì bay theo |

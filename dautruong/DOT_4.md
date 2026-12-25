@@ -1,7 +1,7 @@
 # ĐỢT 4 — SÚNG VÀ NỎ: Zero, Percy, Raven, Dr. Vector, Jack, Clint
 
 > Tài liệu ý tưởng, **không có code**. Luật chung: `THIET_KE_TONG.md`. Luật AI chung: `AI_CHIEN_DAU.md`.
-> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy. Khiên và hồi máu ghi "+5% máu tối đa" là máu tối đa của **người nhận**.
 > Cột Tài nguyên chỉ ghi "Mana" mà không có số: xạ thủ, sát thủ, đấu sĩ dùng 320 +40; pháp sư dùng 400 +48.
 > Mọi con số là khởi điểm, chưa đấu thử.
 > **Luật băng đạn chung:** hết đạn thì tự nạp, thanh đạn hiện dưới chân. Địch nhìn thấy số đạn, nên AI được phép dựa vào đó.
@@ -135,7 +135,7 @@
 |---|---|---|---|
 | NT | **Laser Gun** | — | Đòn thường là tia tức thời, xuyên thẳng hàng (kẻ sau 60%). +15% chí mạng gốc. Ổ 8 viên, nạp 1.8s. **Đòn Phép:** mỗi đòn thường thêm 12 +2/cấp +30% SMPT. Đòn Phép **chí mạng được**, ×1.5 |
 | S1 | **Tái Kích** | 12→9 · 45 | Nạp đầy ngay; 3 phát kế +20→36% sát thương, phát 3 chắc chắn chí mạng |
-| S2 | **Radar** | 16→12 · 50 | Khiên 80→220 +30% SMPT 3s, +25% tốc chạy 2s, lộ tàng hình 4s, ảo ảnh địch đứng hình 2s; tầm +1.5 đv trong 4s |
+| S2 | **Radar** | 16→12 · 50 | Khiên 80→220 +30% SMPT +5% máu tối đa, 3s, +25% tốc chạy 2s, lộ tàng hình 4s, ảo ảnh địch đứng hình 2s; tầm +1.5 đv trong 4s |
 | S3 | **Bom Từ Tính** | 15→11 · 55 | Ném 7 đv, nổ 2.5 đv: 60→180 +45% SMPT, choáng 0.8s, nhận thêm 10→18% sát thương 3s; cấm lướt 1.5s |
 | S4 | **Pháo Hư Không** | 100/85/70 · 100 | Đứng yên tụ 0.7s, tia dài 14 đv rộng 1.5 đv: 350/525/700 +95% SMPT, bỏ qua 30% kháng phép |
 
@@ -173,9 +173,9 @@
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
 | **3** | **Chuyên Nghiệp:** ⚀ không mất máu | **Thay Đạn:** +30% tốc chạy khi nạp | **Đạn Nặng:** đòn thường +8% |
-| **6** | **Tăng Tỷ Lệ:** ⚅ gấp đôi cơ hội | **Xả Hết Vốn:** viên cuối S1 choáng 0.5s | **May Mắn:** mỗi phát trượt của S2 cho khiên 30 +5/cấp |
+| **6** | **Tăng Tỷ Lệ:** ⚅ gấp đôi cơ hội | **Xả Hết Vốn:** viên cuối S1 choáng 0.5s | **May Mắn:** mỗi phát trượt của S2 cho khiên 30 +5/cấp +1.5% máu tối đa |
 | **9** | **Liều Lĩnh:** S3 nạp đầy và bắn vòng quanh 3 đv | **Bắn Nhanh:** S1 thành 3 viên thẳng tầm 7 đv, Jack tự lùi 2 đv | **Tẩy Bài:** ⚀ được gieo lại |
-| **12** | **Tất Tay:** dưới 40% máu +25% chí mạng | **Gian Lận:** ổ 8 viên, luôn ⚂ trở lên | **Mạng Thứ Hai:** đòn chí tử lùi 5 đv, còn 1 máu và khiên 150 (1 lần mỗi trận) |
+| **12** | **Tất Tay:** dưới 40% máu +25% chí mạng | **Gian Lận:** ổ 8 viên, luôn ⚂ trở lên | **Mạng Thứ Hai:** đòn chí tử lùi 5 đv, còn 1 máu và khiên 150 +5% máu tối đa (1 lần mỗi trận) |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|

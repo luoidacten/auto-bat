@@ -1,7 +1,7 @@
 # ĐỢT 8 — THIẾU NỮ PHÉP THUẬT VÀ PHÙ THỦY: Mira, Seren, Rinne, Aurelia, Kurena, Mochi
 
 > Tài liệu ý tưởng, **không có code**. Luật chung: `THIET_KE_TONG.md`. Luật AI chung: `AI_CHIEN_DAU.md`.
-> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy. Khiên và hồi máu ghi "+5% máu tối đa" là máu tối đa của **người nhận**.
 > Cột Tài nguyên chỉ ghi "Mana" mà không có số: xạ thủ, sát thủ, đấu sĩ dùng 320 +40; pháp sư dùng 400 +48.
 > Mọi con số là khởi điểm, chưa đấu thử.
 
@@ -50,7 +50,7 @@ Cả sáu tướng dùng chung. Mỗi người có **hai bộ chiêu**: thiếu 
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
-| **3** | **Tên Dẫn Lối:** tia tách tự đuổi địch | **Chữa Lành:** mỗi tia trúng hồi 6 +1/cấp máu | **Liên Tiễn:** cứ 2 đòn là tách |
+| **3** | **Tên Dẫn Lối:** tia tách tự đuổi địch | **Chữa Lành:** mỗi tia trúng hồi 6 +1/cấp +0.3% máu tối đa | **Liên Tiễn:** cứ 2 đòn là tách |
 | **6** | **Vòng Kép:** S2 bắn 2 vòng, vòng sau 40% | **Lan Tỏa:** mỗi S1 trúng −6 Ô Uế | **Ánh Mắt:** S3 lộ tàng hình 3s |
 | **9** | **Ghim Sao:** S1 đập trúng tường sau lưng địch thì trói 0.7s | **Hộ Mệnh:** dưới 20% máu, Ô Uế về 0, hồi 15% máu (1 lần mỗi hiệp) | **Sao Băng:** tia tách +50% |
 | **12** | **Hy Vọng Trọn Vẹn:** không bao giờ hóa; S4 +35% | **Tuyệt Vọng:** phù thủy không tự mất máu nhưng chỉ sống 9s | **Sức Hút:** Cứu Rỗi mạnh gấp rưỡi |
@@ -218,7 +218,7 @@ Cả sáu tướng dùng chung. Mỗi người có **hai bộ chiêu**: thiếu 
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Kẹo Rơi** | — | Con kẹo chạy hết đường thì nằm lại 5s. Mochi nhặt: hồi 25 +5/cấp máu và −6 Ô Uế. Địch giẫm lên: vỡ, chậm 20% 1s. **Đòn Phép:** Địch đang bị chậm hoặc bọc bong bóng (mỗi 2s): 20 +4/cấp +35% SMPT |
+| NT | **Kẹo Rơi** | — | Con kẹo chạy hết đường thì nằm lại 5s. Mochi nhặt: hồi 25 +5/cấp +1.5% máu tối đa và −6 Ô Uế. Địch giẫm lên: vỡ, chậm 20% 1s. **Đòn Phép:** Địch đang bị chậm hoặc bọc bong bóng (mỗi 2s): 20 +4/cấp +35% SMPT |
 | S1 | **Kèn Kẹo** | 8→6 · 50 | 3 đường báo 0.7s từ rìa tới chỗ địch: mỗi con 50→150 +40% SMPT, chậm 30% 1.5s; con sau cùng mục tiêu 60% |
 | S2 | **Bong Bóng** | 13→10 · 50 | 7 đv: bọc địch 0.9→1.2s: không làm gì được, trôi về phía Mochi chọn 1.5 đv (tính là **đẩy**), 60→180 +40% SMPT |
 | S3 | **Kẹo Dẻo Nhún** | 13→10 · 45 | Nhún 4 đv; chỗ cũ để vũng dẻo 2 đv 3s, chậm 40% |

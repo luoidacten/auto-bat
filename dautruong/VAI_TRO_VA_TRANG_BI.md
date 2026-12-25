@@ -12,7 +12,7 @@
 | 🩸 **Đấu Sĩ PT** | Đánh lâu, gây phép và hồi lại | Giảm hồi máu, thả diều | SMPT, máu, hút máu phép |
 | 🗡 **Sát Thủ VL** | Vào nhanh, xả một chuỗi, rút ra | Khống chế, nhiều giáp | SMVL, xuyên giáp |
 | 🌘 **Sát Thủ PT** | Đánh lừa, xả chuỗi chiêu rồi chốt bằng Đòn Phép | Khống chế, nhiều kháng phép | SMPT, xuyên phép |
-| 💚 **SP Buff** | Hồi máu, khiên, tăng sức. Solo thì buff chính mình và vật triệu hồi | Dồn sát thương, giảm hồi máu | Tăng tốc chiêu, SMPT |
+| 💚 **SP Buff** | Hồi máu và khiên **rất lớn**, tăng sức; đổi lại máu gốc thấp nhất. Solo thì buff chính mình và vật triệu hồi | Dồn sát thương, giảm hồi máu, phá khiên | Tăng tốc chiêu, SMPT, một ít máu |
 | 🛡 **SP Tank** | Chịu đòn, khống chế, đẩy vào tường | Sát thương chuẩn, bị thả diều | Máu, giáp, kháng phép |
 | 💥 **Pháp Sư Dồn Dame** | Khống chế rồi nổ hết trong 2–3 giây | Hụt chiêu là hết bài | SMPT, xuyên phép |
 | 🔥 **Pháp Sư Cấu Rỉa** | Bào máu từ xa bằng nhiều chiêu nhỏ, để lại vùng và vệt cháy | Bị áp sát nhanh, hồi máu nhiều | SMPT, tăng tốc chiêu |
@@ -28,8 +28,8 @@ Tướng mới phải nằm trong khung này. 64 tướng hiện có giữ số 
 | Đấu Sĩ PT | 1480–1550 +168–170 | 52–56 +2.8–3.0 | 28–31 +3.8 | 31–32 +1.8 | 0.65–0.72 +2.5% | 3.4–3.6 | 1.5–2.2 |
 | Sát Thủ VL | 1450–1500 +165–170 | 58–64 +3.2–3.6 | 28–30 +3.6 | 30–31 +1.6 | 0.68–0.78 +2.8% | 3.55–3.7 | 1.3–2.3 |
 | Sát Thủ PT | 1380–1420 +160 | 52–54 +2.8–2.9 | 24–26 +3.6 | 30–31 +1.6 | 0.65–0.72 +2% | 3.45–3.5 | 4.8–5.5 |
-| SP Buff | 1300–1500 +150–170 | 50–56 +2.6–3.0 | 24–31 +3.8 | 30–34 +1.8 | 0.63–0.65 +1.5% | 3.35 | 5–5.5 |
-| SP Tank | 1500–1650 +165–185 | 62–68 +3.2–3.8 | 35–36 +4.2 | 32–33 +2.0 | 0.60–0.68 +1.5% | 3.4–3.5 | 1.7–2.7 |
+| SP Buff | 1180–1400 +134–152 *(thấp nhất game, bù bằng hồi và khiên lớn)* | 50–56 +2.6–3.0 | 24–31 +3.8 | 30–34 +1.8 | 0.63–0.65 +1.5% | 3.35 | 5–5.5 |
+| SP Tank | 1460–1650 +162–185 | 62–68 +3.2–3.8 | 35–36 +4.2 | 32–33 +2.0 | 0.60–0.68 +1.5% | 3.4–3.5 | 1.7–2.7 |
 | Pháp Sư Dồn | 1380–1450 +160 | 52–54 +2.8 | 24–28 +3.6 | 30–31 +1.5 | 0.62–0.72 +1.8% | 3.35–3.45 | 4.8–5.8 |
 | Pháp Sư Cấu | 1400–1420 +162 | 52–58 +2.8–3.0 | 22–28 +3.7 | 30–31 +1.5 | 0.63–0.66 +1.7% | 3.35–3.4 | 5–5.5 |
 
@@ -83,7 +83,7 @@ Tướng mới phải nằm trong khung này. 64 tướng hiện có giữ số 
 | **Tesla** | 5 +1/cấp +8% SMPT, kèm 1 Điện | Đủ 4 Điện: giật 40 +8/cấp +30% SMPT |
 | **July** | 6 +1/cấp +12% SMPT | Địch đứng trong bụi Lối Mòn: ×2 |
 | **Aurum** | 5 +1/cấp +10% SMPT | Bình pha *(giữ như cũ)* thay cho Đòn Phép ở đòn đó |
-| **Olivia** | 25% SMPT *(giữ như cũ)* | Mỗi 3 đòn hồi 1.5% máu |
+| **Olivia** | 25% SMPT *(giữ như cũ)* | Mỗi 3 đòn hồi 2.5% máu tối đa |
 | **Lan** | 5 +1/cấp +12% SMPT | — |
 | **Aria** | 4 +1/cấp +8% SMPT | Oktava đang sát địch: ×1.5 |
 | **Justus** | 6 +1/cấp +12% SMPT | Địch đứng trong S4: ×1.5 |
@@ -130,7 +130,8 @@ Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các m�
 
 **Luật chống chồng:**
 - Nhóm **"đòn kế sau chiêu"** (Kiếm Song Sinh, Kiếm Phù Phép): chỉ mang 1 món.
-- **Giảm hồi máu** không cộng dồn, lấy mức cao nhất. **Hút máu phép** từ đồ tối đa 25%.
+- **Giảm hồi máu** và **Phá Khiên** không cộng dồn, lấy mức cao nhất. Giảm hồi máu trần 60%.
+- Nhóm **"giảm giáp theo tầng"** (Rìu Đồ Tể, Búa Nghiền Giáp): chỉ mang 1 món. **Hút máu phép** từ đồ tối đa 25%.
 - Nhóm **"giữ mạng"** (Giáp Sinh Mệnh, Huyết Giáp): chỉ mang 1 món.
 - Nhóm **"tích theo trận"** (Huyết Tâm Cổ, Lưỡi Gặt Hồn, Trượng Thời Đại): chỉ mang 1 món. Bán đi là mất hết phần đã tích.
 - Món ghi "đồng đội": trong Solo, phần đó áp dụng cho chính mình khi có ghi.
@@ -139,7 +140,7 @@ Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các m�
 | Món | Vàng | Chỉ số | Nội tại |
 |---|---|---|---|
 | Súng Bão | 2900 | +30 SMVL, +30% tốc đánh | Mỗi đòn trúng +4% tốc đánh, tối đa 6 lần, 3s |
-| Khiên Sinh Tử | 2800 | +35 SMVL, +20% chí mạng | Dưới 30% máu: khiên 150 +15/cấp trong 3s (mỗi 40s) |
+| Khiên Sinh Tử | 2800 | +35 SMVL, +20% chí mạng | Dưới 30% máu: khiên 150 +15/cấp +5% máu tối đa, trong 3s (mỗi 40s) |
 
 ### 4.2. Xạ Thủ PT
 | Món | Vàng | Chỉ số | Nội tại |
@@ -164,7 +165,7 @@ Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các m�
 ### 4.5. Sát Thủ VL
 | Món | Vàng | Chỉ số | Nội tại |
 |---|---|---|---|
-| Vuốt Trăng | 2900 | +45 SMVL, +12 xuyên giáp | Gây trên 25% máu tối đa mục tiêu trong 3s: khiên 100 +12/cấp và +20% tốc chạy 2s (mỗi 20s) |
+| Vuốt Trăng | 2900 | +45 SMVL, +12 xuyên giáp | Gây trên 25% máu tối đa mục tiêu trong 3s: khiên 100 +12/cấp +4% máu tối đa và +20% tốc chạy 2s (mỗi 20s) |
 | Áo Choàng Đêm | 2800 | +40 SMVL, +35 kháng phép | Mỗi 30s chặn 1 chiêu |
 
 ### 4.6. Sát Thủ PT
@@ -181,6 +182,12 @@ Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các m�
 | Chén Thánh | 2500 | +45 SMPT, +40 kháng phép | Hồi máu và khiên **tạo ra** +18% |
 | Cờ Lệnh | 2700 | +300 máu; +30 SMVL **hoặc** +60 SMPT tùy tướng | Vật triệu hồi +25% máu và +20% sát thương |
 | Dây Đồng Tâm | 2500 | +350 máu, +15 tăng tốc chiêu | Võ Đài: nhận thay đồng đội 12% sát thương. Solo: khi có khiên giảm thêm 8% sát thương nhận |
+| **Chuông Ban Mai** *(mới)* | 2700 | +50 SMPT, +250 máu | Hồi máu và khiên từ chiêu của bạn cộng thêm **3% máu tối đa** người nhận (mỗi người 1 lần mỗi 4s) |
+| **Vương Miện Tràn Đầy** *(mới)* | 2700 | +45 SMPT, +15 tăng tốc chiêu, +150 máu | Hồi máu **dư** thành khiên 4s, tối đa 10% máu tối đa người nhận. Khiên tự hết giờ mà chưa vỡ: hồi lại 30% phần còn |
+| **Áo Choàng Hộ Giới** *(mới)* | 2600 | +350 máu, +25 giáp, +25 kháng phép | Người nhận khiên của bạn: +15 giáp và kháng phép, kháng hiệu ứng +20% khi khiên còn |
+| **Gương Trả Lễ** *(mới)* | 2800 | +70 SMPT, +10 tăng tốc chiêu | Tích 25% lượng hồi và khiên bạn tạo ra, tối đa 80 +14/cấp. Chiêu hoặc đòn thường kế trúng tướng xả hết thành sát thương phép (mỗi 6s) |
+| 🕯 **Đồng Hồ Ân Huệ** *(mới, kích hoạt, hồi 45s)* | 2600 | +45 SMPT, +250 máu | Chọn mình hoặc bạn trong 7 đv. 2.5s sau hồi lại **45% lượng máu người đó vừa mất** trong khoảng đó, ít nhất 7% máu tối đa. Không cứu được nếu đã chết |
+| 📯 **Tù Và Dẫn Lối** *(mới, kích hoạt, hồi 40s)* | 2600 | +300 máu, +20 tăng tốc chiêu | Mình và đồng đội trong 6 đv: xóa làm chậm và trói, +35% tốc chạy 2s, khiên 60 +10/cấp +6% máu tối đa trong 2.5s |
 
 ### 4.8. SP Tank
 | Món | Vàng | Chỉ số | Nội tại |
@@ -207,12 +214,28 @@ Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các m�
 | Đao Cắt Mạch | 2700 | +40 SMVL, +10 tăng tốc chiêu | Gây sát thương vật lý: giảm 40% hồi máu mục tiêu 3s |
 | Sách Nguyền | 2700 | +65 SMPT, +200 máu | Chiêu và Đòn Phép giảm 40% hồi máu mục tiêu 3s |
 
+**Bốn món giảm hồi máu mới** *(cho các vai chưa có món hợp)*
+| Món | Vàng | Hợp với | Chỉ số | Nội tại |
+|---|---|---|---|---|
+| **Nỏ Tẩm Độc** | 2800 | Xạ Thủ VL, PT | +30% tốc đánh, +15% chí mạng; +25 SMVL **hoặc** +45 SMPT tùy tướng | Đòn thường giảm 40% hồi máu 3s; trúng 4 đòn liền thì thành **55%** |
+| **Răng Hút Mạch** | 2900 | Đấu Sĩ, Sát Thủ VL | +40 SMVL, +200 máu, +8% hút máu | Sát thương vật lý giảm 40% hồi máu 3s; bạn **hồi bằng 30% lượng bị chặn** |
+| **Đèn Dịch Hạch** | 2800 | Pháp Sư, Sát Thủ PT | +70 SMPT, +15 tăng tốc chiêu | Chiêu trúng giảm 40% hồi máu 4s, **lây** sang địch trong 3 đv. Kẻ dính mà được hồi: nhận sát thương phép bằng 25% lượng hồi |
+| **Giáp Ôn Dịch** | 2700 | SP Tank, SP Buff, Đấu Sĩ | +400 máu, +40 kháng phép | **Mọi địch trong 4 đv** bị giảm 40% hồi máu, không cần đánh trúng |
+
+**Hai món giảm giáp và phá khiên**
+| Món | Vàng | Hợp với | Chỉ số | Nội tại |
+|---|---|---|---|---|
+| **Búa Nghiền Giáp** | 3000 | Xạ Thủ VL, Đấu Sĩ VL, Sát Thủ VL | +40 SMVL, +15% tốc đánh | Sát thương vật lý lên tướng: −5% giáp, tối đa 5 tầng, 5s. **Phá Khiên 35%** trong 3s |
+| **Quyền Trượng Xé Màn** | 3000 | Mọi vai PT | +75 SMPT, +200 máu | Chiêu và Đòn Phép: −10% **giáp và** kháng phép trong 4s. **Phá Khiên 35%** trong 3s |
+
+*Phá Khiên 35%:* khiên mới nhận −35%, sát thương lên khiên đang có +35%.
+
 ### 4.12. Giày và trang bị kích hoạt mới
 | Món | Vàng | Tác dụng |
 |---|---|---|
 | 👟 **Giày Tĩnh Tâm** | 1100 | +0.35 tốc chạy, +20 tăng tốc chiêu |
 | 🔫 **Súng Ma Thuật** *(kích hoạt, hồi 35s)* | 2600 | +55 SMPT, +20% tốc đánh. Bắn mục tiêu trong 5.5 đv: 120 +30% SMPT phép, chậm 40% trong 1.5s |
-| 🏰 **Thành Lũy** *(kích hoạt, hồi 50s)* | 2600 | +300 máu, +30 giáp, +30 kháng phép. Khiên 100 +18/cấp cho mình và đồng đội trong 5 đv, 2.5s |
+| 🏰 **Thành Lũy** *(kích hoạt, hồi 50s)* | 2600 | +300 máu, +30 giáp, +30 kháng phép. Khiên 100 +15/cấp +7% máu tối đa cho mình và đồng đội trong 5 đv, 2.5s |
 
 ### 4.13. Tích số: càng đánh càng mạnh
 Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
@@ -237,7 +260,7 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 | 🌿 **Giáp Sinh Mệnh** | 3200 | +250 máu, +30 giáp | **Hồi sinh:** khi chết, hóa kén 2s (không bị chọn, không bị đẩy) rồi sống lại tại chỗ với 25% máu tối đa. 1 lần mỗi hiệp |
 | 🩸 **Huyết Giáp** | 3100 | +25 SMVL **hoặc** +50 SMPT tùy tướng, +200 máu, +8% hút máu mọi nguồn | **Chặn chí tử:** đòn chí tử, kể cả kết liễu, để lại 1 máu; 0.5s không nhận sát thương, rồi khiên 15% máu tối đa trong 2.5s. 1 lần mỗi hiệp |
 | Giáp Hoãn Tử | 3000 | +25 SMVL, +35 giáp, +10 tăng tốc chiêu | 25% sát thương nhận chuyển thành chảy máu trong 3s. Hạ gục hoặc đẩy địch đập tường thì xóa phần còn lại |
-| Vòng Hộ Mệnh | 2800 | +60 SMPT, +40 kháng phép | Dưới 35% máu: khiên 140 +14/cấp trong 3s và +15% tốc chạy (mỗi 40s) |
+| Vòng Hộ Mệnh | 2800 | +60 SMPT, +40 kháng phép | Dưới 35% máu: khiên 140 +14/cấp +5% máu tối đa, trong 3s và +15% tốc chạy (mỗi 40s) |
 | Áo Đá Phiến | 2700 | +400 máu, +30 kháng phép | Một đòn gây trên 12% máu tối đa: giảm 35% sát thương đòn đó (mỗi 8s) |
 
 **Chọn món giữ mạng nào?**
@@ -264,7 +287,7 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 | Đấu Sĩ PT | Thép hoặc Thủy Ngân | Huyết Thư | Ma Vực Chùy | Giáp Phù Văn | Quyền Trượng Hư Không | Đai Tên Lửa |
 | Sát Thủ VL | Thủy Ngân | Dao Găm Bóng Đêm | Vuốt Trăng | Kiếm Song Sinh | Lưỡi Hái Tàn Cuộc | Gươm Tàn Bạo |
 | Sát Thủ PT | Pháp Sư | Kiếm Phù Phép | Dao Nguyệt Thực | Mũ Đại Pháp | Hoa Tử Dạ | Đồng Hồ Cát |
-| SP Buff | Tĩnh Tâm | Lư Hương Nhiệt Huyết | Chén Thánh | Dây Đồng Tâm | Tiếng Vọng | Lời Nguyện |
+| SP Buff | Tĩnh Tâm | Chuông Ban Mai | Chén Thánh | Gương Trả Lễ *(Solo)* hoặc Lư Hương Nhiệt Huyết *(Võ Đài)* | Áo Choàng Hộ Giới | Đồng Hồ Ân Huệ |
 | SP Tank | Thép hoặc Thủy Ngân | Đai Bàn Thạch | Chuông Phán Xử hoặc Xích Kìm Hãm | Tường Thành | Trái Tim Núi | Găng Từ Trường |
 | Pháp Sư Dồn | Pháp Sư | Cầu Tích Tụ | Mũ Đại Pháp | Nhẫn Bùng Nổ | Quyền Trượng Hư Không | Đồng Hồ Cát |
 | Pháp Sư Cấu | Tĩnh Tâm | Sách Vạn Trang | Mặt Nạ Tro Tàn | Đèn U Linh | Quyền Trượng Hư Không | Đồng Hồ Cát |
@@ -274,6 +297,10 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 - **Raven:** Vô Cực Cung → Tên Xuyên Tâm → Cung Diệt Khổng Lồ → Lưỡi Hái Tàn Cuộc, hợp cả hai súng. Đi Nhánh Trường thì đổi Lưỡi Hái Tàn Cuộc lấy Súng Bão.
 - **Sniper:** đánh thường chậm; thay Súng Bão bằng Cung Diệt Khổng Lồ hoặc Lưỡi Hái Tàn Cuộc.
 - **Khan:** Huyết Kiếm trước, vì Viêm Hình tự đốt máu; Áo Choàng Tinh Linh nếu địch nhiều phép.
+- **Olivia:** Vương Miện Tràn Đầy không cần thiết vì nội tại đã đổi máu dư thành khiên. Bị địch mua giảm hồi máu: chuyển sang đồ khiên (Áo Choàng Hộ Giới, Tù Và Dẫn Lối).
+- **Justus, Lyra, Aria:** thiên về khiên, nên thay Gương Trả Lễ bằng Áo Choàng Hộ Giới ở món 3 khi địch đã có đồ giảm hồi máu.
+- **Hakari:** nhiều nhát nên tích Búa Nghiền Giáp rất nhanh; không cần quá một món tốc đánh.
+- **Lôi Minh:** ưu tiên tăng tốc chiêu để Thu Thương hồi nhanh: Móng Săn Mồi, Lưỡi Hái Tàn Cuộc.
 - **Lan:** Trâm Sao vô dụng vì không có mana. Sách Vạn Trang cho +1 lá bùa. Ưu tiên tăng tốc chiêu để bùa hồi nhanh.
 - **Minh:** đã có 50% chí mạng, nên chỉ mua tối đa **hai** món chí mạng (Vô Cực Cung, Tên Xuyên Tâm), rồi Súng Bão và Cung Diệt Khổng Lồ.
 - **Yuki:** Kính Nguyệt thay Cung Tinh Tú nếu đi Nhánh Mưa tên.
@@ -290,7 +317,8 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 **AI đổi món khi thấy:**
 | Địch | Mua thay món 3 hoặc 4 |
 |---|---|
-| Hồi máu nhiều (Dracula, Olivia, Rinne, Boran, Ariston) | Đao Cắt Mạch, Sách Nguyền hoặc Giáp Gai |
+| Hồi máu nhiều (Olivia, Lan, Regina, Ariston, Dracula, Rinne, Boran) | **Từ món 2**: Xạ Thủ: Nỏ Tẩm Độc. Đấu Sĩ, Sát Thủ VL: Răng Hút Mạch hoặc Đao Cắt Mạch. Vai PT: Đèn Dịch Hạch hoặc Sách Nguyền. Tank: Giáp Ôn Dịch hoặc Giáp Gai. Cả đội mua **một** món là đủ, trừ khi hai người đánh hai mục tiêu |
+| Khiên nhiều (Justus, Lyra, Aria, Regina, Lan, Yuki) | Búa Nghiền Giáp hoặc Quyền Trượng Xé Màn |
 | Từ 120 giáp trở lên | Tên Xuyên Tâm hoặc Rìu Đồ Tể |
 | Từ 100 kháng phép trở lên | Quyền Trượng Hư Không hoặc Kính Nguyệt |
 | Đánh thường là chính | Giày Thép, Giáp Gai, Xích Kìm Hãm |

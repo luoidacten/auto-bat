@@ -37,7 +37,7 @@ Nếu bản đang làm chưa có các luật dưới đây thì thêm trước.
 
 ### Luật chạy
 1. **Bản chiêu chốt lúc bấm.** Bấm S2 lúc 49 Nộ thì cả hai giai đoạn là Phong, dù giữa chừng lên 50.
-2. Chiêu diện rộng trúng nhiều người chỉ cộng 8 Nộ **một lần mỗi lần dùng**. S2 tính cả hai giai đoạn là một lần.
+2. Chiêu diện rộng trúng nhiều người chỉ cộng 8 Nộ **một lần mỗi lần dùng**. S1: nhát chém và kiếm khí tính là một lần. Kiếm khí xuất phát từ mép nhát chém ngay khi chém, xuyên địch, bị tường và cột chặn, bị màn chặn đạn phá; bản Phong hay Hỏa chốt lúc bấm. S2 tính cả hai giai đoạn là một lần.
 3. **Chạm 100 giữa lúc đang ra chiêu:** làm xong chiêu rồi mới Mất Kiểm Soát.
 4. **Mất Kiểm Soát:** mục tiêu là địch gần nhất nhìn thấy được, xét lại mỗi 0.5s. Không có mục tiêu thì đứng gầm. Không nhận thêm Nộ. Di chuyển tự động dừng ở mép vực. Vẫn bị choáng, đẩy; Nộ vẫn tụt trong lúc bị khống chế. Lệnh người chơi bị từ chối, **không tốn lượt**.
 5. **S4** cần từ 30 Nộ và không ở trạng thái Mất Kiểm Soát. Bị choáng trong 0.5s báo: hủy, hoàn nửa hồi.
@@ -90,6 +90,8 @@ Ném T T S, T K S vào địch: **không ai** nhận. Không cộng dồn, lấy
 1. **Tên Băng:** tầng riêng trên từng địch, tối đa 5; găm thêm thì làm mới cả 4s. Chậm 5% mỗi tầng (tối đa 25%); có nguồn chậm khác thì lấy mức mạnh hơn.
 2. Tăng 5% mỗi Tên áp vào **toàn bộ đòn thường** (gốc và Đòn Phép), tính theo số Tên **trước** khi đòn đó găm thêm.
 3. **Thế Cung:** 3 đòn đánh, mỗi đòn 3 mũi; cả loạt +2 Tên dù trúng mấy mũi, miễn trúng ít nhất 1. Nội tại trang bị và Đòn Phép tính 1 lần mỗi loạt.
+   **S2 theo thứ tự:** trượt (dừng ở mép vực, tường) → Đường Băng hiện dọc đoạn vừa đi → tự bắn tên vào địch gần nhất trong 8 đv, không có ai thì bắn theo hướng trượt. Bị choáng giữa lúc trượt: băng chỉ có ở đoạn đã đi, không bắn tên. Đang bị trói thì không trượt, chỉ bắn tên.
+   **Đường Băng:** tối đa 1 đường. Địch bị **chiêu** đẩy từ 1 đv trở lên mà điểm xuất phát nằm trên băng thì quãng đẩy +1 đv, không tính gấp khi có hai đường. Trụ Băng cũng được hưởng.
 4. **S3 có hai dạng, chung hồi chiêu.** Người chơi chạm hoặc giữ trên 0.25s; AI chọn thẳng.
 5. **Khiên Băng** chặn mọi đạn bay từ địch, kể cả đạn của chiêu cuối: sát thương trừ vào khiên, **hiệu ứng kèm của đạn đó bị hủy**. Phần dư khi khiên vỡ trúng Yuki, không kèm hiệu ứng. Không chặn cận chiến, tia tức thời, vùng dưới chân.
 6. **Trụ Băng:** lá bùa đặt tại chỗ Yuki lúc bấm. Sau 1s mới xét ai trong vùng 2 đv.
@@ -98,7 +100,7 @@ Ném T T S, T K S vào địch: **không ai** nhận. Không cộng dồn, lấy
    - Điểm đáp phải ở trên sàn; nếu không thì lấy điểm hợp lệ gần nhất.
    - Địch bị đẩy theo hướng từ tâm trụ ra; đúng tâm thì đẩy ra xa Yuki.
 7. **S4:** lướt lùi dừng ở mép vực. Tụ tối đa 2.5s, thả lúc nào cũng được; hết 2.5s tự bắn. Hướng xoay được khi tụ, tối đa 60° mỗi giây.
-   - Sát thương, hệ số, bề rộng tăng đều theo thời gian tụ.
+   - Sát thương, hệ số, bề rộng tăng đều theo thời gian tụ. Cộng 6% mỗi Tên Băng đếm lúc mũi tên chạm.
    - **Tâm** là nửa trong của bề rộng; còn lại là rìa, 60%. Xuyên địch, không xuyên tường và cột.
    - Suy Yếu = 1s + 2s × (thời gian tụ / 2.5s), bắt đầu ngay sau khi bắn.
    - Bị choáng, đẩy, kéo, hất tung khi tụ: mất phát, hoàn nửa hồi, **không** Suy Yếu.
@@ -162,4 +164,6 @@ Lối chơi từng tướng: phần **🤖 Tự chơi**, **🤝 Võ Đài**, **�
 10. Minh giáp cam trúng chiêu phép: mất máu như không có lớp chắn.
 11. Minh bắn trúng 8 phát sau khi lớp chắn bật: hồi còn lại giảm đúng 8s.
 12. Minh kết thúc hiệp với 80% Dữ Liệu: hiệp sau bắt đầu 40%, có mốc 25%, chưa có Giáp Thích Ứng.
-13. AI đối thủ đổi hướng khi thấy vòng đỏ S4 của Minh: trúng không quá 2/4 phát ở mức Khó.
+13. Yuki trượt S2 về phía vực: dừng ở mép, không rớt. Địch đứng trên Đường Băng bị Trụ Băng đẩy 2 đv: đi 3 đv.
+14. Khan S1 vào địch sát người: nhận nhát chém đủ và kiếm khí 40%, Nộ chỉ +8.
+15. AI đối thủ đổi hướng khi thấy vòng đỏ S4 của Minh: trúng không quá 2/4 phát ở mức Khó.

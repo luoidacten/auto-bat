@@ -74,7 +74,7 @@ Năng lực nhiều hơn số ô: gộp hai cái giống nhau, chuyển cái ph�
 | Nhanh như chớp | Lướt ngắn hồi nhanh, hoặc tốc chạy khi có điều kiện | Tốc chạy cao vĩnh viễn |
 | Bay | Đi qua vật cản trong một chiêu | Không ai đánh tới được |
 | Điều khiển người khác | Mê hoặc hoặc khiêu khích ngắn | Cướp quyền điều khiển lâu |
-| Sao chép chiêu | Chép 1 chiêu vừa thấy, dùng 1 lần, 70–80% sức mạnh | Chép cả bộ mà không trả giá *(Luca phải nạp đầy thanh và chỉ giữ 10s)* |
+| Sao chép chiêu | Chép 1 chiêu vừa thấy, dùng 1 lần, 70–80% sức mạnh | Chép cả bộ mà không trả giá *(Luca phải nạp đầy thanh và chỉ giữ 16–24s)* |
 | Triệu hồi đội quân | 1 con lớn hoặc tối đa 3–4 con nhỏ | Kín sân |
 | Miễn nhiễm phép | Chặn 1 chiêu mỗi vài chục giây | Miễn nhiễm luôn |
 | May mắn | Kết quả ngẫu nhiên **hiện trước** cho cả hai thấy | Xui rủi không lường được |
@@ -151,7 +151,7 @@ Chiêu có thêm khống chế, đẩy, khiên thì lấy **nửa dưới** củ
 | Cộng dồn sát thương | +15–25% | +30% |
 | Báo trước, chiêu cuối hoặc chiêu quyết định hiệp | 0.4–0.6s | ít nhất 0.3s |
 
-Vài tướng cũ vượt trần vì đó là bản sắc riêng và chiêu rất dễ thấy trước: Harika S4 đẩy 5 đv, Batter S4 đẩy 6 đv, Sniper S4 gây tới 850. Tướng mới muốn vượt thì chỉ được vượt **một** dòng, và phải trả bằng thời gian báo trước hoặc điểm yếu lớn hơn.
+Vài tướng cũ vượt trần vì đó là bản sắc riêng và chiêu rất dễ thấy trước: Harika S4 đẩy 5 đv, Batter S4 đẩy 6 đv, Sniper S4 gây tới 850, Yuki S4 tụ đầy gây tới 1000. Tướng mới muốn vượt thì chỉ được vượt **một** dòng, và phải trả bằng thời gian báo trước hoặc điểm yếu lớn hơn.
 
 **Luật cứng cho tướng mới:**
 - Đẩy chỉ từ chiêu, quãng **cố định**, không theo máu. Đánh thường không đẩy.

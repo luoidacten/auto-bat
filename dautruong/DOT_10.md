@@ -1,7 +1,7 @@
 # ĐỢT 10 — PHẦN CÒN LẠI: Sniper, Aurum, Classic
 
 > Tài liệu ý tưởng, **không có code**. Luật chung: `THIET_KE_TONG.md`. Luật AI chung: `AI_CHIEN_DAU.md`.
-> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy. Khiên và hồi máu ghi "+5% máu tối đa" là máu tối đa của **người nhận**.
 > Cột Tài nguyên chỉ ghi "Mana" mà không có số: xạ thủ, sát thủ, đấu sĩ dùng 320 +40; pháp sư dùng 400 +48.
 > Mọi con số là khởi điểm, chưa đấu thử.
 > Đợt này chỉ có 3 tướng, vì sau đợt 9 chỉ còn từng đó tướng chưa làm. Tướng mới hoàn toàn nằm ở `DOT_11.md`.
@@ -20,16 +20,18 @@
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
 | NT | **Bám Tường** | — | Đứng sát tường, cột hoặc Dấu Cộng 0.4s thì **bám**: +20% sát thương, +1.5 tầm, 40% Kháng Đẩy. Di chuyển là mất |
+| NT | **Hòa Vào Tường** | 6 | Ở cách tường, cột, Dấu Cộng hoặc bụi cây dưới 1 đv trong 0.4s thì **tàng hình**, đi dọc theo tường vẫn giữ. Bắn, dùng chiêu, trúng đòn hoặc rời tường quá 1s thì hiện ra, bắt đầu hồi 6s. Địch cách dưới 2.5 đv thấy bóng mờ; tia ngắm vẫn thấy được |
 | S1 | **Phát Xuyên** | 8→6 · 50 | Ngắm 0.8s, tia đỏ, khóa 0.3s cuối (tia hóa trắng). Đường 14 đv **xuyên mọi thứ**, kể cả tường và khiên: 100→280 +105% SMVL. Bị choáng hoặc đẩy thì mất phát, hoàn nửa hồi |
 | S2 | **Dấu Cộng** | 18→14 · 60 | Dựng hai bức tường chữ thập, mỗi cánh 2 đv, 6s, tâm trong 5 đv: **tường thật**, chặn địch và đạn địch; đạn thường của Sniper xuyên qua |
 | S3 | **Giật Súng** | 13→10 · 40 | Bắn sát: nón 2.5 đv 60→180 +50% SMVL, **đẩy 1.5 đv**, Sniper bật lùi 4 đv |
 | S4 | **Phát Bắn Định Mệnh** | 110/95/80 · 100 | Ngắm 1.5s, sân tối: 450/650/850 +150% SMVL xuyên cả sân, **đẩy 3 đv** |
+| P | **Bụi Lùm** | 16 | Ném hạt giống trong 4 đv: 0.4s sau mọc bụi cây 1.8 đv, sống 7s, tối đa 1 bụi. **Kẻ ngoài bụi không thấy người trong bụi**, đạn vẫn bay qua. Bụi tính là chỗ bám của Sniper. Bắn từ trong bụi lộ vị trí 1s. Chiêu lửa đốt cháy bụi |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
 | **3** | **Ngắm Nhanh:** S1 ngắm 0.5s, −12% sát thương | **Đạn Nổ:** S1 nổ thêm 1.5 đv 30% | **Chỗ Quen:** bám chỉ cần 0.15s |
 | **6** | **Đạn Ghim:** S1 **đẩy 2 đv** | **Tường Gai:** chạm Dấu Cộng nhận 40 +8/cấp (mỗi 1s) | **Đổi Ổ Bắn:** S3 bật tới điểm bám gần nhất trong 6 đv |
-| **9** | **Đạn Kép:** mỗi S1 thứ 3 bắn thêm viên 50% | **Tường Dày:** Dấu Cộng 9s | **Ngụy Trang:** bám 1.5s thì tàng hình tới khi bắn |
+| **9** | **Đạn Kép:** mỗi S1 thứ 3 bắn thêm viên 50% | **Tường Dày:** Dấu Cộng 9s | **Ngụy Trang:** Hòa Vào Tường hồi 4s; phát bắn đầu từ tàng hình +20% sát thương |
 | **12** | **Dấu Cộng Xoay:** chữ thập quay chậm, **đẩy 1 đv** kẻ bị quét | **Săn Đầu:** S1 trúng ở trên 9 đv +25% | **Không Trượt:** S4 trượt hoàn 50% hồi |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
@@ -38,10 +40,12 @@
 | S1 | Tia đỏ mảnh, ống ngắm lóe, tia trắng | Một vệt thẳng xuyên hết sân | Lỗ tròn trên mọi thứ nó đi qua |
 | S2 | Ném hộp | Bê tông sọc vàng đen bật lên | |
 | S3 | Kẹp nách | Nổ, bật lùi | Khói |
+| Hòa Vào Tường | Áo lá ngả theo màu tường | Người mờ dần, chỉ còn đốm ống ngắm | Hiện ra: lá rơi lả tả |
+| P | Búng hạt giống | Bụi lá rêu bung lên | Lá rung nhẹ khi có người bên trong |
 | S4 | Sân tối, tiếng tim đập, chỉ còn tia ngắm | Im lặng 0.1s rồi nổ | Khựng cực mạnh, vỏ đạn rơi |
 
-**🤖 Tự chơi** — Luôn tìm chỗ bám **xa địch nhất nhưng còn thấy đường đạn**. S2 đặt giữa mình và địch, hoặc trước mặt kẻ đang lao tới. S1 khi địch bị vướng tường, đang niệm, hoặc đi thẳng. S3 khi bị áp dưới 2.5 đv. S4 khi địch bị chậm hoặc kẹt góc chữ thập. Cấm: ngắm khi địch cách dưới 4 đv; bám tường sát mép vực.
-**👁 Gặp Sniper** — **Cột không che được Phát Xuyên.** Nhìn tia: đỏ thì cứ đi, **vừa hóa trắng thì đổi hướng**. Lao vào lúc hắn đang ngắm; một cú choáng hoặc đẩy là hắn mất phát.
+**🤖 Tự chơi** — Luôn tìm chỗ bám **xa địch nhất nhưng còn thấy đường đạn**. **Nhịp chính:** tàng hình → đổi chỗ dọc tường → S1 → chờ 6s rồi lặp lại; không bắn hai lần liền ở một chỗ. Sàn vực hoặc giữa sân không có tường: P tạo bụi, hoặc S2 dựng tường rồi nấp. S2 đặt giữa mình và địch, hoặc trước mặt kẻ đang lao tới. S1 khi địch bị vướng tường, đang niệm, hoặc đi thẳng. S3 khi bị áp dưới 2.5 đv. S4 khi địch bị chậm hoặc kẹt góc chữ thập. Cấm: ngắm khi địch cách dưới 4 đv; bám tường sát mép vực.
+**👁 Gặp Sniper** — **Cột không che được Phát Xuyên.** Mất dấu: đừng đứng yên, đi ngang và tiến về bức tường gần chỗ thấy lần cuối; vào trong 2.5 đv là thấy bóng. Bụi cây: ném chiêu diện rộng vào giữa bụi hoặc bước vào trong. Vừa bắn xong: có 6s Sniper không tàng hình được. Nhìn tia: đỏ thì cứ đi, **vừa hóa trắng thì đổi hướng**. Lao vào lúc hắn đang ngắm; một cú choáng hoặc đẩy là hắn mất phát.
 
 ---
 
@@ -53,7 +57,7 @@
 | NT | **Ba Nguyên Chất** | — | Giữ 2 ô nguyên chất, địch thấy được. S1 lấy 🔥, S2 lấy 💧, S3 lấy 🧂. Đủ 2 ô: đòn thường kế thành **bình pha** ném 6 đv. **Đòn Phép:** các đòn thường khác thêm 5 +1/cấp +10% SMPT |
 | S1 | **Lưu Huỳnh** 🔥 | 5→3.5 · 35 | Tia lửa 6 đv: 55→155 +40% SMPT |
 | S2 | **Thủy Ngân** 💧 | 8→6 · 40 | Lướt 2.5 đv, để vệt bạc 2s chậm 30%, 40→120 +25% SMPT |
-| S3 | **Muối** 🧂 | 9→7 · 40 | Vỏ muối: khiên 60→180 +30% SMPT 2s |
+| S3 | **Muối** 🧂 | 9→7 · 40 | Vỏ muối: khiên 60→180 +30% SMPT +5% máu tối đa, 2s |
 | S4 | **Đá Triết Gia** | 100/85/70 · 100 | Báo 0.6s, 7 đv: địch **hóa tượng vàng** 1.2/1.4/1.6s, nhận thêm 25% sát thương, 250/375/500 +80% SMPT. Lấp đầy 2 ô bằng nguyên chất tự chọn |
 
 | Công thức | Bình | Tác dụng *(cơ bản 60 +12/cấp +45% SMPT)* |
@@ -63,7 +67,7 @@
 | 🧂🧂 | **Hóa Đá** | ×0.8, trói 0.8s; mọc khối đá làm vật cản 4s |
 | 🔥🧂 | **Thuốc Nổ** | 2.5 đv, ×1.3, **đẩy 2.5 đv** |
 | 🔥💧 | **Axit** | ×1, xóa khiên, −20% giáp và kháng phép 4s |
-| 💧🧂 | **Hồi Phục** | Tự uống: hồi 70 +14/cấp +40% SMPT, +15 giáp 3s |
+| 💧🧂 | **Hồi Phục** | Tự uống: hồi 70 +14/cấp +40% SMPT +4% máu tối đa, +15 giáp 3s |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|

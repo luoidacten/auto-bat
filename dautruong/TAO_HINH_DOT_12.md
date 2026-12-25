@@ -44,6 +44,7 @@
 **Viêm Hình** *(chiêu cuối)*
 - Đại kiếm **cắm giữa sân**, nghiêng 10°, đất nứt quanh. Xích dài nối từ chuôi tới **cổ tay phải Khan**: chùng khi gần, căng thẳng và rung khi sắp đủ 6 đv. Vòng mờ bán kính 6 đv hiện trên sàn.
 - Băng tay cháy hết, cẳng tay lộ vệt than đỏ. Hai vạt áo thành dải lửa 〰. Hai dao lửa 0,8 đv, cầm ngược.
+- **Kiếm khí (S1 dạng thường):** lưỡi liềm nằm ngang rộng 2 đv, nét cọ trắng xám khi Phong; hai lưỡi bắt chéo màu cam đỏ khi Hỏa. Tan dần ở cuối tầm.
 - Dao đang bay: **hai tay trống**, thủ thế nắm đấm.
 - **Bị xích kéo về:** cổ tay phải giật ra trước, người bay ngược, lửa tắt dần. **Suy Yếu:** quỳ rồi đứng lom khom, thở dốc, màu nhạt 25%, tóc xẹp một nửa.
 
@@ -102,6 +103,7 @@ Mười bảy tuổi, **trang phục mùa đông kín đáo ở mọi phiên b�
 
 **Tên Băng găm trên địch:** 0–5 mũi băng 0,35 đv cắm quanh thân địch, **đếm được bằng mắt**; địch xanh dần theo số tên.
 **Khiên Băng:** cầu băng trong mờ bán kính 0,9 đv, nứt thêm khi mất khiên. **Trụ Băng:** lá bùa phát sáng dưới sàn 1s, vòng báo 2 đv, rồi trụ băng 2,2 đv trồi lên; Yuki lộn vòng ở độ cao 3 đv, có bóng dưới đất.
+**Đường Băng (S2):** Yuki trượt một chân, tay dang; sau lưng là dải băng rộng 1.2 đv, mặt bóng, mép có tinh thể nhỏ, nứt rồi tan ở 0.5s cuối.
 **Chiêu cuối:** quỳ một gối kéo cung. Vòng bão tuyết 4 đv; trăng tròn mờ sau lưng; **rồng tuyết** nét cọ trắng và lam ngọc dài 6 đv cuộn dần theo thời gian tụ: chưa tụ chỉ thấy đầu, tụ đầy thì đủ cả thân. Bắn ra, rồng quấn theo mũi tên. Sàn trên đường bay phủ băng 2s.
 **Suy Yếu:** ngồi bệt thở khói lạnh một nhịp, rồi đi chậm.
 **Điệu bộ:** chạy chân sáo, hay chỉ trỏ. Thoại: "Yuki đã có mặt!", "Đồ bốn mắt!", "Anh hai!"

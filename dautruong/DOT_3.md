@@ -1,7 +1,7 @@
 # ĐỢT 3 — NỘ, NỘI NĂNG VÀ SỨC NẶNG: Boran, Wukong, Ariston, Ratok, Kazuki, Tsukiyo
 
 > Tài liệu ý tưởng, **không có code**. Luật chung: `THIET_KE_TONG.md`. Luật AI chung: `AI_CHIEN_DAU.md`.
-> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy. Khiên và hồi máu ghi "+5% máu tối đa" là máu tối đa của **người nhận**.
 > Cột Tài nguyên chỉ ghi "Mana" mà không có số: xạ thủ, sát thủ, đấu sĩ dùng 320 +40; pháp sư dùng 400 +48.
 > Mọi con số là khởi điểm, chưa đấu thử.
 
@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Boran** | Đấu Sĩ VL | 1550 +175 | 62 +3.4 | 32 +4.0 | 32 +1.8 | 0.70 +2.5% | 3.55 | 1.6 | Nộ 100 | `#8ad8ff` |
 | **Wukong** | Đấu Sĩ VL | 1500 +170 | 60 +3.3 | 32 +3.9 | 32 +1.8 | 0.70 +2.5% | 3.55 | 2.0 | Côn Thức 100 | `#e0a030` |
-| **Ariston** | SP Tank | 1600 +180 | 64 +3.4 | 35 +4.2 | 33 +2.0 | 0.60 +1.5% | 3.45 | 2.5 | Mana 320 +40 | `#e8c060` |
+| **Ariston** | SP Tank | 1500 +168 | 64 +3.4 | 35 +4.2 | 33 +2.0 | 0.60 +1.5% | 3.45 | 2.5 | Mana 320 +40 | `#e8c060` |
 | **Ratok** | SP Tank | 1650 +185 | 62 +3.2 | 36 +4.2 | 33 +2.0 | 0.62 +2% | 3.5 | 1.8 | Mana 300 +40 | `#a0582a` |
 | **Kazuki** | Đấu Sĩ VL | 1450 +165 | 60 +3.4 | 30 +3.8 | 31 +1.7 | 0.75 +3% | 3.55 | 1.6 | Ý Niệm 100 | `#9ad0ff` |
 | **Tsukiyo** | Sát Thủ VL | 1450 +165 | 58 +3.2 | 29 +3.7 | 31 +1.6 | 0.72 +2.5% | 3.55 | 5.0 / 1.6 | Nội Năng 100 | `#6b6bd6` |
@@ -88,7 +88,7 @@
 | NT | **Đức Tin** | — | Nhận sát thương +4 Đức Tin (+10 nếu đòn trên 8% máu). Mỗi 20: +4% sát thương, +5 giáp và kháng phép. Tụt sau 6s yên |
 | S1 | **Thiết Trảm** | 9→7 · 45 | Quét 160° 3.2 đv: 70→190 +65% SMVL, chậm 30%. Bấm lại trong 2s: nhảy 4 đv bổ đao, 60→180 +50% SMVL, choáng 0.7s |
 | S2 | **Thế Thủ Thánh Quan** | 14→10 · 50 | 1.75s giảm 55% sát thương, không bị đẩy; mỗi đòn trúng +8 Đức Tin; kẻ cận chiến đánh vào bị chậm 30% và nhận lại 15% |
-| S3 | **Lời Nguyện Bất Diệt** | 12 · 30 | Bật tối đa 5s: hồi 1.5→3% máu tối đa mỗi giây, tốn 15 mana mỗi giây |
+| S3 | **Lời Nguyện Bất Diệt** | 12 · 30 | Bật tối đa 5s: hồi 2→3.8% máu tối đa mỗi giây, tốn 15 mana mỗi giây |
 | S4 | **Đại Phán Quyết** | 60/50/40 | **Cần 100 Đức Tin**, tiêu hết. Khóa mục tiêu 5 đv, báo 0.6s, chém: 300/450/600 +100% SMVL, cộng chuẩn bằng 25/30/35% sát thương nó đã gây lên Ariston trong 5s |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |

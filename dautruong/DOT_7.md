@@ -1,14 +1,14 @@
 # ĐỢT 7 — ĐỒNG HÀNH, HAI DẠNG VÀ LƯỠI KIẾM: Aria & Oktava, Victoria, Chrono & Neo, Galo, Harika, Hakari
 
 > Tài liệu ý tưởng, **không có code**. Luật chung: `THIET_KE_TONG.md`. Luật AI chung: `AI_CHIEN_DAU.md`.
-> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều (chiêu cuối là cấp 1 tới 3). "Hồi 7→5 · 40" là hồi chiêu giây và mana. Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy. Khiên và hồi máu ghi "+5% máu tối đa" là máu tối đa của **người nhận**.
 > Cột Tài nguyên chỉ ghi "Mana" mà không có số: xạ thủ, sát thủ, đấu sĩ dùng 320 +40; pháp sư dùng 400 +48.
 > Mọi con số là khởi điểm, chưa đấu thử.
 
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Aria** | SP Buff | 1300 +150 | 50 +2.6 | 24 +3.6 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.0 | Mana 380 +46 | `#7ae0a0` |
-| **Victoria** | SP Buff | 1500 +165 | 56 +3.0 | 31 +3.9 | 32 +1.8 | 0.65 +2% | 3.35 | 2.4 / 5.0 | Mana 340 +42 | `#e04a4a` |
+| **Aria** | SP Buff | 1180 +134 | 50 +2.6 | 24 +3.6 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.0 | Mana 380 +46 | `#7ae0a0` |
+| **Victoria** | SP Buff | 1400 +152 | 56 +3.0 | 31 +3.9 | 32 +1.8 | 0.65 +2% | 3.35 | 2.4 / 5.0 | Mana 340 +42 | `#e04a4a` |
 | **Chrono & Neo** | Xạ Thủ VL | 1400 +160 | 59 +3.2 | 26 +3.8 | 30 +1.4 | 0.68 +2.5% | 3.3 | 6.0 | Mana 320 +40 | `#6ac0ff` |
 | **Galo** | Đấu Sĩ PT | 1480 +168 | 52 +2.8 | 28 +3.7 | 31 +1.6 | 0.67 +2% | 3.5 | 4.5 / 1.6 | Máu | `#7ae04a` |
 | **Harika** | Đấu Sĩ VL | 1650 +180 | 70 +3.9 | 33 +4.0 | 32 +1.9 | 0.55 +1.5% | 3.3 | 2.4 | Không dùng | `#ff4a4a` |
@@ -19,14 +19,14 @@
 ## 1. ARIA & OKTAVA — Cô bé và người khổng lồ
 *Aria rất yếu. Oktava thì không. Ba nốt nhạc điều khiển cả hai.*
 
-**Oktava** là một nhân vật riêng: máu 55% của Aria +300, giáp và kháng phép như Aria +20, tốc chạy 3.6, đấm mỗi 1.3s 30 +5/cấp +20% SMPT. Gục thì 18s sau trở lại với 60% máu.
+**Oktava** là một nhân vật riêng: máu 62% của Aria +300, giáp và kháng phép như Aria +20, tốc chạy 3.6, đấm mỗi 1.3s 30 +5/cấp +20% SMPT. Gục thì 18s sau trở lại với 60% máu.
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Bản Nhạc** | — | Gõ 3 nốt trong 6s thành Hòa Âm: **ĐĐĐ** Oktava dậm choáng 0.8s · **XXX** cả hai +35% tốc chạy 3s và Aria tàng hình 1s · **VVV** khiên 120 +15/cấp · **ba nốt khác nhau** mê hoặc 0.9s, địch đi về phía Oktava. **Đòn Phép:** mỗi đòn thường thêm 4 +1/cấp +8% SMPT. Oktava đang sát địch: ×1.5 |
+| NT | **Bản Nhạc** | — | Gõ 3 nốt trong 6s thành Hòa Âm: **ĐĐĐ** Oktava dậm choáng 0.8s · **XXX** cả hai +35% tốc chạy 3s và Aria tàng hình 1s · **VVV** Aria, Oktava và đồng minh trong 5 đv nhận khiên 120 +15/cấp +8% máu tối đa · **ba nốt khác nhau** mê hoặc 0.9s, địch đi về phía Oktava. **Đòn Phép:** mỗi đòn thường thêm 4 +1/cấp +8% SMPT. Oktava đang sát địch: ×1.5 |
 | S1 | **Nốt Đỏ** | 6→4 · 40 | Oktava nhảy dậm vào địch 7 đv: 70→190 +50% SMPT, 2 đv, **đẩy 1 đv** |
 | S2 | **Nốt Xanh** | 9→7 · 40 | Cả hai +25% tốc chạy 2s; Aria xóa làm chậm và né 0.3s |
-| S3 | **Nốt Vàng** | 10→8 · 45 | Oktava lao về Aria, choáng 0.5s kẻ trên đường; khiên 60→180 +35% SMPT 3s |
+| S3 | **Nốt Vàng** | 10→8 · 45 | Oktava lao về Aria, choáng 0.5s kẻ trên đường; khiên 70→200 +40% SMPT +7% máu tối đa, 3s |
 | S4 | **Giao Hưởng** | 90/75/60 · 100 | Cần đã xong 2 Bản Nhạc trong hiệp. Sóng 8 đv: 200/300/400 +70% SMPT, mê hoặc 1.2s. Oktava 6s +60% sát thương, +40% tốc đánh |
 | P | **Gắn Kết** | 16 | Cưỡi Oktava 4s: mọi sát thương trúng Aria do Oktava chịu |
 
@@ -60,7 +60,7 @@
 |---|---|---|---|---|
 | NT | — | +10% giảm sát thương, lính +20% tốc chạy | +15% sát thương lính | +12% tốc chạy, tầm 5 đv |
 | S1 | 6→4 · 40 | Quét vành 1.5–3.2 đv: 65→185 +55% SMVL, chậm 30% | 5 viên nón 5 đv, tổng 70→200 +60% SMVL | 1 phát 7 đv: 80→220 +70% SMVL |
-| S2 | 12→9 · 50 | Cắm cờ 5 đv: choáng 0.6s, **đẩy 1.5 đv**, 50→150 | Lựu đạn 6 đv, nổ 2 đv: 70→190 +50% SMVL, **đẩy 1.5 đv** | Lướt 3 đv, khiên 60→180 |
+| S2 | 12→9 · 50 | Cắm cờ 5 đv: choáng 0.6s, **đẩy 1.5 đv**, 50→150 | Lựu đạn 6 đv, nổ 2 đv: 70→190 +50% SMVL, **đẩy 1.5 đv** | Lướt 3 đv, khiên 60→180 +6% máu tối đa |
 | S3 | 14→10 · 60 | Lính xung phong 6 đv, mỗi lính 40→110, choáng tổng 0.6s | Bão lửa 2.5 đv 3s: tổng 100→280 +70% SMVL | Pháo rơi sau 1.2s, 2.5 đv: 110→310 +80% SMVL, choáng 0.7s |
 | S4 | 100/85/70 · 100 | **Mệnh Lệnh Tuyệt Đối:** hồi sinh lính, 8s lính to ra: máu và sát thương +60/80/100%; mỗi 2s tên lửa rơi 60/90/120 +30% SMVL | như bên | như bên |
 | P | 4 | **Chuyển thế** Cờ → AR → Lục. Sang AR: chớp sáng làm mù 0.6s. Sang Lục: lướt 2 đv. Sang Cờ: +20% tốc chạy 1.5s | | |
@@ -88,31 +88,47 @@
 ## 3. CHRONO & NEO — Hai thời đại, một cò súng
 *Chrono chậm và nặng, Neo nhanh và nhẹ. Đổi đúng lúc là không bao giờ hết đạn.*
 
-| Ô | Hồi · Mana | 🕰 Chrono *(6 viên, ×1.4 sát thương, chậm tay 25%, nạp 2s)* | 🔮 Neo *(14 viên, mỗi phát 2 viên ×0.6, +8% tốc chạy, nạp 1.3s)* |
+**Hai băng đạn riêng**, tăng theo cấp tướng. Súng không cầm trên tay không tự nạp.
+
+| Ô | Hồi · Mana | 🕰 Chrono *(Quá Khứ, nặng)* | 🔮 Neo *(Tương Lai, nhẹ)* |
 |---|---|---|---|
-| S1 | 8→6 · 45 | Viên nặng 8 đv xuyên: 90→250 +80% SMVL, **đẩy 1.5 đv** | 2 viên nhanh 7 đv: tổng 75→205 +65% SMVL, chậm 30% 1s |
-| S2 | 13→10 · 55 | **Liên Xạ:** ngắm 0.6s rồi bắn hết băng vào địch trong 9 đv, mỗi viên 45% SMVL +10→26 | **Mưa Đạn:** nón 6 đv, tổng 90→250 +80% SMVL |
-| S3 | 13→9 · 45 | Bước lên 2.5 đv, nạp đầy, giảm 25% sát thương 2s | Lướt 5 đv, nạp đầy, để **ảo ảnh** 5s bắn 25%; bấm lại đổi chỗ (1 lần) |
-| S4 | 100/85/70 · 100 | **Liên Hoa Thời Không:** 4s, mỗi 0.5s xả một vòng 10 viên xoay dần, mỗi viên 30/45/60 +12% SMVL, mỗi địch tối đa 2 viên mỗi vòng. Vẫn đi được, chậm 20% | như bên |
-| P | 5 | **Chuyển Thế.** Sang Chrono: **đẩy 1.5 đv** quanh 2 đv | Sang Neo: +30% tốc chạy 1.2s |
+| NT | — | **5→10 viên**, mỗi viên ×1.5 sát thương, −25% tốc đánh, **xuyên 20% giáp**, nạp 2.2s | **12→20 viên**, mỗi lần bóp cò bắn 2 viên liền, mỗi viên ×0.55, **+20% tốc đánh**, +8% tốc chạy, nạp 1.4s |
+| S1 | 7→5 · 45 | Viên nặng 8 đv xuyên: 90→250 +80% SMVL, **đẩy 1.5 đv** | 2 viên đuổi theo địch 7 đv: tổng 75→205 +65% SMVL, chậm 30% 1s |
+| S2 | 13→10 · 55 | **Liên Xạ:** quét 12 đv, đánh dấu mọi địch và vật triệu hồi, ngắm 1.2s rồi 0.5s **xả hết băng** chia đều lên các dấu, **địch chạy xa cũng trúng** (tường và cột vẫn chắn). Mỗi viên 45% SMVL +10→26. Trong lúc đó đi chậm 30%, **không thể cản phá** | **Mưa Đạn:** nón 8 đv, 7→10 viên, tổng 90→250 +80% SMVL; lên khiên gây ×1.5 |
+| S3 | 12→8 · 45 | Bước tới 2.5→3.5 đv, nạp đầy băng Chrono, giảm 30% sát thương 2→3.5s | Lướt 5→6.5 đv, nạp đầy băng Neo, để lại **ảo ảnh không thể bị phá** 8s, tự bắn 25% sát thương. Trong 8s bấm lại để **đổi chỗ**, nhiều lần, cách nhau 2s; mỗi lần đổi +25% tốc chạy và tốc đánh 1.5s. Hồi chiêu chỉ bắt đầu từ giây thứ 4 |
+| S4 | 105/90/75 · 100 | **Liên Hoa Quá Khứ**, bảng dưới | **Liên Hoa Tương Lai**, bảng dưới |
+| P | 4 | **Sang Chrono:** sóng **đẩy 1.5 đv** quanh 2.5 đv, giảm 25% sát thương 1s | **Sang Neo:** +40% tốc chạy 1.5s |
+
+### S4 — Liên Hoa Thời Không
+Hai người tựa lưng, **hợp nhất 5/5.5/6s**. Mỗi 0.5s xả **hai vòng đạn** cùng lúc: vòng nặng của Chrono xen vòng nhẹ của Neo, lệch nhau nửa khe. Mỗi đợt xoay thêm một chút, đạn bay thẳng, nhìn như bông sen nở. Mỗi đợt một địch trúng tối đa 1 viên nặng và 1 viên nhẹ. Vẫn đi lại và dùng được S3; không đổi thế được. **Thế đang cầm lúc bấm quyết định dạng:**
+
+| | 🕰 Bấm khi là Chrono | 🔮 Bấm khi là Neo |
+|---|---|---|
+| Để làm gì | **Giữ đất, đuổi kẻ áp sát** | **Cơ động, bắn từ hai phía** |
+| Số viên mỗi vòng | 8/10/12 | 8/10/12 |
+| Viên nặng *(xuyên)* | To hơn: 45/65/85 +16% SMVL, **đẩy 0.5 đv** (mỗi địch 1 lần mỗi 1s) | 28/42/56 +10% SMVL |
+| Viên nhẹ | 18/27/36 +7% SMVL | 25/36/47 +9% SMVL |
+| Trong lúc xả | Chậm 20%, giảm 20% sát thương nhận | **+10/14/18% tốc chạy** |
+| Thêm | — | **Ảnh Chiếu** không thể bị phá đứng ở chỗ bấm chiêu, cùng xả đạn 50% sát thương. **Bấm lại S4 để đổi chỗ** với nó, cách nhau 1.5s |
+| Kết thúc | **Nở Rộ:** 20 viên nặng tỏa tròn 8 đv, 80/120/160 +30% SMVL (mỗi địch 1 viên), **đẩy 3 đv** kẻ trong 3 đv | **Tàn Hoa:** 10/15/20 viên nhẹ tỏa tròn 8 đv, 50/75/100 +20% SMVL (mỗi địch 1 viên), rồi tự lướt 3 đv ra xa địch gần nhất |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
 | **3** | **Cò Đôi:** Chrono +1, Neo +2 viên | **Hồi Nhịp:** nạp nhanh +25% | **Xuyên Không:** S3 xa hơn 25% |
-| **6** | **Quá Khứ:** Liên Xạ gây thiêu | **Nghịch Ảnh:** đổi chỗ về choáng 0.6s | **Đồng Bộ:** P nạp đầy cả hai |
-| **9** | **Vụ Nổ:** S3 Chrono nổ ở chỗ cũ, **đẩy 2 đv** | **Sinh Tồn:** đổi chỗ với ảo ảnh hồi 40% máu mất trong 2s | **Tự Do:** P hồi 2.5s |
-| **12** | **Giao Thoa:** mỗi phát bắn cả hai loại, đạn phụ 30% | **Vòng Lặp:** đòn chí tử tua về 3s trước với 25% máu (1 lần mỗi trận) | **Xe Tăng:** trong Liên Xạ giảm 40% sát thương |
+| **6** | **Quá Khứ:** Liên Xạ gây thiêu | **Nghịch Ảnh:** đổi chỗ bằng S3 thì choáng 0.6s quanh 2 đv (mỗi địch 6s) | **Đồng Bộ:** P nạp đầy cả hai |
+| **9** | **Vụ Nổ:** S3 Chrono, bấm lại trong 2.5s thì chỗ cũ nổ, **đẩy 2 đv** | **Sinh Tồn:** đổi chỗ với ảo ảnh hồi 40% máu mất trong 2s (mỗi 6s) | **Tự Do:** P hồi 2s, nạp ngay 1 viên |
+| **12** | **Nghịch Lý:** mỗi phát bắn cả hai loại, đạn phụ 30% | **Vòng Lặp:** đòn chí tử tua về 3s trước với 25% máu (1 lần mỗi trận) | **Giao Thoa:** trong Liên Xạ giảm 40% sát thương, và bấm lại S2 để **kéo** địch trong 6 đv về trước nòng súng |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
 | Đổi thế | Bánh răng đồng ↔ vòng sáng lam lật qua người | Tóc và áo đổi kiểu | |
 | S1 | Lên cò nặng / nhún | Đạn đồng to / hai vệt lam | Khói / tia số |
-| S2 | Vòng ngắm đồng hồ | Loạt nổ theo tiếng tích tắc / mưa lam | Kim quay |
-| S3 | Bước nặng / nhòe | Hơi nước / ảo ảnh lam ở lại | |
-| S4 | 0.4s, hai người lưng tựa lưng | Đạn nở thành hoa sen xoay | Cánh sen đồng xen lam |
+| S2 | Mặt đồng hồ hiện dưới chân, kim quét, dấu ngắm cam trên từng địch / nhún | Loạt nổ theo tiếng tích tắc / mưa lam | Kim quay |
+| S3 | Bước nặng / nhòe | Hơi nước / ảo ảnh lam ở lại, đổi chỗ thì hai vòng sáng lóe cùng lúc | |
+| S4 | 0.4s, hai người lưng tựa lưng, đồng hồ quả quýt mở | **Chrono:** sen đồng cam, cánh to, mỗi đợt "thịch" · **Neo:** hai bông sen lam ở hai nơi, cánh mảnh, xoay nhanh | Chrono: nở bung, sóng đẩy · Neo: cánh hoa tan, người vụt ra xa |
 
-**🤖 Tự chơi** — Hết băng thế này thì **P sang thế kia**, đừng nạp tay. Xa: Chrono S1, S2. Bị dí: P đẩy → S3 Neo lướt. Giữ lượt đổi chỗ với ảo ảnh cho lúc nguy. S4 khi địch trong 4 đv và vừa hết chiêu lướt. Cấm: Liên Xạ khi còn dưới 4 viên.
-**👁 Gặp Chrono & Neo** — Nhìn màu: đồng là đòn nặng, hãy né từng viên; lam là đòn nhẹ, hãy áp vào. S4: đứng ở **khe giữa các cánh sen**, đi vòng cùng chiều xoay, hoặc lùi trên 7 đv.
+**🤖 Tự chơi** — Hết băng thế này thì **P sang thế kia**, đừng nạp tay. Xa: Neo bắn, Chrono S1 và S2. Bị dí: P đẩy → S3 Neo lướt. Giữ lượt đổi chỗ với ảo ảnh cho lúc nguy. **Chọn dạng S4:** bị áp sát, địch cận chiến, hoặc địch đứng giữa mình và vực → **Chrono**; địch bắn xa, nhiều chiêu định hướng, hoặc mình cần chạy → **Neo**, đặt Ảnh Chiếu ở một bên rồi chạy sang bên kia để địch kẹt giữa hai bông sen. Đổi chỗ khi địch vừa áp sát dưới 2.5 đv. Cấm: Liên Xạ khi còn dưới 4 viên Chrono; bấm S4 khi chưa kiểm tra đang ở thế nào.
+**👁 Gặp Chrono & Neo** — Nhìn màu: đồng là đòn nặng, hãy né từng viên; lam là đòn nhẹ, hãy áp vào. Bị dấu ngắm cam: **ra sau cột** trong 1.2s. **Sen cam (Chrono):** lùi trên 7 đv và tránh đứng gần vực, đừng cố áp sát, nhất là nhịp cuối. **Hai bông sen lam (Neo):** đứng ngoài khoảng giữa hai bông; người thật là người đang đi lại.
 
 ---
 
@@ -126,7 +142,7 @@
 | S2 | **Bom Khí** (11→8s, 3%): vùng 2.5 đv 3s, chậm 30%, tổng 70→210 +50% SMPT | **Ngoạm Cắn** (8→6s): lao 4 đv, 80→220 +55% SMPT; đủ 6 tầng ×1.5 và tiêu hết |
 | S3 | **Nhảy Lùi** (13→10s, 3%): lùi 4 đv, để khói mù 1s | **Hống Xung Phong** (12→9s): choáng 0.5s nón 3 đv rồi vồ 4 đv, 50→150 |
 | S4 | **Đại Dịch** (100/85/70): sương 4 đv 5s, vào là đủ 5 tầng, 250/375/500 +80% SMPT | **Thợ Săn Tối Thượng** (chung hồi): 7s +30% tốc chạy, S2 kết liễu kẻ dưới 8% máu |
-| P | **Quá Liều!** (30s): hóa thú **12s**, khiên 100 +15/cấp | **Trở lại sớm**: hú choáng 0.6s quanh 3 đv. Hết giờ thì chậm 25% 1.5s |
+| P | **Quá Liều!** (30s): hóa thú **12s**, khiên 100 +15/cấp +6% máu tối đa | **Trở lại sớm**: hú choáng 0.6s quanh 3 đv. Hết giờ thì chậm 25% 1.5s |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -158,6 +174,7 @@
 | S2 | **Nhát Thăm Dò** | 8→6 | Đâm 3 đv: 50→150 +50% SMVL, chậm 45% 1.2s |
 | S3 | **Ý Chí Đao Phủ** | 15→11 | 2s giảm 30% sát thương, không bị ngắt; nếu bị đánh trên 8% máu: S1 kế chỉ báo 0.6s |
 | S4 | **Phán Quyết Định Mệnh** | 100/85/70 | Báo 1.2s đường 14 đv rộng 2 đv: 400/600/800 +150% SMVL, **đẩy 5 đv** |
+| P | **Chỉnh Bước** | 6 | Lướt nhẹ 1.5 đv theo hướng chọn. **Dùng được khi đang nâng đao** ở S1 hoặc S4, trước lúc khóa hướng: vùng đỏ đi theo và xoay về phía địch tối đa 60°. Không làm chậm nhát chém |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -171,10 +188,11 @@
 | S1 | 1s, đại kiếm nâng dần, vùng đỏ đậm dần, tiếng kim loại rít | Một nhát nặng, không khí tách đôi | Khựng mạnh, địch bay thành vệt, tường nứt |
 | S2 | Hạ mũi | Thọc ngắn | Vết đỏ mảnh |
 | S3 | Cắm chân | Da phủ khói đỏ | Mỗi đòn chịu, kiếm sáng thêm |
+| P | Hạ vai | Trượt một bước nặng, đao vẫn giơ | Vùng đỏ quét theo |
 | S4 | 1.2s, sân tối, một đường sáng xuyên sân | Bổ dọc | Đường nứt chạy hết sân, khựng cực mạnh |
 
-**🤖 Tự chơi** — Áp 2.5–3 đv. **Không bao giờ dùng S1 trần:** S2 chậm trước, hoặc chờ địch vừa dùng chiêu lướt. Đứng sao cho sau lưng địch là tường hoặc vực. S3 bật lúc bắt đầu vung S1. S4 khi địch bị khống chế, dồn góc, hoặc chạy thẳng ra xa.
-**👁 Gặp Harika** — Thấy vùng đỏ: **vòng ra sau lưng hắn**, chờ 0.35s cuối khóa hướng rồi lướt. Bị chậm bởi S2: dùng chiêu thoát ngay. S1 vừa trượt: có 5s đánh thoải mái.
+**🤖 Tự chơi** — Áp 2.5–3 đv. **Không bao giờ dùng S1 trần:** S2 chậm trước, hoặc chờ địch vừa dùng chiêu lướt. Đứng sao cho sau lưng địch là tường hoặc vực. S3 bật lúc bắt đầu vung S1. **P giữ lại cho lúc đang nâng đao:** địch vừa lướt hoặc vòng ra sau thì P theo, để vùng đỏ phủ lại chỗ địch và sau lưng địch là tường, vực. Chỉ dùng P để thoát khi không có S1. S4 khi địch bị khống chế, dồn góc, hoặc chạy thẳng ra xa.
+**👁 Gặp Harika** — Thấy vùng đỏ: vòng ra sau lưng Harika để **nhử P** trước, còn chiêu lướt thì chờ 0.35s cuối khóa hướng mới dùng. P vừa dùng: 6s tới né như cũ. Bị chậm bởi S2: dùng chiêu thoát ngay. S1 vừa trượt: có 5s đánh thoải mái.
 
 ---
 
@@ -183,26 +201,26 @@
 
 | Ô | Chiêu | Hồi | Tác dụng |
 |---|---|---|---|
-| NT | **Nhịp Trảm** | — | Mỗi đòn hoặc nhát chiêu trúng +1 Nhịp (tối đa 20): mỗi Nhịp +2.5% tốc đánh. 2s không trúng thì mất hết |
-| S1 | **Liên Trảm** | 8→6 | 1.5s chém nón 2.4 đv trước mặt, tự xoay theo địch, vẫn đi được: 8 nhát, mỗi nhát 12→32 +14% SMVL |
+| NT | **Nhịp Trảm** | — | Mỗi đòn, mỗi nhát trúng +1 Nhịp, tối đa **30**: mỗi Nhịp **+3.5% tốc đánh** (đầy +105%), trần tốc đánh của riêng Hakari là **3.5**. **Từ 10 Nhịp** mỗi đòn thường chém thêm 1 nhát phụ, **từ 20 Nhịp** thêm 2 nhát, mỗi nhát 15% SMVL. 2s không trúng thì mất hết |
+| S1 | **Liên Trảm** | 8→6 | 1.5s chém nón 2.4 đv trước mặt, tự xoay theo địch, vẫn đi được: **12 nhát**, mỗi nhát 9→25 +11% SMVL |
 | S2 | **Áp Sát** | 10→7 | Lướt 4 đv về địch, 40→120 +40% SMVL. Đủ 10 Nhịp: có thêm 1 lượt trong 3s |
 | S3 | **Gạt Đạn** | 14→10 | 1.5s chém tan mọi đạn phía trước, mỗi viên +2 Nhịp; giảm 25% sát thương cận chiến |
-| S4 | **Vô Tận Trảm** | 90/75/60 | 5s: Nhịp luôn tối đa, mỗi đòn thường thêm một nhát bóng 25/35/45% SMVL, hút máu 10% |
+| S4 | **Vô Tận Trảm** | 90/75/60 | 5s: Nhịp luôn tối đa, trần tốc đánh lên **4.0**, mỗi đòn thường thêm một nhát bóng 25/35/45% SMVL, hút máu 10% |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
-| **3** | **Kiếm Dài:** S1 và đòn thường +20% tầm | **Chém Xé:** mỗi 5 nhát gắn chảy máu 20 +4/cấp | **Nhẹ Chân:** đủ 10 Nhịp +12% tốc chạy |
+| **3** | **Kiếm Dài:** S1 và đòn thường +20% tầm | **Chém Xé:** mỗi 8 nhát gắn chảy máu 20 +4/cấp | **Nhẹ Chân:** đủ 10 Nhịp +12% tốc chạy |
 | **6** | **Song Kiếm:** S1 chém cả phía sau 50% | **Giữ Nhịp:** Nhịp giữ 3.5s | **Khóa Bước:** S2 chậm 30% 1s |
 | **9** | **Bão Kiếm:** S1 nhát cuối xoay 360°, 60 +50% SMVL | **Cuồng Kiếm:** mỗi nhát trúng hồi 3 +0.5/cấp máu | **Phản Đạn:** S3 dội đạn 50% |
-| **12** | **Trảm Ảnh:** S4 mở bằng 3 dư ảnh lao chéo, mỗi cái 80 +50% SMVL | **Vô Tận:** S4 kéo dài 0.3s mỗi 4 nhát trúng, tối đa +3s | **Tâm Tĩnh:** đủ 20 Nhịp giảm 15% sát thương nhận |
+| **12** | **Trảm Ảnh:** S4 mở bằng 3 dư ảnh lao chéo, mỗi cái 80 +50% SMVL | **Vô Tận:** S4 kéo dài 0.3s mỗi 8 nhát trúng, tối đa +3s | **Tâm Tĩnh:** từ 20 Nhịp giảm 15% sát thương nhận |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
-| Đánh thường | Gần như không | Nét lam cực mảnh | Nhịp cao thì nét chồng nhau thành lưới |
+| Đánh thường | Gần như không | Nét lam cực mảnh | 10 Nhịp: nét đôi; 20 Nhịp: nét ba, thân nhòe; 30 Nhịp: lưới vết chém trắng lam phủ quanh người |
 | S1 | Tay mờ đi | Quạt nét chém liên tục | Số nhát chạy trên đầu: 1, 2, 3… |
 | S2 | Nghiêng người | Vệt lam thấp | Bụi trượt |
 | S3 | Kiếm vẽ vòng | Màn thép | Đạn rơi thành từng mảnh |
 | S4 | 0.3s, nhắm mắt, thở ra | Nền trắng mực, vết chém khắp nơi | Âm thanh dồn thành tiếng mưa |
 
 **🤖 Tự chơi** — Dính 1–1.7 đv **không rời**. Chuỗi: S2 → S1 → đánh thường → S2 khi địch lùi. Nhịp trên 10 thì bằng mọi giá không để đứt. S3 dành cho đạn lớn hoặc khi địch xả chuỗi. S4 khi đã 10 Nhịp trở lên và địch hết chiêu thoát. Cấm: dùng cả hai lượt S2 khi địch còn chiêu đẩy.
-**👁 Gặp Hakari** — Mục tiêu duy nhất: **cắt nhịp 2s** bằng đẩy, trói, lướt. Đừng đứng đổi đòn lâu. Không bắn đạn vào màn thép.
+**👁 Gặp Hakari** — Mục tiêu duy nhất: **cắt nhịp 2s** bằng đẩy, trói, lướt. Đừng đứng đổi đòn lâu: qua 20 Nhịp thì không ai đổi đòn lại, phải cắt trước đó. Không bắn đạn vào màn thép.

@@ -222,7 +222,7 @@ Khung **Vạm vỡ**, nam trung niên. Màu `#d0a060` / `#4a4238` / `#ff7a2a` / 
 Khung **Gọn**, nữ. Màu `#d070ff` / `#2a1a3a` / `#ffd76a` / tóc vàng nhạt xoăn ngắn `#f2dc9a`.
 - 🔑 Mũ chóp cao lệch một bên · áo đuôi tôm tím hai tà dài 〰 · quạt lá bài-dao trong tay găng trắng
 - **Đầu:** **hoa hồng đỏ của Luca cài trên tóc**, mắt tròn, cười tinh quái. **Đồ:** quần ống ôm sọc, nơ cổ.
-- **Điệu bộ:** nhún chào, nháy mắt, xuất hiện từ sau vạt áo. Ảo ảnh có bóng dưới chân nhạt hơn.
+- **Điệu bộ:** nhún chào, nháy mắt, xuất hiện từ sau vạt áo. Ảo ảnh có bóng dưới chân nhạt hơn. **Hộp Mạo Hiểm:** hộp đứng sọc tím vàng cao 2.2 đv, nơ to, lắc lư, có khe nhìn thấy hai mắt cười.
 
 ### Mirage — Bậc thầy hoán vị
 Khung **Cao**, phi giới tính. Màu `#c9a0ff` / `#e8e8f4` / `#5ad0ff` / tóc bạc dài thẳng `#e4e0f2`.
@@ -314,6 +314,7 @@ Khung **Cao**, nữ. Màu `#e04a4a` / `#2a2f3a` / `#ffd76a` / tóc vàng tro bú
 Khung **Gọn**; một thân hai dạng, đổi bằng vòng sáng quét từ chân lên.
 - **Chrono:** nam trung niên, đồng cam `#d08a4a` / nâu `#4a3426`. 🔑 mũ quả dưa có kính bánh răng · áo choàng ngắn · súng ngắn đồng nòng dài. Điệu bộ nặng, ngắm kỹ.
 - **Neo:** nam trẻ, lam `#6ac0ff` / trắng `#eef6ff`. 🔑 tóc lam dựng, tấm kính mắt sáng · áo khoác cổ cao viền sáng · hai súng nhỏ phát quang. Điệu bộ nhún nhảy.
+- **Chiêu cuối:** hai người cùng hiện, tựa lưng. Dạng Chrono: Chrono đặc, Neo mờ, sen **cam đồng**. Dạng Neo: Neo đặc, Chrono mờ, thêm một Ảnh Chiếu lam trong suốt, hai bông sen **lam**.
 - Chung: chiếc **đồng hồ quả quýt** ở cùng một vị trí thắt lưng, để biết là một người.
 
 ### Galo — Kẻ nghiện độc dược
@@ -332,6 +333,7 @@ Khung **Đồ sộ**, nữ. Màu `#ff4a4a` / `#2a2226` / `#d8d2c8` / tóc trắn
 ### Hakari — Ngàn nhát chém
 Khung **Gọn**, nữ. Màu `#4ad8ff` / `#f2f6fa` / `#24324a` / tóc đen ngắn lệch, một lọn lam `#141a24`.
 - 🔑 Katana mảnh rất dài 1,7 đv · tay áo cắt cụt, cánh tay quấn băng · dây chuông nhỏ ở chuôi kiếm 〰
+- **Theo Nhịp:** từ 10, tay có 1 bóng mờ; từ 20, hai bóng mờ; đủ 30, mắt sáng lam và chuông rung liên tục.
 - Mắt sắc, mặt điềm nhiên. **Điệu bộ:** gần như không lấy đà; khi chém, hai tay thành vệt mờ mà thân vẫn đứng yên.
 
 ---
@@ -393,7 +395,7 @@ Khung **Cao**, nam. Màu `#7fd4ff` / `#0d2f5a` / `#d08a4a` (đồng) / tóc bạ
 
 ### Lôi Minh — Lôi Phong Thương
 Khung **Cao**, nam. Màu `#ffe14a` / `#4a2a00` / `#ffffff` / tóc đen vệt vàng dựng ngược `#201a12`.
-- 🔑 Thương mũi hình tia chớp 2,3 đv · **3 giáo ngắn** đeo lưng xòe quạt, vơi dần khi cắm · dải lụa trắng bay ngược sau vai 〰
+- 🔑 Thương mũi hình tia chớp 2,3 đv · **5 thương ngắn** đeo lưng xòe quạt (tối đa 8 khi lên nhánh), vơi từng cây khi cắm, **đếm được từ camera trận** · dải lụa trắng bay ngược sau vai 〰
 - **Đồ:** giáp vai một bên hình mây cuộn, quần võ nâu, chân quấn băng. Ấn sét giữa trán.
 - **Điệu bộ:** đứng một chân trên giáo cắm; dừng đột ngột, bụi tới sau.
 
@@ -418,7 +420,7 @@ Khung **Gọn**, nữ. Màu `#e0c27a` / `#4a3216` / `#c0503a` / tóc nâu tết 
 Khung **Gọn**, nữ. Màu `#7a8a5a` / `#1a2010` / `#ff5a4a` (tia ngắm) / tóc nâu tro dưới mũ `#5a5244`.
 - 🔑 Súng cực dài 2,4 đv có hai chân chống · áo ngụy trang lá vải rũ 〰 · **ống ngắm che một mắt** phát sáng
 - **Đồ:** giày có đế bám, đệm gối, cuộn dây ở hông.
-- **Điệu bộ:** áp lưng và gót vào tường, treo người bất động; nín thở trước phát bắn. **Khác Raven:** thấp, xanh rêu, súng dài hơn, không quạ, không mũ rộng vành.
+- **Điệu bộ:** áp lưng và gót vào tường, treo người bất động; nín thở trước phát bắn. **Tàng hình:** cả người ngả màu tường rồi mờ dần, phe mình thấy viền xanh. **Bụi Lùm:** 5–6 cầu dẹt lá rêu, bán kính 1.8 đv. **Khác Raven:** thấp, xanh rêu, súng dài hơn, không quạ, không mũ rộng vành.
 
 ### Aurum — Giả kim sư
 Khung **Gọn**, nam. Màu `#e6b84a` / `#3a2410` / `#d8dce4` (thủy ngân) / tóc nâu xoăn dài ngang vai `#6a4628`.
