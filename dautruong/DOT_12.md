@@ -198,9 +198,23 @@ Luôn giữ **1 lá dự phòng** khi trên 40% máu. S4 khi dưới 2 lá bùa 
 | Mốc | Tên | Được gì |
 |---|---|---|
 | **25%** | **Nhận Diện** | Loại sát thương địch gây nhiều nhất (vật lý hoặc phép): Minh nhận ít hơn 8% |
-| **50%** | **Đọc Bài** | Thấy đúng hồi chiêu và mana của địch đó. Đây là tướng **duy nhất** AI được phép đọc, và địch thấy con mắt đỏ trên đầu mình |
-| **75%** | **Yếu Điểm** | Hồng tâm đỏ hiện trên địch: mỗi đòn thường thứ 3 chắc chắn chí mạng và xuyên 20% giáp |
-| **100%** | **Nằm Trong Tính Toán** | +10% sát thương lên địch đó. Mỗi 12s, chiêu đầu tiên của nó trúng Minh giảm 40% sát thương |
+| **50%** | **Đọc Bài** | Thấy đúng hồi chiêu và mana của địch đó. Đây là tướng **duy nhất** AI được phép đọc, và địch thấy con mắt đỏ trên đầu mình. **Mở Giáp Thích Ứng** (bảng dưới) |
+| **75%** | **Yếu Điểm** | Hồng tâm đỏ hiện trên địch: mỗi đòn thường thứ 3 chắc chắn chí mạng và xuyên 20% giáp. Giáp Thích Ứng mạnh hơn |
+| **100%** | **Nằm Trong Tính Toán** | +10% sát thương lên địch đó. Mỗi 12s, chiêu đầu tiên của nó trúng Minh giảm 40% sát thương. Giáp Thích Ứng mạnh nhất |
+
+### Giáp Thích Ứng *(từ mốc 50%)*
+Minh nhìn xem địch gây **vật lý hay phép** nhiều hơn rồi đổi giáp theo loại đó. Được hai thứ cùng lúc:
+
+| Mốc Dữ Liệu | Lớp chắn *(chỉ chặn đúng 1 loại sát thương)* | Chỉ số cộng luôn *(đúng loại đó)* |
+|---|---|---|
+| **50%** | 70 +8/cấp | +12 giáp **hoặc** +12 kháng phép |
+| **75%** | 90 +11/cấp | +20 |
+| **100%** | 110 +14/cấp | +30 |
+
+- **Lớp chắn** giống giáp ảo nhưng loại sát thương kia và sát thương chuẩn **đi xuyên qua**. Hồi **20s**, mỗi đòn thường của Minh trúng tướng **giảm 1s**. Hồi xong thì tự bật khi Minh sắp trúng đúng loại đó, kéo dài 4s.
+- Loại được chọn lại mỗi 5s theo sát thương Minh nhận trong 10s gần nhất; chưa đủ dữ kiện thì theo loại chính của tướng địch. Lớp chắn đang bật không đổi loại.
+- Võ Đài: tính theo địch **đang đánh Minh nhiều nhất** và mốc Dữ Liệu của chính địch đó.
+- Màu báo cho mọi người thấy: **cam** chặn vật lý, **tím** chặn phép.
 
 | Cấp | Nhánh 1 *(Hồ sơ)* | Nhánh 2 *(Bẫy)* | Nhánh 3 *(Tay súng)* |
 |---|---|---|---|
@@ -212,6 +226,7 @@ Luôn giữ **1 lá dự phòng** khi trên 40% máu. S4 khi dưới 2 lá bùa 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
 | Đánh thường | Một tay đút túi, tay kia giơ súng | Chớp đỏ gọn | Con số phần trăm nhỏ nhảy lên trên đầu địch |
+| Giáp Thích Ứng | Máy tính bảng kêu "bíp" | Ô lục giác cam hoặc tím ghép quanh người | Đúng loại: ô sáng rồi vỡ từng mảnh; sai loại: đòn xuyên qua như không có |
 | Đạt mốc | Đẩy gọng kính, kính lóe | Dòng chữ chạy trên máy tính bảng | Con mắt đỏ mở dần: khép, hé, mở, hồng tâm |
 | S1 | Tung lựu đạn lên, đá đi | Nổ lục nhạt | Màn nhiễu sọc như ti vi hỏng |
 | S2 | Búng một đĩa nhỏ | Chìm vào sàn, tan | Đỏ nhấp nháy 0.5s, lưới điện bật |
@@ -219,8 +234,8 @@ Luôn giữ **1 lá dự phòng** khi trên 40% máu. S4 khi dưới 2 lá bùa 
 | S4 | "Đúng như dự đoán." | Vòng đỏ hiện **trước mặt** địch | Bốn tiếng nổ theo nhịp, phát cuối Minh tự bóp cò |
 | Thua | Say xe, nằm bẹp ôm túi | | |
 
-**🤖 Tự chơi** — 10s đầu giữ 6 đv, rải 2–3 bẫy: một ở đường lui của mình, một cạnh cột, một ở chỗ hoa mọc (Võ Đài). Chuỗi: S1 vào chân địch → đánh thường → S3 lùi khi địch vào 3 đv, **lướt sao cho bẫy nằm giữa hai người**. Từ 50% Dữ Liệu: vào ngay khi chiêu thoát của địch vừa dùng. S4 khi địch đang bị chậm, trói, hoặc chạy trong lối hẹp; tốt nhất khi có bẫy gần nó. Luôn giữ 1 lượt S3. Cấm: đặt hai bẫy chồng nhau; dùng cả 3 lượt S3 trong 6s nếu không nguy hiểm.
+**🤖 Tự chơi** — 10s đầu giữ 6 đv, rải 2–3 bẫy: một ở đường lui của mình, một cạnh cột, một ở chỗ hoa mọc (Võ Đài). Chuỗi: S1 vào chân địch → đánh thường → S3 lùi khi địch vào 3 đv, **lướt sao cho bẫy nằm giữa hai người**. Từ 50% Dữ Liệu: vào ngay khi chiêu thoát của địch vừa dùng. S4 khi địch đang bị chậm, trói, hoặc chạy trong lối hẹp; tốt nhất khi có bẫy gần nó. Luôn giữ 1 lượt S3. Lớp chắn sắp hồi (còn dưới 3s) thì ráng bắn thêm vài phát trước khi lùi; vừa bật đúng loại thì được đứng lại đổi đòn. Cấm: đặt hai bẫy chồng nhau; dùng cả 3 lượt S3 trong 6s nếu không nguy hiểm.
 **🤝 Võ Đài** — Vai Sát thương, kiêm nối khống chế. Đặt bẫy quanh bạn đánh xa. Chặn cứu: đặt bẫy lên vòng hồn. Từ 50% Dữ Liệu, chia sẻ hồi chiêu địch cho bạn.
-**👁 Gặp Minh** — **Đánh nhanh, đừng cho thời gian đọc.** Đừng dùng chiêu vô ích, mỗi chiêu là 5% Dữ Liệu. Đi theo đường Minh vừa đi qua, tránh cột và lối hẹp. S4: **đổi hướng liên tục**, đứng khựng rồi quay lại. Dùng hết 3 lượt lướt thì Minh rất mỏng.
+**👁 Gặp Minh** — **Đánh nhanh, đừng cho thời gian đọc.** Đừng dùng chiêu vô ích, mỗi chiêu là 5% Dữ Liệu. Đi theo đường Minh vừa đi qua, tránh cột và lối hẹp. Lớp chắn cam thì đánh phép, tím thì đánh vật lý; chỉ có một loại thì chờ 4s cho nó tan. Giữ Minh không bắn trúng để lớp chắn hồi chậm. S4: **đổi hướng liên tục**, đứng khựng rồi quay lại. Dùng hết 3 lượt lướt thì Minh rất mỏng.
 
-**Bản gốc** — Giữ đủ: 50% chí mạng, bẫy, lưới, lựu đạn. **Tự bù:** Phân Tích Kẻ Thù (4 mốc) và S4, dựa trên "gọi người hỗ trợ", "đọc luật trận" và câu cửa miệng. "Tối đa 5–7" được hiểu là **số bẫy trên sân**.
+**Bản gốc** — Giữ đủ: 50% chí mạng, bẫy, lưới, lựu đạn. Giáp Thích Ứng theo ý chủ dự án. **Tự bù:** Phân Tích Kẻ Thù (4 mốc) và S4, dựa trên "gọi người hỗ trợ", "đọc luật trận" và câu cửa miệng. "Tối đa 5–7" được hiểu là **số bẫy trên sân**.

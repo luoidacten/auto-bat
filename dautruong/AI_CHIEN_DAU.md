@@ -74,6 +74,7 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Địch bị xích một chỗ** | Khan Viêm Hình | Ra ngoài 6 đv quanh đại kiếm, để máu nó tự cháy. Quá 10s thì không ở trong 4 đv. Khan vừa về dạng thường thì phản công ngay: Suy Yếu 5s, sau Ràng Buộc còn choáng 1s tại đại kiếm |
 | **Địch hết đạn dược riêng** | Lan hết bùa, Minh hết lượt lướt | Vào ngay; nhìn số lá và số lượt hiện trên người |
 | **Bẫy vô hình** | Minh S2 | Đi lại trên đường đã an toàn, tránh cột và lối hẹp. Thấy nháy đỏ thì lướt ra trong 0.5s |
+| **Lớp chắn chỉ chặn một loại** | Minh từ mốc 50% | Cam: dùng chiêu phép. Tím: dùng đòn vật lý. Không có loại kia thì lùi 4s, đừng đổ chiêu lớn vào |
 | **Đòn bắn vào chỗ sắp tới** | Minh S4 | Đổi hướng mỗi 0.5–0.8s, thỉnh thoảng khựng lại |
 | **Địch tụ chiêu rồi suy yếu** | Yuki S4 | Choáng hoặc đẩy lúc tụ. Không kịp thì bước ngang, rồi áp sát ngay sau phát bắn |
 | **Bị khiêu khích** | Regina S3 | Chạy ra quá 6 đv; tầm xa thì vừa lùi vừa bắn. Không đứng yên đổi đòn |
