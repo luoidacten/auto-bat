@@ -1,7 +1,7 @@
 # AUTO BATTLE — HƯỚNG DẪN AI ĐÁNH KHÔNG NGU
 
 > Tài liệu ý tưởng, **không có code**. Đọc cùng `THIET_KE_TONG.md`.
-> Mục 1–8 là luật chung cho mọi tướng. Mục 9 là sổ tay của 6 tướng đợt 1. Các đợt sau (`DOT_2.md` … `DOT_10.md`) ghi sổ tay ngay dưới từng tướng, gồm 2 phần:
+> Mục 1–8 là luật chung cho mọi tướng. Mục 9 là sổ tay của 6 tướng đợt 1. Các đợt sau (`DOT_2.md` … `DOT_11.md`) ghi sổ tay ngay dưới từng tướng, gồm 2 phần:
 > - **🤖 Tự chơi:** AI cầm tướng này đánh thế nào.
 > - **👁 Gặp tướng này:** AI ở phía đối diện phải làm gì.
 
@@ -66,6 +66,10 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Đạn xuyên cột** | Sniper S1/S4, Raven cầm súng ngắm khi mình có Dấu Quạ | Không nấp cột. Đổi hướng lúc tia ngắm khóa |
 | **Địch đổi vũ khí** | Raven, Chrono & Neo | Đọc vũ khí đang cầm rồi đổi cự ly: súng tầm xa thì áp sát, súng tầm gần thì lùi ra ngoài tầm. Lượt đổi vừa dùng là lúc vào |
 | **Hồi sinh có hạn giờ** | Regina S4 (6s) | Sàn vực: đẩy xuống. Không đẩy được thì dừng đánh, chạy đủ 6s. Võ Đài: chuyển sang người không được bảo vệ |
+| **Địch còn món giữ mạng** (🌿 🩸 cạnh thanh máu) | Ai cũng mua được | Đừng đổ chiêu cuối chỉ để giết lần đầu; dùng đòn nhỏ ép món vỡ, giữ chiêu mạnh cho mạng thứ hai. Sàn vực: đẩy xuống |
+| **Địch đang hóa kén** | Giáp Sinh Mệnh | 2s: ngừng đánh, chờ chiêu hồi, đặt bẫy và vùng quanh kén, tụ chiêu nổ đúng lúc kén vỡ. Mình dưới 25% máu và hết chiêu thì lùi xa |
+| **Địch vừa vỡ Huyết Giáp** | Huyết Giáp | Lùi 2.5s cho khiên tan rồi vào kết thúc; đừng đứng gần cho địch hút máu |
+| **Mình vừa thoát chết nhờ trang bị** | — | Huyết Giáp: đủ sát thương thì đánh trả, không thì rút. Giáp Sinh Mệnh: sống lại là lướt ra hoặc bật khiên trước, rồi mới đánh |
 | **Bị khiêu khích** | Regina S3 | Chạy ra quá 6 đv; tầm xa thì vừa lùi vừa bắn. Không đứng yên đổi đòn |
 | **Sắp bị nuốt** | Gorm S3 | Thấy há miệng thì bước ngang, ngừng bắn đạn. Đã bị nuốt: chuẩn bị Tốc Biến hoặc Neo Trọng Lực cho lúc bị phun |
 | **Đang mang dấu cộng dồn** | Helsa S1 | Lùi và thủ 5s; dùng khiên trong lúc này, không đổi đòn |

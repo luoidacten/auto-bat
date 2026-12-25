@@ -1,7 +1,7 @@
 # AUTO BATTLE — THIẾT KẾ TỔNG
 
 > Bản ý tưởng và số liệu, **không có code**. Dựng lại từ bản Legacy: giữ đẩy lùi, đập tường, rớt đài, mệnh lệnh HLV; thay điểm văng % bằng **máu, giáp và bộ chỉ số MOBA**.
-> 6 tướng mẫu và hoạt ảnh từng chiêu: `6_TUONG_MAU.md`. 54 tướng còn lại: `DOT_2.md` đến `DOT_10.md` (danh sách đủ 60 tướng ở cuối `DOT_10.md`). Luật cho AI: `AI_CHIEN_DAU.md`.
+> 6 tướng mẫu và hoạt ảnh từng chiêu: `6_TUONG_MAU.md`. 54 tướng còn lại: `DOT_2.md` đến `DOT_11.md` (danh sách đủ 60 tướng ở cuối `DOT_11.md`). Luật cho AI: `AI_CHIEN_DAU.md`.
 > Mọi con số là khởi điểm. Tôi mới ước lượng thời gian hạ gục bằng phép tính tay ở cấp 9 (mục 12), chưa thử trong trận thật.
 
 ## 1. Ba chế độ
@@ -69,6 +69,7 @@ Cả ba dùng **chung** tướng, chỉ số, trang bị và sàn đấu. Làm �
 | **Đi bộ và tự lướt** | Không bao giờ tự rơi; tới mép thì dừng |
 | **Trụ Vững** | Vừa bị đẩy từ 2 đv trở lên thì 2s kế lực đẩy còn một nửa, để không bị đẩy liên hoàn |
 | **Kết liễu, bất tử, hồi sinh** | Kết liễu không giết được kẻ đang bất tử; kẻ có hồi sinh vẫn hồi sinh. Rớt vực thì cả hai đều vô dụng |
+| **Nhiều thứ cứu mạng cùng lúc** | Một đòn chí tử chỉ kích **một** thứ, theo thứ tự: chiêu đang bật → nhánh hoặc nội tại tướng → trang bị → Lõi. Mỗi hiệp một tướng thoát chết tối đa 2 lần. Máu nhận khi hồi sinh không bị giảm hồi máu |
 | **Vừa vào hiệp** | 5s đầu không ai rớt được: mép có rào sáng, rồi rào tắt |
 | **Cứu mình** | Đang bay ra ngoài vẫn dùng được Tốc Biến hoặc Neo Trọng Lực, nếu còn hồi và không bị choáng |
 

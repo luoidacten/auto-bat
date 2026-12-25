@@ -129,6 +129,8 @@ Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các m�
 **Luật chống chồng:**
 - Nhóm **"đòn kế sau chiêu"** (Kiếm Song Sinh, Kiếm Phù Phép): chỉ mang 1 món.
 - **Giảm hồi máu** không cộng dồn, lấy mức cao nhất. **Hút máu phép** từ đồ tối đa 25%.
+- Nhóm **"giữ mạng"** (Giáp Sinh Mệnh, Huyết Giáp): chỉ mang 1 món.
+- Nhóm **"tích theo trận"** (Huyết Tâm Cổ, Lưỡi Gặt Hồn, Trượng Thời Đại): chỉ mang 1 món. Bán đi là mất hết phần đã tích.
 - Món ghi "đồng đội": trong Solo, phần đó áp dụng cho chính mình khi có ghi.
 
 ### 4.1. Xạ Thủ VL
@@ -210,6 +212,45 @@ Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các m�
 | 🔫 **Súng Ma Thuật** *(kích hoạt, hồi 35s)* | 2600 | +55 SMPT, +20% tốc đánh. Bắn mục tiêu trong 5.5 đv: 120 +30% SMPT phép, chậm 40% trong 1.5s |
 | 🏰 **Thành Lũy** *(kích hoạt, hồi 50s)* | 2600 | +300 máu, +30 giáp, +30 kháng phép. Khiên 100 +18/cấp cho mình và đồng đội trong 5 đv, 2.5s |
 
+### 4.13. Tích số: càng đánh càng mạnh
+Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
+
+**Tích theo trận** *(giữ qua các hiệp, nên mua ở hiệp 1–2)*
+| Món | Vàng | Chỉ số | Nội tại |
+|---|---|---|---|
+| Huyết Tâm Cổ | 2600 | +300 máu, +10 tăng tốc chiêu | Mỗi chiêu trúng tướng +12 máu tối đa. Mỗi hiệp tích tối đa 120, cả trận tối đa **480** |
+| Lưỡi Gặt Hồn | 2700 | +30 SMVL, +15% tốc đánh | Mỗi 4 đòn thường trúng tướng +1 SMVL. Mỗi hiệp tối đa 10, cả trận tối đa **40** |
+| Trượng Thời Đại | 2700 | +45 SMPT, +200 máu | Sau mỗi hiệp +15 SMPT và +70 máu, tối đa **4 lần** (+60 SMPT, +280 máu) |
+
+**Tích trong hiệp** *(hết hiệp về 0, mua lúc nào cũng được)*
+| Món | Vàng | Chỉ số | Nội tại |
+|---|---|---|---|
+| Giáp Vảy Rồng | 2700 | +250 máu, +25 giáp, +25 kháng phép | Mỗi lần trúng đòn hoặc chiêu của tướng: +2 giáp và kháng phép, tối đa +40 |
+| Móng Săn Mồi | 2800 | +35 SMVL, +10 tăng tốc chiêu | Mỗi chiêu trúng tướng +3 SMVL, tối đa +36 |
+| Găng Nhịp Phép | 2800 | +45 SMPT, +25% tốc đánh | Mỗi 3 đòn thường trúng tướng +4 SMPT, tối đa +56 |
+
+### 4.14. Sinh tồn
+| Món | Vàng | Chỉ số | Nội tại |
+|---|---|---|---|
+| 🌿 **Giáp Sinh Mệnh** | 3200 | +250 máu, +30 giáp | **Hồi sinh:** khi chết, hóa kén 2s (không bị chọn, không bị đẩy) rồi sống lại tại chỗ với 25% máu tối đa. 1 lần mỗi hiệp |
+| 🩸 **Huyết Giáp** | 3100 | +25 SMVL **hoặc** +50 SMPT tùy tướng, +200 máu, +8% hút máu mọi nguồn | **Chặn chí tử:** đòn chí tử, kể cả kết liễu, để lại 1 máu; 0.5s không nhận sát thương, rồi khiên 15% máu tối đa trong 2.5s. 1 lần mỗi hiệp |
+| Giáp Hoãn Tử | 3000 | +25 SMVL, +35 giáp, +10 tăng tốc chiêu | 25% sát thương nhận chuyển thành chảy máu trong 3s. Hạ gục hoặc đẩy địch đập tường thì xóa phần còn lại |
+| Vòng Hộ Mệnh | 2800 | +60 SMPT, +40 kháng phép | Dưới 35% máu: khiên 140 +14/cấp trong 3s và +15% tốc chạy (mỗi 40s) |
+| Áo Đá Phiến | 2700 | +400 máu, +30 kháng phép | Một đòn gây trên 12% máu tối đa: giảm 35% sát thương đòn đó (mỗi 8s) |
+
+**Chọn món giữ mạng nào?**
+| | Giáp Sinh Mệnh | Huyết Giáp |
+|---|---|---|
+| Hợp với | SP Tank, SP Buff, Xạ Thủ, Pháp Sư | Đấu Sĩ, Sát Thủ |
+| Mạnh khi | Cần thời gian cho chiêu hồi lại | Muốn đánh tiếp ngay, lật kèo bằng hút máu |
+| Yếu vì | Địch có 2s đứng chờ sẵn | Hết khiên là lại nguy |
+
+**Luật của hai món:**
+- **Rớt vực thì cả hai đều vô dụng.**
+- Trong lúc hóa kén, hiệp chưa kết thúc. Địch chết trong 2s đó (vì cháy, độc, vật triệu hồi) thì người hóa kén thắng.
+- Hồi chiêu và mana vẫn chạy khi hóa kén; lúc sống lại xóa hết hiệu ứng xấu.
+- Đối thủ thấy biểu tượng 🌿 hoặc 🩸 cạnh thanh máu khi món còn dùng được, vỡ đi khi đã dùng.
+
 ---
 
 ## 5. Bộ đồ gợi ý *(AI mua theo thứ tự này)*
@@ -235,6 +276,11 @@ Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các m�
 - **Regina:** Võ Đài mua Dây Đồng Tâm sớm; Solo ưu tiên Áo Choàng Tinh Linh vì hồi máu và khiên nhiều.
 - **Aria, Victoria, Roxie:** món 1 là Cờ Lệnh. Victoria lấy bản SMVL và bỏ các món SMPT.
 
+**AI chọn món tích số và giữ mạng:**
+- **Hiệp 1–2** mà đối thủ không ép sớm: đổi món 1 hoặc 2 thành món tích theo trận. SP Tank, Gorm: Huyết Tâm Cổ. Xạ Thủ VL, Đấu Sĩ VL: Lưỡi Gặt Hồn. Pháp Sư, SP Buff: Trượng Thời Đại. **Từ hiệp 3 trở đi không mua mới** nhóm này.
+- **Hiệp 4–5** hoặc khi đang bị dẫn: đổi món 4 thành Giáp Sinh Mệnh hoặc Huyết Giáp. **Không mua ở sàn vực** nếu địch có từ 2 chiêu đẩy.
+- Tướng đã có cách thoát chết riêng (Valerius, Boran, Regina…): ưu tiên món tăng máu và kháng trước.
+
 **AI đổi món khi thấy:**
 | Địch | Mua thay món 3 hoặc 4 |
 |---|---|
@@ -243,6 +289,7 @@ Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các m�
 | Từ 100 kháng phép trở lên | Quyền Trượng Hư Không hoặc Kính Nguyệt |
 | Đánh thường là chính | Giày Thép, Giáp Gai, Xích Kìm Hãm |
 | Sát thương phép là chính | Giày Thủy Ngân, Khiên Phù Thủy, Áo Choàng Đêm |
+| Dồn sát thương trong 2–3 giây | Áo Đá Phiến, Giáp Hoãn Tử hoặc Vòng Hộ Mệnh |
 | Đẩy nhiều ở sàn vực | Giày Đinh, Đai Bàn Thạch |
 
 ---

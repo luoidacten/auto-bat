@@ -1,7 +1,7 @@
 # TẠO HÌNH ĐỦ 60 TƯỚNG — DỰNG THẲNG TRONG GAME
 
 > Bản mô tả để AI làm code dựng nhân vật **trực tiếp bằng khối 3D trong Three.js**. Không cần Tripo, Meshy hay Blender. Tài liệu này không có code.
-> Phong cách, camera, hiệu ứng: `DO_HOA.md`. Diễn biến từng chiêu: bảng Hoạt ảnh trong `6_TUONG_MAU.md` và `DOT_2.md` … `DOT_10.md`.
+> Phong cách, camera, hiệu ứng: `DO_HOA.md`. Diễn biến từng chiêu: bảng Hoạt ảnh trong `6_TUONG_MAU.md` và `DOT_2.md` … `DOT_11.md`.
 
 # PHẦN A — QUY TẮC DỰNG CHUNG
 
@@ -434,6 +434,10 @@ Khung **Gọn**, tay chân tròn. Màu `#f0f0f0` / `#3a3a44` / `#ff5a4a` (khi nh
 
 ---
 
+---
+
+## ĐỢT 11
+
 ### Helsa — Thợ săn ác ma
 Khung **Cao**, nữ. Màu `#a0305a` / `#1c1420` / `#dfe4f0` (bạc) / tóc trắng bạc buộc đuôi dài 〰 `#e4e0ec`.
 - 🔑 **Súng lục bạc nòng dài 0,9 đv** khắc chữ thập · áo khoác dài xẻ tà đỏ rượu, xòe tròn khi lộn 〰 · **chuỗi ấn giấy đỏ** quấn quanh hông
@@ -477,4 +481,4 @@ Màu chủ gần nhau thì **dáng** phải khác hẳn. Khi hai tướng cùng 
 2. **Valerius** và **Elara**, đánh trọn một hiệp. Dừng lại xem phong cách.
 3. Bốn tướng còn lại của đợt 1. T-Zero là thử nghiệm đầu tiên cho thân không phải người.
 4. Đợt 2 tới 7, mỗi đợt xem lại bằng bảng nhầm lẫn ở phần C.
-5. Đợt 9, 10, rồi **đợt 8 sau cùng** vì mỗi người có tới hai hình.
+5. Đợt 9, 10, 11, rồi **đợt 8 sau cùng** vì mỗi người có tới hai hình.

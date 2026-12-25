@@ -2,7 +2,7 @@
 
 > Tài liệu cho người làm hình, **không có code**. Đã chốt: **web trước, nhân vật 3D tô kiểu truyện tranh, hiệu ứng chiêu 2D, chạy bằng Three.js**.
 > **Cách làm chính:** dựng tướng thẳng trong game bằng khối 3D đơn giản, theo `TAO_HINH_60_TUONG.md`. Không cần Tripo hay Blender.
-> `TAO_HINH_VALERIUS_ELARA.md` là bản kỹ hơn cho 2 tướng đầu, kèm lời nhắc nếu muốn tạo ảnh. Diễn biến từng chiêu: bảng Hoạt ảnh trong `6_TUONG_MAU.md` và `DOT_2.md` … `DOT_10.md`.
+> `TAO_HINH_VALERIUS_ELARA.md` là bản kỹ hơn cho 2 tướng đầu, kèm lời nhắc nếu muốn tạo ảnh. Diễn biến từng chiêu: bảng Hoạt ảnh trong `6_TUONG_MAU.md` và `DOT_2.md` … `DOT_11.md`.
 > Các mức dung lượng và kích thước là mục tiêu khởi điểm, sẽ chỉnh lại sau khi thử trên điện thoại thật.
 
 ## 1. Năm luật hình
