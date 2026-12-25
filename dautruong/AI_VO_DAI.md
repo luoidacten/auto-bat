@@ -206,7 +206,7 @@ Mỗi 0.5s chấm điểm từng địch, ai cao hơn là mục tiêu.
 | **Giữ rồi nổ** | Olivia S1 trói, Theron S2 ghim tường | Raven Bắn Tỉa, Dr. Caelus, Bạch Diệp |
 | **Kéo rồi chém** | Percy S2 móc rồi **đạp về phía bạn**, Gorm S3 phun về phía bạn | Harika S1, Clint, Kurena |
 | **Gom rồi đẩy** | Regina S3 khiêu khích trong 3 đv | July S4, Rannata S4, Batter S4 |
-| **Tăng lực rồi xả** | Lan T T S lên bạn, hoặc S S T cạnh bạn | Bạn tung chuỗi chính trong 4s có Khai Hỏa |
+| **Tăng lực rồi xả** | Lan T T S lên bạn, hoặc S S T cạnh bạn | Bạn tung chuỗi chính trong 4s có Trợ Lực |
 | **Giảm giáp rồi bắn** | Raven Oca Chiến Đấu, Helsa S2, Gorm S1 | Mọi Xạ Thủ và Sát Thủ |
 | **Chắn rồi rỉa** | Sniper S2 dựng tường, Kurena S3 rào xích | Ignatius, Tesla, Aurum |
 | **Khóa miệng rồi vào** | Dahlia đủ 5 tầng độc | Vesper, Koda, Rinne |

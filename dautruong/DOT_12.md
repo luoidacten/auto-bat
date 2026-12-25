@@ -88,7 +88,7 @@
 
 **Luật:** một địch chỉ bị choáng hoặc trói bởi Lan **1 lần mỗi 4s**; lần thừa thành chậm 30%. Cây có 300 +40/cấp máu, tối đa 2 cây cùng lúc.
 
-**Khai Hỏa:** chỉ Ứng Biến có **cả T và S** mới tăng sát thương cho đồng minh: **T T S +12%**, **T K S +6%**, **S S T +6%**.
+**Trợ Lực:** chỉ Ứng Biến có **cả T và S** mới tăng sát thương cho đồng minh: **T T S +12%**, **T K S +6%**, **S S T +6%**.
 - T T S và T K S: phải **ném vào bạn** (hoặc mình), người đó nhận trong 4s. Ném vào địch thì không có.
 - S S T: đồng minh đứng trong 6 đv quanh Cây Bắn được nhận khi cây còn sống.
 - Không cộng dồn, lấy mức cao nhất. Solo thì Lan tự nhận.
@@ -98,14 +98,14 @@
 |---|---|---|---|
 | **T T T** | **Bùa Nén** | Quả bom năm hình vuông: nổ 2.5 đv, X ×1.6 | — |
 | **T T K** | **Bùa Chấn** | X ×1.1, choáng 0.6s, **đẩy 2 đv** | — |
-| **T T S** | **Bùa Phản** | X ×0.9; 2.5s **không nhận được khiên và hồi máu** | Khiên bằng X trong 4s; vỡ hoặc hết giờ nổ 2.5 đv, X ×0.8. *Khai Hỏa +12%* |
-| **T K S** | **Bùa Tam Hợp** | X ×0.8, choáng 0.5s, giảm 50% hồi máu 4s | Khiên X ×0.9, miễn khống chế 1.5s; khi vỡ **đẩy 2 đv** và choáng 0.5s. *Khai Hỏa +6%* |
+| **T T S** | **Bùa Phản** | X ×0.9; 2.5s **không nhận được khiên và hồi máu** | Khiên bằng X trong 4s; vỡ hoặc hết giờ nổ 2.5 đv, X ×0.8. *Trợ Lực +12%* |
+| **T K S** | **Bùa Tam Hợp** | X ×0.8, choáng 0.5s, giảm 50% hồi máu 4s | Khiên X ×0.9, miễn khống chế 1.5s; khi vỡ **đẩy 2 đv** và choáng 0.5s. *Trợ Lực +6%* |
 | **K K K** | **Bùa Phong Ấn** | X ×0.5, choáng **1.2s**, sau đó câm lặng 1s; tầm nhìn còn 3 đv trong 3s | — |
 | **K K T** | **Bùa Mù** | Nổ nhỏ X ×0.7, choáng 0.8s, tầm nhìn còn 3 đv trong 2s | — |
 | **K K S** | **Song Rễ** | 2 rễ cây tự bò tìm địch trong 5s, mỗi rễ X ×0.4 và trói 0.8s | — |
 | **S S S** | **Cổ Thụ** | Cây 8s, vùng 3 đv: địch chậm 25% | Trong vùng: +15 giáp và kháng phép, khiên X ×0.6 một lần, hồi 1.2% máu mỗi giây, xóa hiệu ứng xấu một lần |
 | **S S K** | **Cây Canh** | Cây 5s, tự trói 0.9s kẻ tới gần 2.5 đv, mỗi địch 1 lần. Phá được | — |
-| **S S T** | **Cây Bắn** | Cây 6s, mỗi 1.5s bắn 1 viên trong 6 đv: X ×0.3, nổ nhỏ, **không hồi máu được 1s** | Nếu bạn yếu máu hơn thì viên đó bay về hồi X ×0.25. *Khai Hỏa +6%* quanh cây |
+| **S S T** | **Cây Bắn** | Cây 6s, mỗi 1.5s bắn 1 viên trong 6 đv: X ×0.3, nổ nhỏ, **không hồi máu được 1s** | Nếu bạn yếu máu hơn thì viên đó bay về hồi X ×0.25. *Trợ Lực +6%* quanh cây |
 
 | Cấp | Nhánh 1 *(Tấn công)* | Nhánh 2 *(Trận pháp)* | Nhánh 3 *(Sinh mệnh)* |
 |---|---|---|---|
@@ -119,7 +119,7 @@
 | Đánh thường | Búng nhẹ lá giấy | Lá bùa xoay, vệt vàng kim nhạt | Dấu mực tròn nhỏ |
 | S1 / S2 / S3 | Rút từ sổ: đỏ / xanh / lục | Bay thẳng | Nổ mực đỏ / dây mực quấn chân / lá non bung |
 | Ứng Biến | Ba chữ nhập lại, thước và compa vẽ một nét | Lá bùa lớn sáng viền | Mỗi công thức một dấu riêng dưới sàn |
-| Khai Hỏa | | Dấu mực đỏ bay từ Lan sang bạn | Vũ khí của bạn viền đỏ, 1–2 vạch theo số chữ T |
+| Trợ Lực | | Dấu mực đỏ bay từ Lan sang bạn | Vũ khí của bạn viền đỏ, 1–2 vạch theo số chữ T |
 | Cây | Bùa cắm xuống đất | Mầm vươn trong 0.3s | Cây bị phá thì hóa giấy vụn |
 | S4 | Giơ gương tròn viền đồng | Vòng tròn vàng kim trơn mở rộng, **không có biểu tượng bên trong** | Khép lại như trang sổ gập, giấy bay |
 | Hết bùa | Lục túi, bối rối | | |
@@ -136,7 +136,7 @@
 | Bạn sắp tung chiêu cuối hoặc đang bắn thoải mái *(Võ Đài)* | T T S lên bạn; giao tranh dài thì S S T cạnh bạn |
 
 Luôn giữ **1 lá dự phòng** khi trên 40% máu. S4 khi dưới 2 lá bùa **và** đang giao tranh, hoặc ngay trước chuỗi khống chế của địch. Cấm: ném lá thứ ba không đúng công thức đã chọn; bỏ phí đủ 3 chữ quá 3s.
-**🤝 Võ Đài** — Vai Bảo kê. Bạn đang an toàn thì ưu tiên T T S lên bạn để có Khai Hỏa, tung **ngay trước** chuỗi chính của bạn. Cứu mức 2: T K S lên bạn. Cứu mức 3: S4. Vòng hồn: S S S đặt ngay lên vòng rồi đứng cứu.
+**🤝 Võ Đài** — Vai Bảo kê. Bạn đang an toàn thì ưu tiên T T S lên bạn để có Trợ Lực, tung **ngay trước** chuỗi chính của bạn. Cứu mức 2: T K S lên bạn. Cứu mức 3: S4. Vòng hồn: S S S đặt ngay lên vòng rồi đứng cứu.
 **👁 Gặp Lan** — Đếm lá bùa và nhìn chữ: K K thì đừng dùng chiêu tụ, T T thì đừng đứng sát tường. **Hết bùa là lúc vào**; Lan không có chiêu lướt nào. Phá cây dưới 3 đòn. Sát thủ tàng hình: đừng ở trong 5 đv quanh Lan quá lâu.
 
 **Bản gốc** — Giữ đủ: không mana, bùa dùng chung, 3 chữ T K S, cả 10 công thức, công thức có cả T và S tăng sát thương cho đồng minh. **Tự bù:** S4 (gương tròn và compa trong truyện, cùng ý "đứng gần thì đồng đội không bị khống chế"), tên công thức, giới hạn khống chế 4s để bùa không hồi chiêu không khóa cứng địch.
