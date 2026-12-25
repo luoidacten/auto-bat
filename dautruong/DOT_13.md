@@ -276,14 +276,33 @@ Thanh riêng, thay cho mana. Đầu hiệp bằng 0.
 | **Sức chứa** | Theo cấp chiêu cuối: **50/100/150% máu tối đa**. Chưa học S4: 30% |
 | **Nạp** | Đòn thường trúng tướng: 1.5% máu tối đa. S2, S3 trúng tướng: rất nhiều, ghi ở từng chiêu. P: chuyển máu thật thành Bể Máu |
 | **Tự hồi** | Rời giao tranh 4s: mỗi giây chuyển 5% máu tối đa từ bể thành máu thật |
-| **Cường hóa** | Bể có từ **6% máu tối đa**: S1, S2, S3 tự tiêu 6% và ra **bản Huyết**, mạnh hơn. Không đủ thì ra bản thường |
+| **Gánh giá máu** | Chiêu nào cũng đòi máu. Bể đủ thì **bể trả thay, chỉ tốn một nửa**, và chiêu ra **bản Huyết** mạnh hơn. Bể không đủ thì trừ máu thật, ra bản thường |
+
+### Giá máu và hồi máu
+**Chiêu nào cũng mất máu, và chiêu nào trúng tướng cũng hồi lại nhiều hơn phần đã mất.** % đều là máu tối đa của Cassia.
+
+| Chiêu | Giá nếu trừ **máu thật** | Giá nếu **bể gánh** | Trúng tướng thì hồi |
+|---|---|---|---|
+| S1 | 4% | 2% | **5%**; nhát quét trúng hồi thêm 2% |
+| S2 ① | 2% | 1% | **2.5%** |
+| S2 ② | 2% | 1% | **2.5%** |
+| S2 ③ | 2% | 1% | **3% + 6% máu đã mất** |
+| S3 chạm | 4% | 2% | **5%** |
+| S3 ném | 4% | 2% | **5%** |
+| S3 bấm lại | 0 | 0 | 2% |
+| P | 12%, luôn là máu thật, chuyển hết vào bể | — | Trong 4s, đòn hoặc chiêu trúng tướng đầu tiên hồi **14%** |
+| S4 | Cái giá là ngọn lửa đốt bể, đốt máu | — | Tiếng gầm trúng tướng hồi **8%** |
+
+- **Luôn lời máu:** với S1, S2, S3 và P, lượng hồi thật sự **không bao giờ dưới 110% số máu thật vừa mất** cho chiêu đó, kể cả khi đang bị giảm hồi máu hoặc sau khi hồi sinh.
+- Lượng hồi còn được nội tại Khế Ước nhân lên khi thấp máu.
+- **Đánh trượt thì không hồi**, mất luôn phần máu đã trả. Đây là cái giá thật của Cassia.
 
 | Ô | Chiêu | Hồi | Bản thường | 🩸 Bản Huyết thêm |
 |---|---|---|---|---|
-| NT | **Khế Ước Quỷ Dữ** | — | **Càng thấp máu càng hồi nhiều:** mỗi 1% máu đã mất, hồi máu từ **mọi nguồn** +1%, tối đa +70%. **Đòn Phép:** mỗi đòn thường thêm 8 +1.5/cấp +15% SMPT, hồi 25% phần này. **Không Cho Ngã:** xem bên dưới | — |
+| NT | **Khế Ước Quỷ Dữ** | — | **Càng thấp máu càng hồi nhiều:** mỗi 1% máu đã mất, hồi máu từ **mọi nguồn** +1%, tối đa +70%. **Đòn Phép:** mỗi đòn thường thêm 8 +1.5/cấp +15% SMPT, hồi 15% phần này. **Không Cho Ngã:** xem bên dưới | — |
 | S1 | **Huyết Trảm** | 9→7 | Vung 5 giọt máu hình quạt 5 đv: 35→95 +25% SMPT, chậm 30% 1.5s. **Cùng lúc** hiện vùng báo quạt 100°, 3.5 đv; **1s sau** quét thương: 65→185 +50% SMPT, **choáng 0.7s** | 9 giọt, vùng quét 4.5 đv, +25% sát thương |
-| S2 | **Huyết Vũ** | 13→10 | Ba lần bấm, mỗi lần cách nhau tối đa 3s. ① Đâm 3 đv, nhích lên 1.5 đv: 40→110 +30% SMPT. ② Quét tròn 2.5 đv: 45→125 +35% SMPT. ③ Nhảy 3 đv, giẫm xuống 2 đv: 60→170 +45% SMPT, **hất tung 0.6s**, hồi 4% máu tối đa + 8% máu đã mất. **Nạp bể: 5% / 6% / 9%** | Cả ba nhát +20% sát thương, lần ③ hồi gấp rưỡi |
-| S3 | **Thương Morvath** | 14→11 | **Chạm:** đâm 3.5 đv: 60→160 +45% SMPT, **choáng 0.6s**, nạp 9%. **Giữ:** vào thế, ném thương 8 đv: 50→140 +40% SMPT, nạp 7%, thương cắm lại. **Bấm lại** trong 3s: lao tới thương, quét tròn 2.5 đv: 50→140 +40% SMPT, **đẩy 2 đv**, nạp 9%, +30% tốc chạy 2s | Đâm và ném xuyên mọi địch, vòng quét 3.2 đv, +20% sát thương |
+| S2 | **Huyết Vũ** | 13→10 | Ba lần bấm, mỗi lần cách nhau tối đa 3s. ① Đâm 3 đv, nhích lên 1.5 đv: 40→110 +30% SMPT. ② Quét tròn 2.5 đv: 45→125 +35% SMPT. ③ Nhảy 3 đv, giẫm xuống 2 đv: 60→170 +45% SMPT, **hất tung 0.6s**. **Nạp bể: 4% / 5% / 8%** | Nhát đó +20% sát thương; lần ③ hồi thêm 30% |
+| S3 | **Thương Morvath** | 14→11 | **Chạm:** đâm 3.5 đv: 60→160 +45% SMPT, **choáng 0.6s**, nạp 8%. **Giữ:** vào thế, ném thương 8 đv: 50→140 +40% SMPT, nạp 6%, thương cắm lại. **Bấm lại** trong 3s: lao tới thương, quét tròn 2.5 đv: 50→140 +40% SMPT, **đẩy 2 đv**, nạp 8%, +30% tốc chạy 2s | Đâm và ném xuyên mọi địch, vòng quét 3.2 đv, +20% sát thương |
 | S4 | **Tiếng Gọi Chiến Tranh** | 100/85/70 | Hóa **Ác Quỷ Chiến Tranh**, hai kiểu tùy bể đầy hay chưa. Xem bên dưới | — |
 | P | **Hiến Tế** | 10 | Tự đâm mình: mất 12% máu tối đa, **chuyển hết vào bể**. +12% sát thương và +20% tốc chạy 4s | — |
 
@@ -303,14 +322,14 @@ Nhận đòn chí tử khi bể còn từ 10% máu tối đa: Morvath đỡ Cass
 
 **Chung cho cả hai kiểu:**
 - Hóa thân gầm lên: 150/225/300 +50% SMPT quanh 3 đv.
-- +15/22/30% sát thương, +20/25/30% tốc chạy, tầm đánh 3 đv. S1–S3 **luôn ra bản Huyết mà không tốn bể**, hồi nhanh hơn 30%.
+- +15/22/30% sát thương, +20/25/30% tốc chạy, tầm đánh 3 đv. S1–S3 **luôn ra bản Huyết, không mất máu, không tốn bể**, vẫn hồi máu khi trúng, hồi chiêu nhanh hơn 30%.
 - **Sát thương nhận vào không trừ máu** mà thành **Nợ Máu**. Khi bắt đầu cháy, mỗi giây cháy thêm 25% số Nợ Máu còn lại. Bị đánh nhiều thì bể cạn nhanh, dạng quỷ hết sớm.
 - Trong dạng quỷ, bể **không nạp thêm**. Hết dạng: Nợ Máu còn lại xóa.
 
 ### Luật chạy
 1. **S1:** Cassia vẫn đi, đánh và dùng chiêu khác trong 1s chờ. Vùng quạt đi theo người; hướng khóa ở **0.3s cuối**. Cassia bị choáng hoặc hất tung lúc này: mất nhát quét. Mỗi địch dính tối đa 2 giọt, giọt thứ hai 40% sát thương.
 2. Vì vậy combo chính là **bấm S1 rồi dùng S3 hoặc S2 để áp địch vào vùng quét** đúng lúc nó nổ.
-3. **S2:** hồi chiêu tính từ lần bấm cuối, hoặc khi hết 3s chờ. Bản Huyết xét **một lần** ở lần bấm ①, chỉ tốn 6% cho cả ba. Mỗi lần bấm nạp bể một lần dù trúng mấy người.
+3. **S2:** hồi chiêu tính từ lần bấm cuối, hoặc khi hết 3s chờ. Mỗi lần bấm trả giá và xét bản Huyết riêng. Mỗi lần bấm nạp bể một lần dù trúng mấy người.
 4. **S3 chạm và giữ:** giữ quá 0.25s là vào thế ném, giữ tối đa 1.5s, đi chậm 40%. Thương dừng ở **địch đầu tiên**, cắm cạnh chân; trượt thì cắm cuối tầm, hoặc trước tường và mép vực.
 5. **Không có thương trong tay:** Cassia đánh bằng vuốt máu, tầm 1.5, −15% sát thương; S2 không bấm được. S1 vẫn bấm được, nhưng nhát quét chỉ ra nếu thương **đã về tay lúc hết 1s**. Không bấm lại trong 3s thì thương bay về tay.
 6. Lao tới thương: không thể cản phá, dừng ở mép vực. Hồi chiêu tính từ lúc thương về tay.
@@ -322,6 +341,12 @@ Nhận đòn chí tử khi bể còn từ 10% máu tối đa: Morvath đỡ Cass
 12. **Giảm hồi máu** của địch chỉ tác động máu thật, không giảm lượng nạp bể. Mức −50% sau hồi sinh nhân riêng với giảm hồi máu của địch.
 13. **Hồi sinh:** 1s được bóng quỷ ôm, không nhận sát thương, không làm gì được, không bị đẩy. Xóa hiệu ứng xấu. Đang chờ nhát quét S1 thì mất. Theo luật chung, một đòn chí tử chỉ kích một thứ cứu mạng, nội tại này trước trang bị.
 14. Máu tối đa đổi giữa hiệp thì sức chứa đổi theo, giữ nguyên **số** máu đang có trong bể.
+15. **Trả giá máu, theo thứ tự:** lúc đòn bắt đầu tung *(bị ngắt khi lấy đà thì không mất gì)* → bể có đủ giá "bể gánh" không? Đủ: trừ bể, ra bản Huyết. Không đủ: **không trừ lẻ bể**, trừ toàn bộ giá vào máu thật, ra bản thường.
+16. Giá máu trừ thẳng vào máu, không qua khiên, không kích phản đòn, không tính là bị đánh. **Không bao giờ tự giết:** thiếu máu thì chỉ trừ tới còn 1% máu tối đa.
+17. **Hồi khi trúng:** mỗi lần bấm chỉ hồi một lần, dù trúng mấy tướng. S1 hồi 5% ngay khi giọt máu **hoặc** nhát quét trúng, cái nào tới trước; nhát quét trúng thì cộng thêm 2%. Trúng lính, ảo ảnh, vật triệu hồi: không hồi.
+18. **Tính lượng hồi:** % ghi ở bảng × (1 + thưởng Khế Ước) × giảm hồi máu của địch × mức sau hồi sinh → so với 110% máu thật đã mất của lần bấm đó → lấy số **lớn hơn**. Bể gánh thì máu thật mất là 0, nên không cần so.
+19. Thưởng Khế Ước tính theo máu **sau khi đã trả giá**.
+20. Trong 5s tự đốt của kiểu 💔, máu hồi vẫn vào máu thật, nên đánh trúng liên tục thì bù được phần lớn ngọn lửa.
 
 | Cấp | Nhánh 1 *(Khế Ước)* | Nhánh 2 *(Chiến Tranh)* | Nhánh 3 *(Morvath)* |
 |---|---|---|---|
@@ -362,14 +387,15 @@ Nhận đòn chí tử khi bể còn từ 10% máu tối đa: Morvath đỡ Cass
 - **Chuỗi chính:** S1 → S3 chạm *(choáng giữ địch trong vùng quạt)* → quét S1 nổ → S2 ①②③. Nạp khoảng 30% bể mỗi vòng.
 - **Địch ở 5–8 đv:** S3 giữ, ném thương → bấm S1 → bấm lại S3 lao tới. Phải bấm lại S3 **trước khi** hết 1s của S1, để thương về tay kịp cho nhát quét.
 - **S3 bấm lại** ưu tiên đứng **phía trong**, để đẩy địch ra tường hoặc vực.
-- **P** khi trên 50% máu và bể sắp đầy, hoặc ngay trước chuỗi chính. Bể vừa đủ đầy nhờ P thì bấm S4 ngay.
+- **Chỉ dùng chiêu khi gần chắc trúng**, vì trượt là mất máu không. Bể gánh được thì thoải mái hơn. Dưới 25% máu: vẫn nên đánh chiêu chắc trúng, vì lúc đó hồi mạnh nhất; ưu tiên S3 chạm rồi S2 lên địch đang choáng.
+- **P** khi trên 50% máu và bể sắp đầy, hoặc ngay trước chuỗi chính, khi địch đã trong tầm để kịp lấy lại 14% trong 4s. Bể vừa đủ đầy nhờ P thì bấm S4 ngay.
 - **S4 kiểu đầy:** khi địch trong 5 đv và Cassia dưới 60% máu, hoặc địch vừa tung chiêu cuối. Không để tới lúc sắp chết mới bấm.
-- **S4 kiểu chưa đầy:** chỉ khi máu thật + bể **trên 55% máu tối đa**, và địch dưới 35% máu hoặc cần chịu một chiêu cuối. Đang cháy máu thật mà còn dưới 15%: dùng S2 ③ để hồi.
+- **S4 kiểu chưa đầy:** chỉ khi máu thật + bể **trên 55% máu tối đa**, và địch dưới 35% máu hoặc cần chịu một chiêu cuối. Đang cháy máu thật mà còn dưới 15%: đánh mọi chiêu chắc trúng để hồi.
 - **Đã hồi sinh:** chơi như đấu sĩ thường, giữ S3 để rút.
 - **Cấm:** P khi dưới 35% máu, trừ khi nó làm đầy bể; S4 khi đang đứng cách vực dưới 3 đv mà địch còn chiêu đẩy; dùng S4 chỉ để đuổi.
 
 **🤝 Võ Đài** — Vai Mở. Hóa quỷ rồi đứng chịu đòn thay bạn. Bạn hỗ trợ nên hồi cho Cassia lúc thấp máu, khi đó mọi hồi máu mạnh hơn tới 70%.
-**👁 Gặp Cassia** — **Nhìn bình máu.** Sắp đầy thì lùi, đừng để ba nhát S2 trúng. Quạt đỏ trên sàn: có 1s để bước ra. Đánh sớm khi bể còn dưới 10%: lúc đó Cassia **không hồi sinh được**. Hóa quỷ thì **chạy, thả diều hoặc đẩy xuống vực**; phải đứng lại thì cứ đánh, vì Nợ Máu làm bể cạn nhanh hơn. Sau hồi sinh: dồn hết, khi đó không còn đường lùi nào. Mang giảm hồi máu.
+**👁 Gặp Cassia** — **Nhìn bình máu.** Sắp đầy thì lùi, đừng để ba nhát S2 trúng. **Né được chiêu là Cassia mất máu thật**, nên lướt và bước ngang đáng giá hơn đỡ đòn. Quạt đỏ trên sàn: có 1s để bước ra. Đánh sớm khi bể còn dưới 10%: lúc đó Cassia **không hồi sinh được**. Hóa quỷ thì **chạy, thả diều hoặc đẩy xuống vực**; phải đứng lại thì cứ đánh, vì Nợ Máu làm bể cạn nhanh hơn. Sau hồi sinh: dồn hết, khi đó không còn đường lùi nào. Mang giảm hồi máu.
 
 ---
 
@@ -390,14 +416,16 @@ Nhận đòn chí tử khi bể còn từ 10% máu tối đa: Morvath đỡ Cass
 13. Bắn Xuyên Vân rồi đổi sang Kiếm Khiên lúc tên đang bay: tên vẫn gây sát thương phép với số lúc bắn.
 
 **Cassia**
-14. Bể dưới 6%: S1 ra bản thường, không trừ bể.
-15. Chưa bị ai đánh, bấm S4 với bể đầy cấp 1/2/3: hết dạng sau khoảng 8.4 / 10.3 / 11.9s. Bị đánh nhiều: hết sớm hơn.
-16. S4 kiểu chưa đầy với 30% máu, bể 0, không trúng ai: chết vì tự đốt ở khoảng giây thứ 6.
-17. Chết khi bể 40%: hồi sinh với 40% máu tối đa; S4 và P khóa tới hết hiệp. Chết lần nữa: chết hẳn.
-18. Chết khi bể 5%: chết hẳn. Bị đẩy xuống vực khi bể đầy hoặc khi đang hóa quỷ: chết hẳn.
-19. Ném thương rồi bấm S2: bị từ chối. Bấm lại S3: lao tới, đẩy đúng 2 đv.
-20. Cassia đang hóa quỷ trong Vương Quốc của Antony, máu 8%: chưa bị phán quyết. Hết dạng: bị phán quyết ngay, bể đã cạn nên không hồi sinh.
+14. Bể 1%, bấm S1: bể vẫn 1%, máu thật mất 4%, ra bản thường. Bể 10%, bấm S1: bể còn 8%, máu thật không mất, ra bản Huyết.
+15. Máu tối đa 3000, bể 0, đang bị giảm hồi máu 60%, đầy máu, S1 giọt trúng và nhát quét trượt: mất 120, hồi 132 *(mức sàn 110%, không phải 60)*. Trượt hết: mất 120, hồi 0.
+16. Còn 2% máu, bể 0, bấm S1: còn 1% máu, không chết.
+17. Chưa bị ai đánh, bấm S4 với bể đầy cấp 1/2/3: hết dạng sau khoảng 8.4 / 10.3 / 11.9s. Bị đánh nhiều: hết sớm hơn.
+18. S4 kiểu chưa đầy với 30% máu, bể 0, không trúng ai: chết vì tự đốt ở khoảng giây thứ 6.
+19. Chết khi bể 40%: hồi sinh với 40% máu tối đa; S4 và P khóa tới hết hiệp. Chết lần nữa: chết hẳn.
+20. Chết khi bể 5%: chết hẳn. Bị đẩy xuống vực khi bể đầy hoặc khi đang hóa quỷ: chết hẳn.
+21. Ném thương rồi bấm S2: bị từ chối. Bấm lại S3: lao tới, đẩy đúng 2 đv.
+22. Cassia đang hóa quỷ trong Vương Quốc của Antony, máu 8%: chưa bị phán quyết. Hết dạng: bị phán quyết ngay, bể đã cạn nên không hồi sinh.
 
 **Trận đấu**
-21. AI cầm Antony dùng ít nhất 5 vũ khí khác nhau, cả chạm lẫn giữ S2, trong mỗi hiệp dài trên 20s.
-22. Đấu mỗi tướng 50 trận với 6 tướng mẫu, báo tỉ lệ thắng và thời gian trung bình mỗi hiệp.
+23. AI cầm Antony dùng ít nhất 5 vũ khí khác nhau, cả chạm lẫn giữ S2, trong mỗi hiệp dài trên 20s.
+24. Đấu mỗi tướng 50 trận với 6 tướng mẫu, báo tỉ lệ thắng và thời gian trung bình mỗi hiệp.

@@ -71,7 +71,7 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 | **Dracula** | 10 +2/cấp +20% SMPT | Địch đang bị bám: ×1.3 |
 | **Galo** | Người: 8 +1.5/cấp +12% SMPT | Thú: 14 +2.5/cấp +25% SMPT |
 | **Gorm** | 8 +1.5/cấp +10% SMPT +0.8% máu tối đa của Gorm | — |
-| **Cassia** | 8 +1.5/cấp +15% SMPT, hồi 25% phần này | — |
+| **Cassia** | 8 +1.5/cấp +15% SMPT, hồi 15% phần này | — |
 | **Alice** | 8 +1/cấp +12% SMPT | Đánh từ sau lưng: ×2.5 |
 | **Mirage** | 5 +1/cấp +10% SMPT | Đòn kế sau khi lướt hoặc đổi chỗ: 40 +7/cấp +55% SMPT |
 | **Dahlia** | 8 +1/cấp +12% SMPT, kèm 1 tầng Độc | Địch đang câm lặng: ×2 |
