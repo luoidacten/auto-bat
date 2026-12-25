@@ -71,6 +71,8 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Địch vừa vỡ Huyết Giáp** | Huyết Giáp | Lùi 2.5s cho khiên tan rồi vào kết thúc; đừng đứng gần cho địch hút máu |
 | **Mình vừa thoát chết nhờ trang bị** | — | Huyết Giáp: đủ sát thương thì đánh trả, không thì rút. Giáp Sinh Mệnh: sống lại là lướt ra hoặc bật khiên trước, rồi mới đánh |
 | **Địch mất kiểm soát** | Khan 100 Nộ | Lùi và thả diều 4s. Đây là lúc tốt nhất để khống chế, đẩy xuống vực |
+| **Bị nhốt vào đấu trường riêng** | Vương Quốc của Antony | Không chạy ra được: dồn sát thương vào Antony (chết ở 5% máu). Mình dưới 20% máu thì giữ mọi chiêu thủ, khiên, hồi để không chạm 10% |
+| **Địch không thể chết** | Cassia hóa quỷ | Thả diều hoặc đẩy xuống vực. Không phí chiêu cuối, chiêu kết liễu; để dành cho lúc hết dạng |
 | **Địch bị xích một chỗ** | Khan Viêm Hình | Ra ngoài 6 đv quanh đại kiếm, để máu nó tự cháy. Quá 10s thì không ở trong 4 đv. Khan vừa về dạng thường thì phản công ngay: Suy Yếu 5s, sau Ràng Buộc còn choáng 1s tại đại kiếm |
 | **Địch hết đạn dược riêng** | Lan hết bùa, Minh hết lượt lướt | Vào ngay; nhìn số lá và số lượt hiện trên người |
 | **Bẫy vô hình** | Minh S2 | Đi lại trên đường đã an toàn, tránh cột và lối hẹp. Thấy nháy đỏ thì lướt ra trong 0.5s |

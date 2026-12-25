@@ -2,7 +2,18 @@
 
 > Mỗi khi có thay đổi, cập nhật bảng này. **Chưa chắc AI kia đang có gì thì gửi theo cột "Gửi từ đầu".**
 
-## 0. Mới nhất
+## 0. Mới nhất: đợt 13
+**Chỉ gửi 1 file: `DOT_13.md`** (Antony, Cassia). Có đủ chiêu, luật chạy, ngoại hình, cách AI chơi, bài thử.
+
+**Lời nhắn kèm:**
+```
+Thêm 2 tướng mới: Antony và Cassia. Mọi thứ cần biết nằm trong DOT_13.md.
+Làm Cassia trước, Antony sau. Với Antony: làm khung đổi vũ khí, Đòn Xuất Trận và Vết Vàng trước,
+rồi mới thêm từng vũ khí một. Xong mỗi tướng thì chạy bài thử ở mục 3 và báo bài nào chưa đạt.
+Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
+```
+
+## 0b. Lần trước
 | Gửi | Nội dung |
 |---|---|
 | **`THAY_DOI_1.md`** | Chỉ những gì thay đổi; 4 tướng đổi lớn được giải thích đủ |

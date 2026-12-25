@@ -18,7 +18,7 @@
 | 🔥 **Pháp Sư Cấu Rỉa** | Bào máu từ xa bằng nhiều chiêu nhỏ, để lại vùng và vệt cháy | Bị áp sát nhanh, hồi máu nhiều | SMPT, tăng tốc chiêu |
 
 ### Khung chỉ số *(cấp 1, mức tăng mỗi cấp)*
-Tướng mới phải nằm trong khung này. 64 tướng hiện có giữ số riêng ở từng file đợt.
+Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số riêng ở từng file đợt.
 
 | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm |
 |---|---|---|---|---|---|---|---|
@@ -55,7 +55,7 @@ Tướng mới phải nằm trong khung này. 64 tướng hiện có giữ số 
 5. Ảo ảnh, lính, ụ, robot không có Đòn Phép.
 6. "Đòn kế" giữ được 4s; dùng thêm chiêu thì không cộng dồn.
 
-### Bảng Đòn Phép của 30 tướng
+### Bảng Đòn Phép của 31 tướng
 | Tướng | Mỗi đòn thường | Khi đạt điều kiện |
 |---|---|---|
 | **Mira** | 10 +2/cấp +22% SMPT | Đòn thứ 3 tách 4 tia: thêm 20 +4/cấp +25% SMPT |
@@ -69,6 +69,7 @@ Tướng mới phải nằm trong khung này. 64 tướng hiện có giữ số 
 | **Dracula** | 10 +2/cấp +20% SMPT | Địch đang bị bám: ×1.3 |
 | **Galo** | Người: 8 +1.5/cấp +12% SMPT | Thú: 14 +2.5/cấp +25% SMPT |
 | **Gorm** | 8 +1.5/cấp +10% SMPT +0.8% máu tối đa của Gorm | — |
+| **Cassia** | 8 +1.5/cấp +15% SMPT, hồi 25% phần này | — |
 | **Alice** | 8 +1/cấp +12% SMPT | Đánh từ sau lưng: ×2.5 |
 | **Mirage** | 5 +1/cấp +10% SMPT | Đòn kế sau khi lướt hoặc đổi chỗ: 40 +7/cấp +55% SMPT |
 | **Dahlia** | 8 +1/cấp +12% SMPT, kèm 1 tầng Độc | Địch đang câm lặng: ×2 |
@@ -93,13 +94,13 @@ Tướng mới phải nằm trong khung này. 64 tướng hiện có giữ số 
 
 ---
 
-## 3. Xếp 64 tướng
+## 3. Xếp 66 tướng
 | Vai trò | Số | Tướng |
 |---|---|---|
 | 🏹 **Xạ Thủ VL** | 8 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh |
 | 🔮 **Xạ Thủ PT** | 6 | Mira, **Dr. Vector**, **Seren**, Aurelia, Helsa, Yuki |
-| ⚔ **Đấu Sĩ VL** | 14 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic, Khan |
-| 🩸 **Đấu Sĩ PT** | 5 | Luca, **Death**, **Dracula**, **Galo**, Gorm |
+| ⚔ **Đấu Sĩ VL** | 15 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic, Khan, Antony |
+| 🩸 **Đấu Sĩ PT** | 6 | Luca, **Death**, **Dracula**, **Galo**, Gorm, Cassia |
 | 🗡 **Sát Thủ VL** | 6 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh |
 | 🌘 **Sát Thủ PT** | 4 | Alice, Mirage, Dahlia, Thanh Phong |
 | 💚 **SP Buff** | 6 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan |
@@ -121,7 +122,7 @@ Tướng mới phải nằm trong khung này. 64 tướng hiện có giữ số 
 | Roxie | Nhánh Cyborg thành **Đấu Sĩ PT** |
 | Victoria | Lên Cờ Lệnh thành tướng dồn lính, lên chí mạng thành **Xạ Thủ VL** ở thế Lục |
 
-**Chỗ còn mỏng:** Đấu Sĩ VL có 14 người, trong khi Sát Thủ PT chỉ có 4 và các vai trò còn lại có 5–8. Tướng mới nên ưu tiên Sát Thủ PT.
+**Chỗ còn mỏng:** Đấu Sĩ VL có 15 người, trong khi Sát Thủ PT chỉ có 4 và các vai trò còn lại có 5–8. Tướng mới nên ưu tiên Sát Thủ PT.
 
 ---
 

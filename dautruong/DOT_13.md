@@ -1,0 +1,325 @@
+# ĐỢT 13 — Antony, Cassia
+
+> Tài liệu ý tưởng, **không có code**. File này có đủ: chỉ số, chiêu, luật chạy từng bước, nhánh, hoạt ảnh, ngoại hình, cách AI chơi, bài thử.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều. `200/300/400` là chiêu cuối cấp 1/2/3. `30 +7/cấp` nhân với cấp tướng. "Hồi 7→5 · 40" là hồi chiêu giây và mana. SMVL = sát thương vật lý, SMPT = sức mạnh phép. 1 đv = bề ngang một tướng. Khiên = giáp ảo.
+> Quãng đẩy cố định theo chiêu, không phụ thuộc máu; đánh thường không đẩy. Rớt vực là chết ngay, không gì cứu được.
+> Mọi con số là khởi điểm, chưa đấu thử.
+
+| Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Antony** | Đấu Sĩ VL | 1520 +172 | 62 +3.5 | 30 +3.9 | 31 +1.8 | 0.68 +2.5% | 3.45 | theo vũ khí | Mana 330 +40 | `#d9a21b` |
+| **Cassia** | Đấu Sĩ PT | 1550 +170 | 54 +2.9 | 28 +3.8 | 31 +1.8 | 0.68 +2.5% | 3.45 | 2.2 | Bể Máu | `#b3122e` |
+
+---
+
+## 1. ANTONY — Quân Vương Hoàng Kim
+*Sáu vũ khí, một người cầm. Dùng chiêu, đổi vũ khí, dùng chiêu tiếp: chuỗi không đứt thì địch không kịp thở.*
+
+### Nội tại 1 — Đại Tội: Kiêu Ngạo
+- **Càng đánh càng cứng:** mỗi 3s giao tranh nhận 1 tầng, tối đa 10. Mỗi tầng: +2 +0.2/cấp **giáp và kháng phép**. Rời giao tranh 5s thì mất 1 tầng mỗi giây.
+- **Khinh kẻ yếu:** so **% máu hiện tại**. Địch có % máu thấp hơn Antony: nhận **thêm 10%** sát thương từ Antony, và gây **ít hơn 10%** lên Antony.
+- **Điểm yếu:** Antony thấp % máu hơn địch thì phần thứ hai tắt hẳn.
+
+### Nội tại 2 — Đạo Của Quân Vương: sáu vũ khí
+Đang cầm vũ khí nào thì có thưởng của vũ khí đó.
+
+| Vũ khí | Tầm | Sát thương mỗi đòn | Tốc đánh | Chuỗi đánh thường | Thưởng khi cầm |
+|---|---|---|---|---|---|
+| ⚔ **Trường Kiếm** | 2.0 | 100% SMVL | ×1.0 | Chém → đâm → chém | +8% sát thương, giảm 8% sát thương nhận |
+| 🏹 **Cung** | 5.5 | 75% SMVL | ×1.2 | Bắn tên | Cứ 3s cầm cung: +0.5 tầm, tối đa **7.0**. +5% sát thương |
+| 🔱 **Thương** | 2.8 | 95% SMVL | ×1.0 | Đâm → xoay → quét | +10% tốc chạy, +12% sát thương **chiêu** |
+| 🪓 **Rìu** | 2.0 | 125% SMVL | ×0.8 | Bổ → bổ → vung ngang | Cứ 3s: đòn kế **lao tới** địch trong 4 đv. Hút máu 10%, giảm 10% sát thương nhận |
+| 🛡 **Kiếm Khiên** | 1.8 | 85% SMVL | ×1.0 | Chém → ủi → quét | +15 +1.5/cấp giáp và kháng phép, giảm 20% sát thương từ kẻ ở xa hơn 4 đv |
+| 🗡 **Dao Găm** | 1.5 | 70% SMVL | ×1.3 | Đâm liên tục | Cứ 3s: đòn kế **dịch chuyển ra sau lưng** địch trong 4 đv. +12% tốc chạy; mỗi đòn thêm 6 +1/cấp +8% SMVL sát thương **chuẩn** |
+
+Đòn thứ ba của Thương (quét) và Kiếm Khiên (quét) trúng mọi địch trong tầm. Đòn ủi làm chậm 20% trong 0.5s, **không** đẩy.
+
+### Chiêu phụ — Biến Chuyển
+| Ô | Hồi | Tác dụng |
+|---|---|---|
+| P | 2 | Đổi sang vũ khí **kế tiếp trong vòng**, tung ngay **Đòn Xuất Trận** của vũ khí đó. **Dùng S1, S2 hoặc S3 thì P hồi ngay** |
+
+- **Vòng vũ khí** xếp sẵn trước mỗi hiệp. Mặc định: 🏹 Cung → 🔱 Thương → 🪓 Rìu → ⚔ Trường Kiếm → 🛡 Kiếm Khiên → 🗡 Dao Găm → về Cung.
+- Trên màn hình luôn hiện vũ khí **đang cầm** và vũ khí **kế tiếp**, cả hai bên đều thấy.
+
+**Vết Vàng — thứ nối các vũ khí với nhau.** S1, S2, S3 trúng địch thì để lại **Vết Vàng** 3s. Đòn Xuất Trận trúng kẻ có Vết Vàng thì **Nối Đòn**: có thêm hiệu ứng ở cột cuối và xóa vết.
+
+Mọi Đòn Xuất Trận gây 30 +6/cấp +35% SMVL.
+
+| Rút ra | Đòn Xuất Trận | ✨ Nối Đòn thêm |
+|---|---|---|
+| ⚔ Trường Kiếm | Lướt chém 2.5 đv | +50% sát thương đòn này, chiêu vừa dùng giảm 1s hồi |
+| 🏹 Cung | Nhảy lùi 2.5 đv, bắn một tên 7 đv | Trói 0.6s |
+| 🔱 Thương | Đâm dài 4 đv | Kéo địch lại 1.5 đv |
+| 🪓 Rìu | Nhảy bổ xuống trong 3 đv, trúng vùng 1.5 đv | Hất tung 0.4s |
+| 🛡 Kiếm Khiên | Ủi khiên 2 đv; khiên 40 +8/cấp +3% máu tối đa, 2s | **Đẩy 1.5 đv** |
+| 🗡 Dao Găm | Hiện ra sau lưng địch trong 4 đv, đâm một nhát | Câm lặng 0.5s |
+
+### Ba chiêu, mỗi chiêu sáu bản
+**Hồi chiêu dùng chung:** S1 của sáu vũ khí là một đồng hồ, S2 và S3 cũng vậy. Mỗi vòng hồi chỉ dùng được một S1, một S2, một S3, nên câu hỏi luôn là **dùng ô nào ở vũ khí nào**.
+
+**S1 — Vương Lệnh** *(hồi 7→5 · 35 mana)*: đòn chính của vũ khí.
+| Vũ khí | Tác dụng |
+|---|---|
+| ⚔ | **Trảm Vương:** chém thẳng dài 4 đv, rộng 1.2 đv: 75→195 +70% SMVL. Trúng ở 1 đv cuối: +25% |
+| 🏹 | **Xuyên Vân:** kéo cung 0.4s, tên xuyên 9 đv: 65→185 +60% SMVL, càng xa càng đau, tối đa +25% ở 7 đv |
+| 🔱 | **Kim Thương:** ném 1 cây giáo 7 đv: 60→160 +50% SMVL. **Trúng thì lần ném sau thêm 1 cây**, tối đa 4; mỗi cây thêm gây 35%. Trượt hết thì về 1 cây |
+| 🪓 | **Bổ Núi:** báo 0.4s, bổ vùng 2 đv trước mặt: 85→215 +75% SMVL, hất tung 0.5s |
+| 🛡 | **Khiên Xung:** lao 3 đv, dừng ở địch đầu tiên: 55→145 +45% SMVL, **đẩy 2 đv** |
+| 🗡 | **Bão Dao:** ném 5 dao hình quạt 4.5 đv: tổng 60→170 +55% SMVL. Từ sau lưng địch: +30% |
+
+**S2 — Ấn Vũ Khí** *(hồi 11→8 · 40 mana)*: cường hóa **3 đòn đánh thường kế** trong 5s. **Đổi vũ khí thì ấn vẫn giữ**, nên lấy được sức của vũ khí này đánh bằng vũ khí kia.
+| Bấm khi cầm | Mỗi đòn trong 3 đòn kế |
+|---|---|
+| ⚔ | Thêm 25→65 +20% SMVL, chậm 25% 1s |
+| 🏹 | Một mũi tên vàng tự bay theo vào địch trong 7 đv: 20→60 +18% SMVL |
+| 🔱 | Quét thêm vòng 2.5 đv quanh người: 20→60 +20% SMVL; đòn thứ ba kéo địch trúng lại 1 đv |
+| 🪓 | Hút máu thêm 15%, gây thêm 4% máu đã mất của địch |
+| 🛡 | Khiên 25→65 +2% máu tối đa, 3s. Đòn thứ ba choáng 0.4s |
+| 🗡 | +40% tốc đánh, thêm 12→36 +8% SMVL sát thương chuẩn |
+
+**S3 — Vương Bộ** *(hồi 13→10 · 40 mana)*: sống sót, di chuyển, giành thế.
+| Vũ khí | Tác dụng |
+|---|---|
+| ⚔ | **Thế Thủ:** giơ kiếm 0.8s, giảm 60% sát thương nhận. Bị đánh trúng thì chém trả ngay 2.5 đv: 60→160 +50% SMVL, choáng 0.5s |
+| 🏹 | **Bật Lùi:** nhảy lùi 4 đv, rải tên xuống chỗ cũ vùng 2 đv: 45→125 +35% SMVL, chậm 35% 1.5s |
+| 🔱 | **Chống Thương:** chống giáo nhảy qua đầu địch 4.5 đv, trong lúc nhảy không thể cản phá; đáp xuống 1.5 đv: 45→125 +35% SMVL |
+| 🪓 | **Gầm Vang:** miễn khống chế 1.2s, hồi 4% máu tối đa + 12% máu đã mất; địch trong 3 đv chậm 30% 1.5s |
+| 🛡 | **Khiên Vàng:** giơ khiên 1.5s, chặn mọi đạn bay từ 120° trước mặt, giảm 50% sát thương cận chiến từ phía đó. Đi được, chậm 30%. Kết thúc: đập khiên 2 đv, 45→125 +35% SMVL |
+| 🗡 | **Bóng Vàng:** biến mất 0.4s, hiện ra trong 4 đv, tàng hình 1s. Đòn đầu từ tàng hình để lại Vết Vàng |
+
+### S4 — Khai Mở Giới Luật: Vương Quốc Hoàng Kim
+| Hồi · Mana | Tác dụng |
+|---|---|
+| 110/95/80 · 100 | Báo 0.7s, kéo mọi tướng trong 5 đv vào **Vương Quốc**: đấu trường tròn bán kính 6 đv, tồn tại **12/14/16s**. Lúc mở: 180/270/360 +70% SMVL lên địch |
+
+**Luật của Vương Quốc:**
+- **Phán quyết:** địch còn **10% máu trở xuống** thì bị áp chế, quỳ xuống và **chết**. **Antony cũng chịu luật này, ở mức 5%.**
+- Mọi thứ của Antony mạnh lên:
+
+| Thứ | Bình thường | Trong Vương Quốc |
+|---|---|---|
+| Tầng Kiêu Ngạo | 3s một tầng, tối đa 10 | 1.5s một tầng, tối đa 15 |
+| Khinh kẻ yếu | 10% / 10% | 18% / 18% |
+| Thưởng vũ khí | ×1 | **×1.5** *(tầm, sát thương mỗi đòn và nhịp 3s giữ nguyên)* |
+| P Biến Chuyển | 2s | 1s |
+| S1, S2, S3 | — | +10/15/20% sát thương, hồi nhanh hơn 25% |
+
+### Các chuỗi nối sẵn
+Mỗi vũ khí đưa địch vào đúng cự ly của vũ khí kế, nên theo vòng mặc định là liền mạch.
+
+| Từ → sang | Vì sao khớp |
+|---|---|
+| 🏹 → 🔱 | Tên ghim từ xa, Thương đâm 4 đv kéo địch lại gần |
+| 🔱 → 🪓 | Địch vừa bị kéo tới, Rìu nhảy bổ hất tung |
+| 🪓 → ⚔ | Địch đang bay, Trường Kiếm lướt chém +50% |
+| ⚔ → 🛡 | Đổi đòn xong thì có khiên, đẩy địch ra hoặc vào tường |
+| 🛡 → 🗡 | Địch bị đẩy đi, Dao Găm hiện ngay sau lưng |
+| 🗡 → 🏹 | Đâm xong nhảy lùi, trói địch lại, về thế bắn xa |
+
+| Chuỗi | Các bước |
+|---|---|
+| **Vào trận** | 🏹 S1 Xuyên Vân → P 🔱 *(kéo)* → S2 Ấn Thương → P 🪓 *(hất tung)* → 3 đòn Rìu có vòng quét → S3 Gầm Vang |
+| **Dứt điểm** | 🪓 S2 Ấn Rìu → P ⚔ → S1 Trảm Vương → P 🛡 *(đẩy 1.5 đv)* → S3 Khiên Vàng → P 🗡 ra sau lưng, 3 đòn dao nhanh mang ấn Rìu |
+| **Thoát thân** | 🗡 S3 Bóng Vàng → đâm một nhát để lại vết → P 🏹 nhảy lùi trói → S1 Xuyên Vân |
+
+### Luật chạy
+1. **P cắt đoạn thu chiêu:** S1–S3 đã ra đòn thì bấm P được ngay, bỏ phần thu tay về. Không cắt được đoạn lấy đà. Đây là chỗ làm chuỗi mượt, phải làm đúng.
+2. Đổi vũ khí mất 0.15s, Đòn Xuất Trận ra trong 0.1s sau đó. Không có địch trong tầm: vẫn đổi, vẫn di chuyển theo hướng đang quay.
+3. **P hồi ngay** khi S1–S3 **bắt đầu tung**, không cần trúng. Bị ngắt lúc lấy đà thì không được hồi.
+4. Đòn Xuất Trận không tính là S1–S3: không tạo Vết Vàng, không làm P hồi. Mana 0.
+5. **Vết Vàng:** một địch chỉ có một vết, trúng thêm thì làm mới 3s. S2 để lại vết ở **mỗi đòn cường hóa**. S3 Gầm Vang không gây sát thương nên không để lại vết.
+6. Đòn Xuất Trận trúng nhiều người: ai có vết thì người đó chịu Nối Đòn.
+7. **Ấn Vũ Khí:** chỉ có một ấn cùng lúc, bấm lại là thay ấn cũ. Đòn trượt không mất lượt. Ấn không tính là chiêu với trang bị.
+8. **Nhịp 3s** của Rìu và Dao: đếm khi đang cầm, đầy thì chờ tới đòn kế; đổi đi rồi đổi lại thì đếm tiếp chỗ cũ. Tầm cộng thêm của Cung mất khi cất cung.
+9. **Kim Thương:** số giáo nhớ suốt hiệp dù đổi vũ khí, hiện bằng giáo nhỏ sau lưng. Tính trúng nếu có ít nhất một cây trúng tướng. Ném lần lượt cách nhau 0.12s. 15s không ném thì về 1 cây.
+10. Chiêu đang bay (tên, giáo, dao) giữ bản đã bắn, dù Antony đã đổi vũ khí.
+11. **Trần khống chế:** choáng, trói, hất tung, câm lặng từ Antony lên một địch cộng lại tối đa **2s trong mỗi 5s**. Vượt thì đổi thành chậm 30% cùng thời lượng. Kéo và đẩy vẫn chạy.
+12. Mọi lần lướt, nhảy, kéo đều dừng ở mép vực và tường. Riêng **đẩy** thì đưa địch xuống vực được.
+13. **Vương Quốc:**
+    - Viền là tường vàng: không ai ra vào, đạn không xuyên qua. Va vào viền tính là **đập tường**. Bên trong **không có vực**; cột và vật cản của sàn biến mất tạm thời.
+    - Bị choáng trong 0.7s báo: hủy, hoàn nửa hồi. Không có địch nào trong 5 đv: không cho bấm.
+    - Phán quyết xét **máu thật**, không tính khiên, mỗi 0.1s. Áp chế lúc này không xóa được bằng thanh tẩy. Quỳ 0.8s rồi chết.
+    - Kẻ đang **bất tử** thì không bị phán quyết cho tới khi hết bất tử. Kẻ có **hồi sinh** thì vẫn hồi sinh.
+    - Antony và địch cùng chạm mức trong một nhịp: cả hai chết, tính hòa.
+    - Hết địch, hết giờ, hoặc Antony chết thì đóng lại. Ai đang đứng ở chỗ sàn đã vỡ thì được đặt về mặt sàn gần nhất. Vòng lửa thu hẹp sân không gây sát thương bên trong.
+    - Võ Đài: đồng đội trong 5 đv cũng bị kéo vào, nhưng không chịu và không hưởng luật nào.
+
+| Cấp | Nhánh 1 *(Kho Báu)* | Nhánh 2 *(Võ Thần)* | Nhánh 3 *(Ngạo Mạn)* |
+|---|---|---|---|
+| **3** | **Rút Gươm Nhanh:** sau khi đổi vũ khí +20% tốc chạy 1s | **Vết Sâu:** Vết Vàng kéo dài 4.5s | **Ngạo Khí:** vào hiệp với 3 tầng Kiêu Ngạo |
+| **6** | **Tay Quen:** thưởng của vũ khí vừa cất còn 2s | **Đòn Nặng:** Nối Đòn gây thêm 40% sát thương | **Không Thèm Né:** đủ tầng tối đa thì giảm 8% sát thương nhận |
+| **9** | **Giáo Vô Tận:** Kim Thương bắt đầu từ 2 cây, tối đa 5 | **Ấn Kép:** Ấn Vũ Khí cường hóa 5 đòn | **Vua Không Lùi:** thấp máu hơn địch thì vẫn còn một nửa Khinh Kẻ Yếu |
+| **12** | **Mở Kho:** giữ P để chọn **bất kỳ** vũ khí nào trong vòng | **Song Vũ:** Đòn Xuất Trận kèm bóng vàng của vũ khí kế, 40% sát thương, không có Nối Đòn | **Ngai Vàng:** trong Vương Quốc Antony không chịu mức 5%; đổi lại mức của địch còn 7% |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đổi vũ khí | Buông tay, vũ khí cũ hóa bụi vàng | Tay chộp vũ khí mới từ vòng sau lưng, xoay người theo đà | Tiếng kim loại khác nhau cho mỗi loại |
+| Đánh thường | Mỗi vũ khí một dáng đứng: kiếm thẳng lưng, rìu hạ thấp, dao khom | Vệt vàng mảnh theo lưỡi | Tia vàng nhỏ |
+| S1 | Vũ khí sáng viền vàng | ⚔ một nét dọc · 🏹 vệt thẳng xuyên sân · 🔱 hàng giáo nối đuôi · 🪓 nét cong bổ xuống · 🛡 vòng cung khiên · 🗡 quạt dao | Khựng vừa, ký hiệu Vết Vàng hiện trên người địch |
+| S2 | Vuốt tay dọc vũ khí | Hình vũ khí nhỏ hiện trên vai, đếm 3 | Đòn cường hóa có vệt dày gấp đôi |
+| S3 | Mắt liếc địch | Động tác riêng từng vũ khí | Thế Thủ đỡ trúng: chớp vàng, khựng mạnh |
+| Nối Đòn | — | Vết Vàng vỡ thành mảnh kính vàng | Tiếng "keng" cao dần theo số lần nối liên tiếp |
+| S4 | Giơ tay: "Quỳ xuống." | Sàn hóa gạch vàng loang từ chân, cột đền mọc quanh, sáu vũ khí khổng lồ cắm thành vòng | Kẻ bị phán quyết quỳ, bóng ngai vàng đè xuống, tan thành bụi vàng |
+
+### Ngoại hình
+**Ba điểm 🔑:** vòng **năm vũ khí** xòe như hào quang sau lưng · vương miện gãy một bên · áo choàng trắng một vai, lót tím.
+
+| | |
+|---|---|
+| Khung | Cao 1,95 đv, vai rộng 0,75, dáng thẳng, cằm hơi hất |
+| Màu | Chủ vàng `#d9a21b` · phụ trắng ngà `#f3ead6` · nhấn tím sẫm `#4a2a6e` · tóc bạch kim `#e8dcb0` |
+| Dựng khối | Giáp ngực hộp vát, vai trái một mảng tròn; áo choàng 〰 vai phải tới gót; găng sắt to |
+| Vũ khí | Sáu món khác hẳn nhau khi tô đen: kiếm thẳng dài 1,3 · cung cong 1,4 · thương 2,2 · rìu lưỡi rộng 0,7 · khiên tròn 0,9 kèm kiếm ngắn · hai dao 0,4 |
+| Vòng sau lưng | Năm vũ khí không cầm, cỡ 60%, xòe quạt nửa vòng. **Món kế tiếp ở trên cùng và sáng hơn** |
+| Tầng Kiêu Ngạo | Nét vàng lan dần trên giáp; đủ 10 tầng thì cả bộ giáp sáng |
+| Thấp máu hơn địch | Nét vàng tắt, mặt cau lại |
+
+**Điệu bộ:** đứng khoanh tay, vũ khí tự nổi bên cạnh; đi chứ không chạy khi địch thấp máu hơn. Thoại: "Quỳ xuống.", "Ngươi được phép thua."
+
+**🤖 Tự chơi**
+- **Chọn vũ khí theo cự ly.** Trên 5 đv: Cung. 3–5 đv: Thương, Rìu. Dưới 3 đv: Trường Kiếm, Dao Găm. Địch sắp xả chiêu hoặc bắn xa dày: Kiếm Khiên.
+- **Nhịp chính:** S → P → 1–2 đòn thường → S → P. Còn chiêu hồi thì **luôn chen P ở giữa**, vì P hồi ngay sau mỗi chiêu.
+- Vũ khí kế không hợp cự ly: P qua luôn khi P hồi, không dùng S1 ở vũ khí sai tầm.
+- **S2 trước khi đổi sang Dao Găm** hoặc Cung, vì đánh nhanh xả ấn nhanh. Ấn Rìu khi địch dưới 50% máu hoặc mình dưới 50%.
+- **S3 giữ lại** cho lúc bị dồn: Trường Kiếm chống cận chiến, Khiên chống đạn, Rìu chống khống chế, Dao và Cung để thoát.
+- **Kim Thương:** đang có 3–4 cây thì chỉ ném khi địch bị kéo, trói hoặc hất tung.
+- **S4** khi địch còn **25–55% máu** và Antony có % máu cao hơn; hoặc sàn có vực mà mình đang sát mép; hoặc cần chặn địch chạy.
+- **Cấm:** S4 khi Antony dưới 25% máu, trừ khi địch dưới 15%; nhảy lùi bằng Cung khi sau lưng là góc tường; dùng cả ba chiêu ở cùng một vũ khí.
+
+**🤝 Võ Đài** — Vai Sát thương, phụ Mở. Nhốt **một** tướng chủ lực địch vào Vương Quốc để tách khỏi đồng đội. Cứu bạn bằng Khiên Xung.
+**👁 Gặp Antony** — Nhìn món trên cùng sau lưng để biết đòn sắp tới. **Giữ % máu cao hơn Antony** là tắt nửa nội tại: cấu trước, đừng đổi đòn khi đang thấp. Có Vết Vàng trên người thì lùi 3s. Đánh mạnh lúc cả ba chiêu vừa hết, khi đó P chậm lại còn 2s. Trong Vương Quốc: dồn sát thương lớn, vì Antony chết ở 5% máu; dưới 20% máu thì giữ chiêu thủ và khiên hồi để không chạm 10%.
+
+---
+
+## 2. CASSIA — Ác Quỷ của Máu và Chiến Tranh
+*Cô gái ký khế ước với Morvath. Con quỷ không cho phép người mình yêu gục ngã: đổ máu càng nhiều, càng khó giết.*
+
+### Bể Máu
+Thanh riêng, thay cho mana. Đầu hiệp bằng 0.
+
+| | |
+|---|---|
+| **Sức chứa** | Theo cấp chiêu cuối: **50/100/150% máu tối đa**. Chưa học S4: 30% |
+| **Nạp** | Đòn thường trúng tướng: 1.5% máu tối đa. S2, S3 trúng tướng: rất nhiều, ghi ở từng chiêu. P: chuyển máu thật thành Bể Máu |
+| **Tự hồi** | Rời giao tranh 4s: mỗi giây chuyển 5% máu tối đa từ bể thành máu thật |
+| **Cường hóa** | Bể có từ **6% máu tối đa**: S1, S2, S3 tự tiêu 6% và ra **bản Huyết**, mạnh hơn. Không đủ thì ra bản thường |
+
+| Ô | Chiêu | Hồi | Bản thường | 🩸 Bản Huyết thêm |
+|---|---|---|---|---|
+| NT | **Khế Ước Quỷ Dữ** | — | **Càng thấp máu càng hồi nhiều:** mỗi 1% máu đã mất, hồi máu từ **mọi nguồn** +1%, tối đa +70%. **Đòn Phép:** mỗi đòn thường thêm 8 +1.5/cấp +15% SMPT, hồi 25% phần này. **Không Cho Ngã:** xem bên dưới | — |
+| S1 | **Huyết Trảm** | 9→7 | Vung 5 giọt máu hình quạt 5 đv: 35→95 +25% SMPT, chậm 30% 1.5s. **Cùng lúc** hiện vùng báo quạt 100°, 3.5 đv; **1s sau** quét thương: 65→185 +50% SMPT, **choáng 0.7s** | 9 giọt, vùng quét 4.5 đv, +25% sát thương |
+| S2 | **Huyết Vũ** | 13→10 | Ba lần bấm, mỗi lần cách nhau tối đa 3s. ① Đâm 3 đv, nhích lên 1.5 đv: 40→110 +30% SMPT. ② Quét tròn 2.5 đv: 45→125 +35% SMPT. ③ Nhảy 3 đv, giẫm xuống 2 đv: 60→170 +45% SMPT, **hất tung 0.6s**, hồi 4% máu tối đa + 8% máu đã mất. **Nạp bể: 5% / 6% / 9%** | Cả ba nhát +20% sát thương, lần ③ hồi gấp rưỡi |
+| S3 | **Thương Morvath** | 14→11 | **Chạm:** đâm 3.5 đv: 60→160 +45% SMPT, **choáng 0.6s**, nạp 9%. **Giữ:** vào thế, ném thương 8 đv: 50→140 +40% SMPT, nạp 7%, thương cắm lại. **Bấm lại** trong 3s: lao tới thương, quét tròn 2.5 đv: 50→140 +40% SMPT, **đẩy 2 đv**, nạp 9%, +30% tốc chạy 2s | Đâm và ném xuyên mọi địch, vòng quét 3.2 đv, +20% sát thương |
+| S4 | **Tiếng Gọi Chiến Tranh** | 100/85/70 | Hóa **Ác Quỷ Chiến Tranh**, hai kiểu tùy bể đầy hay chưa. Xem bên dưới | — |
+| P | **Hiến Tế** | 10 | Tự đâm mình: mất 12% máu tối đa, **chuyển hết vào bể**. +12% sát thương và +20% tốc chạy 4s | — |
+
+### Không Cho Ngã: hồi sinh một lần mỗi hiệp
+Nhận đòn chí tử khi bể còn từ 10% máu tối đa: Morvath đỡ Cassia dậy, **đốt hết Bể Máu** để hồi sinh với lượng máu bằng lượng bể vừa đốt, tối đa **50% máu tối đa**.
+
+**Cái giá tới hết hiệp:** mất hẳn Bể Máu, **khóa S4 và P**, mọi hồi máu **giảm 50%**. S1–S3 chỉ còn bản thường.
+
+### S4 — Ác Quỷ Chiến Tranh
+| | 🩸 Bể **đầy** | 💔 Bể **chưa đầy** |
+|---|---|---|
+| Khoảng yên | **5s** không mất gì | **2s** không mất gì |
+| Sau đó | Bể cháy liên tục, **càng lúc càng nhanh**: giây đầu 10% máu tối đa, mỗi giây sau thêm 4% | Tự đốt **5s**: mỗi giây 8% máu tối đa, **trừ bể trước, hết bể thì trừ máu thật** |
+| Kết thúc | Khi bể cạn | Khi hết 5s đốt |
+| Có chết không | **Không thể bị tiêu diệt** | Địch không giết được, nhưng **tự đốt hết máu thì chết** |
+| Lâu nhất | Khoảng 8 / 10 / 12s | 7s |
+
+**Chung cho cả hai kiểu:**
+- Hóa thân gầm lên: 150/225/300 +50% SMPT quanh 3 đv.
+- +15/22/30% sát thương, +20/25/30% tốc chạy, tầm đánh 3 đv. S1–S3 **luôn ra bản Huyết mà không tốn bể**, hồi nhanh hơn 30%.
+- **Sát thương nhận vào không trừ máu** mà thành **Nợ Máu**. Khi bắt đầu cháy, mỗi giây cháy thêm 25% số Nợ Máu còn lại. Bị đánh nhiều thì bể cạn nhanh, dạng quỷ hết sớm.
+- Trong dạng quỷ, bể **không nạp thêm**. Hết dạng: Nợ Máu còn lại xóa.
+
+### Luật chạy
+1. **S1:** Cassia vẫn đi, đánh và dùng chiêu khác trong 1s chờ. Vùng quạt đi theo người; hướng khóa ở **0.3s cuối**. Cassia bị choáng hoặc hất tung lúc này: mất nhát quét. Mỗi địch dính tối đa 2 giọt, giọt thứ hai 40% sát thương.
+2. Vì vậy combo chính là **bấm S1 rồi dùng S3 hoặc S2 để áp địch vào vùng quét** đúng lúc nó nổ.
+3. **S2:** hồi chiêu tính từ lần bấm cuối, hoặc khi hết 3s chờ. Bản Huyết xét **một lần** ở lần bấm ①, chỉ tốn 6% cho cả ba. Mỗi lần bấm nạp bể một lần dù trúng mấy người.
+4. **S3 chạm và giữ:** giữ quá 0.25s là vào thế ném, giữ tối đa 1.5s, đi chậm 40%. Thương dừng ở **địch đầu tiên**, cắm cạnh chân; trượt thì cắm cuối tầm, hoặc trước tường và mép vực.
+5. **Không có thương trong tay:** Cassia đánh bằng vuốt máu, tầm 1.5, −15% sát thương; S2 không bấm được. S1 vẫn bấm được, nhưng nhát quét chỉ ra nếu thương **đã về tay lúc hết 1s**. Không bấm lại trong 3s thì thương bay về tay.
+6. Lao tới thương: không thể cản phá, dừng ở mép vực. Hồi chiêu tính từ lúc thương về tay.
+7. **P** không dùng được khi còn dưới 20% máu, nên không tự chết. Bể đầy thì phần dư mất, vẫn được thưởng. Máu mất không qua khiên, không kích phản đòn. Không dùng được trong dạng quỷ.
+8. **S4 "đầy"** xét lúc bấm, bể từ 99% sức chứa trở lên. Lấy đà 0.5s không thể cản phá. Hồi chiêu đếm từ lúc **hết dạng**.
+9. **Thứ tự mỗi giây khi cháy:** tính lượng cháy + 25% Nợ Máu → trừ khỏi Nợ Máu phần vừa trả → trừ bể → kiểu 💔: phần bể không đủ thì trừ máu thật. Chia thành nhịp 0.25s cho mượt.
+10. **Kiểu 💔 tự đốt chết** thì không hồi sinh, vì lúc đó bể đã bằng 0.
+11. Trong dạng quỷ vẫn bị choáng, đẩy, kéo. **Rớt vực vẫn chết ngay.** Kết liễu không tác dụng cho tới khi hết dạng.
+12. **Giảm hồi máu** của địch chỉ tác động máu thật, không giảm lượng nạp bể. Mức −50% sau hồi sinh nhân riêng với giảm hồi máu của địch.
+13. **Hồi sinh:** 1s được bóng quỷ ôm, không nhận sát thương, không làm gì được, không bị đẩy. Xóa hiệu ứng xấu. Đang chờ nhát quét S1 thì mất. Theo luật chung, một đòn chí tử chỉ kích một thứ cứu mạng, nội tại này trước trang bị.
+14. Máu tối đa đổi giữa hiệp thì sức chứa đổi theo, giữ nguyên **số** máu đang có trong bể.
+
+| Cấp | Nhánh 1 *(Khế Ước)* | Nhánh 2 *(Chiến Tranh)* | Nhánh 3 *(Morvath)* |
+|---|---|---|---|
+| **3** | **Máu Đặc:** đòn thường nạp 2.5% thay vì 1.5% | **Mưa Máu:** giọt máu S1 chậm 45% | **Vết Cắt Sâu:** P chuyển vào bể gấp 1.3 lần máu mất |
+| **6** | **Uống Cạn:** lần ③ của S2 hồi thêm 4% máu tối đa mỗi tướng trúng | **Thương Dài:** S3 ném xa 10 đv, choáng 0.4s khi trúng | **Mùi Máu:** địch dưới 40% máu thì Cassia +15% tốc chạy về phía họ |
+| **9** | **Yêu Thương Méo Mó:** hồi sinh thì chỉ bị giảm hồi máu 25% | **Tử Chiến:** quét S1 trúng kẻ đang bị khống chế +35% sát thương | **Quỷ Đói:** trong dạng quỷ, mỗi chiêu trúng tướng trả bớt 5% máu tối đa Nợ Máu |
+| **12** | **Không Rời Nhau:** hồi sinh thì **không khóa P**, và còn bể sức chứa 30% | **Vũ Điệu Bất Tận:** S2 đủ ba lần trúng thì bấm được lần ④: quét tròn 3.5 đv, 90→210 +50% SMPT | **Chân Thân:** kiểu bể đầy yên 7s, thân to hơn 20%, S2 ③ rộng gấp rưỡi; đổi lại sau khi hết dạng bị chậm 25% 3s |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đánh thường | Xoay cán thương trên cổ tay | Đâm → quét → bổ, vệt đỏ sẫm | Giọt máu bay ngược về bình máu bên hông |
+| S1 | Rạch lòng bàn tay | Hàng giọt máu bắn ra; sàn hiện quạt đỏ đầy dần trong 1s | Quét thương một nét lớn, khựng mạnh |
+| S2 | Hạ thấp thương | ① nét thẳng ② vòng tròn máu ③ nhảy cao, bóng quỷ giẫm cùng | Sàn nứt, máu bắn thành vòng hoa rồi chảy về người |
+| S3 chạm | Kéo thương ra sau | Đâm một nhát, đầu thương nở gai máu | Chớp đỏ |
+| S3 giữ | Ngửa người, thương rung | Thương bay kéo sợi máu nối với tay; Cassia lao theo sợi máu | Vòng quét, địch văng ra |
+| P | Đảo ngược thương | Tự đâm vào sườn, mặt cười | Máu cuộn thành dải vào bình |
+| Hồi sinh | Gục xuống, im tiếng 0.3s | Hai cánh tay quỷ từ dưới sàn đỡ dậy: "Chưa được chết." | Bình máu vỡ tan, từ đó người nhợt nhạt |
+| S4 | Tiếng tim đập, sân tối đi | Bóng Morvath sau lưng ôm trùm rồi **nhập vào** Cassia | Sóng đỏ quét sàn, gầm chồng hai giọng |
+| Đang cháy | — | Viền người cháy đỏ, càng gần cạn càng trắng | Hết: lớp quỷ nứt vỡ, Cassia quỳ một gối |
+
+### Ngoại hình
+**Ba điểm 🔑:** thương dài hai ngạnh cong như sừng · **bình máu thủy tinh** lớn sau hông, mực máu dâng đúng theo Bể Máu · **bóng Morvath** một sừng, hai mắt sáng, luôn ở sau lưng.
+
+| | |
+|---|---|
+| Khung | Cao 1,78 đv, vai 0,58, dáng khỏe, đứng chân trước chân sau |
+| Màu | Chủ đỏ máu `#b3122e` · phụ thép đen `#1d1a22` · nhấn trắng xương `#e9e2d4` · tóc tro bạc `#b9b2bd` |
+| Dựng khối | Giáp nhẹ kín thân ghép mảng vát; váy giáp 4 tấm tới gối; khăn choàng chiến rách 〰; tóc dài buộc lệch 〰; tay trái quấn băng |
+| Thương | Dài 2,3 đv, cán đen, đầu bản rộng đỏ sẫm |
+| Bóng Morvath | Mảng phẳng đen đỏ, cao 2,6 đv, mờ 35%. Bể càng đầy bóng càng rõ; Cassia thấp máu thì bóng cúi xuống che |
+| **Dạng quỷ** | Cao 2,25 đv, giáp xương trắng mọc trên vai và tay, **một sừng**, mắt đỏ không tròng, hai cánh tay quỷ lơ lửng sau lưng làm theo mọi động tác, thương thành hai màu đỏ trắng, dấu chân máu |
+| **Sau hồi sinh** | Bình vỡ, bóng Morvath biến mất, màu nhạt 25% |
+
+**Điệu bộ:** đi thong thả, kéo lê thương; nghiêng đầu nghe con quỷ nói. Thoại: "Thêm nữa đi.", Morvath: "Chưa được chết."
+**Đừng nhầm với** Khan (đại kiếm, tóc lửa dựng), Kurena (giáo xích), Dracula (áo choàng dơi): Cassia có bình máu và bóng quỷ một sừng.
+
+**🤖 Tự chơi**
+- **Chuỗi chính:** S1 → S3 chạm *(choáng giữ địch trong vùng quạt)* → quét S1 nổ → S2 ①②③. Nạp khoảng 30% bể mỗi vòng.
+- **Địch ở 5–8 đv:** S3 giữ, ném thương → bấm S1 → bấm lại S3 lao tới. Phải bấm lại S3 **trước khi** hết 1s của S1, để thương về tay kịp cho nhát quét.
+- **S3 bấm lại** ưu tiên đứng **phía trong**, để đẩy địch ra tường hoặc vực.
+- **P** khi trên 50% máu và bể sắp đầy, hoặc ngay trước chuỗi chính. Bể vừa đủ đầy nhờ P thì bấm S4 ngay.
+- **S4 kiểu đầy:** khi địch trong 5 đv và Cassia dưới 60% máu, hoặc địch vừa tung chiêu cuối. Không để tới lúc sắp chết mới bấm.
+- **S4 kiểu chưa đầy:** chỉ khi máu thật + bể **trên 55% máu tối đa**, và địch dưới 35% máu hoặc cần chịu một chiêu cuối. Đang cháy máu thật mà còn dưới 15%: dùng S2 ③ để hồi.
+- **Đã hồi sinh:** chơi như đấu sĩ thường, giữ S3 để rút.
+- **Cấm:** P khi dưới 35% máu, trừ khi nó làm đầy bể; S4 khi đang đứng cách vực dưới 3 đv mà địch còn chiêu đẩy; dùng S4 chỉ để đuổi.
+
+**🤝 Võ Đài** — Vai Mở. Hóa quỷ rồi đứng chịu đòn thay bạn. Bạn hỗ trợ nên hồi cho Cassia lúc thấp máu, khi đó mọi hồi máu mạnh hơn tới 70%.
+**👁 Gặp Cassia** — **Nhìn bình máu.** Sắp đầy thì lùi, đừng để ba nhát S2 trúng. Quạt đỏ trên sàn: có 1s để bước ra. Đánh sớm khi bể còn dưới 10%: lúc đó Cassia **không hồi sinh được**. Hóa quỷ thì **chạy, thả diều hoặc đẩy xuống vực**; phải đứng lại thì cứ đánh, vì Nợ Máu làm bể cạn nhanh hơn. Sau hồi sinh: dồn hết, khi đó không còn đường lùi nào. Mang giảm hồi máu.
+
+---
+
+## 3. Bài thử
+**Antony**
+1. Bấm S1 rồi P ngay khi đòn vừa ra: không có đoạn đứng khựng, P hồi lại ngay.
+2. Đi hết một vòng 6 vũ khí bằng P, không dùng chiêu: mỗi lần cách 2s, đúng thứ tự vòng.
+3. Dùng S1 bằng Cung rồi đổi sang Rìu: ô S1 vẫn đang hồi.
+4. S2 bằng Rìu, đổi sang Dao Găm: 3 đòn dao có hút máu và sát thương theo máu đã mất.
+5. Kim Thương trúng 3 lần liên tiếp: lần thứ tư ném 4 cây. Trượt hết: lần sau 1 cây.
+6. Antony 60% máu, địch 70%: không có thưởng Khinh Kẻ Yếu. Địch xuống 59%: có ngay.
+7. Trong Vương Quốc, địch 11% máu nhận 2% sát thương: quỳ rồi chết. Antony còn 5%: Antony chết.
+8. Nối Đòn liên tục 5s: tổng thời gian địch bị khống chế không quá 2s.
+
+**Cassia**
+9. Bể dưới 6%: S1 ra bản thường, không trừ bể.
+10. Chưa bị ai đánh, bấm S4 với bể đầy cấp 1/2/3: hết dạng sau khoảng 8.4 / 10.3 / 11.9s. Bị đánh nhiều: hết sớm hơn.
+11. S4 kiểu chưa đầy với 30% máu, bể 0, không trúng ai: chết vì tự đốt ở khoảng giây thứ 6.
+12. Chết khi bể 40%: hồi sinh với 40% máu tối đa; S4 và P khóa tới hết hiệp. Chết lần nữa: chết hẳn.
+13. Chết khi bể 5%: chết hẳn. Bị đẩy xuống vực khi bể đầy hoặc khi đang hóa quỷ: chết hẳn.
+14. Ném thương rồi bấm S2: bị từ chối. Bấm lại S3: lao tới, đẩy đúng 2 đv.
+15. Cassia đang hóa quỷ trong Vương Quốc của Antony, máu 8%: chưa bị phán quyết. Hết dạng: bị phán quyết ngay, bể đã cạn nên không hồi sinh.
+
+**Trận đấu**
+16. AI cầm Antony dùng đủ 6 vũ khí trong mỗi hiệp dài trên 20s.
+17. Đấu mỗi tướng 50 trận với 6 tướng mẫu, báo tỉ lệ thắng và thời gian trung bình mỗi hiệp.

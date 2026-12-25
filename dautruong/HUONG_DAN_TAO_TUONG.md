@@ -198,6 +198,8 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Cơ chế | Đã có ở |
 |---|---|
 | Đổi vũ khí, đổi dạng | Raven, Chrono & Neo, Galo, Tsukiyo |
+| Vòng 6 vũ khí, nối đòn khi đổi, nhốt địch vào đấu trường riêng | Antony |
+| Bể máu dự trữ, tự hiến máu, hóa quỷ không chết rồi tự cháy | Cassia |
 | Biến thân mất kiểm soát | 6 tướng phù thủy đợt 8 |
 | Ảo ảnh, đổi chỗ, lừa đòn | Alice, Mirage, Luca, Joker |
 | Sao chép bộ chiêu | Luca |
@@ -219,7 +221,7 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 
 **Chỗ còn trống, rất hợp để tướng truyện lấp vào:**
 - **Vai trò:** Sát Thủ PT đang ít nhất, 4 tướng.
-- **Cơ chế:** giao kèo với địch, cả hai cùng được và mất; đánh cược máu; vẽ, viết chữ thành phép; đổi thời tiết cả sân; đánh bằng giọng nói; hai thân cùng đánh ở hai đầu sân.
+- **Cơ chế:** giao kèo với địch, cả hai cùng được và mất; vẽ, viết chữ thành phép; đổi thời tiết cả sân; đánh bằng giọng nói; hai thân cùng đánh ở hai đầu sân.
 
 ## 6.2. Màu và dáng
 - Màu dày nhất: **lam và vàng**. Màu còn thưa: **lam ngọc, lục, hồng**. Ưu tiên màu thưa nếu truyện không quy định.

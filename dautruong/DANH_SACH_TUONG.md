@@ -1,4 +1,4 @@
-# DANH SÁCH ĐỦ 64 TƯỚNG
+# DANH SÁCH ĐỦ 66 TƯỚNG
 
 | File | Tướng |
 |---|---|
@@ -14,5 +14,6 @@
 | `DOT_10.md` | Sniper, Aurum, Classic |
 | `DOT_11.md` | Helsa, Gorm, Regina |
 | `DOT_12.md` | Khan, Lan, Yuki, Minh *(từ truyện)* |
+| `DOT_13.md` | Antony *(từ truyện)*, Cassia |
 
 Vai trò từng tướng: `VAI_TRO_VA_TRANG_BI.md` mục 3. Ngoại hình: `TAO_HINH_TUONG.md`. Tạo tướng mới: `HUONG_DAN_TAO_TUONG.md`.
