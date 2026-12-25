@@ -1,0 +1,263 @@
+# AUTO BATTLE — 10 VAI TRÒ, ĐÒN PHÉP VÀ TRANG BỊ MỚI
+
+> Tài liệu ý tưởng, **không có code**. Bổ sung cho `THIET_KE_TONG.md` mục 3 (chỉ số) và mục 7 (trang bị). Trang bị cũ vẫn giữ nguyên.
+> Mọi con số là khởi điểm, chưa đấu thử. VL = vật lý, PT = phép thuật. SMVL / SMPT = sức mạnh vật lý / phép.
+
+## 1. Mười vai trò
+| Vai trò | Thắng bằng cách | Yếu trước | Chỉ số cần |
+|---|---|---|---|
+| 🏹 **Xạ Thủ VL** | Đứng xa, đánh thường liên tục, chí mạng | Bị áp sát, nhiều giáp | SMVL, chí mạng, tốc đánh |
+| 🔮 **Xạ Thủ PT** | Đánh thường nhanh, mỗi phát kèm Đòn Phép | Bị áp sát, nhiều kháng phép | SMPT, tốc đánh |
+| ⚔ **Đấu Sĩ VL** | Đánh lâu ở cự ly gần, vừa đau vừa lì | Bị thả diều | SMVL, máu, hút máu |
+| 🩸 **Đấu Sĩ PT** | Đánh lâu, gây phép và hồi lại | Giảm hồi máu, thả diều | SMPT, máu, hút máu phép |
+| 🗡 **Sát Thủ VL** | Vào nhanh, xả một chuỗi, rút ra | Khống chế, nhiều giáp | SMVL, xuyên giáp |
+| 🌘 **Sát Thủ PT** | Đánh lừa, xả chuỗi chiêu rồi chốt bằng Đòn Phép | Khống chế, nhiều kháng phép | SMPT, xuyên phép |
+| 💚 **SP Buff** | Hồi máu, khiên, tăng sức. Solo thì buff chính mình và vật triệu hồi | Dồn sát thương, giảm hồi máu | Tăng tốc chiêu, SMPT |
+| 🛡 **SP Tank** | Chịu đòn, khống chế, đẩy vào tường | Sát thương chuẩn, bị thả diều | Máu, giáp, kháng phép |
+| 💥 **Pháp Sư Dồn Dame** | Khống chế rồi nổ hết trong 2–3 giây | Hụt chiêu là hết bài | SMPT, xuyên phép |
+| 🔥 **Pháp Sư Cấu Rỉa** | Bào máu từ xa bằng nhiều chiêu nhỏ, để lại vùng và vệt cháy | Bị áp sát nhanh, hồi máu nhiều | SMPT, tăng tốc chiêu |
+
+### Khung chỉ số *(cấp 1, mức tăng mỗi cấp)*
+Tướng mới phải nằm trong khung này. 57 tướng hiện có giữ số riêng ở từng file đợt.
+
+| Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm |
+|---|---|---|---|---|---|---|---|
+| Xạ Thủ VL | 1350–1450 +155–165 | 56–62 +3.0–3.5 | 23–27 +3.7 | 30 +1.4 | 0.55–0.80 +2.5% | 3.3–3.6 | 5.8–7 |
+| Xạ Thủ PT | 1350–1400 +155–160 | 50–54 +2.6–2.9 | 24–25 +3.6 | 30–31 +1.5 | 0.64–0.68 +2.5% | 3.3–3.45 | 5.5–6.5 |
+| Đấu Sĩ VL | 1450–1650 +165–180 | 56–70 +3.1–3.9 | 29–33 +3.9 | 31–32 +1.8 | 0.55–0.80 +2.5% | 3.3–3.65 | 1.4–2.4 |
+| Đấu Sĩ PT | 1480–1550 +168–170 | 52–56 +2.8–3.0 | 28–31 +3.8 | 31–32 +1.8 | 0.65–0.72 +2.5% | 3.5–3.6 | 1.5–2.2 |
+| Sát Thủ VL | 1450–1500 +165–170 | 58–64 +3.2–3.6 | 28–30 +3.6 | 30–31 +1.6 | 0.68–0.78 +2.8% | 3.55–3.7 | 1.3–2.3 |
+| Sát Thủ PT | 1380–1420 +160 | 52–54 +2.8–2.9 | 24–26 +3.6 | 30–31 +1.6 | 0.65–0.72 +2% | 3.45–3.5 | 4.8–5.5 |
+| SP Buff | 1300–1500 +150–170 | 50–56 +2.6–3.0 | 24–31 +3.8 | 30–34 +1.8 | 0.63–0.65 +1.5% | 3.35 | 5–5.5 |
+| SP Tank | 1500–1650 +165–185 | 62–68 +3.2–3.8 | 35–36 +4.2 | 32–33 +2.0 | 0.60–0.68 +1.5% | 3.4–3.5 | 1.7–2.7 |
+| Pháp Sư Dồn | 1380–1450 +160 | 52–54 +2.8 | 24–28 +3.6 | 30–31 +1.5 | 0.62–0.72 +1.8% | 3.35–3.45 | 4.8–5.8 |
+| Pháp Sư Cấu | 1400–1420 +162 | 52–58 +2.8–3.0 | 22–28 +3.7 | 30–31 +1.5 | 0.63–0.66 +1.7% | 3.35–3.4 | 5–5.5 |
+
+---
+
+## 2. Đòn Phép: đánh thường kèm sát thương phép
+**Mọi tướng PT đều có Đòn Phép trong nội tại.** Mỗi vai trò nhận theo một kiểu, nhiều hay ít khác nhau.
+
+| Vai trò | Kiểu | Phần của đánh thường trong tổng sát thương *(mục tiêu)* |
+|---|---|---|
+| 🔮 Xạ Thủ PT | **Mỗi đòn**, nhiều | 55–65% |
+| 🩸 Đấu Sĩ PT | **Mỗi đòn**, vừa | 35–45% |
+| 🌘 Sát Thủ PT | Mỗi đòn ít, **đòn đúng lúc rất đau** | 25–35% |
+| 💥 Pháp Sư Dồn | **Đòn kế sau khi dùng chiêu**, đau | 15–25% |
+| 🔥 Pháp Sư Cấu | Mỗi đòn ít, hoặc cộng dồn rồi nổ | 20–30% |
+| 💚 SP Buff | Mỗi đòn, ít | 15–25% |
+
+**Luật:**
+1. Đòn Phép cộng **thêm** vào đánh thường. Phần SMVL gốc vẫn là vật lý, phần Đòn Phép giảm theo kháng phép.
+2. Đòn Phép **không chí mạng**, trừ Dr. Vector.
+3. Một lần đánh thường chỉ kèm 1 Đòn Phép lên mỗi mục tiêu, dù bắn ra nhiều viên.
+4. Đòn Phép hưởng xuyên phép và hút máu phép. Nó **không** tính là chiêu, nên không kích các món ghi "chiêu trúng".
+5. Ảo ảnh, lính, ụ, robot không có Đòn Phép.
+6. "Đòn kế" giữ được 4s; dùng thêm chiêu thì không cộng dồn.
+
+### Bảng Đòn Phép của 26 tướng
+| Tướng | Mỗi đòn thường | Khi đạt điều kiện |
+|---|---|---|
+| **Mira** | 10 +2/cấp +22% SMPT | Đòn thứ 3 tách 4 tia: thêm 20 +4/cấp +25% SMPT |
+| **Dr. Vector** | 12 +2/cấp +30% SMPT | Đòn Phép **chí mạng được**, ×1.5 |
+| **Seren** | 12 +2/cấp +28% SMPT | Địch đang bị ngưng thời: ×1.5 |
+| **Aurelia** | 8 +1.5/cấp +15% SMPT | Súng gần nhất bắn theo: thêm 25 +5/cấp +20% SMPT |
+| **Luca** | 10 +2/cấp +18% SMPT | Đang đứng trong Sân Khấu: ×1.4 |
+| **Death** | 12 +2/cấp +20% SMPT | Trúng bằng lưỡi liềm: ×1.3 |
+| **Dracula** | 10 +2/cấp +20% SMPT | Địch đang bị bám: ×1.3 |
+| **Galo** | Người: 8 +1.5/cấp +12% SMPT | Thú: 14 +2.5/cấp +25% SMPT |
+| **Alice** | 8 +1/cấp +12% SMPT | Đánh từ sau lưng: ×2.5 |
+| **Mirage** | 5 +1/cấp +10% SMPT | Đòn kế sau khi lướt hoặc đổi chỗ: 40 +7/cấp +55% SMPT |
+| **Dahlia** | 8 +1/cấp +12% SMPT, kèm 1 tầng Độc | Địch đang câm lặng: ×2 |
+| **Thanh Phong** | Thuận, Bão Hòa: 6 +1/cấp +12% SMPT | Nghịch: 12 +2/cấp +28% SMPT |
+| **Bạch Diệp** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT |
+| **Dr. Caelus** | — | Địch đang choáng hoặc đứng trong Ma Trận (mỗi 3s): 30 +6/cấp +50% SMPT |
+| **Joker** | — | Đòn kế sau khi ném bài (mỗi 2s): 25 +5/cấp +40% SMPT |
+| **Mochi** | — | Địch đang bị chậm hoặc bọc bong bóng (mỗi 2s): 20 +4/cấp +35% SMPT |
+| **Rannata** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT; địch đứng trên ray ×1.3 |
+| **Ignatius** | Hỏa Ấn: 1 tầng cháy | Đủ 6 tầng nổ Hỏa Bạo *(giữ như cũ)* |
+| **Roxie** | 6 +1/cấp +12% SMPT | Có ụ trong 4 đv quanh Roxie: ×1.5 |
+| **Tesla** | 5 +1/cấp +8% SMPT, kèm 1 Điện | Đủ 4 Điện: giật 40 +8/cấp +30% SMPT |
+| **July** | 6 +1/cấp +12% SMPT | Địch đứng trong bụi Lối Mòn: ×2 |
+| **Aurum** | 5 +1/cấp +10% SMPT | Bình pha *(giữ như cũ)* thay cho Đòn Phép ở đòn đó |
+| **Olivia** | 25% SMPT *(giữ như cũ)* | Mỗi 3 đòn hồi 1.5% máu |
+| **Aria** | 4 +1/cấp +8% SMPT | Oktava đang sát địch: ×1.5 |
+| **Justus** | 6 +1/cấp +12% SMPT | Địch đứng trong S4: ×1.5 |
+| **Lyra** | 6 +1/cấp +12% SMPT | Địch có 2 tầng Thủy Triều: ×1.5 |
+
+**AI:** tướng PT có Đòn Phép phải **chen một đòn thường giữa hai chiêu** khi địch trong tầm. Pháp Sư Dồn không được dùng hai chiêu liền mà bỏ phí đòn kế, trừ khi địch sắp thoát hoặc đủ giết.
+
+---
+
+## 3. Xếp 57 tướng
+| Vai trò | Số | Tướng |
+|---|---|---|
+| 🏹 **Xạ Thủ VL** | 7 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper |
+| 🔮 **Xạ Thủ PT** | 4 | Mira, **Dr. Vector**, **Seren**, Aurelia |
+| ⚔ **Đấu Sĩ VL** | 13 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic |
+| 🩸 **Đấu Sĩ PT** | 4 | Luca, **Death**, **Dracula**, **Galo** |
+| 🗡 **Sát Thủ VL** | 6 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh |
+| 🌘 **Sát Thủ PT** | 4 | Alice, Mirage, Dahlia, Thanh Phong |
+| 💚 **SP Buff** | 5 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)* |
+| 🛡 **SP Tank** | 4 | Valerius, Gideon, Ariston, Ratok |
+| 💥 **Pháp Sư Dồn Dame** | 5 | Bạch Diệp, Dr. Caelus, Joker, Mochi, Rannata |
+| 🔥 **Pháp Sư Cấu Rỉa** | 5 | Ignatius, Roxie, Tesla, July, Aurum |
+
+**Năm tướng in đậm đổi từ VL sang PT**, để vai trò phép có đủ người. Chiêu giữ nguyên cách đánh, chỉ đổi loại sát thương và hệ số:
+- **Dr. Vector:** laser là năng lượng. **Seren:** đạn thời gian. **Death:** hắc ám. **Dracula:** huyết thuật. **Galo dạng thú:** axit và độc.
+
+**Lối phụ qua nhánh hoặc trang bị:**
+| Tướng | Lối phụ |
+|---|---|
+| Tsukiyo | Nhẫn đạo Kỹ Thuật thành **Sát Thủ PT**; chọn nhẫn đạo trước, rồi mới mua đồ. Không có Đòn Phép gốc, nên dùng Kiếm Phù Phép |
+| Lyra | Lên SMPT và xuyên phép thành **Pháp Sư Cấu Rỉa** |
+| Justus | Lên máu và kháng thành **SP Tank** |
+| Clint | Lên chí mạng thành **Xạ Thủ VL** tầm ngắn |
+| Borg, Boran | Lên máu và giáp thành **SP Tank** |
+| Roxie | Nhánh Cyborg thành **Đấu Sĩ PT** |
+| Victoria | Lên Cờ Lệnh thành tướng dồn lính, lên chí mạng thành **Xạ Thủ VL** ở thế Lục |
+
+**Chỗ còn mỏng:** Đấu Sĩ VL có 13 người, trong khi Xạ Thủ PT, Đấu Sĩ PT, Sát Thủ PT và SP Tank chỉ có 4. Tướng mới nên ưu tiên bốn vai trò này.
+
+---
+
+## 4. Trang bị mới
+Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các món dưới đây.
+
+**Luật chống chồng:**
+- Nhóm **"đòn kế sau chiêu"** (Kiếm Song Sinh, Kiếm Phù Phép): chỉ mang 1 món.
+- **Giảm hồi máu** không cộng dồn, lấy mức cao nhất. **Hút máu phép** từ đồ tối đa 25%.
+- Món ghi "đồng đội": trong Solo, phần đó áp dụng cho chính mình khi có ghi.
+
+### 4.1. Xạ Thủ VL
+| Món | Vàng | Chỉ số | Nội tại |
+|---|---|---|---|
+| Súng Bão | 2900 | +30 SMVL, +30% tốc đánh | Mỗi đòn trúng +4% tốc đánh, tối đa 6 lần, 3s |
+| Khiên Sinh Tử | 2800 | +35 SMVL, +20% chí mạng | Dưới 30% máu: khiên 150 +15/cấp trong 3s (mỗi 40s) |
+
+### 4.2. Xạ Thủ PT
+| Món | Vàng | Chỉ số | Nội tại |
+|---|---|---|---|
+| Nanh Hư Vô | 3000 | +50 SMPT, +35% tốc đánh | Đánh thường thêm 15 +12% SMPT phép |
+| Cung Tinh Tú | 2900 | +55 SMPT, +30% tốc đánh | Cứ đòn thứ 3: Đòn Phép kích thêm 1 lần, 60% sức mạnh |
+| Kính Nguyệt | 2700 | +45 SMPT, +30% tốc đánh | Đòn Phép giảm 4% kháng phép mục tiêu, tối đa 5 lần, 5s |
+
+### 4.3. Đấu Sĩ VL
+| Món | Vàng | Chỉ số | Nội tại |
+|---|---|---|---|
+| Giáp Cuồng Chiến | 2900 | +30 SMVL, +400 máu | Dưới 50% máu: giảm 10% sát thương nhận, +10% tốc chạy |
+| Búa Tam Hợp | 3000 | +25 SMVL, +20% tốc đánh, +250 máu | Mỗi 5 đòn trúng: đòn kế gây thêm 5% máu tối đa mục tiêu (vật lý) |
+
+### 4.4. Đấu Sĩ PT
+| Món | Vàng | Chỉ số | Nội tại |
+|---|---|---|---|
+| Huyết Thư | 3000 | +60 SMPT, +300 máu | +12% hút máu phép, tính cả Đòn Phép |
+| Ma Vực Chùy | 2800 | +55 SMPT, +300 máu | Mỗi giây giao tranh +2% sát thương, tối đa 10%; đủ 10% thì thêm +8% hút máu phép |
+| Giáp Phù Văn | 2800 | +45 SMPT, +45 giáp, +200 máu | Nhận SMPT bằng 2% máu tối đa |
+
+### 4.5. Sát Thủ VL
+| Món | Vàng | Chỉ số | Nội tại |
+|---|---|---|---|
+| Vuốt Trăng | 2900 | +45 SMVL, +12 xuyên giáp | Gây trên 25% máu tối đa mục tiêu trong 3s: khiên 100 +12/cấp và +20% tốc chạy 2s (mỗi 20s) |
+| Áo Choàng Đêm | 2800 | +40 SMVL, +35 kháng phép | Mỗi 30s chặn 1 chiêu |
+
+### 4.6. Sát Thủ PT
+| Món | Vàng | Chỉ số | Nội tại |
+|---|---|---|---|
+| Kiếm Phù Phép | 3000 | +75 SMPT, +10 tăng tốc chiêu | Sau khi dùng chiêu, đòn đánh kế +40% SMPT phép (mỗi 1.5s) |
+| Dao Nguyệt Thực | 2900 | +70 SMPT, +12 xuyên phép | Sau khi lướt, dịch chuyển hoặc hiện từ tàng hình: +12% sát thương phép 2s (mỗi 6s) |
+| Hoa Tử Dạ | 3000 | +80 SMPT | Mục tiêu dưới 35% máu: +14% sát thương phép |
+
+### 4.7. SP Buff
+| Món | Vàng | Chỉ số | Nội tại |
+|---|---|---|---|
+| Lư Hương Nhiệt Huyết | 2500 | +45 SMPT, +15 tăng tốc chiêu | Hồi hoặc tạo khiên cho ai (kể cả mình): người đó +20% tốc đánh, đòn đánh thêm 15 +2/cấp phép, 4s |
+| Chén Thánh | 2500 | +45 SMPT, +40 kháng phép | Hồi máu và khiên **tạo ra** +18% |
+| Cờ Lệnh | 2700 | +300 máu; +30 SMVL **hoặc** +60 SMPT tùy tướng | Vật triệu hồi +25% máu và +20% sát thương |
+| Dây Đồng Tâm | 2500 | +350 máu, +15 tăng tốc chiêu | Võ Đài: nhận thay đồng đội 12% sát thương. Solo: khi có khiên giảm thêm 8% sát thương nhận |
+
+### 4.8. SP Tank
+| Món | Vàng | Chỉ số | Nội tại |
+|---|---|---|---|
+| Chuông Phán Xử | 2600 | +350 máu, +40 giáp | Kẻ bị bạn choáng, trói hoặc hất tung nhận +8% sát thương 3s |
+| Xích Kìm Hãm | 2600 | +350 máu, +40 kháng phép | Chiêu trúng giảm 25% tốc đánh mục tiêu 3s |
+| Tường Thành | 2900 | +400 máu, +30 giáp, +30 kháng phép | Dùng chiêu cuối: khiên 12% máu tối đa cho mình và đồng đội trong 5 đv, 3s |
+
+### 4.9. Pháp Sư Dồn Dame
+| Món | Vàng | Chỉ số | Nội tại |
+|---|---|---|---|
+| Nhẫn Bùng Nổ | 3000 | +90 SMPT | Trúng 3 chiêu hoặc Đòn Phép trong 3s: nổ 70 +10/cấp +20% SMPT (mỗi 12s) |
+| Cầu Tích Tụ | 2800 | +80 SMPT, +10 xuyên phép | 5s không dùng chiêu: chiêu kế +18% sát thương |
+
+### 4.10. Pháp Sư Cấu Rỉa
+| Món | Vàng | Chỉ số | Nội tại |
+|---|---|---|---|
+| Sách Vạn Trang | 2700 | +55 SMPT, +300 mana, +10 tăng tốc chiêu | Mỗi chiêu trúng +4 SMPT tới hết hiệp, tối đa +60 |
+| Đèn U Linh | 2800 | +65 SMPT, +20 tăng tốc chiêu | Chiêu trúng địch cách trên 5 đv: +10% sát thương và +15% tốc chạy 1.5s |
+
+### 4.11. Khắc chế, vai trò nào cũng mua được
+| Món | Vàng | Chỉ số | Nội tại |
+|---|---|---|---|
+| Đao Cắt Mạch | 2700 | +40 SMVL, +10 tăng tốc chiêu | Gây sát thương vật lý: giảm 40% hồi máu mục tiêu 3s |
+| Sách Nguyền | 2700 | +65 SMPT, +200 máu | Chiêu và Đòn Phép giảm 40% hồi máu mục tiêu 3s |
+
+### 4.12. Giày và trang bị kích hoạt mới
+| Món | Vàng | Tác dụng |
+|---|---|---|
+| 👟 **Giày Tĩnh Tâm** | 1100 | +0.35 tốc chạy, +20 tăng tốc chiêu |
+| 🔫 **Súng Ma Thuật** *(kích hoạt, hồi 35s)* | 2600 | +55 SMPT, +20% tốc đánh. Bắn mục tiêu trong 5.5 đv: 120 +30% SMPT phép, chậm 40% trong 1.5s |
+| 🏰 **Thành Lũy** *(kích hoạt, hồi 50s)* | 2600 | +300 máu, +30 giáp, +30 kháng phép. Khiên 100 +18/cấp cho mình và đồng đội trong 5 đv, 2.5s |
+
+---
+
+## 5. Bộ đồ gợi ý *(AI mua theo thứ tự này)*
+| Vai trò | Giày | Món 1 | Món 2 | Món 3 | Món 4 | Kích hoạt |
+|---|---|---|---|---|---|---|
+| Xạ Thủ VL | Cuồng Nộ | Vô Cực Cung | Súng Bão | Tên Xuyên Tâm | Khiên Sinh Tử | Cung Phong Thần |
+| Xạ Thủ PT | Cuồng Nộ | Nanh Hư Vô | Cung Tinh Tú | Mũ Đại Pháp | Kính Nguyệt | Súng Ma Thuật |
+| Đấu Sĩ VL | Thép hoặc Thủy Ngân | Rìu Đồ Tể | Giáp Cuồng Chiến | Huyết Kiếm | Búa Tam Hợp | Rìu Lốc |
+| Đấu Sĩ PT | Thép hoặc Thủy Ngân | Huyết Thư | Ma Vực Chùy | Giáp Phù Văn | Quyền Trượng Hư Không | Đai Tên Lửa |
+| Sát Thủ VL | Thủy Ngân | Dao Găm Bóng Đêm | Vuốt Trăng | Kiếm Song Sinh | Lưỡi Hái Tàn Cuộc | Gươm Tàn Bạo |
+| Sát Thủ PT | Pháp Sư | Kiếm Phù Phép | Dao Nguyệt Thực | Mũ Đại Pháp | Hoa Tử Dạ | Đồng Hồ Cát |
+| SP Buff | Tĩnh Tâm | Lư Hương Nhiệt Huyết | Chén Thánh | Dây Đồng Tâm | Tiếng Vọng | Lời Nguyện |
+| SP Tank | Thép hoặc Thủy Ngân | Đai Bàn Thạch | Chuông Phán Xử hoặc Xích Kìm Hãm | Tường Thành | Trái Tim Núi | Găng Từ Trường |
+| Pháp Sư Dồn | Pháp Sư | Cầu Tích Tụ | Mũ Đại Pháp | Nhẫn Bùng Nổ | Quyền Trượng Hư Không | Đồng Hồ Cát |
+| Pháp Sư Cấu | Tĩnh Tâm | Sách Vạn Trang | Mặt Nạ Tro Tàn | Đèn U Linh | Quyền Trượng Hư Không | Đồng Hồ Cát |
+
+**Ngoại lệ theo tướng:**
+- **Gideon, Clint:** không tự hưởng tốc đánh, nhưng đổi được thành sát thương. Bỏ Súng Bão, ưu tiên SMVL trước.
+- **Sniper, Raven:** đánh thường chậm; thay Súng Bão bằng Cung Diệt Khổng Lồ hoặc Lưỡi Hái Tàn Cuộc.
+- **Aria, Victoria, Roxie:** món 1 là Cờ Lệnh. Victoria lấy bản SMVL và bỏ các món SMPT.
+
+**AI đổi món khi thấy:**
+| Địch | Mua thay món 3 hoặc 4 |
+|---|---|
+| Hồi máu nhiều (Dracula, Olivia, Rinne, Boran, Ariston) | Đao Cắt Mạch, Sách Nguyền hoặc Giáp Gai |
+| Từ 120 giáp trở lên | Tên Xuyên Tâm hoặc Rìu Đồ Tể |
+| Từ 100 kháng phép trở lên | Quyền Trượng Hư Không hoặc Kính Nguyệt |
+| Đánh thường là chính | Giày Thép, Giáp Gai, Xích Kìm Hãm |
+| Sát thương phép là chính | Giày Thủy Ngân, Khiên Phù Thủy, Áo Choàng Đêm |
+| Đẩy nhiều ở sàn vực | Giày Đinh, Đai Bàn Thạch |
+
+---
+
+**Ước lượng tay** ở cấp 9 với 3 món, chỉ tính đánh thường vào mục tiêu khoảng 85 giáp và 59 kháng phép: Elara khoảng 255 mỗi giây; Mira 239, Dr. Vector 228, Seren 211. Hai loại xạ thủ khá ngang nhau. Chưa tính chiêu và chưa kiểm tra các vai trò khác.
+
+## 6. Khắc chế và ghép cặp
+**Solo, xu hướng chung** *(lệch nhẹ, không quá 60–65%)*:
+- **Sát Thủ** thắng Xạ Thủ, Pháp Sư Dồn, SP Buff; thua Đấu Sĩ và SP Tank.
+- **Đấu Sĩ** thắng Sát Thủ, SP Buff; thua Xạ Thủ biết thả diều và Pháp Sư Cấu.
+- **Xạ Thủ** thắng SP Tank, Đấu Sĩ; thua Sát Thủ và Pháp Sư Dồn.
+- **SP Tank** thắng Sát Thủ, Pháp Sư Dồn; thua Xạ Thủ.
+- **Pháp Sư Cấu** thắng Đấu Sĩ, SP Tank; thua Sát Thủ.
+
+**SP trong Solo:** không có đồng đội thì vẫn phải thắng được. SP Buff thắng bằng sức bền và vật triệu hồi, SP Tank thắng bằng tường và vực.
+
+**Võ Đài, cặp nên thử:**
+| Cặp | Vì sao |
+|---|---|
+| SP Buff + Xạ Thủ PT | Lư Hương tăng tốc đánh, Đòn Phép ra nhiều hơn |
+| SP Tank + Pháp Sư Dồn | Khống chế giữ địch trong vùng nổ |
+| SP Tank + Xạ Thủ VL | Người chắn, người bắn |
+| Đấu Sĩ PT + Đấu Sĩ VL | Địch khó mua đủ cả giáp và kháng phép |
+| Hai Sát Thủ khác loại | Dồn một người chết trong 3 giây |

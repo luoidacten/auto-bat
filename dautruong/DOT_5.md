@@ -8,12 +8,12 @@
 
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Alice** | Pháp sư | 1400 +160 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.66 +1.8% | 3.5 | 5.5 | Mana, Náo Nhiệt 100 | `#d070ff` |
-| **Mirage** | Pháp sư | 1380 +160 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.65 +1.6% | 3.45 | 5.2 | Náo Nhiệt 100 | `#c9a0ff` |
-| **Luca** | Đấu sĩ phép | 1500 +168 | 56 +3.0 | 30 +3.8 | 32 +1.7 | 0.72 +2.5% | 3.6 | 1.7 | Mana, Náo Nhiệt 100 | `#ff4a7a` |
-| **Dahlia** | Sát thủ phép | 1400 +160 | 54 +2.9 | 26 +3.6 | 31 +1.6 | 0.72 +2.5% | 3.5 | 5.0 | Mana | `#c040ff` |
-| **Joker** | Pháp sư | 1380 +160 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.66 +1.8% | 3.4 | 5.2 | Mana | `#ffd24a` |
-| **Kip** | Sát thủ | 1450 +165 | 60 +3.4 | 28 +3.6 | 31 +1.5 | 0.75 +3% | 3.7 | 1.4 | 3 Điểm Hư Không | `#7a6aff` |
+| **Alice** | Sát Thủ PT | 1400 +160 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.66 +1.8% | 3.5 | 5.5 | Mana, Náo Nhiệt 100 | `#d070ff` |
+| **Mirage** | Sát Thủ PT | 1380 +160 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.65 +1.6% | 3.45 | 5.2 | Náo Nhiệt 100 | `#c9a0ff` |
+| **Luca** | Đấu Sĩ PT | 1500 +168 | 56 +3.0 | 30 +3.8 | 32 +1.7 | 0.72 +2.5% | 3.6 | 1.7 | Mana, Náo Nhiệt 100 | `#ff4a7a` |
+| **Dahlia** | Sát Thủ PT | 1400 +160 | 54 +2.9 | 26 +3.6 | 31 +1.6 | 0.72 +2.5% | 3.5 | 5.0 | Mana | `#c040ff` |
+| **Joker** | Pháp Sư Dồn Dame | 1380 +160 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.66 +1.8% | 3.4 | 5.2 | Mana | `#ffd24a` |
+| **Kip** | Sát Thủ VL | 1450 +165 | 60 +3.4 | 28 +3.6 | 31 +1.5 | 0.75 +3% | 3.7 | 1.4 | 3 Điểm Hư Không | `#7a6aff` |
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Náo Nhiệt** | — | Đòn thường phép, trúng +6 Náo Nhiệt; ảo ảnh bị phá +25 và nổ 1.8 đv: 40 +8/cấp +25% SMPT |
+| NT | **Náo Nhiệt** | — | Đòn thường trúng +6 Náo Nhiệt; ảo ảnh bị phá +25 và nổ 1.8 đv: 40 +8/cấp +25% SMPT. **Đòn Phép:** mỗi đòn thường thêm 8 +1/cấp +12% SMPT. Đánh từ sau lưng: ×2.5 |
 | S1 | **Phi Dao** | 7→5 · 45 | Dao 7 đv: 70→210 +55% SMPT. Có 15 Náo Nhiệt: thành 6 dao quạt, trúng nhiều chỉ thêm 30% mỗi dao |
 | S2 | **Lướt Đâm** | 12→9 · 50 | Lướt 4 đv: 70→190 +50% SMPT, từ sau lưng ×1.4. Có 25 Náo Nhiệt: tàng hình 1.2s, để lại ảo ảnh |
 | S3 | **Ảo Ảnh** | 14→10 · 55 | Tạo ảo ảnh chạy về phía địch 8s (máu 25%). Có 50 Náo Nhiệt: **đổi chỗ với địch** trong 7 đv, 4 ảo ảnh vây nó, chậm 30% |
@@ -54,7 +54,7 @@
 
 | Ô | Chiêu | Hồi · Náo Nhiệt | Tác dụng |
 |---|---|---|---|
-| NT | **Hiện Diện** | — | Tự hồi 5 Náo Nhiệt mỗi giây. Đòn thường găm Ảo Ấn 5s; chiêu trúng kẻ có ấn nổ 25 +5/cấp +20% SMPT |
+| NT | **Hiện Diện** | — | Tự hồi 5 Náo Nhiệt mỗi giây. Đòn thường găm Ảo Ấn 5s; chiêu trúng kẻ có ấn nổ 25 +5/cấp +20% SMPT. **Đòn Phép:** mỗi đòn thường thêm 5 +1/cấp +10% SMPT. Đòn kế sau khi lướt hoặc đổi chỗ: 40 +7/cấp +55% SMPT |
 | S1 | **Tàn Ảnh** | 13→10 · 20 | 1.2s không thể bị chọn, lướt 3 đv, để ảo ảnh chỗ cũ. Lướt xuyên địch: găm dấu, 2s sau nổ 60→180 +40% SMPT |
 | S2 | **Phi Dao Hoán Vị** | 11→8 · 25 | Dao 8 đv: 60→180 +45% SMPT, cắm 3s. Bấm lại: **đổi vị trí** với nạn nhân, choáng 0.6s |
 | S3 | **Hộp Tử Thần** | 14→10 · 30 | Đặt vùng 3 đv trong 7 đv, sau 2s nổ: 110→310 +85% SMPT, choáng 0.9s |
@@ -85,7 +85,7 @@
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Sân Khấu Náo Nhiệt** | — | Đòn trúng +5, chiêu trúng +10, lừa đòn +20. Mỗi 10 điểm: +1% tốc chạy, +2% sát thương |
+| NT | **Sân Khấu Náo Nhiệt** | — | Đòn trúng +5, chiêu trúng +10, lừa đòn +20. Mỗi 10 điểm: +1% tốc chạy, +2% sát thương. **Đòn Phép:** mỗi đòn thường thêm 10 +2/cấp +18% SMPT. Đang đứng trong Sân Khấu: ×1.4 |
 | S1 | **Sân Khấu Mở Ra** | 16→12 · 50 | Vùng 5 đv 5s. Trong vùng, S1 thành **Bước Nhảy**: 25 mana, hồi 1.2s, lướt 2.5 đv, 35→95 +25% SMPT |
 | S2 | **Rọi Vào Tôi!** | 14→10 · 45 | Tạo dáng 1.2s: đòn đầu tiên bị vô hiệu, Luca hiện sau lưng kẻ đánh, câm lặng 1s, 70→190 +50% SMPT |
 | S3 | **Hoán Vị Ảnh Hồng** | 12→9 · 50 | Để đóa hồng 5s rồi lao 4.5 đv: 70→190 +50% SMPT, choáng 0.6s. Bấm lại: về đóa hồng |
@@ -118,7 +118,7 @@ Nạn nhân có nhiều dạng (Galo, Victoria, Chrono & Neo, Tsukiyo): lấy b�
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Phấn Đen** | — | Đòn và chiêu gắn 1 tầng Độc (tối đa 5, 5s): mỗi tầng 4 +0.8/cấp +2% SMPT mỗi giây. **Đủ 5 tầng: Câm Lặng 1s** (mỗi mục tiêu 8s) |
+| NT | **Phấn Đen** | — | Đòn và chiêu gắn 1 tầng Độc (tối đa 5, 5s): mỗi tầng 4 +0.8/cấp +2% SMPT mỗi giây. **Đủ 5 tầng: Câm Lặng 1s** (mỗi mục tiêu 8s). **Đòn Phép:** mỗi đòn thường thêm 8 +1/cấp +12% SMPT. Địch đang câm lặng: ×2 |
 | S1 | **Cánh Hoa Độc** | 7→5 · 45 | 3 cánh quạt 7 đv, mỗi cánh 35→95 +25% SMPT và 1 tầng; cánh thứ hai trở đi trên cùng mục tiêu 50% |
 | S2 | **Đoạt Rối** | 14→10 · 50 | Chỉ một **ảo ảnh, lính, ụ, thú** của địch trong 7 đv: cướp thành **Rối Đen** 8s (tối đa 2). Vật lớn như T-Zero tự hành, Oktava: chỉ 3s. Không có vật nào: tạo 1 rối từ bóng của địch, 4s, 25% sát thương |
 | S3 | **Bước Màn Nhung** | 13→10 · 50 | Lướt 4 đv, tàng hình 0.8s; nếu có Rối thì bấm lại để đổi chỗ. Đòn kế +60→140 +30% SMPT và 2 tầng |
@@ -148,7 +148,7 @@ Nạn nhân có nhiều dạng (Galo, Victoria, Chrono & Neo, Tsukiyo): lấy b�
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Bịp Bợm** | — | Luôn giữ 1 lá (hiện trên tay). 15% chiêu nhân đôi. Gắn đủ 2 lá đỏ và 2 lá đen lên cùng địch trong 8s: choáng 1.1s |
+| NT | **Bịp Bợm** | — | Luôn giữ 1 lá (hiện trên tay). 15% chiêu nhân đôi. Gắn đủ 2 lá đỏ và 2 lá đen lên cùng địch trong 8s: choáng 1.1s. **Đòn Phép:** Đòn kế sau khi ném bài (mỗi 2s): 25 +5/cấp +40% SMPT |
 | S1 | **Phi Bài** | 6→4 · 45 | Ném lá đang giữ 7 đv: 65→185 +50% SMPT và hiệu ứng: ♠ +40% sát thương · ♣ trói 0.7s · ♦ nổ 2 đv · ♥ hồi 40→120 · 🃏 đổi chỗ với mục tiêu. Rút lá mới |
 | S2 | **Rút Bài** | 9→7 · 40 | Rút 2 lá, dùng lá tốt hơn ngay lên địch trong 6 đv (70% sức mạnh), giữ lá kia |
 | S3 | **Tráo Bài** | 11→8 · 40 | Lướt 3 đv, đổi lá đang giữ |

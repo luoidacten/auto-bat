@@ -8,9 +8,9 @@
 
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Sniper** | Xạ thủ | 1350 +155 | 62 +3.5 | 23 +3.6 | 30 +1.3 | 0.55 +1.5% | 3.3 | 6.8 | Mana | `#7a8a5a` |
-| **Aurum** | Pháp sư | 1420 +162 | 53 +2.9 | 25 +3.7 | 31 +1.6 | 0.66 +1.8% | 3.4 | 5.2 | Mana | `#e6b84a` |
-| **Classic** | Đấu sĩ | 1520 +170 | 61 +3.4 | 31 +3.9 | 32 +1.8 | 0.70 +2.5% | 3.5 | 1.7 | Mana | `#f0f0f0` |
+| **Sniper** | Xạ Thủ VL | 1350 +155 | 62 +3.5 | 23 +3.6 | 30 +1.3 | 0.55 +1.5% | 3.3 | 6.8 | Mana | `#7a8a5a` |
+| **Aurum** | Pháp Sư Cấu Rỉa | 1420 +162 | 53 +2.9 | 25 +3.7 | 31 +1.6 | 0.66 +1.8% | 3.4 | 5.2 | Mana | `#e6b84a` |
+| **Classic** | Đấu Sĩ VL | 1520 +170 | 61 +3.4 | 31 +3.9 | 32 +1.8 | 0.70 +2.5% | 3.5 | 1.7 | Mana | `#f0f0f0` |
 
 ---
 
@@ -50,7 +50,7 @@
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Ba Nguyên Chất** | — | Giữ 2 ô nguyên chất, địch thấy được. S1 lấy 🔥, S2 lấy 💧, S3 lấy 🧂. Đủ 2 ô: đòn thường kế thành **bình pha** ném 6 đv |
+| NT | **Ba Nguyên Chất** | — | Giữ 2 ô nguyên chất, địch thấy được. S1 lấy 🔥, S2 lấy 💧, S3 lấy 🧂. Đủ 2 ô: đòn thường kế thành **bình pha** ném 6 đv. **Đòn Phép:** các đòn thường khác thêm 5 +1/cấp +10% SMPT |
 | S1 | **Lưu Huỳnh** 🔥 | 5→3.5 · 35 | Tia lửa 6 đv: 55→155 +40% SMPT |
 | S2 | **Thủy Ngân** 💧 | 8→6 · 40 | Lướt 2.5 đv, để vệt bạc 2s chậm 30%, 40→120 +25% SMPT |
 | S3 | **Muối** 🧂 | 9→7 · 40 | Vỏ muối: khiên 60→180 +30% SMPT 2s |

@@ -23,12 +23,12 @@ Cả sáu tướng dùng chung. Mỗi người có **hai bộ chiêu**: thiếu 
 
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Mira** | Pháp xạ | 1380 +158 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.68 +2.2% | 3.35 | 6.2 | Mana | `#ffd6f0` |
-| **Seren** | Xạ thủ | 1350 +155 | 56 +3.0 | 24 +3.6 | 30 +1.4 | 0.68 +2.3% | 3.45 | 5.8 | Mana | `#a7a3c9` |
-| **Rinne** | Sát thủ | 1450 +165 | 60 +3.3 | 28 +3.7 | 31 +1.6 | 0.74 +2.8% | 3.65 | 1.6 | Không dùng | `#6fb8ff` |
-| **Aurelia** | Pháp sư công trình | 1400 +160 | 54 +2.9 | 25 +3.6 | 31 +1.5 | 0.64 +1.8% | 3.35 | 5.5 | Mana | `#ffcf5a` |
-| **Kurena** | Đấu sĩ | 1500 +170 | 61 +3.4 | 30 +3.8 | 31 +1.7 | 0.70 +2.5% | 3.55 | 2.4 | Mana | `#e8443a` |
-| **Mochi** | Pháp sư | 1380 +158 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.64 +1.6% | 3.4 | 5.2 | Mana | `#ff9ec8` |
+| **Mira** | Xạ Thủ PT | 1380 +158 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.68 +2.2% | 3.35 | 6.2 | Mana | `#ffd6f0` |
+| **Seren** | Xạ Thủ PT | 1350 +155 | 50 +2.6 | 24 +3.6 | 30 +1.4 | 0.68 +2.5% | 3.45 | 5.8 | Mana | `#a7a3c9` |
+| **Rinne** | Sát Thủ VL | 1450 +165 | 60 +3.3 | 28 +3.7 | 31 +1.6 | 0.74 +2.8% | 3.65 | 1.6 | Không dùng | `#6fb8ff` |
+| **Aurelia** | Xạ Thủ PT | 1400 +160 | 54 +2.9 | 25 +3.6 | 31 +1.5 | 0.66 +2.3% | 3.35 | 5.5 | Mana | `#ffcf5a` |
+| **Kurena** | Đấu Sĩ VL | 1500 +170 | 61 +3.4 | 30 +3.8 | 31 +1.7 | 0.70 +2.5% | 3.55 | 2.4 | Mana | `#e8443a` |
+| **Mochi** | Pháp Sư Dồn Dame | 1380 +158 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.64 +1.6% | 3.4 | 5.2 | Mana | `#ff9ec8` |
 
 ---
 
@@ -37,7 +37,7 @@ Cả sáu tướng dùng chung. Mỗi người có **hai bộ chiêu**: thiếu 
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Mũi Tên Hy Vọng** | — | Mỗi đòn thường thứ 3 tách 4 tia quanh địch, tổng 20 +4/cấp +25% SMPT. Ô Uế tăng chậm hơn 25% |
+| NT | **Mũi Tên Hy Vọng** | — | **Đòn Phép:** mỗi đòn thường thêm 10 +2/cấp +22% SMPT. Đòn thứ 3 tách 4 tia quanh địch, tổng 20 +4/cấp +25% SMPT. Ô Uế tăng chậm hơn 25% |
 | S1 | **Tên Xuyên Sáng** | 7→5 · 45 | Đường 9 đv xuyên: 70→210 +55% SMPT, tới cuối đường tách 4 tia, mỗi tia 25% |
 | S2 | **Vòng Tên** | 11→8 · 50 | 12 tên quanh mình, 3.5 đv: 60→180 +40% SMPT, **đẩy 1.5 đv** |
 | S3 | **Bước Sáng** | 13→10 · 45 | Lướt 3.5 đv, 3 đòn kế +20% tốc đánh và chậm 20% |
@@ -73,16 +73,16 @@ Cả sáu tướng dùng chung. Mỗi người có **hai bộ chiêu**: thiếu 
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Khiên Đồng Hồ** | — | Mỗi 8 đòn thường trúng: đòn kế **ngưng thời** địch 0.6s. Kẻ vừa bị ngưng miễn ngưng 5s (tính cả S4) |
-| S1 | **Bom Hẹn Giờ** | 8→6 · 45 | Ném 6 đv, nổ sau 1.5s hoặc ngay khi ngưng thời kết thúc: 2 đv, 80→240 +65% SMVL |
-| S2 | **Súng Ba Nòng** | 9→7 · 50 | Quạt 5 đv 3 viên, mỗi viên 40→110 +35% SMVL, viên sau cùng mục tiêu 60% |
+| NT | **Khiên Đồng Hồ** | — | Mỗi 8 đòn thường trúng: đòn kế **ngưng thời** địch 0.6s. Kẻ vừa bị ngưng miễn ngưng 5s (tính cả S4). **Đòn Phép:** mỗi đòn thường thêm 12 +2/cấp +28% SMPT. Địch đang bị ngưng thời: ×1.5 |
+| S1 | **Bom Hẹn Giờ** | 8→6 · 45 | Ném 6 đv, nổ sau 1.5s hoặc ngay khi ngưng thời kết thúc: 2 đv, 80→240 +50% SMPT |
+| S2 | **Súng Ba Nòng** | 9→7 · 50 | Quạt 5 đv 3 viên, mỗi viên 40→110 +26% SMPT, viên sau cùng mục tiêu 60% |
 | S3 | **Tua Lại** | 16→12 · 55 · **+8 Ô Uế** | Về vị trí 2s trước, hồi 40→60% máu vừa mất trong 2s |
-| S4 | **Mưa Đạn Thời Gian** | 100/85/70 · 100 · **+30 Ô Uế** | Báo 0.5s quanh 6 đv: ngưng thời 1.2/1.4/1.6s; Seren xếp 12 viên quanh địch, hết giờ cùng bay: tổng 300/450/600 +110% SMVL |
+| S4 | **Mưa Đạn Thời Gian** | 100/85/70 · 100 · **+30 Ô Uế** | Báo 0.5s quanh 6 đv: ngưng thời 1.2/1.4/1.6s; Seren xếp 12 viên quanh địch, hết giờ cùng bay: tổng 300/450/600 +90% SMPT |
 
 **Phù thủy: Đoàn Rước Đêm** — +20 giáp và kháng phép, 6 búp bê nối đuôi theo đúng đường vừa đi.
 | NT | W1 | W2 | W3 |
 |---|---|---|---|
-| **Thế Thân:** búp bê cuối chịu thay 40% mỗi đòn (mỗi con 120 +20/cấp máu); chạm búp bê: 30 +5/cấp, chậm 30% | **Kim Đồng Hồ** (6s): quét 360° 3 đv, 90→250 +70% SMVL | **Diễu Hành** (10s): lao 7 đv, cả đoàn đi theo, ai bị đâm choáng 0.8s | **Giờ Chết** (14s): ngưng thời 0.8s kẻ đang trong vòng búp bê |
+| **Thế Thân:** búp bê cuối chịu thay 40% mỗi đòn (mỗi con 120 +20/cấp máu); chạm búp bê: 30 +5/cấp, chậm 30% | **Kim Đồng Hồ** (6s): quét 360° 3 đv, 90→250 +55% SMPT | **Diễu Hành** (10s): lao 7 đv, cả đoàn đi theo, ai bị đâm choáng 0.8s | **Giờ Chết** (14s): ngưng thời 0.8s kẻ đang trong vòng búp bê |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -145,7 +145,7 @@ Cả sáu tướng dùng chung. Mỗi người có **hai bộ chiêu**: thiếu 
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Hàng Súng** | — | Mỗi chiêu đặt 1 súng hỏa mai cạnh mình (tối đa 5, 12s, 1 đòn là vỡ). Khi Aurelia đánh thường trúng, súng gần nhất bắn theo: 25 +5/cấp +20% SMPT rồi biến mất |
+| NT | **Hàng Súng** | — | Mỗi chiêu đặt 1 súng hỏa mai cạnh mình (tối đa 5, 12s, 1 đòn là vỡ). Khi Aurelia đánh thường trúng, súng gần nhất bắn theo: 25 +5/cấp +20% SMPT rồi biến mất. **Đòn Phép:** mỗi đòn thường thêm 8 +1.5/cấp +15% SMPT, có súng hay không cũng được |
 | S1 | **Ruy Băng Trói** | 11→8 · 50 | 7 đv: 70→190 +50% SMPT, trói 0.9→1.2s |
 | S2 | **Loạt Đạn** | 9→7 · 50 | Mọi súng bắn cùng lúc 8 đv: mỗi súng 45→125 +25% SMPT, viên sau cùng mục tiêu 60%. Không có súng thì gọi 2 khẩu |
 | S3 | **Đu Ruy Băng** | 13→10 · 45 | Đu tới tường, cột hoặc điểm trong 5 đv; ruy băng chắn 60→180 +30% SMPT 2s |
@@ -218,7 +218,7 @@ Cả sáu tướng dùng chung. Mỗi người có **hai bộ chiêu**: thiếu 
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Kẹo Rơi** | — | Con kẹo chạy hết đường thì nằm lại 5s. Mochi nhặt: hồi 25 +5/cấp máu và −6 Ô Uế. Địch giẫm lên: vỡ, chậm 20% 1s |
+| NT | **Kẹo Rơi** | — | Con kẹo chạy hết đường thì nằm lại 5s. Mochi nhặt: hồi 25 +5/cấp máu và −6 Ô Uế. Địch giẫm lên: vỡ, chậm 20% 1s. **Đòn Phép:** Địch đang bị chậm hoặc bọc bong bóng (mỗi 2s): 20 +4/cấp +35% SMPT |
 | S1 | **Kèn Kẹo** | 8→6 · 50 | 3 đường báo 0.7s từ rìa tới chỗ địch: mỗi con 50→150 +40% SMPT, chậm 30% 1.5s; con sau cùng mục tiêu 60% |
 | S2 | **Bong Bóng** | 13→10 · 50 | 7 đv: bọc địch 0.9→1.2s: không làm gì được, trôi về phía Mochi chọn 1.5 đv (tính là **đẩy**), 60→180 +40% SMPT |
 | S3 | **Kẹo Dẻo Nhún** | 13→10 · 45 | Nhún 4 đv; chỗ cũ để vũng dẻo 2 đv 3s, chậm 40% |

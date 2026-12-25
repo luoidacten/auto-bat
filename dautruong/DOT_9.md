@@ -7,12 +7,12 @@
 
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Dracula** | Đấu sĩ hút máu | 1480 +168 | 59 +3.2 | 29 +3.7 | 32 +1.8 | 0.70 +2.5% | 3.6 | 1.5 | Máu | `#b0102a` |
-| **Batter** | Đấu sĩ phản công | 1550 +172 | 63 +3.5 | 32 +3.9 | 31 +1.7 | 0.62 +2% | 3.45 | 2.0 | Không dùng | `#1f3fa8` |
-| **Tesla** | Pháp sư công trình | 1420 +162 | 53 +2.9 | 25 +3.7 | 31 +1.5 | 0.64 +1.8% | 3.35 | 5.2 | Mana | `#7fd4ff` |
-| **Lôi Minh** | Sát thủ | 1450 +165 | 61 +3.4 | 28 +3.7 | 31 +1.6 | 0.68 +2.3% | 3.55 | 2.3 | Mana | `#ffe14a` |
-| **Rannata** | Pháp sư công trình | 1450 +165 | 54 +2.9 | 28 +3.8 | 31 +1.6 | 0.64 +1.8% | 3.45 | 4.8 | Than 100 | `#c8a060` |
-| **July** | Pháp sư | 1400 +160 | 52 +2.8 | 25 +3.6 | 31 +1.5 | 0.64 +1.6% | 3.4 | 5.0 | Mana | `#e0c27a` |
+| **Dracula** | Đấu Sĩ PT | 1480 +168 | 54 +2.8 | 29 +3.7 | 32 +1.8 | 0.70 +2.5% | 3.6 | 1.5 | Máu | `#b0102a` |
+| **Batter** | Đấu Sĩ VL | 1550 +172 | 63 +3.5 | 32 +3.9 | 31 +1.7 | 0.62 +2% | 3.45 | 2.0 | Không dùng | `#1f3fa8` |
+| **Tesla** | Pháp Sư Cấu Rỉa | 1420 +162 | 53 +2.9 | 25 +3.7 | 31 +1.5 | 0.64 +1.8% | 3.35 | 5.2 | Mana | `#7fd4ff` |
+| **Lôi Minh** | Sát Thủ VL | 1450 +165 | 61 +3.4 | 28 +3.7 | 31 +1.6 | 0.68 +2.3% | 3.55 | 2.3 | Mana | `#ffe14a` |
+| **Rannata** | Pháp Sư Dồn Dame | 1450 +165 | 54 +2.9 | 28 +3.8 | 31 +1.6 | 0.64 +1.8% | 3.45 | 4.8 | Than 100 | `#c8a060` |
+| **July** | Pháp Sư Cấu Rỉa | 1400 +160 | 52 +2.8 | 25 +3.6 | 31 +1.5 | 0.64 +1.6% | 3.4 | 5.0 | Mana | `#e0c27a` |
 
 ---
 
@@ -21,11 +21,11 @@
 
 | Ô | Chiêu | Hồi · Giá | Tác dụng |
 |---|---|---|---|
-| NT | **Khát Máu** | — | Hồi 8% +0.6%/cấp sát thương gây ra. Dưới 40% máu: gấp rưỡi |
-| S1 | **Hút Máu** | 12→9 · 4% máu | Lao 4 đv cắn và **bám 2s**: tổng 90→270 +70% SMVL, hồi 60% lượng đó. Nạn nhân vẫn đi và đánh được, chậm 20%. Bị đẩy, hất tung hoặc nạn nhân lướt chạm tường thì **rơi ra**, Dracula choáng 0.6s |
-| S2 | **Móng Đêm** | 6→4 · 2% máu | Cào nón 2.5 đv: 60→180 +60% SMVL, giảm 30% hồi máu 3s |
+| NT | **Khát Máu** | — | Hồi 8% +0.6%/cấp sát thương gây ra. Dưới 40% máu: gấp rưỡi. **Đòn Phép:** mỗi đòn thường thêm 10 +2/cấp +20% SMPT. Địch đang bị bám: ×1.3 |
+| S1 | **Hút Máu** | 12→9 · 4% máu | Lao 4 đv cắn và **bám 2s**: tổng 90→270 +55% SMPT, hồi 60% lượng đó. Nạn nhân vẫn đi và đánh được, chậm 20%. Bị đẩy, hất tung hoặc nạn nhân lướt chạm tường thì **rơi ra**, Dracula choáng 0.6s |
+| S2 | **Móng Đêm** | 6→4 · 2% máu | Cào nón 2.5 đv: 60→180 +45% SMPT, giảm 30% hồi máu 3s |
 | S3 | **Bầy Dơi** | 15→11 · 4% máu | 1.2s hóa dơi: không thể bị chọn, bay 5 đv, xuyên địch gây 50→150 |
-| S4 | **Đêm Trăng Đỏ** | 100/85/70 | 6s trăng đỏ: hút máu gấp đôi, S1 hồi còn 3s, +25% tốc chạy. Mở đầu: 150/225/300 +60% SMVL quanh 3.5 đv |
+| S4 | **Đêm Trăng Đỏ** | 100/85/70 | 6s trăng đỏ: hút máu gấp đôi, S1 hồi còn 3s, +25% tốc chạy. Mở đầu: 150/225/300 +50% SMPT quanh 3.5 đv |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -83,7 +83,7 @@ Quãng đẩy của S1 lớn dần theo **số Lực**, không theo máu của a
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Tích Điện** | — | Mỗi đòn hoặc chiêu trúng +1 Điện lên địch (tối đa 4, 5s). Đủ 4: giật 40 +8/cấp +30% SMPT, tê liệt 0.4s, xóa hết |
+| NT | **Tích Điện** | — | Mỗi đòn hoặc chiêu trúng +1 Điện lên địch (tối đa 4, 5s). Đủ 4: giật 40 +8/cấp +30% SMPT, tê liệt 0.4s, xóa hết. **Đòn Phép:** mỗi đòn thường thêm 5 +1/cấp +8% SMPT |
 | S1 | **Cắm Cột** | 7→5 · 45, 2 lượt | Cột 6 đv, 20s, tối đa 4 (máu 180 +25/cấp). Tích điện 3s; địch vào 1.5 đv: 60→180 +50% SMPT, chậm 30%, rồi tích lại |
 | S2 | **Lưới Điện** | 11→8 · 55 | Các cột cách nhau dưới 7 đv nối tia 2.5s: qua tia nhận 70→190 +45% SMPT, choáng 0.5s (mỗi tia 1 lần). Dưới 2 cột: phóng sét 6 đv, 60% |
 | S3 | **Dời Cột** | 14→10 · 50 | Dịch tới một cột trong 9 đv, cột nổ 2.5 đv: 60→180, **đẩy 1.5 đv**. Không có cột: lướt 2.5 đv |
@@ -145,7 +145,7 @@ Quãng đẩy của S1 lớn dần theo **số Lực**, không theo máu của a
 
 | Ô | Chiêu | Hồi · Than | Tác dụng |
 |---|---|---|---|
-| NT | **Trên Ray** | — | Than hồi 6/giây. Đi trên ray của mình: +20% tốc chạy, +15 giáp |
+| NT | **Trên Ray** | — | Than hồi 6/giây. Đi trên ray của mình: +20% tốc chạy, +15 giáp. **Đòn Phép:** Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT; địch đứng trên ray ×1.3 |
 | S1 | **Đặt Ray** | 5→3.5 · 15 | Kẻ 1 đoạn ray 4 đv từ chỗ mình (hoặc nối tiếp ray cũ), 14s, tối đa 4 đoạn. Địch đứng trên ray chậm 15% |
 | S2 | **Gọi Tàu** | 9→7 · 30 | Đèn pha báo 0.4s, tàu chạy hết tuyến: 80→220 +65% SMPT +15% mỗi đoạn, **đẩy 2.5 đv** ra ngang ray. Không có ray: xe goòng 4 đv, 60% |
 | S3 | **Bẻ Ghi** | 12→9 · 25 | Đang có tàu: tàu rời ray lao thẳng vào địch 5 đv. Không có tàu: ném cờ lê, 60→180 +45% SMPT, trói 0.8s |
@@ -177,7 +177,7 @@ Quãng đẩy của S1 lớn dần theo **số Lực**, không theo máu của a
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Lối Mòn** | — | Nơi đàn chạy qua để bụi 2.5s: địch chậm 20%, July +20% tốc chạy |
+| NT | **Lối Mòn** | — | Nơi đàn chạy qua để bụi 2.5s: địch chậm 20%, July +20% tốc chạy. **Đòn Phép:** mỗi đòn thường thêm 6 +1/cấp +12% SMPT. Địch đứng trong bụi Lối Mòn: ×2 |
 | S1 | **Sơn Dương** | 6→4 · 40 | Một con lao từ July 9 đv: 70→200 +55% SMPT, **đẩy 1 đv** |
 | S2 | **Tù Và Gọi Đàn** | 12→9 · 60 | Báo 1s, 8 đường xuyên sân, 3 đường đi qua địch: mỗi con 55→155 +40% SMPT, con sau 50%, **đẩy 1 đv** |
 | S3 | **Đàn Hộ Vệ** | 14→10 · 50 | 4 con chạy từ July ra bốn phía 4 đv: 60→180 +40% SMPT, **đẩy 2 đv** |

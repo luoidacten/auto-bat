@@ -32,6 +32,8 @@ Cả ba dùng **chung** tướng, chỉ số, trang bị và sàn đấu. Làm �
 
 ## 3. Chỉ số
 
+> 10 vai trò, khung chỉ số từng vai trò, **Đòn Phép** (đánh thường kèm sát thương phép) và xếp vai cho 57 tướng: `VAI_TRO_VA_TRANG_BI.md`.
+
 | Chỉ số | Tác dụng |
 |---|---|
 | **Máu** | Hết là thua hiệp |
@@ -42,7 +44,7 @@ Cả ba dùng **chung** tướng, chỉ số, trang bị và sàn đấu. Làm �
 | **Chí Mạng** | Tỉ lệ đánh thường gây ×1.75 |
 | **Tăng Tốc Chiêu** | Hồi chiêu thật = gốc × `100 / (100 + chỉ số)` |
 | **Xuyên Giáp / Xuyên Phép** | Bỏ qua phần trăm trước, số cố định sau |
-| **Hút Máu / Hút Máu Phép** | Hồi theo sát thương đánh thường / chiêu |
+| **Hút Máu / Hút Máu Phép** | Hồi theo sát thương đánh thường / chiêu và Đòn Phép |
 | **Kháng Hiệu Ứng** | Rút ngắn khống chế, trừ hất tung và bị đẩy |
 | **Tốc Chạy** | Khoảng 3.3–3.7 đv/giây |
 | **Tầm Đánh** | Cận chiến 1.3–1.8, tầm xa 5–6.2 |
@@ -130,6 +132,8 @@ Hồi của phép tính xuyên hiệp: hiệp sau dùng tiếp phần còn lại
 - **6 ô:** 1 giày, 4 món thường, **1 trang bị kích hoạt**.
 - Mỗi hiệp mua được khoảng một món lớn. Bán lại hoàn 70%, hoàn đủ nếu mua trong cùng pha chuẩn bị.
 - Mỗi nội tại chỉ tính 1 lần. Hồi chiêu nội tại về 0 đầu mỗi hiệp.
+
+> Món mới theo từng vai trò, bộ đồ gợi ý và luật AI đổi món: `VAI_TRO_VA_TRANG_BI.md` mục 4 và 5.
 
 ### 7.1. Giày *(1100 vàng, đều +0.35 tốc chạy)*
 | Giày | Thêm |

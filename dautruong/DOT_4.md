@@ -8,12 +8,12 @@
 
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Zero** | Xạ thủ | 1400 +160 | 58 +3.2 | 26 +3.8 | 30 +1.4 | 0.70 +2.5% | 3.3 | 6.2 | Mana, băng 9 viên | `#9aa0a8` |
-| **Percy** | Xạ thủ | 1400 +160 | 48 +2.8 | 26 +3.8 | 30 +1.4 | 0.80 +3% | 3.6 | 6.0 | Mana | `#4ae0d0` |
-| **Raven** | Xạ thủ | 1350 +155 | 60 +3.4 | 24 +3.6 | 30 +1.3 | 0.62 +2% | 3.35 | 7.0 | Mana, băng 12 viên | `#6a7a9a` |
-| **Dr. Vector** | Xạ thủ | 1380 +158 | 60 +3.2 | 25 +3.7 | 30 +1.4 | 0.65 +2% | 3.3 | 6.5 | Mana, ổ 8 viên | `#40e0ff` |
-| **Jack** | Xạ thủ | 1450 +165 | 61 +3.3 | 27 +3.8 | 30 +1.4 | 0.70 +2.5% | 3.35 | 5.8 | Mana, ổ 6 viên | `#c0a080` |
-| **Clint** | Đấu sĩ súng | 1500 +170 | 64 +3.5 | 30 +3.9 | 31 +1.6 | 0.60 +1.5% | 3.5 | 3.4 | Mana, 2 viên | `#d0a060` |
+| **Zero** | Xạ Thủ VL | 1400 +160 | 58 +3.2 | 26 +3.8 | 30 +1.4 | 0.70 +2.5% | 3.3 | 6.2 | Mana, băng 9 viên | `#9aa0a8` |
+| **Percy** | Xạ Thủ VL | 1400 +160 | 48 +2.8 | 26 +3.8 | 30 +1.4 | 0.80 +3% | 3.6 | 6.0 | Mana | `#4ae0d0` |
+| **Raven** | Xạ Thủ VL | 1350 +155 | 60 +3.4 | 24 +3.6 | 30 +1.3 | 0.62 +2% | 3.35 | 7.0 | Mana, băng 12 viên | `#6a7a9a` |
+| **Dr. Vector** | Xạ Thủ PT | 1380 +158 | 52 +2.7 | 25 +3.7 | 30 +1.4 | 0.67 +2.5% | 3.3 | 6.5 | Mana, ổ 8 viên | `#40e0ff` |
+| **Jack** | Xạ Thủ VL | 1450 +165 | 61 +3.3 | 27 +3.8 | 30 +1.4 | 0.70 +2.5% | 3.35 | 5.8 | Mana, ổ 6 viên | `#c0a080` |
+| **Clint** | Đấu Sĩ VL | 1500 +170 | 64 +3.5 | 30 +3.9 | 31 +1.6 | 0.60 +1.5% | 3.5 | 3.4 | Mana, 2 viên | `#d0a060` |
 
 ---
 
@@ -115,18 +115,18 @@
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Laser Gun** | — | Đòn thường là tia tức thời, xuyên thẳng hàng (kẻ sau 60%). +15% chí mạng gốc. Ổ 8 viên, nạp 1.8s |
+| NT | **Laser Gun** | — | Đòn thường là tia tức thời, xuyên thẳng hàng (kẻ sau 60%). +15% chí mạng gốc. Ổ 8 viên, nạp 1.8s. **Đòn Phép:** mỗi đòn thường thêm 12 +2/cấp +30% SMPT. Đòn Phép **chí mạng được**, ×1.5 |
 | S1 | **Tái Kích** | 12→9 · 45 | Nạp đầy ngay; 3 phát kế +20→36% sát thương, phát 3 chắc chắn chí mạng |
-| S2 | **Radar** | 16→12 · 50 | Khiên 80→220 +40% SMVL 3s, +25% tốc chạy 2s, lộ tàng hình 4s, ảo ảnh địch đứng hình 2s; tầm +1.5 đv trong 4s |
-| S3 | **Bom Từ Tính** | 15→11 · 55 | Ném 7 đv, nổ 2.5 đv: 60→180 +50% SMVL, choáng 0.8s, nhận thêm 10→18% sát thương 3s; cấm lướt 1.5s |
-| S4 | **Pháo Hư Không** | 100/85/70 · 100 | Đứng yên tụ 0.7s, tia dài 14 đv rộng 1.5 đv: 350/525/700 +120% SMVL, bỏ qua 30% giáp |
+| S2 | **Radar** | 16→12 · 50 | Khiên 80→220 +30% SMPT 3s, +25% tốc chạy 2s, lộ tàng hình 4s, ảo ảnh địch đứng hình 2s; tầm +1.5 đv trong 4s |
+| S3 | **Bom Từ Tính** | 15→11 · 55 | Ném 7 đv, nổ 2.5 đv: 60→180 +45% SMPT, choáng 0.8s, nhận thêm 10→18% sát thương 3s; cấm lướt 1.5s |
+| S4 | **Pháo Hư Không** | 100/85/70 · 100 | Đứng yên tụ 0.7s, tia dài 14 đv rộng 1.5 đv: 350/525/700 +95% SMPT, bỏ qua 30% kháng phép |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
 | **3** | **Tụ Quang:** nạp 1.3s | **Tuyệt Đối:** +12% chí mạng | **Gia Tốc:** S2 +45% tốc chạy |
 | **6** | **Vực Từ:** S3 để vùng cấm lướt 3s | **Xung Điện:** khiên S2 vỡ thì chậm 50% quanh 3 đv | **Tăng Cường:** S1 cường hóa 4 phát |
 | **9** | **Triệt Tiêu:** S2 xóa ảo ảnh địch | **Hút Năng Lượng:** chí mạng hồi 12 mana | **Xuyên Hoàn Hảo:** kẻ sau nhận 90% |
-| **12** | **Hyper-Beam:** S4 tụ 0.4s | **Siêu Cự Ly:** S2 tầm +3 đv | **Lượng Tử:** S1 xuyên 40% giáp |
+| **12** | **Hyper-Beam:** S4 tụ 0.4s | **Siêu Cự Ly:** S2 tầm +3 đv | **Lượng Tử:** S1 xuyên 40% kháng phép |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|

@@ -133,6 +133,10 @@ Phản xạ 0.2–0.35s theo độ khó. Mức Dễ bỏ lỡ khoảng 50% đòn
 | Lời Nguyện | Dưới 50%, hoặc đồng đội sắp gục | Đầy máu |
 | Khăn Thủy Ngân | Bị choáng hoặc áp chế giữa chuỗi địch | Bị làm chậm |
 | Cung Phong Thần | Đổi góc bắn hoặc né ngang | Lướt về phía địch cận chiến |
+| Súng Ma Thuật | Địch đang chạy, hoặc nối tầm cho xạ thủ phép | Địch đang có khiên dày |
+| Thành Lũy | Địch vừa tung chuỗi chính, hoặc đồng đội sắp gục | Trước khi giao tranh |
+
+**Chen đòn thường:** tướng có Đòn Phép đánh một đòn thường giữa hai chiêu khi địch trong tầm. Bỏ qua khi địch sắp thoát, khi đủ giết, hoặc khi phải né.
 
 ## 8. Những lỗi "ngu" phải chặn
 | Lỗi | Cách chặn |

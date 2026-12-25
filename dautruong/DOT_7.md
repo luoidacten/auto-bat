@@ -7,12 +7,12 @@
 
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Aria** | Triệu hồi | 1300 +150 | 50 +2.6 | 24 +3.6 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.0 | Mana 380 +46 | `#7ae0a0` |
-| **Victoria** | Chỉ huy | 1500 +165 | 56 +3.0 | 31 +3.9 | 32 +1.8 | 0.65 +2% | 3.35 | 2.4 / 5.0 | Mana 340 +42 | `#e04a4a` |
-| **Chrono & Neo** | Xạ thủ | 1400 +160 | 59 +3.2 | 26 +3.8 | 30 +1.4 | 0.68 +2.5% | 3.3 | 6.0 | Mana 320 +40 | `#6ac0ff` |
-| **Galo** | Pháp sư / Quái thú | 1480 +168 | 57 +3.1 | 28 +3.7 | 31 +1.6 | 0.67 +2% | 3.5 | 4.5 / 1.6 | Máu | `#7ae04a` |
-| **Harika** | Đấu sĩ | 1650 +180 | 70 +3.9 | 33 +4.0 | 32 +1.9 | 0.55 +1.5% | 3.3 | 2.4 | Không dùng | `#ff4a4a` |
-| **Hakari** | Đấu sĩ | 1450 +165 | 56 +3.1 | 29 +3.7 | 31 +1.6 | 0.80 +3% | 3.65 | 1.7 | Không dùng | `#4ad8ff` |
+| **Aria** | SP Buff | 1300 +150 | 50 +2.6 | 24 +3.6 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.0 | Mana 380 +46 | `#7ae0a0` |
+| **Victoria** | SP Buff | 1500 +165 | 56 +3.0 | 31 +3.9 | 32 +1.8 | 0.65 +2% | 3.35 | 2.4 / 5.0 | Mana 340 +42 | `#e04a4a` |
+| **Chrono & Neo** | Xạ Thủ VL | 1400 +160 | 59 +3.2 | 26 +3.8 | 30 +1.4 | 0.68 +2.5% | 3.3 | 6.0 | Mana 320 +40 | `#6ac0ff` |
+| **Galo** | Đấu Sĩ PT | 1480 +168 | 52 +2.8 | 28 +3.7 | 31 +1.6 | 0.67 +2% | 3.5 | 4.5 / 1.6 | Máu | `#7ae04a` |
+| **Harika** | Đấu Sĩ VL | 1650 +180 | 70 +3.9 | 33 +4.0 | 32 +1.9 | 0.55 +1.5% | 3.3 | 2.4 | Không dùng | `#ff4a4a` |
+| **Hakari** | Đấu Sĩ VL | 1450 +165 | 56 +3.1 | 29 +3.7 | 31 +1.6 | 0.80 +3% | 3.65 | 1.7 | Không dùng | `#4ad8ff` |
 
 ---
 
@@ -23,7 +23,7 @@
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Bản Nhạc** | — | Gõ 3 nốt trong 6s thành Hòa Âm: **ĐĐĐ** Oktava dậm choáng 0.8s · **XXX** cả hai +35% tốc chạy 3s và Aria tàng hình 1s · **VVV** khiên 120 +15/cấp · **ba nốt khác nhau** mê hoặc 0.9s, địch đi về phía Oktava |
+| NT | **Bản Nhạc** | — | Gõ 3 nốt trong 6s thành Hòa Âm: **ĐĐĐ** Oktava dậm choáng 0.8s · **XXX** cả hai +35% tốc chạy 3s và Aria tàng hình 1s · **VVV** khiên 120 +15/cấp · **ba nốt khác nhau** mê hoặc 0.9s, địch đi về phía Oktava. **Đòn Phép:** mỗi đòn thường thêm 4 +1/cấp +8% SMPT. Oktava đang sát địch: ×1.5 |
 | S1 | **Nốt Đỏ** | 6→4 · 40 | Oktava nhảy dậm vào địch 7 đv: 70→190 +50% SMPT, 2 đv, **đẩy 1 đv** |
 | S2 | **Nốt Xanh** | 9→7 · 40 | Cả hai +25% tốc chạy 2s; Aria xóa làm chậm và né 0.3s |
 | S3 | **Nốt Vàng** | 10→8 · 45 | Oktava lao về Aria, choáng 0.5s kẻ trên đường; khiên 60→180 +35% SMPT 3s |
@@ -121,9 +121,9 @@
 
 | Ô | 🧪 Dạng Người *(chiêu tốn máu hiện tại)* | 🐺 Dạng Thú *(không tốn gì)* |
 |---|---|---|
-| NT | Đòn trúng gắn **Tiêu Xương** (tối đa 6, 5s): mỗi tầng −3% giáp và kháng phép, 3 +0.6/cấp mỗi giây | Cận chiến, +15 giáp và kháng phép, +8% tốc chạy; đánh kẻ có độc hồi 2% máu |
-| S1 | **Lọ Độc** (5→4s, 3% máu): 6 đv, nổ 1.8 đv, 60→180 +50% SMPT, 2 tầng | **Song Trảo** (4→3s): 2 nhát, tổng 60→180 +60% SMVL, 2 tầng |
-| S2 | **Bom Khí** (11→8s, 3%): vùng 2.5 đv 3s, chậm 30%, tổng 70→210 +50% SMPT | **Ngoạm Cắn** (8→6s): lao 4 đv, 80→220 +70% SMVL; đủ 6 tầng ×1.5 và tiêu hết |
+| NT | Đòn trúng gắn **Tiêu Xương** (tối đa 6, 5s): mỗi tầng −3% giáp và kháng phép, 3 +0.6/cấp mỗi giây. **Đòn Phép:** 8 +1.5/cấp +12% SMPT | Cận chiến, +15 giáp và kháng phép, +8% tốc chạy; đánh kẻ có độc hồi 2% máu. **Đòn Phép:** 14 +2.5/cấp +25% SMPT |
+| S1 | **Lọ Độc** (5→4s, 3% máu): 6 đv, nổ 1.8 đv, 60→180 +50% SMPT, 2 tầng | **Song Trảo** (4→3s): 2 nhát, tổng 60→180 +45% SMPT, 2 tầng |
+| S2 | **Bom Khí** (11→8s, 3%): vùng 2.5 đv 3s, chậm 30%, tổng 70→210 +50% SMPT | **Ngoạm Cắn** (8→6s): lao 4 đv, 80→220 +55% SMPT; đủ 6 tầng ×1.5 và tiêu hết |
 | S3 | **Nhảy Lùi** (13→10s, 3%): lùi 4 đv, để khói mù 1s | **Hống Xung Phong** (12→9s): choáng 0.5s nón 3 đv rồi vồ 4 đv, 50→150 |
 | S4 | **Đại Dịch** (100/85/70): sương 4 đv 5s, vào là đủ 5 tầng, 250/375/500 +80% SMPT | **Thợ Săn Tối Thượng** (chung hồi): 7s +30% tốc chạy, S2 kết liễu kẻ dưới 8% máu |
 | P | **Quá Liều!** (30s): hóa thú **12s**, khiên 100 +15/cấp | **Trở lại sớm**: hú choáng 0.6s quanh 3 đv. Hết giờ thì chậm 25% 1.5s |

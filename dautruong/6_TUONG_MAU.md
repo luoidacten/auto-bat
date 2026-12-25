@@ -6,12 +6,12 @@
 ## Chỉ số gốc *(cấp 1, và mức tăng mỗi cấp)*
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên |
 |---|---|---|---|---|---|---|---|---|---|
-| **Valerius** | Đỡ đòn | 1500 +165 | 62 +3.4 | 36 +4.2 | 32 +2.0 | 0.68 +2% | 3.45 | 1.7 | Mana 300 +40 |
-| **Ryoma** | Đấu sĩ | 1500 +175 | 60 +3.3 | 31 +3.8 | 32 +2.0 | 0.72 +2.5% | 3.55 | 1.6 | Không dùng mana |
-| **Vesper** | Sát thủ | 1500 +170 | 64 +3.6 | 29 +3.6 | 30 +1.5 | 0.78 +3% | 3.65 | 1.35 | Mana 300 +36 |
-| **Ignatius** | Pháp sư | 1400 +165 | 54 +2.8 | 22 +3.6 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.5 | Mana 420 +50 |
-| **Elara** | Xạ thủ | 1400 +160 | 56 +3.0 | 26 +3.8 | 30 +1.4 | 0.68 +3% | 3.3 | 6.2 | Mana 320 +40 |
-| **Roxie** | Triệu hồi | 1400 +165 | 58 +3.0 | 28 +3.9 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.0 | Bánh răng |
+| **Valerius** | SP Tank | 1500 +165 | 62 +3.4 | 36 +4.2 | 32 +2.0 | 0.68 +2% | 3.45 | 1.7 | Mana 300 +40 |
+| **Ryoma** | Đấu Sĩ VL | 1500 +175 | 60 +3.3 | 31 +3.8 | 32 +2.0 | 0.72 +2.5% | 3.55 | 1.6 | Không dùng mana |
+| **Vesper** | Sát Thủ VL | 1500 +170 | 64 +3.6 | 29 +3.6 | 30 +1.5 | 0.78 +3% | 3.65 | 1.35 | Mana 300 +36 |
+| **Ignatius** | Pháp Sư Cấu Rỉa | 1400 +165 | 54 +2.8 | 22 +3.6 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.5 | Mana 420 +50 |
+| **Elara** | Xạ Thủ VL | 1400 +160 | 56 +3.0 | 26 +3.8 | 30 +1.4 | 0.68 +3% | 3.3 | 6.2 | Mana 320 +40 |
+| **Roxie** | Pháp Sư Cấu Rỉa | 1400 +165 | 58 +3.0 | 28 +3.9 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.0 | Bánh răng |
 
 Mana hồi 6 mỗi giây.
 
@@ -195,7 +195,7 @@ Mana hồi 6 mỗi giây.
 
 | Ô | Chiêu | Hồi (s) | Tác dụng |
 |---|---|---|---|
-| NT | **Bánh Răng** | — | Mỗi 3s rơi 1 bánh răng gần Roxie, đi qua là nhặt, giữ tối đa 6. Mỗi bánh răng đang giữ +3% tốc chạy. Địch giẫm lên thì phá mất |
+| NT | **Bánh Răng** | — | Mỗi 3s rơi 1 bánh răng gần Roxie, đi qua là nhặt, giữ tối đa 6. Mỗi bánh răng đang giữ +3% tốc chạy. Địch giẫm lên thì phá mất. **Đòn Phép:** mỗi đòn thường thêm 6 +1/cấp +12% SMPT. Có ụ trong 4 đv quanh Roxie: ×1.5 |
 | S1 | **Khai Hỏa** | 3 | Bắn pháo 7 đv: 70/95/120/145/170 +50% SMPT. **Có 2 bánh răng và chưa có ụ:** dựng Ụ Pháo (350 +50/cấp máu, 20s, mỗi giây bắn 12 +2/cấp +20% SMPT) |
 | S2 | **Khai Tâm** | 7/6.5/6/5.5/5 | Kích nổ ụ, bán kính 2.5: 90/130/170/210/250 +50% SMPT, **đẩy 2 đv**, hoàn 2 bánh răng. Không có ụ: ném mìn, 60% sát thương |
 | S3 | **Bất Ngờ Chưa** | 14/13/12/11/10 | Lộn lùi 3 đv, chỗ cũ nổ 80/120/160/200/240 +40% SMPT, choáng 0.7s. Dùng được khi đang bị khống chế |

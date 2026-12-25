@@ -8,12 +8,12 @@
 
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Lyra** | Pháp sư | 1400 +162 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.5 | Mana 420 +50 | `#4ab8e8` |
-| **Thanh Phong** | Pháp sư | 1420 +163 | 54 +2.9 | 26 +3.7 | 31 +1.6 | 0.68 +2% | 3.45 | 4.8 | Thước Gió | `#7ad0b0` |
-| **Bạch Diệp** | Pháp sư | 1380 +160 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.72 +2.2% | 3.45 | 4.8 | Mana 420 +50 | `#bfe8ff` |
-| **Dr. Caelus** | Pháp sư | 1380 +160 | 52 +2.8 | 24 +3.6 | 31 +1.5 | 0.62 +1.5% | 3.35 | 5.8 | Mana 420 +50 | `#4ad0ff` |
-| **Justus** | Pháp sư đỡ đòn | 1500 +170 | 54 +2.9 | 30 +3.9 | 34 +2.0 | 0.63 +1.5% | 3.35 | 5.0 | Đức Tin 100 | `#f0d27a` |
-| **Olivia** | Hỗ trợ | 1450 +165 | 52 +2.8 | 27 +3.8 | 32 +1.8 | 0.63 +1.5% | 3.35 | 5.5 | Mana 400 +48 | `#ffe9a0` |
+| **Lyra** | SP Buff | 1400 +162 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.63 +1.5% | 3.35 | 5.5 | Mana 420 +50 | `#4ab8e8` |
+| **Thanh Phong** | Sát Thủ PT | 1420 +163 | 54 +2.9 | 26 +3.7 | 31 +1.6 | 0.68 +2% | 3.45 | 4.8 | Thước Gió | `#7ad0b0` |
+| **Bạch Diệp** | Pháp Sư Dồn Dame | 1380 +160 | 52 +2.8 | 24 +3.6 | 30 +1.5 | 0.72 +2.2% | 3.45 | 4.8 | Mana 420 +50 | `#bfe8ff` |
+| **Dr. Caelus** | Pháp Sư Dồn Dame | 1380 +160 | 52 +2.8 | 24 +3.6 | 31 +1.5 | 0.62 +1.5% | 3.35 | 5.8 | Mana 420 +50 | `#4ad0ff` |
+| **Justus** | SP Buff | 1500 +170 | 54 +2.9 | 30 +3.9 | 34 +2.0 | 0.63 +1.5% | 3.35 | 5.0 | Đức Tin 100 | `#f0d27a` |
+| **Olivia** | SP Buff | 1450 +165 | 52 +2.8 | 27 +3.8 | 32 +1.8 | 0.63 +1.5% | 3.35 | 5.5 | Mana 400 +48 | `#ffe9a0` |
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Thủy Triều** | — | Đòn thường chậm 12% 1s. Chiêu trúng gắn 1 tầng (4s); đủ 3 tầng: trói 0.75s (mỗi mục tiêu 6s) |
+| NT | **Thủy Triều** | — | Đòn thường chậm 12% 1s. Chiêu trúng gắn 1 tầng (4s); đủ 3 tầng: trói 0.75s (mỗi mục tiêu 6s). **Đòn Phép:** mỗi đòn thường thêm 6 +1/cấp +12% SMPT. Địch có 2 tầng Thủy Triều: ×1.5 |
 | S1 | **Bong Bóng Nước** | 6→4 · 50 | 8 đv: 70→210 +55% SMPT, chậm 25%. Mục tiêu đang bị chậm bởi **chiêu**: choáng 0.7s (mỗi 6s) |
 | S2 | **Sóng Dâng** | 11→8 · 60 | Sóng 7 đv rộng 1.4: 60→180 +45% SMPT, **đẩy 1.5→3 đv** theo hướng sóng |
 | S3 | **Dòng Chảy** | 14→10 · 60 | Khiên 80→240 +40% SMPT 2.5s, +30% tốc chạy 2s. Võ Đài: thêm cho đồng minh thấp máu nhất |
@@ -55,7 +55,7 @@
 
 | Ô | Hồi | 🌿 Thuận | 🌫 Bão Hòa | 🌪 Nghịch |
 |---|---|---|---|---|
-| NT | — | +12% tốc chạy; mỗi 12s chặn 1 đòn thường | Đòn trúng gắn Gió Mê, 4 tầng ngủ 0.9s (mỗi 10s) | +15% sát thương, tầm đánh còn 2.5 đv |
+| NT | — | +12% tốc chạy; mỗi 12s chặn 1 đòn thường. **Đòn Phép:** 6 +1/cấp +12% SMPT | Đòn trúng gắn Gió Mê, 4 tầng ngủ 0.9s (mỗi 10s). **Đòn Phép:** 6 +1/cấp +12% SMPT | +15% sát thương, tầm đánh còn 2.5 đv. **Đòn Phép:** 12 +2/cấp +28% SMPT |
 | S1 **Toàn Phong Quy** *(gió −18)* | 7→5 | Lốc 7 đv, cuối đường giữ chân 0.8s | Lốc nhanh, hất tung 0.4s | Lướt theo lốc 4 đv, chém bồi 40% |
 | | | 65→185 +50% SMPT | như bên | như bên |
 | S2 **Bát Diện Phong Trận** *(gió +18)* | 9→7 | **Đẩy 2.5 đv**, màn gió chặn đạn 2s | **Đẩy 1.5 đv**, chậm 40% | Hiện sau lưng địch 5 đv, đâm ×1.3 |
@@ -89,7 +89,7 @@
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Vạn Kiếm** | — | Mỗi 4 đòn thường trúng hoặc mỗi chiêu trúng: +1 Kiếm (tối đa 20 trong hiệp). Mỗi Kiếm +1.5% sát thương phép. Ngoài giao tranh 5s mất 1 mỗi giây |
+| NT | **Vạn Kiếm** | — | Mỗi 4 đòn thường trúng hoặc mỗi chiêu trúng: +1 Kiếm (tối đa 20 trong hiệp). Mỗi Kiếm +1.5% sát thương phép. Ngoài giao tranh 5s mất 1 mỗi giây. **Đòn Phép:** Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT |
 | S1 | **Loạn Trảm** | 0.6 · 25, tăng +20 mỗi lần liên tiếp trong 2s | Bắn 1/2/3/4 kiếm tùy lần liên tiếp, 7.5 đv, mỗi kiếm 20→48 +14% SMPT, kiếm sau cùng mục tiêu 60% |
 | S2 | **Kiếm Trận** | 12→9 · 60 | Vùng 3 đv trong 8 đv, 3s: tổng 90→270 +70% SMPT, chậm 25% |
 | S3 | **Kiếm Hộ Pháp** | 15→11 · 50 | Lướt lùi 4 đv; khiên 50→150 +6 mỗi Kiếm, 2.5s |
@@ -120,7 +120,7 @@
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Điểm Xác Suất** | — | Địch di chuyển hoặc lướt trong 10 đv: +4 mỗi giây, +10 mỗi lần lướt. Đủ 100: chiêu kế miễn mana, +25% sát thương |
+| NT | **Điểm Xác Suất** | — | Địch di chuyển hoặc lướt trong 10 đv: +4 mỗi giây, +10 mỗi lần lướt. Đủ 100: chiêu kế miễn mana, +25% sát thương. **Đòn Phép:** Địch đang choáng hoặc đứng trong Ma Trận (mỗi 3s): 30 +6/cấp +50% SMPT |
 | S1 | **Ma Trận** | 12→9 · 60 | Điểm trong 8 đv, báo 0.6s, 2.5 đv: 70→210 +55% SMPT, choáng 0.9s; vùng còn 3s, cấm lướt |
 | S2 | **Phản Xạ Lượng Tử** | 14→10 · 50 | 2s chặn mọi đạn phía trước. Bấm lại: 60→180 +40% SMPT, **đẩy 2.5 đv** |
 | S3 | **Tia Phân Rã** | 9→7 · 60 | Tụ 0.5s, đường 10 đv: 90→250 +75% SMPT. Trúng kẻ trong Ma Trận: +25%, ma trận thêm 1s |
@@ -151,7 +151,7 @@
 
 | Ô | Chiêu | Hồi · Đức Tin | Tác dụng |
 |---|---|---|---|
-| NT | **Ý Chí Kiên Định** | 25 | Đức Tin tự hồi 4/giây. Chặn chiêu đầu tiên trúng mình, rồi chậm 35% quanh 3.5 đv 1.5s |
+| NT | **Ý Chí Kiên Định** | 25 | Đức Tin tự hồi 4/giây. Chặn chiêu đầu tiên trúng mình, rồi chậm 35% quanh 3.5 đv 1.5s. **Đòn Phép:** mỗi đòn thường thêm 6 +1/cấp +12% SMPT. Địch đứng trong S4: ×1.5 |
 | S1 | **Kiếm Trừng Phạt** | 8→6 · 20 | Đánh dấu địch trong 7 đv, 0.5s sau kiếm rơi 1.5 đv: 75→215 +55% SMPT, choáng 0.6s |
 | S2 | **Thánh Quang Hộ Thể** | 15→11 · 25 | Khiên 90→250 +40% SMPT 3s, xóa khống chế. Khiên bị phá sớm: hoàn 20 Đức Tin. Võ Đài: cả đồng minh trong 5 đv, 60% |
 | S3 | **Tia Phán Quyết** | 11→8 · 10 + 8/giây | Chiếu 8 đv tối đa 3s, đi chậm 30%: mỗi 0.5s 22→62 +16% SMPT, mỗi nhịp trúng liên tiếp +10% |
@@ -182,7 +182,7 @@
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Thánh Ý** | 15 | Tự nhận khiên phép 60 +10/cấp. Đòn thường là tia phép +25% SMPT. Mỗi 3 đòn trúng: hồi 1.5% máu |
+| NT | **Thánh Ý** | 15 | Tự nhận khiên phép 60 +10/cấp. **Đòn Phép:** đòn thường là tia sáng, thêm 25% SMPT. Mỗi 3 đòn trúng: hồi 1.5% máu |
 | S1 | **Dây Dẫn Thánh Linh** | 12→9 · 55 | Lên địch 7 đv: 75→215 +55% SMPT, trói 0.9→1.3s. Lên đồng minh: hồi 60→180 +35% SMPT và kéo về cạnh |
 | S2 | **Thánh Hộ Thể** | 14→10 · 60 | Khiên 60→180 +35% SMPT, cộng 10% máu đã mất, 3s; vỡ hoặc hết giờ nổ 2.5 đv 50→150 +35% SMPT. Võ Đài: cả đồng minh trong 5 đv |
 | S3 | **Thánh Lễ** | 13→10 · 60 | Vùng 3.5 đv 4s: hồi 1→1.8% máu mỗi giây, +15% sát thương; địch bên trong **mất khiên và tăng tốc**, nhận 80→240 +60% SMPT |

@@ -7,12 +7,12 @@
 
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Theron** | Đấu sĩ | 1500 +170 | 62 +3.3 | 32 +4.0 | 32 +1.8 | 0.68 +2% | 3.5 | 2.3 | Mana 300 +36 | `#e0c070` |
-| **Florian** | Đấu sĩ | 1450 +165 | 61 +3.4 | 30 +3.8 | 31 +1.7 | 0.72 +2.5% | 3.55 | 1.75 | Mana 300 +36 | `#e0e0ff` |
-| **Gideon** | Đỡ đòn | 1550 +175 | 68 +3.8 | 35 +4.2 | 32 +2.0 | 0.60 cố định | 3.4 | 2.7 | Mana 300 +40 | `#ffd24a` |
-| **Koda** | Sát thủ | 1500 +170 | 61 +3.4 | 30 +3.6 | 31 +1.6 | 0.75 +3% | 3.65 | 1.45 | Không dùng | `#c0563a` |
-| **Borg** | Đấu sĩ | 1600 +180 | 63 +3.5 | 33 +4.0 | 32 +2.0 | 0.68 +2.5% | 3.5 | 1.45 | Không dùng | `#ff7a4a` |
-| **Death** | Đấu sĩ | 1550 +170 | 62 +3.2 | 31 +3.8 | 32 +1.8 | 0.65 +2% | 3.5 | 2.2 | Mana 320 +40 | `#8a7aa8` |
+| **Theron** | Đấu Sĩ VL | 1500 +170 | 62 +3.3 | 32 +4.0 | 32 +1.8 | 0.68 +2% | 3.5 | 2.3 | Mana 300 +36 | `#e0c070` |
+| **Florian** | Đấu Sĩ VL | 1450 +165 | 61 +3.4 | 30 +3.8 | 31 +1.7 | 0.72 +2.5% | 3.55 | 1.75 | Mana 300 +36 | `#e0e0ff` |
+| **Gideon** | SP Tank | 1550 +175 | 68 +3.8 | 35 +4.2 | 32 +2.0 | 0.60 cố định | 3.4 | 2.7 | Mana 300 +40 | `#ffd24a` |
+| **Koda** | Sát Thủ VL | 1500 +170 | 61 +3.4 | 30 +3.6 | 31 +1.6 | 0.75 +3% | 3.65 | 1.45 | Không dùng | `#c0563a` |
+| **Borg** | Đấu Sĩ VL | 1600 +180 | 63 +3.5 | 33 +4.0 | 32 +2.0 | 0.68 +2.5% | 3.5 | 1.45 | Không dùng | `#ff7a4a` |
+| **Death** | Đấu Sĩ PT | 1550 +170 | 56 +2.9 | 31 +3.8 | 32 +1.8 | 0.65 +2% | 3.5 | 2.2 | Mana 320 +40 | `#8a7aa8` |
 
 ---
 
@@ -185,10 +185,10 @@ Máu càng thấp, da Borg càng đỏ và nét viền càng rung.
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Lưỡi Hái** | — | Đánh thường quét cung. Trúng bằng lưỡi (nửa ngoài tầm): +15% sát thương, hồi 8 +2/cấp máu |
-| S1 | **Đoạt Mệnh** | 13→9 · 50 | Quăng liềm 7 đv, kéo kẻ đầu tiên về sát: 70→190 +50% SMVL (phép) |
-| S2 | **Phán Quyết** | 8→6 · 45 | Bổ trước mặt và phóng cầu hắc ám 6 đv: 80→220 +70% SMVL; +40% lên kẻ dưới 30% máu |
-| S3 | **Xoay Liềm** | 13→10 · 55 | Thả liềm xoay trong 6 đv, 2s: tổng 80→240 +60% SMVL, chậm 25%. Bấm lại: dịch tới liềm |
+| NT | **Lưỡi Hái** | — | Đánh thường quét cung. Trúng bằng lưỡi (nửa ngoài tầm): +15% sát thương, hồi 8 +2/cấp máu. **Đòn Phép:** mỗi đòn thường thêm 12 +2/cấp +20% SMPT. Trúng bằng lưỡi liềm: ×1.3 |
+| S1 | **Đoạt Mệnh** | 13→9 · 50 | Quăng liềm 7 đv, kéo kẻ đầu tiên về sát: 70→190 +40% SMPT |
+| S2 | **Phán Quyết** | 8→6 · 45 | Bổ trước mặt và phóng cầu hắc ám 6 đv: 80→220 +55% SMPT; +40% lên kẻ dưới 30% máu |
+| S3 | **Xoay Liềm** | 13→10 · 55 | Thả liềm xoay trong 6 đv, 2s: tổng 80→240 +45% SMPT, chậm 25%. Bấm lại: dịch tới liềm |
 | S4 | **Gọi Hồn** | 90/75/60 · 100 | Đánh dấu một tướng 5s: hai bóng ma lặp lại 30/35/40% sát thương Death gây lên nó, chậm 20% |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
