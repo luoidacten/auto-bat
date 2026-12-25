@@ -338,23 +338,26 @@ Khung **Gọn**, nữ. Màu `#4ad8ff` / `#f2f6fa` / `#24324a` / tóc đen ngắn
 
 ---
 
-## ĐỢT 8 — Thiếu nữ và phù thủy
+## ĐỢT 14 — Thiếu nữ và phù thủy
 > Sáu người dùng chung một chất: đồ **kín đáo, có áo khoác hoặc váy dài qua gối**, một **viên ngọc** đeo rõ sẫm dần theo Ô Uế. Không dùng lại thiết kế của phim hay truyện nào. Phù thủy trông như **cắt giấy và vải ghép**, nét viền run, để khác hẳn thế giới còn lại.
 
 ### Mira — Cung hy vọng
 Khung **Gọn**. Màu `#ffd6f0` / `#fff8ec` / `#c9446e` / tóc màu đào nhạt cắt ngang vai `#f5b8a8`.
 - 🔑 Cung làm từ **cành cây nở hoa ánh sáng** · mũ trùm trắng ngắn viền hồng 〰 · ngọc hình sao ở ngực. **Điệu bộ:** dịu, nhắm mắt trước khi bắn.
 - **Thiên Đường Đen:** cao 5 đv. Thân là chiếc váy vải đen như cây rễ xòe, không chân; hai tay dài trắng mảnh; mặt là đĩa trắng trơn có một giọt lệ hồng; sau đầu là vòng cành khô nở sao.
+- **⭐ Ánh Sáng Vĩnh Cửu:** cao 1,9 đv, áo choàng dài kín chân nhiều lớp trắng ngà viền hồng, **sáu dải lụa làm cánh** 〰, vòng nhành hoa sau đầu thay vương miện, mắt vàng nhạt, chân không chạm sàn. Không dùng thiết kế nữ thần của bất kỳ phim nào.
 
 ### Seren — Người dừng đồng hồ
 Khung **Gọn**. Màu `#a7a3c9` / `#1b1836` / `#ffd98a` / tóc bạc tím ngắn trước dài sau `#c4bfe0`.
 - 🔑 **Khiên tròn mặt đồng hồ** ở tay trái · áo khoác sĩ quan dài tím than 〰 · súng lục cổ. Ngọc là mặt khóa thắt lưng. **Điệu bộ:** không thừa động tác, liếc đồng hồ.
 - **Đoàn Rước Đêm:** cao 3 đv. Mũ phù thủy vành rộng thủng lỗ, thân là đồng hồ quả lắc đi bằng 4 chân gỗ, hai kim dài làm tay; phía sau 6 búp bê gỗ áo đen, mỗi con một nhạc cụ khác.
+- **⭐ Kẻ Cắp Bình Minh:** cao 1,75 đv, áo khoác dài đen tím kín cổ tới gót, lót trong là **bầu trời rạng đông** chuyển màu, hai cánh ghép từ 7 kim đồng hồ mỗi bên, găng tay đen, khiên vỡ thành vòng số bay quanh cổ tay. Không dùng thiết kế ác quỷ của bất kỳ phim nào.
 
 ### Rinne — Kiếm lượt xuyên tường
 Khung **Gọn**. Màu `#6fb8ff` / `#10305e` / `#f2f6ff` / tóc xanh biển ngắn, một bím dài 〰 `#3f7fc8`.
 - 🔑 Áo choàng trắng một vai 〰 · kiếm lưỡi cong như con sóng · giáp ngực nhỏ hình vỏ sò. Ngọc ở mu bàn tay. **Điệu bộ:** thẳng lưng, chào kiếm; càng đánh càng liều.
 - **Nhà Hát Tiên Cá:** cao 3,6 đv. Mũ sắt hiệp sĩ ba khe mắt, thân giáp đen, đuôi cá vải nhung đỏ; một tay cầm đũa nhạc trưởng, tay kia kéo đại kiếm; bốn nhạc công là bóng cắt giấy.
+- **⭐ Hiệp Sĩ Nhạc Trưởng** *(Song Tấu)*: bản nhỏ của Nhà Hát Tiên Cá, cao 2,4 đv, giáp đen viền lam thay vì đỏ, không nhạc công, tay trái đặt sau lưng như đang mời nhảy. Ngọc của Rinne nằm ở ngực hiệp sĩ.
 
 ### Aurelia — Ruy băng hỏa mai
 Khung **Cao**. Màu `#ffcf5a` / `#7a4a10` / `#fffaf0` / tóc vàng mật tết vòng quanh đầu `#e8b84a`.
@@ -492,4 +495,4 @@ Màu chủ gần nhau thì **dáng** phải khác hẳn. Khi hai tướng cùng 
 2. **Valerius** và **Elara**, đánh trọn một hiệp. Dừng lại xem phong cách.
 3. Bốn tướng còn lại của đợt 1. T-Zero là thử nghiệm đầu tiên cho thân không phải người.
 4. Đợt 2 tới 7, mỗi đợt xem lại bằng bảng nhầm lẫn ở phần C.
-5. Đợt 9, 10, 11, 12, rồi **đợt 8 sau cùng** vì mỗi người có tới hai hình.
+5. Đợt 9, 10, 11, 12, rồi **đợt 14 sau cùng** vì mỗi người có tới hai, ba hình.

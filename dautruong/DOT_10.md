@@ -129,6 +129,6 @@ Tạo hình: võ sĩ mặc đồ trắng trơn, mặt nạ tròn có hai chấm 
 | `DOT_5.md` | Alice, Mirage, Luca, Dahlia, Joker, Kip |
 | `DOT_6.md` | Lyra, Diệp Thanh Phong, Bạch Diệp, Dr. Caelus, Justus, Olivia |
 | `DOT_7.md` | Aria & Oktava, Victoria, Chrono & Neo, Galo, Harika, Hakari |
-| `DOT_8.md` | Mira, Seren, Rinne, Aurelia, Kurena, Mochi |
+| `DOT_14.md` | Mira, Seren, Rinne, Aurelia, Kurena, Mochi |
 | `DOT_9.md` | Dracula, Batter, Tesla, Lôi Minh, Rannata, July |
 | `DOT_10.md` | Sniper, Aurum, Classic |

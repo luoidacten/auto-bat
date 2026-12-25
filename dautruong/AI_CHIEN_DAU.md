@@ -56,8 +56,10 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 ### 3.1b. Tình huống riêng của các đợt sau
 | Tình huống | Ai có | AI làm |
 |---|---|---|
-| **Địch hóa phù thủy** | 6 tướng đợt 8 | Chạy và thủ, vì phù thủy tự mất máu. Chỉ đánh khi nó dưới 25%, hoặc khi mình bị dồn góc |
-| **Ngọc Ô Uế trên 70** | 6 tướng đợt 8 | Không đánh lẻ. Đủ sát thương thì giết hẳn, không đủ thì lùi. Giẫm Hạt Thanh Tẩy khi tiện đường |
+| **Địch hóa phù thủy** | 6 thiếu nữ (`DOT_14.md`) | Chạy và thủ, vì phù thủy tự mất máu. Chỉ đánh khi nó dưới 25%, hoặc khi mình bị dồn góc |
+| **Mira, Seren ở dạng không phù thủy** | Mira, Seren chọn nhánh ⭐ | Dạng chỉ kéo 14s và không tự mất máu: nấp cột, giữ xa, thủ hết giờ rồi phản công. Gặp Seren thì đứng ngoài 5 đv |
+| **Phù thủy ra đánh cùng chủ** | Rinne nhánh Song Tấu | Đừng để bị kẹp giữa hai người. Đẩy hiệp sĩ xuống vực hoặc giết trước, sàn trống thì chạy đủ 16s |
+| **Ngọc Ô Uế trên 70** | 6 thiếu nữ (`DOT_14.md`) | Không đánh lẻ. Đủ sát thương thì giết hẳn, không đủ thì lùi. Giẫm Hạt Thanh Tẩy khi tiện đường |
 | **Bị bám vào người** | Dracula | Dùng chiêu đẩy hoặc hất tung; không có thì lướt vào tường gần nhất |
 | **Sắp bị ngưng thời** | Seren | Rời khỏi vòng bom **trước**; lướt ra ngoài 6 đv trong 0.5s báo |
 | **Đủ tầng thì nổ** (độc, sóng, Điện, vạch cào) | Koda, Lyra, Galo, Tesla, Dahlia | Còn thiếu 1 tầng thì lùi hết thời gian của tầng. Riêng Dahlia: dùng chiêu quan trọng trước khi đủ 5 |

@@ -79,7 +79,7 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 | **Bạch Diệp** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT |
 | **Dr. Caelus** | — | Địch đang choáng hoặc đứng trong Ma Trận (mỗi 3s): 30 +6/cấp +50% SMPT |
 | **Joker** | — | Đòn kế sau khi ném bài (mỗi 2s): 25 +5/cấp +40% SMPT |
-| **Mochi** | — | Địch đang bị chậm hoặc bọc bong bóng (mỗi 2s): 20 +4/cấp +35% SMPT |
+| **Mochi** | 5 +1/cấp +10% SMPT | — |
 | **Rannata** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT; địch đứng trên ray ×1.3 |
 | **Ignatius** | Hỏa Ấn: 1 tầng cháy | Đủ 6 tầng nổ Hỏa Bạo |
 | **Roxie** | 6 +1/cấp +12% SMPT | Có ụ trong 4 đv quanh Roxie: ×1.5 |
@@ -106,9 +106,9 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 | ⚜ **Đấu Sĩ Hỗn Hợp** | 1 | Antony |
 | 🗡 **Sát Thủ VL** | 6 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh |
 | 🌘 **Sát Thủ PT** | 4 | Alice, Mirage, Dahlia, Thanh Phong |
-| 💚 **SP Buff** | 6 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan |
+| 💚 **SP Buff** | 7 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan, Mochi |
 | 🛡 **SP Tank** | 5 | Valerius, Gideon, Ariston, Ratok, Regina |
-| 💥 **Pháp Sư Dồn Dame** | 5 | Bạch Diệp, Dr. Caelus, Joker, Mochi, Rannata |
+| 💥 **Pháp Sư Dồn Dame** | 4 | Bạch Diệp, Dr. Caelus, Joker, Rannata |
 | 🔥 **Pháp Sư Cấu Rỉa** | 5 | Ignatius, Roxie, Tesla, July, Aurum |
 
 **Năm tướng in đậm gây sát thương phép:**

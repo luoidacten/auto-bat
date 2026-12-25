@@ -2,7 +2,17 @@
 
 > Mỗi khi có thay đổi, cập nhật bảng này. **Chưa chắc AI kia đang có gì thì gửi theo cột "Gửi từ đầu".**
 
-## 0. Mới nhất: đợt 13
+## 0. Mới nhất: đợt 14
+**Chỉ gửi 1 file: `DOT_14.md`** (Mira, Seren, Rinne, Aurelia, Kurena, Mochi). Thay hoàn toàn `DOT_8.md`.
+
+**Lời nhắn kèm:**
+```
+DOT_14.md là bản đầy đủ của 6 tướng Mira, Seren, Rinne, Aurelia, Kurena, Mochi. Bỏ file DOT_8.md, code đang khác thì sửa theo DOT_14.md.
+Làm theo thứ tự: luật chung (thanh Ngọc, hóa phù thủy, W4, WP, hai cây tiến hóa) → Aurelia, Kurena → Mochi → Mira, Seren kèm dạng ⭐ → Rinne kèm Kiếm Sắc và Song Tấu.
+Xong mỗi phần thì chạy bài thử ở cuối file và báo bài nào chưa đạt. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
+```
+
+## 0a. Đợt 13
 **Chỉ gửi 1 file: `DOT_13.md`** (Antony, Cassia). Có đủ chiêu, luật chạy, ngoại hình, cách AI chơi, bài thử.
 
 **Lời nhắn kèm:**
@@ -17,7 +27,7 @@ Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
 | Gửi | Nội dung |
 |---|---|
 | **`THAY_DOI_1.md`** | Chỉ những gì thay đổi; 4 tướng đổi lớn được giải thích đủ |
-| **`6_TUONG_MAU.md`** *(đợt 1)*, **`DOT_2.md` … `DOT_12.md`** | Bộ chiêu đầy đủ của 64 tướng, đã có số mới |
+| **`6_TUONG_MAU.md`** *(đợt 1)*, **`DOT_2.md` … `DOT_12.md`** *(trừ `DOT_8.md`, đã thay bằng `DOT_14.md`)* | Bộ chiêu đầy đủ của 64 tướng, đã có số mới |
 | **`LOGIC_DOT_12.md`**, **`TAO_HINH_DOT_12.md`** | Luật chạy và ngoại hình của 4 tướng đợt 12 |
 
 **Lời nhắn kèm:**
@@ -45,7 +55,7 @@ Ba file này **đủ để làm 4 tướng**, với điều kiện AI kia đã l
 | 3 | `VAI_TRO_VA_TRANG_BI.md` | Vai trò, Đòn Phép, trang bị |
 | 4 | `DO_HOA.md`, `TAO_HINH_TUONG.md` | Phong cách và ngoại hình 60 tướng đợt 1–11 |
 | 5 | `6_TUONG_MAU.md` | 6 tướng làm trước |
-| 6 | `DOT_2.md` … `DOT_11.md` | Tướng các đợt sau, làm tới đâu gửi tới đó |
+| 6 | `DOT_2.md` … `DOT_11.md`, `DOT_13.md`, `DOT_14.md` *(không còn `DOT_8.md`)* | Tướng các đợt sau, làm tới đâu gửi tới đó |
 | 7 | Ba file đợt 12 ở mục 1 | 4 tướng từ truyện |
 | 8 | `AI_VO_DAI.md` | Khi bắt đầu làm Võ Đài 2v2 |
 
