@@ -126,20 +126,3 @@
 
 **🤖 Tự chơi** — **Solo:** đánh quanh cờ trong 4 đv, đặt cờ ở giữa sân, cách mép trên 5 đv. Chuỗi: P choáng → S1 → S3 khiêu khích trước khi khiên nổ. S3 khi địch **sắp xả chuỗi** là đáng nhất. S2 khi dưới 50% máu. S4 khi dưới 30% máu **hoặc** khi địch tung chiêu cuối đủ giết; không chờ dưới 10%. **Võ Đài:** gắn với người gây sát thương nhiều nhất, đứng trong 6 đv; S3 về ngay khi đồng đội bị áp sát. Cấm: đứng sát mép vực lúc có S4; gắn kết khi đồng đội lành mà mình dưới 25% máu, trừ khi có S4.
 **👁 Gặp Regina** — S4 bật: **đẩy xuống vực**, hoặc dừng đánh và chạy đủ 6s; đừng đổ chiêu vào hai mạng. Solo: phá cờ trước nếu dưới 5 đòn. Khiên sắp hết 2s: lùi quá 2.2 đv. Bị khiêu khích: chạy ra quá 6 đv thay vì đứng đánh. Mang giảm hồi máu.
-
----
-
-## Danh sách đủ 60 tướng
-| File | Tướng |
-|---|---|
-| `6_TUONG_MAU.md` | Valerius, Ryoma, Vesper, Ignatius, Elara, Roxie |
-| `DOT_2.md` | Theron, Florian, Gideon, Koda, Borg, Death |
-| `DOT_3.md` | Boran, Wukong, Ariston, Ratok, Kazuki, Tsukiyo |
-| `DOT_4.md` | Zero, Percy, Raven, Dr. Vector, Jack, Clint |
-| `DOT_5.md` | Alice, Mirage, Luca, Dahlia, Joker, Kip |
-| `DOT_6.md` | Lyra, Diệp Thanh Phong, Bạch Diệp, Dr. Caelus, Justus, Olivia |
-| `DOT_7.md` | Aria & Oktava, Victoria, Chrono & Neo, Galo, Harika, Hakari |
-| `DOT_8.md` | Mira, Seren, Rinne, Aurelia, Kurena, Mochi |
-| `DOT_9.md` | Dracula, Batter, Tesla, Lôi Minh, Rannata, July |
-| `DOT_10.md` | Sniper, Aurum, Classic |
-| `DOT_11.md` | Helsa, Gorm, Regina |

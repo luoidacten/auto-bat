@@ -1,7 +1,7 @@
-# TẠO HÌNH ĐỦ 60 TƯỚNG — DỰNG THẲNG TRONG GAME
+# TẠO HÌNH ĐỦ 64 TƯỚNG — DỰNG THẲNG TRONG GAME
 
 > Bản mô tả để AI làm code dựng nhân vật **trực tiếp bằng khối 3D trong Three.js**. Không cần Tripo, Meshy hay Blender. Tài liệu này không có code.
-> Phong cách, camera, hiệu ứng: `DO_HOA.md`. Diễn biến từng chiêu: bảng Hoạt ảnh trong `6_TUONG_MAU.md` và `DOT_2.md` … `DOT_11.md`.
+> Phong cách, camera, hiệu ứng: `DO_HOA.md`. Diễn biến từng chiêu: bảng Hoạt ảnh trong `6_TUONG_MAU.md` và `DOT_2.md` … `DOT_12.md`.
 
 # PHẦN A — QUY TẮC DỰNG CHUNG
 
@@ -46,7 +46,7 @@ Một ảnh 2D vẽ bằng nét cọ dán lên nửa trước của đầu: lôn
 
 ---
 
-# PHẦN B — 60 TƯỚNG
+# PHẦN B — 64 TƯỚNG
 
 ## ĐỢT 1
 
@@ -458,6 +458,41 @@ Khung **Vạm vỡ**, nữ. Màu `#c83c50` / `#f2ead8` (ngà) / `#2a2226` (ô đ
 
 ---
 
+## ĐỢT 12 — TỪ TRUYỆN
+
+### Khan — Cơn Thịnh Nộ của Lửa
+Khung **Vạm vỡ**, cao hơn khung chuẩn 5%, nam. Màu `#9a1f24` / `#17141a` / `#f0b43c` (xích vàng kim) / tóc đỏ `#c22a22`.
+- 🔑 **Tóc đỏ dựng đứng** to như ngọn lửa · **đại kiếm 2 đv có xích quấn chuôi**, đuôi xích lơ lửng 〰 · hai cánh tay quấn băng trắng
+- **Đầu:** mặt dữ, mắt sắc. **Đồ:** áo khoác đen dài tới gối 〰, túi vải đeo chéo, ba lô vàng nhạt.
+- **Theo Nộ:** xích xám → đỏ rực → trắng chói. **Viêm Hình:** băng tay cháy hết, vạt áo thành lửa, hai dao lửa 0,8 đv; đại kiếm cắm giữa sân, sợi xích dài nối vào cổ tay.
+- **Điệu bộ:** vác kiếm trên vai, đứng dạng chân. "Im.", "Không."
+- **Trang phục vui:** tạp dề gà con.
+
+### Lan — Lời Nguyện Vô Danh
+Khung **Nhỏ** nhưng tỉ lệ người lớn, nữ. Màu `#a8623e` / `#6a1f28` (đỏ đô) / `#e6d29a` (vàng kim nhạt) / tóc đen buộc thấp `#1e1a1c`.
+- 🔑 **Gương tròn viền đồng** đeo bên hông, to bằng mặt · **túi vải ôm trước ngực** thò thước kẻ và compa · **các lá bùa bay quanh người**, đếm được số lá
+- **Đầu:** mặt hiền, mắt nâu sẫm. **Đồ:** áo khoác dạ nâu; sổ ghi chép cầm tay.
+- **Ánh sáng phép:** vàng kim nhạt, vòng tròn trơn, không vẽ biểu tượng nào bên trong.
+- **Điệu bộ:** ghi chép khi đứng yên, cúi đầu xin lỗi sau khi ném trúng. "Dạ.", "Em biết rồi."
+- **Trang phục Xa Viêm:** kimono ngắn đỏ đô, thắt lưng đen, bảng tên gỗ "LAN".
+
+### Yuki — Công Chúa của Tuyết
+Khung **Gọn**, mảnh, nữ 17 tuổi, đồ kín đáo. Màu `#5ad8d0` / `#f4f8fb` / `#ff9ab8` (túi hồng) / tóc đen dài 〰 `#1a1c28`.
+- 🔑 **Đại cung băng cao gần bằng người**, tên tự tụ từ hơi lạnh · **mũ len có tai gấu** · áo phao trắng phồng
+- **Đầu:** mắt xanh thẫm, kẹp tóc mặt trăng. **Đồ:** túi xách hồng đựng bùa đung đưa 〰.
+- **Rồng tuyết (S4):** nét cọ trắng và lam ngọc, dài 6 đv, uốn sau lưng rồi quấn theo mũi tên.
+- **Điệu bộ:** nhảy chân sáo, hay chỉ trỏ. "Đồ bốn mắt!", "Anh hai!"
+- **Trang phục vui:** áo in hình Remi, dáng thắng ôm gối Remi.
+
+### Minh — Wisdom, số 10
+Khung **Gọn**, gầy, cao vừa, nam. Màu `#2f6b52` / `#b8c0c8` (xám bạc) / `#e0343c` (huy hiệu) / tóc nâu đen gọn `#2a2624`.
+- 🔑 **Kính gọng bạc** lóe sáng · **máy tính bảng** nổi trên tay trái · **huy hiệu con mắt hồng tâm đỏ, số 10** to trên ngực áo
+- **Đồ:** áo khoác dài lục đậm 〰, túi đeo chéo đựng máy đo và súng.
+- **Điệu bộ:** đẩy gọng kính, mặt thản nhiên hơi cười, không bao giờ chạy hết sức. "Trừ lương.", "Lợi ích bản thân."
+- **Thua trận:** say xe, nằm bẹp ôm túi.
+
+---
+
 # PHẦN C — TRÁNH NHẦM NHAU
 | Cặp dễ lẫn | Phân biệt bằng |
 |---|---|
@@ -467,6 +502,10 @@ Khung **Vạm vỡ**, nữ. Màu `#c83c50` / `#f2ead8` (ngà) / `#2a2226` (ô đ
 | Regina, Valerius (kỵ sĩ) | Giáo cờ đỏ, giáp caro ngà đen · khiên to xanh |
 | Helsa, Kurena (đỏ, dùng vũ khí dài) | Mũ nghiêng, súng bạc, áo đỏ rượu · áo đỏ tươi, giáo xích |
 | Gorm, Galo dạng thú | Bụng tròn tím, đuôi có miệng · gù, vuốt, xanh axit |
+| Khan, Kurena, Dracula, Borg | Tóc lửa dựng, đại kiếm xích, áo đen · giáo xích, áo đỏ · xem dáng và vũ khí |
+| Lan, Bạch Diệp, Aurum | Người nhỏ, bùa giấy, gương tròn · xem đồ nghề bay quanh người |
+| Yuki, Elara (cung), Boran (băng) | Mũ tai gấu, áo phao trắng · cung thủ sao băng · hai rìu |
+| Minh, Sniper, Zero | Kính bạc, áo lục đậm, máy tính bảng · áo lá rêu · áo khoác xám |
 | Gideon, Harika | Trọc, mũi kiếm vàng · tóc trắng, đao đầu vuông |
 | Alice, Mirage, Luca, Dahlia (ảo thuật) | Mũ chóp tím · mặt gương · vest hồng · váy hoa đen |
 | Raven, Sniper, Zero | Mũ rộng và quạ · áo lá rêu · áo khoác xám, súng ngắn |
@@ -481,4 +520,4 @@ Màu chủ gần nhau thì **dáng** phải khác hẳn. Khi hai tướng cùng 
 2. **Valerius** và **Elara**, đánh trọn một hiệp. Dừng lại xem phong cách.
 3. Bốn tướng còn lại của đợt 1. T-Zero là thử nghiệm đầu tiên cho thân không phải người.
 4. Đợt 2 tới 7, mỗi đợt xem lại bằng bảng nhầm lẫn ở phần C.
-5. Đợt 9, 10, 11, rồi **đợt 8 sau cùng** vì mỗi người có tới hai hình.
+5. Đợt 9, 10, 11, 12, rồi **đợt 8 sau cùng** vì mỗi người có tới hai hình.

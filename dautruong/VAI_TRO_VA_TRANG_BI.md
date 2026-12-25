@@ -18,7 +18,7 @@
 | 🔥 **Pháp Sư Cấu Rỉa** | Bào máu từ xa bằng nhiều chiêu nhỏ, để lại vùng và vệt cháy | Bị áp sát nhanh, hồi máu nhiều | SMPT, tăng tốc chiêu |
 
 ### Khung chỉ số *(cấp 1, mức tăng mỗi cấp)*
-Tướng mới phải nằm trong khung này. 60 tướng hiện có giữ số riêng ở từng file đợt.
+Tướng mới phải nằm trong khung này. 64 tướng hiện có giữ số riêng ở từng file đợt.
 
 | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm |
 |---|---|---|---|---|---|---|---|
@@ -48,14 +48,14 @@ Tướng mới phải nằm trong khung này. 60 tướng hiện có giữ số 
 | 💚 SP Buff | Mỗi đòn, ít | 15–25% |
 
 **Luật:**
-1. Đòn Phép cộng **thêm** vào đánh thường. Phần SMVL gốc vẫn là vật lý, phần Đòn Phép giảm theo kháng phép.
+1. Đòn Phép cộng **thêm** vào đánh thường. Phần SMVL gốc vẫn là vật lý *(trừ Alice, Lan, Yuki: cả đòn là phép)*, phần Đòn Phép giảm theo kháng phép.
 2. Đòn Phép **không chí mạng**, trừ Dr. Vector và đòn đầu sau Nhào Lộn của Helsa.
 3. Một lần đánh thường chỉ kèm 1 Đòn Phép lên mỗi mục tiêu, dù bắn ra nhiều viên.
 4. Đòn Phép hưởng xuyên phép và hút máu phép. Nó **không** tính là chiêu, nên không kích các món ghi "chiêu trúng".
 5. Ảo ảnh, lính, ụ, robot không có Đòn Phép.
 6. "Đòn kế" giữ được 4s; dùng thêm chiêu thì không cộng dồn.
 
-### Bảng Đòn Phép của 28 tướng
+### Bảng Đòn Phép của 30 tướng
 | Tướng | Mỗi đòn thường | Khi đạt điều kiện |
 |---|---|---|
 | **Mira** | 10 +2/cấp +22% SMPT | Đòn thứ 3 tách 4 tia: thêm 20 +4/cấp +25% SMPT |
@@ -63,6 +63,7 @@ Tướng mới phải nằm trong khung này. 60 tướng hiện có giữ số 
 | **Seren** | 12 +2/cấp +28% SMPT | Địch đang bị ngưng thời: ×1.5 |
 | **Aurelia** | 8 +1.5/cấp +15% SMPT | Súng gần nhất bắn theo: thêm 25 +5/cấp +20% SMPT |
 | **Helsa** | 8 +1/cấp +15% SMPT, cộng 2% máu đã mất của mục tiêu (+0.8% mỗi 100 SMPT) | Đòn đầu sau Nhào Lộn: ×1.5 |
+| **Yuki** | 8 +1.2/cấp +18% SMPT | Mỗi Tên Băng trên địch: cả đòn đau hơn 5%, tối đa 25% |
 | **Luca** | 10 +2/cấp +18% SMPT | Đang đứng trong Sân Khấu: ×1.4 |
 | **Death** | 12 +2/cấp +20% SMPT | Trúng bằng lưỡi liềm: ×1.3 |
 | **Dracula** | 10 +2/cấp +20% SMPT | Địch đang bị bám: ×1.3 |
@@ -83,6 +84,7 @@ Tướng mới phải nằm trong khung này. 60 tướng hiện có giữ số 
 | **July** | 6 +1/cấp +12% SMPT | Địch đứng trong bụi Lối Mòn: ×2 |
 | **Aurum** | 5 +1/cấp +10% SMPT | Bình pha *(giữ như cũ)* thay cho Đòn Phép ở đòn đó |
 | **Olivia** | 25% SMPT *(giữ như cũ)* | Mỗi 3 đòn hồi 1.5% máu |
+| **Lan** | 5 +1/cấp +12% SMPT | — |
 | **Aria** | 4 +1/cấp +8% SMPT | Oktava đang sát địch: ×1.5 |
 | **Justus** | 6 +1/cấp +12% SMPT | Địch đứng trong S4: ×1.5 |
 | **Lyra** | 6 +1/cấp +12% SMPT | Địch có 2 tầng Thủy Triều: ×1.5 |
@@ -91,16 +93,16 @@ Tướng mới phải nằm trong khung này. 60 tướng hiện có giữ số 
 
 ---
 
-## 3. Xếp 60 tướng
+## 3. Xếp 64 tướng
 | Vai trò | Số | Tướng |
 |---|---|---|
-| 🏹 **Xạ Thủ VL** | 7 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper |
-| 🔮 **Xạ Thủ PT** | 5 | Mira, **Dr. Vector**, **Seren**, Aurelia, Helsa |
-| ⚔ **Đấu Sĩ VL** | 13 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic |
+| 🏹 **Xạ Thủ VL** | 8 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh |
+| 🔮 **Xạ Thủ PT** | 6 | Mira, **Dr. Vector**, **Seren**, Aurelia, Helsa, Yuki |
+| ⚔ **Đấu Sĩ VL** | 14 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic, Khan |
 | 🩸 **Đấu Sĩ PT** | 5 | Luca, **Death**, **Dracula**, **Galo**, Gorm |
 | 🗡 **Sát Thủ VL** | 6 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh |
 | 🌘 **Sát Thủ PT** | 4 | Alice, Mirage, Dahlia, Thanh Phong |
-| 💚 **SP Buff** | 5 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)* |
+| 💚 **SP Buff** | 6 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan |
 | 🛡 **SP Tank** | 5 | Valerius, Gideon, Ariston, Ratok, Regina |
 | 💥 **Pháp Sư Dồn Dame** | 5 | Bạch Diệp, Dr. Caelus, Joker, Mochi, Rannata |
 | 🔥 **Pháp Sư Cấu Rỉa** | 5 | Ignatius, Roxie, Tesla, July, Aurum |
@@ -119,7 +121,7 @@ Tướng mới phải nằm trong khung này. 60 tướng hiện có giữ số 
 | Roxie | Nhánh Cyborg thành **Đấu Sĩ PT** |
 | Victoria | Lên Cờ Lệnh thành tướng dồn lính, lên chí mạng thành **Xạ Thủ VL** ở thế Lục |
 
-**Chỗ còn mỏng:** Đấu Sĩ VL có 13 người, trong khi Sát Thủ PT chỉ có 4 và các vai trò còn lại có 5–7. Tướng mới nên ưu tiên Sát Thủ PT.
+**Chỗ còn mỏng:** Đấu Sĩ VL có 14 người, trong khi Sát Thủ PT chỉ có 4 và các vai trò còn lại có 5–8. Tướng mới nên ưu tiên Sát Thủ PT.
 
 ---
 
@@ -271,6 +273,10 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 - **Gideon, Clint:** không tự hưởng tốc đánh, nhưng đổi được thành sát thương. Bỏ Súng Bão, ưu tiên SMVL trước.
 - **Raven:** Vô Cực Cung → Tên Xuyên Tâm → Cung Diệt Khổng Lồ → Lưỡi Hái Tàn Cuộc, hợp cả hai súng. Đi Nhánh Trường thì đổi Lưỡi Hái Tàn Cuộc lấy Súng Bão.
 - **Sniper:** đánh thường chậm; thay Súng Bão bằng Cung Diệt Khổng Lồ hoặc Lưỡi Hái Tàn Cuộc.
+- **Khan:** Huyết Kiếm trước, vì Viêm Hình tự đốt máu; Áo Choàng Tinh Linh nếu địch nhiều phép.
+- **Lan:** Trâm Sao vô dụng vì không có mana. Sách Vạn Trang cho +1 lá bùa. Ưu tiên tăng tốc chiêu để bùa hồi nhanh.
+- **Minh:** đã có 50% chí mạng, nên chỉ mua tối đa **hai** món chí mạng (Vô Cực Cung, Tên Xuyên Tâm), rồi Súng Bão và Cung Diệt Khổng Lồ.
+- **Yuki:** Kính Nguyệt thay Cung Tinh Tú nếu đi Nhánh Mưa tên.
 - **Helsa:** đi Nhánh Bóng đêm thì đổi Kính Nguyệt lấy Dao Nguyệt Thực.
 - **Gorm:** Giáp Phù Văn trước, rồi Huyết Thư; món 4 là Trái Tim Núi thay Quyền Trượng nếu địch ít kháng phép.
 - **Regina:** Võ Đài mua Dây Đồng Tâm sớm; Solo ưu tiên Áo Choàng Tinh Linh vì hồi máu và khiên nhiều.

@@ -205,7 +205,10 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Phản đòn, đỡ đúng lúc | Florian, Kazuki, Luca, Batter |
 | Triệu hồi, đồng hành | Roxie, Aria, Victoria, July |
 | Đặt công trình, trận địa | Percy, Tesla, Aurelia, Rannata |
-| Ghép nguyên tố, ghép chiêu | Aurum, Ryoma |
+| Ghép nguyên tố, ghép chiêu | Aurum, Ryoma, Lan |
+| Thanh nộ rồi mất kiểm soát, bị xích một chỗ | Khan |
+| Học thói quen địch, bẫy vô hình | Minh |
+| Găm tên cộng dồn, tụ chiêu rồi suy yếu | Yuki |
 | Dừng, tua thời gian | Seren, Dr. Caelus |
 | Hút máu, bám người | Dracula |
 | Đập tường là chính | Harika, Batter |
@@ -221,7 +224,7 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 ## 6.2. Màu và dáng
 - Màu dày nhất: **lam và vàng**. Màu còn thưa: **lam ngọc, lục, hồng**. Ưu tiên màu thưa nếu truyện không quy định.
 - Tô đen toàn thân ở cỡ 100 điểm ảnh, phải nhận ra ngay. Trùng dáng thì đổi **vũ khí hoặc đầu** trước.
-- So với bảng nhầm lẫn ở phần C của `TAO_HINH_60_TUONG.md`.
+- So với bảng nhầm lẫn ở phần C của `TAO_HINH_TUONG.md`.
 
 ---
 
@@ -229,8 +232,8 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 1. **Bạn** gửi phiếu.
 2. **Người thiết kế** trả về **bản tóm 6 dòng**: vai trò, câu mục đích, 4 chiêu, điểm yếu. Chưa có số.
 3. **Bạn** duyệt: đúng nhân vật chưa?
-4. Làm hồ sơ đầy đủ theo Phần 5, vào file đợt đang trống chỗ. `DOT_11.md` còn 3 chỗ.
-5. Cập nhật: `VAI_TRO_VA_TRANG_BI.md` (xếp vai, Đòn Phép, đồ ngoại lệ), `TAO_HINH_60_TUONG.md`, `AI_CHIEN_DAU.md` nếu có tình huống mới, danh sách tướng.
+4. Làm hồ sơ đầy đủ theo Phần 5, vào file đợt đang trống chỗ. `DOT_11.md` còn 3 chỗ, `DOT_12.md` (tướng từ truyện) còn 2 chỗ.
+5. Cập nhật: `VAI_TRO_VA_TRANG_BI.md` (xếp vai, Đòn Phép, đồ ngoại lệ), `TAO_HINH_TUONG.md`, `AI_CHIEN_DAU.md` nếu có tình huống mới, danh sách tướng.
 6. Khi game chạy được: đấu thử với 6 tướng mẫu, tỉ lệ thắng chung nên trong 45–55%.
 
 **Bảng kiểm trước khi chốt**

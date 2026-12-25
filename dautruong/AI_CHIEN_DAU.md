@@ -1,7 +1,7 @@
 # AUTO BATTLE — HƯỚNG DẪN AI ĐÁNH KHÔNG NGU
 
 > Tài liệu ý tưởng, **không có code**. Đọc cùng `THIET_KE_TONG.md`. Phối hợp hai người trong Võ Đài: `AI_VO_DAI.md`.
-> Mục 1–8 là luật chung cho mọi tướng. Mục 9 là sổ tay của 6 tướng đợt 1. Các đợt sau (`DOT_2.md` … `DOT_11.md`) ghi sổ tay ngay dưới từng tướng, gồm 2 phần:
+> Mục 1–8 là luật chung cho mọi tướng. Mục 9 là sổ tay của 6 tướng đợt 1. Các đợt sau (`DOT_2.md` … `DOT_12.md`) ghi sổ tay ngay dưới từng tướng, gồm 2 phần:
 > - **🤖 Tự chơi:** AI cầm tướng này đánh thế nào.
 > - **👁 Gặp tướng này:** AI ở phía đối diện phải làm gì.
 
@@ -70,6 +70,12 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Địch đang hóa kén** | Giáp Sinh Mệnh | 2s: ngừng đánh, chờ chiêu hồi, đặt bẫy và vùng quanh kén, tụ chiêu nổ đúng lúc kén vỡ. Mình dưới 25% máu và hết chiêu thì lùi xa |
 | **Địch vừa vỡ Huyết Giáp** | Huyết Giáp | Lùi 2.5s cho khiên tan rồi vào kết thúc; đừng đứng gần cho địch hút máu |
 | **Mình vừa thoát chết nhờ trang bị** | — | Huyết Giáp: đủ sát thương thì đánh trả, không thì rút. Giáp Sinh Mệnh: sống lại là lướt ra hoặc bật khiên trước, rồi mới đánh |
+| **Địch mất kiểm soát** | Khan 100 Nộ | Lùi và thả diều 4s. Đây là lúc tốt nhất để khống chế, đẩy xuống vực |
+| **Địch bị xích một chỗ** | Khan Viêm Hình | Ra ngoài 6 đv quanh đại kiếm, để máu nó tự cháy. Quá 10s thì tuyệt đối không ở trong 4 đv |
+| **Địch hết đạn dược riêng** | Lan hết bùa, Minh hết lượt lướt | Vào ngay; nhìn số lá và số lượt hiện trên người |
+| **Bẫy vô hình** | Minh S2 | Đi lại trên đường đã an toàn, tránh cột và lối hẹp. Thấy nháy đỏ thì lướt ra trong 0.5s |
+| **Đòn bắn vào chỗ sắp tới** | Minh S4 | Đổi hướng mỗi 0.5–0.8s, thỉnh thoảng khựng lại |
+| **Địch tụ chiêu rồi suy yếu** | Yuki S4 | Choáng hoặc đẩy lúc tụ. Không kịp thì bước ngang, rồi áp sát ngay sau phát bắn |
 | **Bị khiêu khích** | Regina S3 | Chạy ra quá 6 đv; tầm xa thì vừa lùi vừa bắn. Không đứng yên đổi đòn |
 | **Sắp bị nuốt** | Gorm S3 | Thấy há miệng thì bước ngang, ngừng bắn đạn. Đã bị nuốt: chuẩn bị Tốc Biến hoặc Neo Trọng Lực cho lúc bị phun |
 | **Đang mang dấu cộng dồn** | Helsa S1 | Lùi và thủ 5s; dùng khiên trong lúc này, không đổi đòn |
@@ -99,7 +105,7 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | Dưới 25% máu | Chuyển sang chiêu chắc trúng. Không đuổi vào góc có bẫy |
 
 ## 4. Đọc bài của địch
-- **Chỉ biết thứ nhìn thấy:** AI thấy địch dùng chiêu thì tự bấm giờ hồi trong đầu, sai số ±10%. AI không được đọc hồi chiêu, mana hay lệnh của địch.
+- **Chỉ biết thứ nhìn thấy:** AI thấy địch dùng chiêu thì tự bấm giờ hồi trong đầu, sai số ±10%. AI không được đọc hồi chiêu, mana hay lệnh của địch. Ngoại lệ duy nhất: Minh từ mốc 50% Dữ Liệu.
 - **Bảng nguy hiểm:** mỗi tướng địch có 1–2 chiêu "phải sợ" (ghi ở phần 👁). Chiêu đó **chưa dùng** thì AI giữ chiêu né; **vừa dùng** thì AI mạnh dạn.
 - **Nhớ thói quen trong trận:** ghi 3 lần gần nhất. Địch lướt sang trái cả 3 lần thì ngắm lệch trái. Địch luôn mở khiên khi thấy tôi tụ chiêu thì tụ giả rồi hủy.
 - **So sức mỗi 1s:** tính "tôi cần bao lâu để giết nó" và "nó cần bao lâu để giết tôi", có kể chiêu sẵn sàng. Lợi hơn 20% thì đánh; thua hơn 20% thì kéo dài, chờ hồi chiêu.
