@@ -33,21 +33,22 @@
 ### Viêm Hình: song dao lửa *(tối đa 15s)*
 - +15/22/30% SMVL và tốc đánh, +15/25/35 giáp và kháng phép, +10% tốc chạy. Mọi đòn đều gây Cháy.
 - Mất **2.5% máu tối đa mỗi giây**. Còn dưới 10% máu thì tự trở lại dạng thường, nên không tự chết vì nó.
-- **Xích Thẩm Phán:** Khan bị nối với đại kiếm. Đi quá **6 đv** thì xích kéo lại tâm. Thanh Nộ bị khóa, không Mất Kiểm Soát. Hết dạng: còn 30 Nộ.
+- **Xích Thẩm Phán trói chính Khan**, không trói địch. Khan bị nối với đại kiếm, đi quá **6 đv** thì bị xích kéo lại tâm. Thanh Nộ bị khóa, không Mất Kiểm Soát. Hết dạng: còn 30 Nộ.
+- **Cái giá:** trở về dạng thường **bằng bất kỳ cách nào** (hết giờ, còn dưới 10% máu, dùng Ràng Buộc) thì Khan bị **Suy Yếu 5s**.
 
 | Ô | Hồi | Tác dụng |
 |---|---|---|
 | S1 | 6→4.5 | **Phi Dao:** hai dao bay hai vòng cung, gặp nhau ở 5 đv. Mỗi dao 40→110 +40% SMVL; điểm gặp nổ 1.5 đv: 60→160 +50% SMVL, choáng 0.6s. Dao về tay sau 1.2s; trong lúc đó Khan **đấm tay không**: tầm 1.5, −20% sát thương |
 | S2 | 8→6 | **Hỏa Bộ:** lướt 2.5 đv, +25% tốc chạy 3s. 3 đòn kế xoay tròn 2.2 đv, +15→35% sát thương, hút máu 15% |
 | S3 | 9→7 | **Liên Thích:** đâm tới 3 đv: 50→130 +45% SMVL. Trúng thì dùng lại được trong 2s, tối đa **2/2/3/3/4** lần, mỗi lần sau 80% sát thương |
-| S4 | một lần | **Thẩm Phán – Ràng Buộc:** chỉ mở khi đã ở Viêm Hình **đủ 10s**. Lao vào địch trong 4 đv, loạn trảm 1.2s: 250/375/500 +110% SMVL. Xích quấn địch **kéo về đại kiếm**, choáng 1s rồi Suy Yếu 5s. Viêm Hình kết thúc |
+| S4 | một lần | **Thẩm Phán – Ràng Buộc:** chỉ mở khi đã ở Viêm Hình **đủ 10s**. Lao vào địch trong 4 đv, loạn trảm 1.2s, địch bị giữ chân trong lúc đó: 325/475/625 +130% SMVL. Chém xong, xích siết lại **kéo Khan về đại kiếm**: Viêm Hình kết thúc, Khan bị **choáng 1s** và Suy Yếu 5s. Lúc bị kéo Khan không thể bị đẩy |
 
 | Cấp | Nhánh 1 *(Kiềm Chế)* | Nhánh 2 *(Bùng Nổ)* | Nhánh 3 *(Xiềng Xích)* |
 |---|---|---|---|
 | **3** | **Hít Sâu:** S3 trúng địch giảm 15 Nộ, hồi 4% máu | **Dễ Nổi Giận:** mỗi hiệp bắt đầu với 30 Nộ | **Xích Dài:** tầm đánh dạng thường +0.4 |
 | **6** | **Giữ Lửa:** từ 50 tới 80 Nộ giảm 8% sát thương nhận | **Hỏa Ngục:** Cháy cộng dồn 2 tầng | **Móc Xích:** nhát dọc Hỏa Trảm kéo địch lại 1.5 đv |
 | **9** | **Vì Gia Đình:** đồng minh trong 5 đv dưới 35% máu thì Khan +15% sát thương và tốc chạy. Solo: tính khi chính Khan dưới 35% | **Cuồng Nộ:** Mất Kiểm Soát hút máu 15% | **Xích Níu:** đang ở Viêm Hình mà rớt vực thì xích kéo lên 1 lần, mất 20% máu, hết Viêm Hình |
-| **12** | **Tỉnh Táo:** không bao giờ Mất Kiểm Soát, Nộ dừng ở 95; thưởng của Nộ còn 80% | **Lửa Thật:** Viêm Hình không giới hạn 15s, mất 3.5% máu mỗi giây | **Thẩm Phán Kép:** Ràng Buộc mở sau 7s, kéo cả địch thứ hai trong 3 đv |
+| **12** | **Tỉnh Táo:** không bao giờ Mất Kiểm Soát, Nộ dừng ở 95; thưởng của Nộ còn 80% | **Lửa Thật:** Viêm Hình không giới hạn 15s, mất 3.5% máu mỗi giây | **Thẩm Phán Kép:** Ràng Buộc mở sau 7s, chém cả địch thứ hai trong 3 đv; Khan bị choáng còn 0.5s |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
@@ -57,18 +58,18 @@
 | S3 | Hạ vai | Vệt gió / bóng lửa để lại phía sau | Địch bị cuốn vào vòng kiếm |
 | S4 | Quỳ một gối, cắm kiếm | Xích bung khỏi chuôi quấn tay, băng trắng cháy rụi | Hai dao lửa hiện trong tay |
 | S1 Viêm Hình | Bắt chéo tay | Hai vòng cung lửa | Nổ hình hoa; Khan nắm tay không thủ thế |
-| Ràng Buộc | Im lặng 0.1s: "Không." | Hơn mười vệt chém chồng nhau | Xích siết, giật địch bay về đại kiếm, khựng cực mạnh |
+| Ràng Buộc | Im lặng 0.1s: "Không." | Hơn mười vệt chém chồng nhau | Khựng cực mạnh ở nhát cuối; xích siết cổ tay, giật Khan bay ngược về đại kiếm, lửa tắt, quỳ thở dốc |
 
 **🤖 Tự chơi**
 - **Giữ Nộ ở 50–90** là lúc mạnh nhất. Từ 85 Nộ mà chiêu còn đủ thì xả chiêu ngay trước khi chạm 100.
 - Chuỗi: S3 vào → S1 → đánh thường tới 50 Nộ → S2 Hỏa → S1 Hỏa. Cố ý để tới 100 khi chiêu đã hồi hết lượt và địch cận chiến đang dưới 40% máu.
-- **S4:** khi trên 55% máu, địch trong 5 đv, cắm kiếm **giữa sân**. Viêm Hình: S1 khi địch cách 4–5 đv, S3 bám đuổi, S2 để hồi máu. Đủ 10s thì Ràng Buộc ngay khi địch trong 4 đv.
+- **S4:** khi trên 55% máu, địch trong 5 đv, cắm kiếm **giữa sân**. Viêm Hình: S1 khi địch cách 4–5 đv, S3 bám đuổi, S2 để hồi máu. Đủ 10s thì Ràng Buộc khi **đủ giết**, hoặc khi địch đã hết chiêu mạnh. Không đủ giết và địch còn chiêu: đánh tiếp tới gần hết giờ. Nên chém lúc cách đại kiếm 4–6 đv, để bị kéo về là thoát khỏi tầm địch. Đang Suy Yếu: lùi, giữ S3 để thủ.
 - **Cấm:** S4 khi dưới 35% máu, trừ khi đủ giết; cắm kiếm cách mép vực dưới 7 đv nếu còn chỗ khác; ném dao khi địch cận chiến đang sát người.
 
-**🤝 Võ Đài** — Vai Mở. Cứu bằng Hỏa Ảnh hút địch khỏi bạn. Bạn của Khan không trông vào Khan lúc 100 Nộ.
-**👁 Gặp Khan** — Nhìn màu xích. Gần 100: **lùi và thả diều 4s**, lúc đó Khan không né, không dùng chiêu, rất dễ bị khống chế và đẩy. Viêm Hình: ra ngoài **6 đv quanh đại kiếm** và để Khan tự cháy; phải quay lại thì tránh lúc đã đủ 10s. Dao vừa ném: áp vào.
+**🤝 Võ Đài** — Vai Mở. Cứu bằng Hỏa Ảnh hút địch khỏi bạn. Khan vừa hết Viêm Hình: bạn phải **che cho Khan 5s**. Bạn của Khan không trông vào Khan lúc 100 Nộ.
+**👁 Gặp Khan** — Nhìn màu xích. Gần 100: **lùi và thả diều 4s**, lúc đó Khan không né, không dùng chiêu, rất dễ bị khống chế và đẩy. Viêm Hình: ra ngoài **6 đv quanh đại kiếm** và để Khan tự cháy; phải quay lại thì tránh lúc đã đủ 10s. **Khan vừa về dạng thường là lúc phản công:** Suy Yếu 5s, sau Ràng Buộc còn choáng 1s ngay tại đại kiếm, nên đứng gần kiếm mà chờ. Dao vừa ném: áp vào.
 
-**Tạo hình** — xem `TAO_HINH_TUONG.md`. **Bản gốc** — Giữ đủ: thanh Nộ, hai mốc, 4 chiêu, Viêm Hình. **Tự bù:** mọi con số, tên Liên Thích, 12 nhánh, giới hạn 15s. **Tự hiểu:** ở Ràng Buộc, người bị kéo, choáng và suy yếu là **địch**.
+**Tạo hình** — xem `TAO_HINH_TUONG.md`. **Bản gốc** — Giữ đủ: thanh Nộ, hai mốc, 4 chiêu, Viêm Hình. **Tự bù:** mọi con số, tên Liên Thích, 12 nhánh, giới hạn 15s. Xích trói và kéo **Khan**; Khan suy yếu khi trở về dạng thường. Tự bù thêm: địch bị giữ chân trong 1.2s loạn trảm.
 
 ---
 
