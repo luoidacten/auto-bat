@@ -32,7 +32,7 @@ Cả ba dùng **chung** tướng, chỉ số, trang bị và sàn đấu. Làm �
 
 ## 3. Chỉ số
 
-> 10 vai trò, khung chỉ số từng vai trò, **Đòn Phép** (đánh thường kèm sát thương phép) và xếp vai cho 66 tướng: `VAI_TRO_VA_TRANG_BI.md`.
+> 10 vai trò và 1 vai trò đặc biệt, khung chỉ số từng vai trò, **Đòn Phép** (đánh thường kèm sát thương phép) và xếp vai cho 66 tướng: `VAI_TRO_VA_TRANG_BI.md`.
 
 | Chỉ số | Tác dụng |
 |---|---|

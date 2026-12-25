@@ -3,13 +3,14 @@
 > Tài liệu ý tưởng, **không có code**. Bổ sung cho `THIET_KE_TONG.md` mục 3 (chỉ số) và mục 7 (trang bị). 22 món thường, 8 món kích hoạt và 5 giày ở `THIET_KE_TONG.md` vẫn dùng cùng lúc.
 > Mọi con số là khởi điểm, chưa đấu thử. VL = vật lý, PT = phép thuật. SMVL / SMPT = sức mạnh vật lý / phép.
 
-## 1. Mười vai trò
+## 1. Mười vai trò, thêm một vai trò đặc biệt
 | Vai trò | Thắng bằng cách | Yếu trước | Chỉ số cần |
 |---|---|---|---|
 | 🏹 **Xạ Thủ VL** | Đứng xa, đánh thường liên tục, chí mạng | Bị áp sát, nhiều giáp | SMVL, chí mạng, tốc đánh |
 | 🔮 **Xạ Thủ PT** | Đánh thường nhanh, mỗi phát kèm Đòn Phép | Bị áp sát, nhiều kháng phép | SMPT, tốc đánh |
 | ⚔ **Đấu Sĩ VL** | Đánh lâu ở cự ly gần, vừa đau vừa lì | Bị thả diều | SMVL, máu, hút máu |
 | 🩸 **Đấu Sĩ PT** | Đánh lâu, gây phép và hồi lại | Giảm hồi máu, thả diều | SMPT, máu, hút máu phép |
+| ⚜ **Đấu Sĩ Hỗn Hợp** *(đặc biệt)* | Đổi qua lại giữa vật lý và phép, đánh vào thứ địch chống kém | Mềm ở vài dạng, địch chống đủ cả hai loại | SMVL và SMPT đều được, máu, tăng tốc chiêu |
 | 🗡 **Sát Thủ VL** | Vào nhanh, xả một chuỗi, rút ra | Khống chế, nhiều giáp | SMVL, xuyên giáp |
 | 🌘 **Sát Thủ PT** | Đánh lừa, xả chuỗi chiêu rồi chốt bằng Đòn Phép | Khống chế, nhiều kháng phép | SMPT, xuyên phép |
 | 💚 **SP Buff** | Hồi máu và khiên **rất lớn**, tăng sức; đổi lại máu gốc thấp nhất. Solo thì buff chính mình và vật triệu hồi | Dồn sát thương, giảm hồi máu, phá khiên | Tăng tốc chiêu, SMPT, một ít máu |
@@ -26,6 +27,7 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 | Xạ Thủ PT | 1350–1400 +155–160 | 50–54 +2.6–2.9 | 24–25 +3.6 | 30–31 +1.5 | 0.64–0.68 +2.5% | 3.3–3.45 | 5.5–6.5 |
 | Đấu Sĩ VL | 1450–1650 +165–180 | 56–70 +3.1–3.9 | 29–33 +3.9 | 31–32 +1.8 | 0.55–0.80 +2.5% | 3.3–3.65 | 1.4–2.4 |
 | Đấu Sĩ PT | 1480–1550 +168–170 | 52–56 +2.8–3.0 | 28–31 +3.8 | 31–32 +1.8 | 0.65–0.72 +2.5% | 3.4–3.6 | 1.5–2.2 |
+| Đấu Sĩ Hỗn Hợp | 1500–1550 +170–175 | 60–64 +3.5 | 29–31 +3.9 | 31–32 +1.8 | 0.65–0.70 +2.5% | 3.4–3.5 | 1.5–7 *(theo vũ khí)* |
 | Sát Thủ VL | 1450–1500 +165–170 | 58–64 +3.2–3.6 | 28–30 +3.6 | 30–31 +1.6 | 0.68–0.78 +2.8% | 3.55–3.7 | 1.3–2.3 |
 | Sát Thủ PT | 1380–1420 +160 | 52–54 +2.8–2.9 | 24–26 +3.6 | 30–31 +1.6 | 0.65–0.72 +2% | 3.45–3.5 | 4.8–5.5 |
 | SP Buff | 1180–1400 +134–152 *(thấp nhất game, bù bằng hồi và khiên lớn)* | 50–56 +2.6–3.0 | 24–31 +3.8 | 30–34 +1.8 | 0.63–0.65 +1.5% | 3.35 | 5–5.5 |
@@ -36,7 +38,7 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 ---
 
 ## 2. Đòn Phép: đánh thường kèm sát thương phép
-**Mọi tướng PT đều có Đòn Phép trong nội tại.** Mỗi vai trò nhận theo một kiểu, nhiều hay ít khác nhau.
+**Mọi tướng PT đều có Đòn Phép trong nội tại** *(Antony thì không: vũ khí phép của Antony biến cả đòn đánh thành phép)*. Mỗi vai trò nhận theo một kiểu, nhiều hay ít khác nhau.
 
 | Vai trò | Kiểu | Phần của đánh thường trong tổng sát thương *(mục tiêu)* |
 |---|---|---|
@@ -48,7 +50,7 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 | 💚 SP Buff | Mỗi đòn, ít | 15–25% |
 
 **Luật:**
-1. Đòn Phép cộng **thêm** vào đánh thường. Phần SMVL gốc vẫn là vật lý *(trừ Alice, Lan, Yuki: cả đòn là phép)*, phần Đòn Phép giảm theo kháng phép.
+1. Đòn Phép cộng **thêm** vào đánh thường. Phần SMVL gốc vẫn là vật lý *(trừ Alice, Lan, Yuki, và Antony khi cầm Cung, Thương, Dao Găm: cả đòn là phép)*, phần Đòn Phép giảm theo kháng phép.
 2. Đòn Phép **không chí mạng**, trừ Dr. Vector và đòn đầu sau Nhào Lộn của Helsa.
 3. Một lần đánh thường chỉ kèm 1 Đòn Phép lên mỗi mục tiêu, dù bắn ra nhiều viên.
 4. Đòn Phép hưởng xuyên phép và hút máu phép. Nó **không** tính là chiêu, nên không kích các món ghi "chiêu trúng".
@@ -99,8 +101,9 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 |---|---|---|
 | 🏹 **Xạ Thủ VL** | 8 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh |
 | 🔮 **Xạ Thủ PT** | 6 | Mira, **Dr. Vector**, **Seren**, Aurelia, Helsa, Yuki |
-| ⚔ **Đấu Sĩ VL** | 15 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic, Khan, Antony |
+| ⚔ **Đấu Sĩ VL** | 14 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic, Khan |
 | 🩸 **Đấu Sĩ PT** | 6 | Luca, **Death**, **Dracula**, **Galo**, Gorm, Cassia |
+| ⚜ **Đấu Sĩ Hỗn Hợp** | 1 | Antony |
 | 🗡 **Sát Thủ VL** | 6 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh |
 | 🌘 **Sát Thủ PT** | 4 | Alice, Mirage, Dahlia, Thanh Phong |
 | 💚 **SP Buff** | 6 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan |
@@ -114,7 +117,7 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 **Lối phụ qua nhánh hoặc trang bị:**
 | Tướng | Lối phụ |
 |---|---|
-| Antony | Đổi SMVL và SMPT qua lại theo vũ khí, nên mang được cả đồ vật lý lẫn đồ phép. Cầm Cung thì mọi sát thương là phép |
+| Antony | Kiếm, Rìu, Khiên là vật lý; Cung, Thương, Dao Găm là phép. Mang được cả đồ vật lý lẫn đồ phép |
 | Tsukiyo | Nhẫn đạo Kỹ Thuật thành **Sát Thủ PT**; chọn nhẫn đạo trước, rồi mới mua đồ. Không có Đòn Phép gốc, nên dùng Kiếm Phù Phép |
 | Lyra | Lên SMPT và xuyên phép thành **Pháp Sư Cấu Rỉa** |
 | Justus | Lên máu và kháng thành **SP Tank** |
@@ -123,7 +126,7 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 | Roxie | Nhánh Cyborg thành **Đấu Sĩ PT** |
 | Victoria | Lên Cờ Lệnh thành tướng dồn lính, lên chí mạng thành **Xạ Thủ VL** ở thế Lục |
 
-**Chỗ còn mỏng:** Đấu Sĩ VL có 15 người, trong khi Sát Thủ PT chỉ có 4 và các vai trò còn lại có 5–8. Tướng mới nên ưu tiên Sát Thủ PT.
+**Chỗ còn mỏng:** Đấu Sĩ VL có 14 người, trong khi Sát Thủ PT chỉ có 4 và các vai trò còn lại có 5–8. Tướng mới nên ưu tiên Sát Thủ PT.
 
 ---
 
@@ -287,6 +290,7 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 | Xạ Thủ PT | Cuồng Nộ | Nanh Hư Vô | Cung Tinh Tú | Mũ Đại Pháp | Kính Nguyệt | Súng Ma Thuật |
 | Đấu Sĩ VL | Thép hoặc Thủy Ngân | Rìu Đồ Tể | Giáp Cuồng Chiến | Huyết Kiếm | Búa Tam Hợp | Rìu Lốc |
 | Đấu Sĩ PT | Thép hoặc Thủy Ngân | Huyết Thư | Ma Vực Chùy | Giáp Phù Văn | Quyền Trượng Hư Không | Đai Tên Lửa |
+| Đấu Sĩ Hỗn Hợp *(Antony)* | Thép hoặc Thủy Ngân | Ma Vực Chùy | Kiếm Song Sinh | Giáp Phù Văn | Giáp Cuồng Chiến | Rìu Lốc |
 | Sát Thủ VL | Thủy Ngân | Dao Găm Bóng Đêm | Vuốt Trăng | Kiếm Song Sinh | Lưỡi Hái Tàn Cuộc | Gươm Tàn Bạo |
 | Sát Thủ PT | Pháp Sư | Kiếm Phù Phép | Dao Nguyệt Thực | Mũ Đại Pháp | Hoa Tử Dạ | Đồng Hồ Cát |
 | SP Buff | Tĩnh Tâm | Chuông Ban Mai | Chén Thánh | Gương Trả Lễ *(Solo)* hoặc Lư Hương Nhiệt Huyết *(Võ Đài)* | Áo Choàng Hộ Giới | Đồng Hồ Ân Huệ |
