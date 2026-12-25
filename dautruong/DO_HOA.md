@@ -1,7 +1,8 @@
 # AUTO BATTLE — HƯỚNG DẪN ĐỒ HỌA
 
 > Tài liệu cho người làm hình, **không có code**. Đã chốt: **web trước, nhân vật 3D tô kiểu truyện tranh, hiệu ứng chiêu 2D, chạy bằng Three.js**.
-> Tạo hình từng tướng: `TAO_HINH_VALERIUS_ELARA.md`. Diễn biến từng chiêu: bảng Hoạt ảnh trong `6_TUONG_MAU.md` và `DOT_2.md` … `DOT_10.md`.
+> **Cách làm chính:** dựng tướng thẳng trong game bằng khối 3D đơn giản, theo `TAO_HINH_57_TUONG.md`. Không cần Tripo hay Blender.
+> `TAO_HINH_VALERIUS_ELARA.md` là bản kỹ hơn cho 2 tướng đầu, kèm lời nhắc nếu muốn tạo ảnh. Diễn biến từng chiêu: bảng Hoạt ảnh trong `6_TUONG_MAU.md` và `DOT_2.md` … `DOT_10.md`.
 > Các mức dung lượng và kích thước là mục tiêu khởi điểm, sẽ chỉnh lại sau khi thử trên điện thoại thật.
 
 ## 1. Năm luật hình
@@ -16,10 +17,10 @@
 |---|---|
 | **Tỉ lệ người** | Khoảng 3,5 đầu. Đầu, bàn tay, vũ khí to hơn thật; chân ngắn, chắc |
 | **Khối** | Mảng lớn, cạnh vát rõ. Không ren, không xích li ti, không họa tiết nhỏ |
-| **Màu bề mặt** | Màu phẳng, chỉ thêm vài nét cọ vẽ tay ở nếp áo và vết xước. Không vẽ sẵn bóng đổ |
+| **Màu bề mặt** | Màu phẳng. Không vẽ sẵn bóng đổ |
 | **Ánh sáng** | 2 tông sáng và tối, ranh giới gọn. Vùng tối ngả tím xanh, **không** ngả đen |
 | **Viền ngoài** | Mực xanh đen `#14121f`, dày khoảng 2–3 điểm ảnh, đều nhau ở mọi tướng |
-| **Nét trong** | Vẽ thẳng lên bề mặt ở mắt, khe giáp, nếp áo lớn |
+| **Nét trong** | Mắt vẽ 2D dán lên đầu; khe giáp và nếp áo làm bằng khe hở giữa các khối |
 | **Viền sáng** | Một vệt sáng mảnh màu chủ ở phía lưng để tách tướng khỏi sàn |
 | **Kim loại** | Vẽ mảng sáng tối như truyện tranh, không phản chiếu như gương |
 | **Mặt** | Mắt to, lông mày đậm, miệng đơn giản. Có 4 mặt: thường, gầm, đau, thắng |
@@ -39,55 +40,52 @@
 **Sàn đầu tiên, Đấu Trường Đá:** đá xám xanh `#5b6472`, khe mạch `#3d4452`, viền tường sáng `#8d97a8`, cờ vải đỏ rượu trầm `#6e3040`, 4 cột đá tròn. Nắng chiều xiên từ góc trên trái.
 
 ## 4. Quy trình làm một tướng
-| Bước | Việc | Công cụ | Xong khi |
-|---|---|---|---|
-| **1. Dáng đen** | Vẽ 3–6 dáng chỉ bằng bóng đen | AI ảnh hoặc Krita | Thu nhỏ 100 điểm ảnh vẫn nhận ra |
-| **2. Ảnh tạo hình** | Một ảnh chính diện, dáng chữ A, nền trơn; thêm ảnh bên và sau | AI ảnh, sửa bằng Krita | Ba góc khớp nhau về đồ và màu |
-| **3. Mẫu 3D** | Đưa ảnh vào, lấy mẫu **không cầm vũ khí** | Meshy hoặc Tripo; VRoid Studio cho tướng kiểu anime | Không thủng, tay chân tách rời thân |
-| **4. Vũ khí** | Làm mẫu riêng: kiếm, khiên, cung | Meshy, Tripo hoặc Blender | Tay cầm nằm đúng gốc mẫu |
-| **5. Dọn mẫu** | Giảm lưới, sửa mặt và tay, gom bề mặt, tô lại màu phẳng | Blender | Đạt mức ở mục 5 |
-| **6. Gắn xương** | Xương người chuẩn | Mixamo, chỉnh thêm trong Blender | Giơ tay, ngồi, xoay hông không rách |
-| **7. Động tác chung** | Lấy bộ ở mục 6 | Mixamo | Chân không trượt sàn |
-| **8. Động tác chiêu** | Làm riêng theo bảng Hoạt ảnh | Blender | Tắt hiệu ứng vẫn đoán được là chiêu nào |
-| **9. Xuất** | Một file `.glb` cho người, một file cho mỗi vũ khí | Blender | Mở được, đúng hướng, đúng cỡ |
-| **10. Kiểm tra** | Xem trong sân thật, cỡ thật | Game | Đạt mục 9 |
+Dựng trực tiếp trong game, không qua công cụ 3D nào khác. Quy tắc ghép khối, 5 khung thân và mặt: phần A của `TAO_HINH_57_TUONG.md`.
 
-**Lưu ý:** mẫu do AI tạo hiếm khi dùng được ngay; bàn tay, mặt và chỗ áo dính vào chân thường phải sửa ở bước 5. Đọc điều khoản từng công cụ trước khi bán game, và lưu lại ảnh gốc cùng ngày tạo.
+| Bước | Việc | Xong khi |
+|---|---|---|
+| **1. Bóng đen** | Khung thân và khối chính, tô toàn đen | Còn 100 điểm ảnh vẫn nhận ra |
+| **2. Ba điểm nhận dạng** | Làm to 3 thứ có dấu 🔑, tô màu | Nhìn một giây biết là ai |
+| **3. Hoàn thiện** | Mặt, viền mực, vệt sáng lưng | Đứng trên sàn không chìm |
+| **4. Đứng, chạy** | Đúng mục Điệu bộ | Chân không trượt |
+| **5. Đánh thường, 4 chiêu** | Theo bảng Hoạt ảnh | Tắt hiệu ứng vẫn phân biệt được chiêu |
+| **6. Hiệu ứng** | Theo mục 7 | Khớp với tầm trong bảng chiêu |
+| **7. Kiểm tra** | Mục 9 | Đạt hết |
 
-## 5. Mức kỹ thuật cho file
+**Khi nào mới cần mẫu 3D ngoài:** chỉ khi dựng xong Valerius và Elara mà thấy khối ghép vẫn quá thô. Lúc đó thay phần thân, còn khớp, động tác và hiệu ứng giữ nguyên.
+
+## 5. Mức kỹ thuật
 | Thứ | Mục tiêu |
 |---|---|
-| Lưới tướng | 8.000–15.000 tam giác, gồm vũ khí |
-| Lưới bản Võ Đài | Khoảng một nửa, vì có tới 8 tướng cùng sân |
-| Ảnh bề mặt | 1 tấm 1024 × 1024 cho người, 512 × 512 cho vũ khí |
-| Xương | Tối đa 60, gồm cả áo choàng và tóc |
-| Dung lượng một tướng | Dưới 3 MB sau khi nén, đã có động tác riêng |
-| Hướng | Gốc ở giữa hai bàn chân, mặt nhìn về phía trước theo trục Z dương |
+| Số khối mỗi tướng | 25–45, tối đa 60, gồm vũ khí |
+| Lưới mỗi tướng | Dưới 8.000 tam giác; bản Võ Đài khoảng một nửa vì có tới 8 tướng |
+| Gộp khối | Các khối cùng một khớp gộp lại thành một để chạy nhẹ |
+| Ảnh | Chỉ 4 khuôn mặt mỗi tướng và bộ nét cọ dùng chung |
+| Hướng | Gốc ở giữa hai bàn chân, mặt nhìn theo trục Z dương |
 | Tốc độ | 60 hình/giây trên máy tính, ít nhất 30 trên điện thoại tầm trung |
 
-**Điểm gắn trên xương:** `tay_phai`, `tay_trai`, `lung`, `nguc`, `dau`, `chan`. Vũ khí và hiệu ứng bám vào đây.
-**Đặt tên:** `valerius.glb`, `valerius_kiem.glb`, `valerius_khien.glb`. Động tác: `dung`, `chay`, `danh_1`, `danh_2`, `s1`, `s2`, `s3`, `s4`, `phu`, `trung_don`, `bay_lui`, `choang`, `hat_tung`, `guc`, `thang`.
-**Mỗi động tác đánh có 3 mốc:** `tung`, `trung`, `thu`. Game dựa vào mốc `trung` để tính sát thương, nên hình và đòn luôn khớp.
+**Tên động tác:** `dung`, `chay`, `danh_1`, `danh_2`, `s1`, `s2`, `s3`, `s4`, `phu`, `trung_don`, `bay_lui`, `choang`, `hat_tung`, `guc`, `thang`.
+**Mỗi động tác đánh có 3 mốc:** `tung`, `trung`, `thu`. Game tính sát thương ở mốc `trung`, nên hình và đòn luôn khớp.
 
 ## 6. Bộ động tác
-| Loại | Động tác | Nguồn | Từ khóa tìm trên Mixamo |
-|---|---|---|---|
-| **Dùng chung** | Trúng đòn, bay lùi, choáng, hất tung, gục | Mixamo | hit reaction, knocked back, dizzy, falling, death |
-| **Chung theo vũ khí** | Đứng, chạy, đánh thường 1 và 2 | Mixamo, chỉnh lại | sword and shield, longbow, great sword, rifle, casting |
-| **Riêng từng tướng** | S1–S4, chiêu phụ, dáng thắng | Blender | — |
+| Loại | Động tác |
+|---|---|
+| **Dùng chung mọi tướng dáng người** | Trúng đòn, bay lùi, choáng, hất tung, gục |
+| **Chung theo vũ khí** | Đứng, chạy, đánh thường: một tay, hai tay nặng, đâm dài, song đao, tay không, cung nỏ, súng ngắn, súng dài, phép |
+| **Riêng từng tướng** | S1–S4, chiêu phụ, dáng thắng, Điệu bộ |
 
-**Biến động tác thường thành động tác truyện tranh:**
+**Để động tác ra chất truyện tranh:**
 - Giữ dáng lấy đà lâu, vung thật nhanh, rồi giữ dáng cuối.
 - Lấy đà phải thấy từ bóng đen: vũ khí tách khỏi người.
-- Khi vung, kéo dài vũ khí hoặc cánh tay 10–20% trong 1–2 hình.
+- Khi vung, kéo dài vũ khí hoặc cánh tay 10–20% trong thoáng chốc.
 - Khựng hình: cả hai tướng dừng, hiệu ứng vẫn chạy.
-- Tướng nặng chuyển trọng tâm trước khi đánh; tướng nhẹ thì bật ngay.
-- Áo choàng, tóc, khăn không làm tay từng khung; cho game tự đung đưa theo chuyển động.
+- Tướng nặng chuyển trọng tâm trước khi đánh; tướng nhẹ bật ngay.
+- Áo choàng, tóc, khăn tự đung đưa theo chuyển động.
 
-**Tướng không dùng được xương người:** T-Zero, Oktava, Galo dạng thú, quạ của Raven, tàu của Rannata, sơn dương của July và cả 6 phù thủy. Nhóm này làm sau, mỗi thứ một bộ xương riêng.
+**Thân không phải người, cần bộ khớp riêng:** T-Zero, Oktava, Galo dạng thú, quạ Oca, tàu của Rannata, sơn dương của July và 6 phù thủy.
 
 ## 7. Hiệu ứng chiêu
-Vẽ bằng nét cọ 2D trong Krita, đặt vào cảnh 3D. Mỗi chiêu ghép từ 5 lớp:
+Nét cọ 2D đặt vào cảnh 3D, vẽ thẳng bằng code. Mỗi chiêu ghép từ 5 lớp:
 
 | Lớp | Là gì | Lưu ý |
 |---|---|---|

@@ -245,7 +245,7 @@ Chọn 1 trong 3 trước **vòng 2, 4, 6, 8**; đổi lại được 1 lần m�
 ## 11. Đồ họa và hoạt ảnh
 
 ### 11.1. Phong cách chung: "Truyện tranh mực và ánh màu"
-- **Đã chốt:** nhân vật và sàn 3D tô kiểu truyện tranh, hiệu ứng chiêu 2D, chạy trên web bằng Three.js. Hướng dẫn làm hình: `DO_HOA.md`. Mẫu tạo hình: `TAO_HINH_VALERIUS_ELARA.md`.
+- **Đã chốt:** nhân vật và sàn 3D tô kiểu truyện tranh, hiệu ứng chiêu 2D, chạy trên web bằng Three.js. Hướng dẫn làm hình: `DO_HOA.md`. Tướng dựng thẳng bằng khối trong game, mô tả đủ 57 tướng: `TAO_HINH_57_TUONG.md`.
 - **Góc nhìn:** xiên từ trên khoảng 50°, thấy rõ mặt sàn, mép vực và cả vũ khí của tướng.
 - **Tướng:** tỉ lệ khoảng 3,5 đầu, đầu và vũ khí to hơn thật. Viền mực đậm, tô 2 tông sáng tối, không dùng bóng mờ phức tạp.
 - **Hiệu ứng:** nét cọ quét, đầu nhọn đuôi xơ, lõi trắng rồi tới màu tướng.
