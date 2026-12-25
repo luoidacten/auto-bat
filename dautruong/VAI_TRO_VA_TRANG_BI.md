@@ -22,7 +22,7 @@ Tướng mới phải nằm trong khung này. 57 tướng hiện có giữ số 
 
 | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm |
 |---|---|---|---|---|---|---|---|
-| Xạ Thủ VL | 1350–1450 +155–165 | 56–62 +3.0–3.5 | 23–27 +3.7 | 30 +1.4 | 0.55–0.80 +2.5% | 3.3–3.6 | 5.8–7 |
+| Xạ Thủ VL | 1350–1450 +155–165 | 56–62 +3.0–3.5 | 23–27 +3.7 | 30 +1.4 | 0.55–0.80 +2.5% | 3.3–3.6 | 5.8–7 *(Raven 5.5 hoặc 8.5 tùy súng)* |
 | Xạ Thủ PT | 1350–1400 +155–160 | 50–54 +2.6–2.9 | 24–25 +3.6 | 30–31 +1.5 | 0.64–0.68 +2.5% | 3.3–3.45 | 5.5–6.5 |
 | Đấu Sĩ VL | 1450–1650 +165–180 | 56–70 +3.1–3.9 | 29–33 +3.9 | 31–32 +1.8 | 0.55–0.80 +2.5% | 3.3–3.65 | 1.4–2.4 |
 | Đấu Sĩ PT | 1480–1550 +168–170 | 52–56 +2.8–3.0 | 28–31 +3.8 | 31–32 +1.8 | 0.65–0.72 +2.5% | 3.5–3.6 | 1.5–2.2 |
@@ -226,7 +226,8 @@ Giữ 22 món thường, 8 món kích hoạt và 5 giày đã có; thêm các m�
 
 **Ngoại lệ theo tướng:**
 - **Gideon, Clint:** không tự hưởng tốc đánh, nhưng đổi được thành sát thương. Bỏ Súng Bão, ưu tiên SMVL trước.
-- **Sniper, Raven:** đánh thường chậm; thay Súng Bão bằng Cung Diệt Khổng Lồ hoặc Lưỡi Hái Tàn Cuộc.
+- **Raven:** Vô Cực Cung → Tên Xuyên Tâm → Cung Diệt Khổng Lồ → Lưỡi Hái Tàn Cuộc, hợp cả hai súng. Đi Nhánh Trường thì đổi Lưỡi Hái Tàn Cuộc lấy Súng Bão.
+- **Sniper:** đánh thường chậm; thay Súng Bão bằng Cung Diệt Khổng Lồ hoặc Lưỡi Hái Tàn Cuộc.
 - **Aria, Victoria, Roxie:** món 1 là Cờ Lệnh. Victoria lấy bản SMVL và bỏ các món SMPT.
 
 **AI đổi món khi thấy:**

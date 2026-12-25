@@ -190,10 +190,11 @@ Khung **Nhỏ**, nam trẻ. Màu `#4ae0d0` / `#5a4634` / `#ffb84a` / tóc nâu r
 
 ### Raven — Tay súng và con quạ
 Khung **Cao**, nam. Màu `#6a7a9a` / `#15181f` / `#ff4a4a` (tia ngắm) / tóc đen dài `#1a1c24`.
-- 🔑 Súng ngắm 2 đv · áo choàng lông vũ một vai 〰 · **quạ máy Oca** đậu vai, mắt đỏ
+- 🔑 **Hai súng:** súng ngắm mảnh 2 đv và súng trường thô 1,1 đv có ống phóng lựu dưới nòng, khẩu không dùng đeo chéo lưng · áo choàng lông vũ một vai 〰 · **quạ máy Oca** đậu vai
 - **Đầu:** mũ rộng vành sụp, khăn che miệng, chỉ thấy một mắt.
-- **Oca:** sải cánh 0,8 đv, thân đen thép, khớp cánh lộ bánh răng, mỏ dài.
-- **Điệu bộ:** kiệm lời, gần như không động; quạ nghiêng đầu thay chủ.
+- **Oca Trinh Sát** *(cầm súng ngắm)*: sải cánh 0,8 đv, thân thon, cánh khép, một mắt đỏ lớn chiếu vòng quét.
+- **Oca Chiến Đấu** *(cầm súng trường)*: sải cánh 1,1 đv, lông cánh xòe thành lưỡi dao, mắt và khớp cánh rực cam `#ff8a3a`, vuốt chìa ra. Hai hình dùng chung khối, chỉ xoay và kéo cánh nên biến hình được trong 0,4s.
+- **Điệu bộ:** kiệm lời; cầm súng ngắm thì quỳ, gần như không động; cầm súng trường thì khom người, bước ngang liên tục; quạ nghiêng đầu thay chủ.
 
 ### Dr. Vector — Kỹ sư laser
 Khung **Cao**, nam gầy. Màu `#40e0ff` / `#f0f3f6` / `#2a3340` / tóc trắng dựng `#eef2f5`.

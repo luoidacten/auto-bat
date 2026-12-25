@@ -63,7 +63,8 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Đủ tầng thì nổ** (độc, sóng, Điện, vạch cào) | Koda, Lyra, Galo, Tesla, Dahlia | Còn thiếu 1 tầng thì lùi hết thời gian của tầng. Riêng Dahlia: dùng chiêu quan trọng trước khi đủ 5 |
 | **Thanh đầy thì có đòn chí tử** | Ariston, Luca, Batter | Ngừng đòn lắt nhắt nuôi thanh. Dồn một lượt, hoặc rời đi cho thanh tụt |
 | **Vật của mình sắp bị cướp** | Dahlia S2 | Cho vật tự nổ hoặc thu về nếu làm được |
-| **Đạn xuyên cột** | Sniper S1/S4, Raven khi đã đánh dấu | Không nấp cột. Đổi hướng lúc tia ngắm khóa |
+| **Đạn xuyên cột** | Sniper S1/S4, Raven cầm súng ngắm khi mình có Dấu Quạ | Không nấp cột. Đổi hướng lúc tia ngắm khóa |
+| **Địch đổi vũ khí** | Raven, Chrono & Neo | Đọc vũ khí đang cầm rồi đổi cự ly: súng tầm xa thì áp sát, súng tầm gần thì lùi ra ngoài tầm. Lượt đổi vừa dùng là lúc vào |
 | **Bị đổi chỗ** | Mirage, Alice, Joker | Địch sát mép mà mình ở giữa sân: dịch sang để chỗ địch đứng không còn là chỗ chết. Giữ chiêu lướt |
 | **Bị trả về chỗ cũ** | Dr. Caelus | Trước khi lao vào, không xuất phát từ sát mép |
 | **Tài nguyên hiện ra ngoài** (đạn, xúc xắc, lá bài, quạt, kiếm, giáo, bình) | Zero, Clint, Jack, Joker, Thanh Phong, Bạch Diệp, Lôi Minh, Aurum | AI được đọc, vì người chơi cũng thấy. Vào lúc địch cạn, lùi lúc địch đầy |

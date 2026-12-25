@@ -10,7 +10,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Zero** | Xạ Thủ VL | 1400 +160 | 58 +3.2 | 26 +3.8 | 30 +1.4 | 0.70 +2.5% | 3.3 | 6.2 | Mana, băng 9 viên | `#9aa0a8` |
 | **Percy** | Xạ Thủ VL | 1400 +160 | 48 +2.8 | 26 +3.8 | 30 +1.4 | 0.80 +3% | 3.6 | 6.0 | Mana | `#4ae0d0` |
-| **Raven** | Xạ Thủ VL | 1350 +155 | 60 +3.4 | 24 +3.6 | 30 +1.3 | 0.62 +2% | 3.35 | 7.0 | Mana, băng 12 viên | `#6a7a9a` |
+| **Raven** | Xạ Thủ VL | 1350 +155 | 60 +3.4 | 24 +3.6 | 30 +1.3 | 0.68 +2.2% | 3.35 | 5.5 / 8.5 | Mana, trường 30 viên, ngắm 5 viên | `#6a7a9a` |
 | **Dr. Vector** | Xạ Thủ PT | 1380 +158 | 52 +2.7 | 25 +3.7 | 30 +1.4 | 0.67 +2.5% | 3.3 | 6.5 | Mana, ổ 8 viên | `#40e0ff` |
 | **Jack** | Xạ Thủ VL | 1450 +165 | 61 +3.3 | 27 +3.8 | 30 +1.4 | 0.70 +2.5% | 3.35 | 5.8 | Mana, ổ 6 viên | `#c0a080` |
 | **Clint** | Đấu Sĩ VL | 1500 +170 | 64 +3.5 | 30 +3.9 | 31 +1.6 | 0.60 +1.5% | 3.5 | 3.4 | Mana, 2 viên | `#d0a060` |
@@ -79,34 +79,52 @@
 
 ---
 
-## 3. RAVEN — Tay súng và con quạ
-*Càng xa càng đau. Con quạ thấy bạn thì viên đạn cũng thấy.*
+## 3. RAVEN — Hai khẩu súng, một con quạ
+*Gần thì súng trường xé giáp, xa thì súng ngắm kết liễu. Raven đổi súng, con quạ đổi hình.*
 
-| Ô | Chiêu | Hồi · Mana | Tác dụng |
+| Ô | Hồi · Mana | 🔫 Súng Trường *(tầm 5.5, băng 30 viên, nạp 2s)* | 🎯 Súng Ngắm *(tầm 8.5, ổ 5 viên, nạp 2.5s)* |
 |---|---|---|---|
-| NT | **Sát Thủ Chuyên Nghiệp** | — | Đòn thường mạnh theo khoảng cách, tối đa +25% từ 6.5 đv. Băng 12 viên, nạp 2.2s |
-| S1 | **Bắn Tỉa** | 11→8 · 55 | Ngắm 0.75s, đường 14 đv: 100→280 +100% SMVL. Bị áp sát dưới 2.2 đv: lăn lùi 3 đv rồi bắn. Mục tiêu bị đánh dấu: xuyên cột, phá khiên |
-| S2 | **Quạ Oca** | 18→14 · 50 | Quạ bám địch 8s (máu 250 +30/cấp): lộ tàng hình, mỗi 2s thả bom 25→65, chậm 25%, đánh dấu |
-| S3 | **Bom Khói** | 16→12 · 45 | Vùng 3 đv 3s: Raven tàng hình khi đứng trong, địch trong khói giảm tầm nhìn còn 2 đv |
-| S4 | **Màn Đêm** | 100/85/70 · 100 | 5s: tầm nhìn địch còn 40%, Raven tàng hình (nổ súng lộ 1s), sát thương +15/22/30% |
+| NT | — | **Áp Chế:** mỗi đòn là loạt 3 viên, tổng 108% SMVL, **vừa đi vừa bắn**. Trúng 4 loạt liên tiếp: địch chậm 20% 1s | **Càng Xa Càng Đau:** mỗi viên 160% SMVL, thêm tối đa 25% từ 7 đv. Phải đứng yên để bắn. Tốc đánh cố định 0.42, mỗi 1% tốc đánh thành 0.5% sát thương đòn thường |
+| S1 | Trường 9→7 · 45<br>Ngắm 11→8 · 55 | **Xả Đạn:** 1.5s bắn 9 viên theo đường 6 đv, tổng 80→220 +80% SMVL. Vẫn đi được, chậm 20% | **Bắn Tỉa:** ngắm 0.75s, đường 14 đv, 100→280 +100% SMVL, tốn 1 viên. Mục tiêu có Dấu Quạ: xuyên cột, phá khiên |
+| S2 | 16→12 · 50 *(chung)* | **Oca Chiến Đấu:** quạ xòe cánh dao, bám địch trong 7 đv suốt 7s. Mỗi giây mổ 12→30 +10% SMVL và giảm 3% giáp, tối đa 5 lần | **Oca Trinh Sát:** quạ mở mắt đỏ, lượn trên đầu địch trong 10 đv suốt 7s. Không gây sát thương; lộ tàng hình, chậm 15%, gắn **Dấu Quạ** |
+| S3 | Trường 13→10 · 45<br>Ngắm 16→12 · 45 | **Phóng Lựu:** 5 đv, nổ 1.5 đv, 60→160 +40% SMVL, **đẩy 2 đv** ra khỏi tâm nổ | **Khói Ẩn Nấp:** lăn lùi 3 đv, để khói 2.5 đv 3s. Raven tàng hình trong khói; địch trong khói chỉ nhìn được 2 đv |
+| S4 | 100/85/70 · 100 *(chung)* | **Bầy Quạ:** 5s không tốn đạn, +25/35/45% tốc đánh. Hai quạ phụ bay quanh Raven; mỗi loạt trúng, chúng lao vào gây 15/25/35 +10% SMVL | **Màn Đêm:** 5s tầm nhìn địch còn 40%, Raven tàng hình (nổ súng lộ 1s), sát thương +15/22/30%, Bắn Tỉa hồi ngay 1 lần |
+| P | 4 *(không tốn mana)* | **Đổi sang Súng Trường** (0.35s): +20% tốc chạy 1.5s, loạt đầu bắn 5 viên thay vì 3 | **Đổi sang Súng Ngắm** (0.35s): trong 3s, phát đầu +25% sát thương; nếu là Bắn Tỉa thì chỉ ngắm 0.5s |
 
-| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+**Luật hai súng**
+- Vào hiệp cầm Súng Ngắm. S1 và S3 của mỗi súng **hồi riêng**, súng đang cất vẫn hồi chiêu. S2 và S4 dùng chung lượt hồi.
+- Súng cất đủ 3s thì **tự nạp đầy**.
+- Đổi súng lúc Oca đang bay: quạ **biến hình ngay trên không** trong 0.4s, giữ nguyên mục tiêu và thời gian còn lại. Dấu Quạ và phần giáp đã giảm còn lại 2s.
+- Oca có 250 +30/cấp máu ở cả hai hình, mất thì phải chờ S2 hồi.
+- Đổi súng khi đang có S4: S4 giữ nguyên loại đã bật, hai quạ phụ không biến hình. Tàng hình và sát thương thêm của Màn Đêm dùng được với cả Súng Trường.
+- Loạt súng trường tính là **1 đòn**: một lần chí mạng, một lần nội tại trang bị.
+
+| Cấp | 🔫 Nhánh Trường | 🎯 Nhánh Ngắm | 🐦 Nhánh Quạ |
 |---|---|---|---|
-| **3** | **Nạp Nhanh:** nạp 1.6s | **Khói Dày:** khói thêm 1.5s | **Sơ Tốc Cao:** đạn tỉa nhanh hơn 50% |
-| **6** | **Cắt Gân:** tỉa trúng kẻ bị đánh dấu trói 0.8s | **Khói Thần Kinh:** địch vào khói câm lặng 0.75s | **Oca Vũ Trang:** bom của Oca +50% |
-| **9** | **Bắn Bồi:** tỉa trúng, dùng lại nổ thêm 25% | **Dây Đu:** S3 thành đu 6 đv qua cột | **Mắt Quạ:** kẻ bị đánh dấu nhận +8% sát thương |
-| **12** | **Độc Hành:** S1 hồi nhanh hơn 40%, đòn thường −30% | **Oca Tự Sát:** hết giờ quạ lao xuống, nổ 2 đv, choáng 0.7s | **Vô Hình:** bắn khi tàng hình không lộ phát đầu |
+| **3** | **Băng Lớn:** băng 42 viên, Xả Đạn bắn 12 viên (+20% sát thương) | **Sơ Tốc Cao:** đạn tỉa nhanh hơn 50% | **Lông Thép:** Oca +40% máu, ở thêm 2s |
+| **6** | **Lựu Choáng:** Phóng Lựu làm choáng 0.5s | **Cắt Gân:** tỉa trúng kẻ có Dấu Quạ trói 0.8s | **Biến Hình Bạo:** quạ biến hình thì nổ 1.5 đv: 40 +6/cấp, chậm 30% 1s |
+| **9** | **Vừa Tiến Vừa Bắn:** Xả Đạn không còn chậm chân, +20% tốc chạy | **Khói Thần Kinh:** địch vào khói câm lặng 0.75s | **Mắt Quạ:** kẻ bị quạ bám nhận +8% sát thương từ Raven |
+| **12** | **Xung Kích:** Súng Trường xuyên người, kẻ sau nhận 60%; 8 loạt trúng thì Phóng Lựu hồi ngay | **Vô Hình:** bắn khi tàng hình không lộ phát đầu; Bắn Tỉa hạ gục thì hồi ngay | **Oca Song Hình:** quạ có cả hai tác dụng cùng lúc, mổ còn 60% sát thương |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
-| Đánh thường | Súng dài tì vai | Vệt khói xanh xám | Càng xa tia càng dài |
-| S1 | Quỳ, tia ngắm đỏ mảnh dần rõ | Một vệt trắng xuyên sân | Khựng mạnh, vỏ đạn rơi "keng" |
-| S2 | Huýt sáo | Quạ máy sải cánh | Vòng mắt đỏ trên đầu địch |
-| S3 | Kéo chốt bằng răng | Khói xám cuộn | Chỉ còn hai mắt sáng |
-| S4 | Mũ trùm kéo xuống | Rèm đêm khép từ rìa màn hình | Lông quạ rơi |
+| Đổi súng | Súng cũ quăng ra lưng, súng mới bật lên tay | Áo choàng xoay che nửa người; Oca gập lại rồi bung hình mới | Tiếng khóa nòng "cạch" |
+| Đánh thường | Trường: súng ngang hông / Ngắm: quỳ, súng dài tì vai | Ba chớp cam liền / một vệt khói xanh xám | Tia lửa nhỏ / càng xa tia càng dài |
+| S1 | Trường: chân trụ, vai rung / Ngắm: tia đỏ mảnh dần rõ | Dòng đạn cam quét / một vệt trắng xuyên sân | Vỏ đạn rơi rào / khựng mạnh, một vỏ rơi "keng" |
+| S2 | Huýt sáo | Quạ cánh dao, vệt cam / quạ mắt đỏ, vòng quét | Lông thép bật / vòng mắt đỏ trên đầu địch |
+| S3 | Bật nắp ống phóng / kéo chốt bằng răng | Quả lựu xoay vòng cung / khói xám cuộn | Nổ cam / chỉ còn hai mắt sáng |
+| S4 | Giơ tay gọi / mũ trùm kéo xuống | Ba quạ xoáy quanh người / rèm đêm khép từ rìa màn hình | Lông quạ rơi |
 
-**🤖 Tự chơi** — Cự ly 6–7 đv. S2 trước → chờ dấu → S1. S1 khi địch bị chậm, đứng yên, hoặc niệm chiêu. Bị áp sát: S1 lăn lùi rồi S3. S4 khi địch thiên về bắn xa, hoặc để đổi thế khi thấp máu. Cấm: ngắm S1 khi có cột ở giữa và địch chưa bị đánh dấu.
-**👁 Gặp Raven** — Bắn hạ quạ nếu dưới 3 đòn. Thấy tia đỏ thì đổi hướng ngang ở **0.2s cuối**. Áp sát: hắn yếu dưới 3 đv. Không đi vào khói, chờ ở rìa.
+**🤖 Tự chơi**
+- **Chọn súng theo khoảng cách:** trên 6.5 đv cầm Ngắm, dưới 5 đv cầm Trường, ở giữa thì giữ súng đang cầm để không đổi liên tục.
+- **Mở trận xa:** S2 Trinh Sát → chờ Dấu Quạ → Bắn Tỉa → bắn thường. Địch lọt vào 5 đv thì P sang Trường.
+- **Bị áp sát:** P sang Trường → Phóng Lựu vào giữa hai người để đẩy địch ra → Xả Đạn. Địch bị đẩy ra trên 6 đv thì P sang Ngắm, phát đầu +25%.
+- **Hết đạn:** P sang súng kia, đừng đứng nạp.
+- **Săn mép:** địch đứng gần tường hoặc vực thì đổi Trường, đặt lựu **phía trong** để đẩy ra ngoài.
+- **S4:** Bầy Quạ khi địch trong 5 đv và đã hết chiêu lướt. Màn Đêm khi địch bắn xa, hoặc khi mình thấp máu.
+- **Cấm:** cầm Ngắm khi địch dưới 3 đv, trừ khi P đang hồi; Bắn Tỉa khi có cột ở giữa mà địch chưa có Dấu Quạ; tung S2 Trinh Sát khi Bắn Tỉa còn hồi trên 4s.
+
+**👁 Gặp Raven** — **Nhìn con quạ là biết súng:** cánh dao là Trường, mắt đỏ là Ngắm. Gặp Ngắm: nấp cột và áp sát, thấy tia đỏ thì đổi hướng ngang ở **0.2s cuối**; đã có Dấu Quạ thì cột vô dụng. Gặp Trường: lùi quá 6 đv hoặc vòng sau cột, giữ mình không nằm giữa quả lựu và mép sân. Vào mạnh nhất là **ngay sau khi Raven đổi súng**, vì 4s kế không đổi lại được. Bắn hạ Oca nếu dưới 3 đòn.
 
 ---
 
