@@ -118,7 +118,7 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 | Tướng | Lối phụ |
 |---|---|
 | Antony | Kiếm, Rìu, Khiên là vật lý; Cung, Thương, Dao Găm là phép. Mang được cả đồ vật lý lẫn đồ phép |
-| Tsukiyo | Nhẫn đạo Kỹ Thuật thành **Sát Thủ PT**; chọn nhẫn đạo trước, rồi mới mua đồ. Không có Đòn Phép gốc, nên dùng Kiếm Phù Phép |
+| Tsukiyo | Từ 3 chiêu 🔮 Kỹ Thuật trở lên thành **Sát Thủ PT**; chọn nhẫn đạo cho bốn chiêu trước, rồi mới mua đồ. Đòn Phép chỉ có khi ghép từ 2 chiêu 🔮 |
 | Lyra | Lên SMPT và xuyên phép thành **Pháp Sư Cấu Rỉa** |
 | Justus | Lên máu và kháng thành **SP Tank** |
 | Clint | Lên chí mạng thành **Xạ Thủ VL** tầm ngắn |

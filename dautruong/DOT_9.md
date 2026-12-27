@@ -25,14 +25,14 @@
 | S1 | **Hút Máu** | 12→9 · 4% máu | Lao 4 đv cắn và **bám 2s**: tổng 90→270 +55% SMPT, hồi 60% lượng đó. Nạn nhân vẫn đi và đánh được, chậm 20%. Bị đẩy, hất tung hoặc nạn nhân lướt chạm tường thì **rơi ra**, Dracula choáng 0.6s |
 | S2 | **Móng Đêm** | 6→4 · 2% máu | Cào nón 2.5 đv: 60→180 +45% SMPT, giảm 30% hồi máu 3s |
 | S3 | **Bầy Dơi** | 15→11 · 4% máu | 1.2s hóa dơi: không thể bị chọn, bay 5 đv, xuyên địch gây 50→150 |
-| S4 | **Đêm Trăng Đỏ** | 100/85/70 | 6s trăng đỏ: hút máu gấp đôi, S1 hồi còn 3s, +25% tốc chạy. Mở đầu: 150/225/300 +50% SMPT quanh 3.5 đv |
+| S4 | **Đêm Trăng Đỏ** | 100/85/70 | 8s trăng đỏ: hút máu gấp đôi, S1 hồi còn 3s, +25% tốc chạy; máu hồi dư thành khiên, tối đa 20% máu tối đa. Mở đầu: 320/480/640 +105% SMPT quanh 3.5 đv, hồi bằng nửa số đó |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
 | **3** | **Nanh Sắc:** S1 +20% sát thương | **Nọc Tê Liệt:** bị bám chậm 35% | **Đêm Dài:** +7% tốc chạy |
 | **6** | **Hút Tủy:** mỗi lần bám đủ 2s lấy 2% máu tối đa của địch tới hết hiệp | **Dơi Bám:** kết thúc S3 trên người địch thì bám ngay 1s | **Bám Chắc:** cần 2 lần đẩy mới gỡ được |
 | **9** | **Khát Lâu:** bám 2.8s | **Tử Huyết:** kẻ bị bám không hồi máu được | **Áo Choàng:** S3 xóa khống chế |
-| **12** | **Bất Tử:** đòn chí tử hóa sương 1.5s, trở lại 20% máu (1 lần mỗi trận) | **Huyết Tộc:** trong S4 hồi máu dư thành khiên tối đa 20% | **Dạ Tiệc:** S4 9s |
+| **12** | **Bất Tử:** đòn chí tử hóa sương 1.5s, trở lại 20% máu (1 lần mỗi trận) | **Huyết Tộc:** khiên từ máu hồi dư trong S4 tối đa 35% | **Dạ Tiệc:** S4 11s |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
@@ -55,7 +55,7 @@
 | S1 | **Vung Gậy** | 8→6 | Giữ thế tối đa 1.5s, thả thì vung nón 3 đv 110°: 90→250 +90% SMVL, **đẩy 2 đv** (đủ 5 Lực: 4 đv) |
 | S2 | **Tự Ném Tự Đánh** | 9→7 | Bóng chày 8 đv: 70→190 +60% SMVL, choáng 0.4s; bật từ tường về, vung gậy trúng thì bắn lại ×1.4 (1 lần) |
 | S3 | **Đánh Bật** | 13→10 | 0.8s: đạn bay vào bị đánh ngược về kẻ bắn 70→100% sát thương; bị đánh gần thì hất kẻ đó, **đẩy 1.5 đv** |
-| S4 | **Home Run** | 90/75/60 | Chỉ tay lên khán đài 0.8s (giảm 40% sát thương), vung 3.5 đv: 325/475/625 +130% SMVL, **đẩy 6 đv**; đập tường mất thêm 8% máu tối đa |
+| S4 | **Home Run** | 90/75/60 | Chỉ tay lên khán đài 0.8s (giảm 40% sát thương), vung 3.5 đv: 520/760/1000 +190% SMVL, **đẩy 6 đv**; đập tường mất thêm 12% máu tối đa |
 
 Quãng đẩy của S1 lớn dần theo **số Lực**, không theo máu của ai, nên vẫn đúng luật.
 
@@ -87,7 +87,7 @@ Quãng đẩy của S1 lớn dần theo **số Lực**, không theo máu của a
 | S1 | **Cắm Cột** | 7→5 · 45, 2 lượt | Cột 6 đv, 20s, tối đa 4 (máu 180 +25/cấp). Tích điện 3s; địch vào 1.5 đv: 60→180 +50% SMPT, chậm 30%, rồi tích lại |
 | S2 | **Lưới Điện** | 11→8 · 55 | Các cột cách nhau dưới 7 đv nối tia 2.5s: qua tia nhận 70→190 +45% SMPT, choáng 0.5s (mỗi tia 1 lần). Dưới 2 cột: phóng sét 6 đv, 60% |
 | S3 | **Dời Cột** | 14→10 · 50 | Dịch tới một cột trong 9 đv, cột nổ 2.5 đv: 60→180, **đẩy 1.5 đv**. Không có cột: lướt 2.5 đv |
-| S4 | **Bão Điện Từ** | 100/85/70 · 100 | 4s mọi cột đầy điện, nối kín thành lưới, thêm 1 cột quanh địch: tổng 300/450/600 +100% SMPT, chậm 30% trong lưới |
+| S4 | **Bão Điện Từ** | 100/85/70 · 100 | 4s mọi cột đầy điện, nối kín thành lưới, thêm 1 cột quanh địch: tổng 450/675/900 +150% SMPT, chậm 30% trong lưới. **Hết giờ:** mỗi cột còn sống giáng sét vào địch trong lưới, 60/90/120 +15% SMPT |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -119,7 +119,7 @@ Quãng đẩy của S1 lớn dần theo **số Lực**, không theo máu của a
 | S1 | **Phi Thương** ⚡ *(giữ)* | *(chung lượt)* | Ném 8 đv: 65→185 +60% SMVL. Trúng tướng thì cắm **ngay sau lưng** nó, trượt thì cắm ở cuối đường |
 | S2 | **Lôi Bộ** ⚡ | 11→8 · 45 | **Có thương:** lướt 4 đv rồi đâm tới 2 đv: 70→200 +60% SMVL, chậm 30% 1s, thương cắm ở cuối đường. **Hết thương:** vẫn dùng được, chỉ lướt 4 đv |
 | S3 | **Lôi Vũ** ⚡ | 14→10 · 55 | Chọn vùng 2 đv trong 7 đv, ném thương lên trời. 0.5s sau rơi xuống: 80→220 +65% SMVL, **choáng 0.7→1s**, thương cắm giữa vùng |
-| S4 | **Thiên Lôi Giáng Thế** ⚡ | 100/85/70 · 100 | Biến mất 1.2s, vòng 2.5 đv bám địch, khóa 0.4s cuối: 400/575/750 +140% SMVL, choáng 0.9s, cắm thương tại chỗ rơi; mỗi thương đang cắm phóng sét về, +8%, tối đa +32% |
+| S4 | **Thiên Lôi Giáng Thế** ⚡ | 100/85/70 · 100 | Biến mất 1.2s, vòng 2.5 đv bám địch, khóa 0.4s cuối: 550/800/1050 +185% SMVL, choáng 0.9s, cắm thương tại chỗ rơi; mỗi thương đang cắm phóng sét về, +8%, tối đa +32% |
 | P | **Thu Thương** | 8 | **Mọi thương trên sân** rung và hiện đường bay 0.25s, rồi bay ngược về Lôi Minh, xuyên địch: 35 +7/cấp +30% SMVL mỗi thương. Thương thứ hai trở đi lên cùng một địch còn 50%. Về tới người là dùng lại được ngay |
 
 | Cấp | Nhánh 1 *(Nhiều thương)* | Nhánh 2 *(Sấm sét)* | Nhánh 3 *(Đi săn)* |
@@ -153,7 +153,7 @@ Quãng đẩy của S1 lớn dần theo **số Lực**, không theo máu của a
 | S1 | **Đặt Ray** | 5→3.5 · 15 | Kẻ 1 đoạn ray 4 đv từ chỗ mình (hoặc nối tiếp ray cũ), 14s, tối đa 4 đoạn. Địch đứng trên ray chậm 15% |
 | S2 | **Gọi Tàu** | 9→7 · 30 | Đèn pha báo 0.4s, tàu chạy hết tuyến: 80→220 +65% SMPT +15% mỗi đoạn, **đẩy 2.5 đv** ra ngang ray. Không có ray: xe goòng 4 đv, 60% |
 | S3 | **Bẻ Ghi** | 12→9 · 25 | Đang có tàu: tàu rời ray lao thẳng vào địch 5 đv. Không có tàu: ném cờ lê, 60→180 +45% SMPT, trói 0.8s |
-| S4 | **Tàu Siêu Tốc** | 100/85/70 · 60 | Báo 0.9s, tàu rộng 2.5 đv xuyên sân: 350/525/700 +110% SMPT, **đẩy 4.5 đv** |
+| S4 | **Tàu Siêu Tốc** | 100/85/70 · 60 | Báo 0.9s, tàu rộng 2.5 đv xuyên sân: 550/825/1100 +165% SMPT, **đẩy 4.5 đv** |
 | P | **Lên Tàu** | 16 | Nhảy lên tàu đang chạy: không thể bị đẩy, giảm 40% sát thương, xuống bất cứ đâu |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
@@ -185,7 +185,7 @@ Quãng đẩy của S1 lớn dần theo **số Lực**, không theo máu của a
 | S1 | **Sơn Dương** | 6→4 · 40 | Một con lao từ July 9 đv: 70→200 +55% SMPT, **đẩy 1 đv** |
 | S2 | **Tù Và Gọi Đàn** | 12→9 · 60 | Báo 1s, 8 đường xuyên sân, 3 đường đi qua địch: mỗi con 55→155 +40% SMPT, con sau 50%, **đẩy 1 đv** |
 | S3 | **Đàn Hộ Vệ** | 14→10 · 50 | 4 con chạy từ July ra bốn phía 4 đv: 60→180 +40% SMPT, **đẩy 2 đv** |
-| S4 | **Đại Di Cư** | 100/85/70 · 100 | Chọn một hướng, báo 1.2s: cả đàn quét dải rộng 6 đv qua toàn sân 2s: tổng 325/475/625 +105% SMPT, **đẩy 3.5 đv** theo hướng chạy |
+| S4 | **Đại Di Cư** | 100/85/70 · 100 | Chọn một hướng, báo 1.2s: cả đàn quét dải rộng 6 đv qua toàn sân 2s: tổng 480/720/960 +155% SMPT, **đẩy 3.5 đv** theo hướng chạy |
 | P | **Cưỡi Đầu Đàn** | 16 | Cưỡi 6 đv, không thể bị cản phá |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |

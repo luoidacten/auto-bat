@@ -26,7 +26,7 @@
 | S1 | **Khóa Mục Tiêu** | 12→9 · 40 | Dấu 6s trong 9 đv: đòn thường lên nó +10→18%. Trúng 5 phát: S3 kế cường hóa |
 | S2 | **Xả Băng** | 9→7 · 50 | Bắn hết đạn còn lại, mỗi viên 40→60% SMVL +8→20, rồi nạp |
 | S3 | **Nhảy Lùi** | 13→10 · 45 | Lùi 3 đv, giảm 25% sát thương 1s. Cường hóa: lướt 5 đv hướng bất kỳ, nạp đầy đạn |
-| S4 | **Băng Đạn Nổ** | 90/75/60 · 100 | Nạp ngay; 7s +30% tốc đánh, đạn +20/30/40% và nổ lan 1.5 đv |
+| S4 | **Băng Đạn Nổ** | 90/75/60 · 100 | Nạp ngay; 8s +40% tốc đánh, đạn +35/50/65% và nổ lan 1.5 đv. **Viên cuối mỗi băng** thêm 100/150/200 +45% SMVL |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -57,7 +57,7 @@
 | S1 | **Trận Địa Nỏ** | 12→8 · 50 | Đứng yên tối đa 4→6s: mỗi 0.2s bắn một tên vào địch trong 7 đv, 14→22% SMVL +4→10. Di chuyển là dừng |
 | S2 | **Móc & Đạp** | 15→11 · 60 | Móc 7 đv kéo về, choáng 0.6s, 60→180 +50% SMVL, rồi đạp **đẩy 3.5 đv** |
 | S3 | **Lướt Chiến Thuật** | 10→7 · 35 | Lướt 4 đv, dời cả trận địa theo |
-| S4 | **Liên Châu** | 90/75/60 · 100 | 4s: đánh thường và trận địa bắn 3 tên, tên phụ 35/45/55% |
+| S4 | **Liên Châu** | 90/75/60 · 100 | 5s: đánh thường và trận địa bắn 3 tên, tên phụ 55/70/85%. Percy đứng yên thì +20% tốc đánh |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -88,7 +88,7 @@
 | S1 | Trường 9→7 · 45<br>Ngắm 11→8 · 55 | **Xả Đạn:** 1.5s bắn 9 viên theo đường 6 đv, tổng 80→220 +80% SMVL. Vẫn đi được, chậm 20% | **Bắn Tỉa:** ngắm 0.75s, đường 14 đv, 100→280 +100% SMVL, tốn 1 viên. Mục tiêu có Dấu Quạ: xuyên cột, phá khiên |
 | S2 | 16→12 · 50 *(chung)* | **Oca Chiến Đấu:** quạ xòe cánh dao, bám địch trong 7 đv suốt 7s. Mỗi giây mổ 12→30 +10% SMVL và giảm 3% giáp, tối đa 5 lần | **Oca Trinh Sát:** quạ mở mắt đỏ, lượn trên đầu địch trong 10 đv suốt 7s. Không gây sát thương; lộ tàng hình, chậm 15%, gắn **Dấu Quạ** |
 | S3 | Trường 13→10 · 45<br>Ngắm 16→12 · 45 | **Phóng Lựu:** 5 đv, nổ 1.5 đv, 60→160 +40% SMVL, **đẩy 2 đv** ra khỏi tâm nổ | **Khói Ẩn Nấp:** lăn lùi 3 đv, để khói 2.5 đv 3s. Raven tàng hình trong khói; địch trong khói chỉ nhìn được 2 đv |
-| S4 | 100/85/70 · 100 *(chung)* | **Bầy Quạ:** 5s không tốn đạn, +25/35/45% tốc đánh. Hai quạ phụ bay quanh Raven; mỗi loạt trúng, chúng lao vào gây 15/25/35 +10% SMVL | **Màn Đêm:** 5s tầm nhìn địch còn 40%, Raven tàng hình (nổ súng lộ 1s), sát thương +15/22/30%, Bắn Tỉa hồi ngay 1 lần |
+| S4 | 100/85/70 · 100 *(chung)* | **Bầy Quạ:** 5s không tốn đạn, +25/35/45% tốc đánh. Hai quạ phụ bay quanh Raven; mỗi loạt trúng, chúng lao vào gây 35/50/65 +16% SMVL | **Màn Đêm:** 5s tầm nhìn địch còn 40%, Raven tàng hình (nổ súng lộ 1s), sát thương +30/40/50%, Bắn Tỉa hồi ngay 1 lần; hạ gục trong Màn Đêm thì kéo dài thêm 3s |
 | P | 4 *(không tốn mana)* | **Đổi sang Súng Trường** (0.35s): +20% tốc chạy 1.5s, loạt đầu bắn 5 viên thay vì 3 | **Đổi sang Súng Ngắm** (0.35s): trong 3s, phát đầu +25% sát thương; nếu là Bắn Tỉa thì chỉ ngắm 0.5s |
 
 **Luật hai súng**
@@ -137,7 +137,7 @@
 | S1 | **Tái Kích** | 12→9 · 45 | Nạp đầy ngay; 3 phát kế +20→36% sát thương, phát 3 chắc chắn chí mạng |
 | S2 | **Radar** | 16→12 · 50 | Khiên 80→220 +30% SMPT +5% máu tối đa, 3s, +25% tốc chạy 2s, lộ tàng hình 4s, ảo ảnh địch đứng hình 2s; tầm +1.5 đv trong 4s |
 | S3 | **Bom Từ Tính** | 15→11 · 55 | Ném 7 đv, nổ 2.5 đv: 60→180 +45% SMPT, choáng 0.8s, nhận thêm 10→18% sát thương 3s; cấm lướt 1.5s |
-| S4 | **Pháo Hư Không** | 100/85/70 · 100 | Đứng yên tụ 0.7s, tia dài 14 đv rộng 1.5 đv: 350/525/700 +95% SMPT, bỏ qua 30% kháng phép |
+| S4 | **Pháo Hư Không** | 100/85/70 · 100 | Đứng yên tụ 0.7s, tia dài 14 đv rộng 1.5 đv: 500/725/950 +145% SMPT, bỏ qua 30% kháng phép. **Giữ tụ thêm** tối đa 0.8s: tới +35% sát thương |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -168,7 +168,7 @@
 | S1 | **Quạt Cò** | 9→7 · 45 | Xả hết đạn hình nón 4.5 đv, mỗi viên 8→24 +40% SMVL |
 | S2 | **Cò Quay Nga** | 14→10 · 50 | Một trong 6 phát kế là Viên Định Mệnh: 120→320 +120% SMVL, choáng 0.8s |
 | S3 | **Lăn Né** | 11→8 · 35 | Lăn 3.5 đv, né sát thương 0.25s, nhét 2 viên |
-| S4 | **Nhà Cái Trả Thưởng** | 90/75/60 · 100 | Nạp ngay ổ ⚅; 6s mọi ổ đều là ⚅, thêm 15/25/35% sát thương |
+| S4 | **Nhà Cái Trả Thưởng** | 90/75/60 · 100 | Nạp ngay ổ ⚅; 7s mọi ổ đều là ⚅, thêm 30/45/60% sát thương. **Cược mạng:** bấm khi dưới 35% máu thì thêm 20% nữa và hút máu 15% |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -199,7 +199,7 @@
 | S1 | **Báng Súng** | 7→5 · 35 | Nện 1.8 đv: 60→180 +50% SMVL, chậm 35% 1.5s, nạp 1 viên |
 | S2 | **Nạp Khẩn Cấp** | 12→9 · 45 | Ném vỏ đạn 5 đv: choáng 0.5s; nạp 2 viên, phát kế chí mạng |
 | S3 | **Bắn Nhảy** | 13→9 · 50 | Bắn xuống sàn: 60→180 +50% SMVL quanh 2 đv, **đẩy 1.5 đv**; Clint bay 5 đv, qua được cột |
-| S4 | **Dragon's Breath** | 90/75/60 · 100 | 2 viên đạn rồng trong 8s: mỗi phát nón 6 đv, 180/270/360 +70% SMVL, thiêu 3s, **đẩy 2.5 đv** |
+| S4 | **Dragon's Breath** | 90/75/60 · 100 | 2 viên đạn rồng trong 8s: mỗi phát nón 6 đv, 270/400/530 +100% SMVL, **trong 2.5 đv ×1.3**, thiêu 3s, **đẩy 2.5 đv** |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|

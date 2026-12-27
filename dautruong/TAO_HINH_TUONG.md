@@ -167,7 +167,7 @@ Khung **Gọn**. Màu `#9ad0ff` / `#22304a` / `#ffffff` / tóc xanh đen dài bu
 - **Điệu bộ:** đứng im hoàn toàn rồi bùng nổ; kiếm trái cầm ngược.
 
 ### Tsukiyo — Nhẫn giả ba nhánh
-Khung **Gọn**, nữ. Màu `#6b6bd6` / `#1d1d33` / đổi theo nhẫn đạo (tím `#b07aff`, đỏ `#ff5a5a`, xanh `#5affc0`) / tóc đen cắt ngang `#15131f`.
+Khung **Gọn**, nữ. Màu `#6b6bd6` / `#1d1d33` / đổi theo nhẫn đạo của **chiêu vừa dùng** (tím `#b07aff`, đỏ `#ff5a5a`, xanh `#5affc0`) / tóc đen cắt ngang `#15131f`.
 - 🔑 Khăn che mặt dài hai đuôi, **đổi màu theo nhẫn đạo** 〰 · trâm hình trăng khuyết · hai đoản đao đeo chéo lưng
 - **Đồ:** áo giáp vải bó, lưới ở cẳng tay vẽ bằng 2 nét, tất tách ngón.
 - **Điệu bộ:** kết ấn hai tay trước ngực; dừng ở tư thế ba điểm chạm đất.
@@ -240,7 +240,7 @@ Khung **Gọn**, nam. Màu `#ff4a7a` / `#1f1a26` / `#ffe08a` / tóc đỏ hồng
 Khung **Cao**, nữ. Màu `#c040ff` / `#1c0a16` / `#7a1030` / tóc đen bóng búi thấp `#120a14`.
 - 🔑 Bông **thược dược đen** to bên thái dương · mạng che nửa mặt · váy dài xòe nhiều lớp như cánh hoa 〰
 - **Đầu:** môi đỏ rượu, mắt nặng lạnh. **Vũ khí:** gậy đen đầu hoa 1,2 đv; tay kia thả **5 sợi dây rối**.
-- **Điệu bộ:** chậm, thanh lịch, tàn nhẫn; chỉ cử động ngón tay. **Không** dùng nét vui nhộn của Alice và Luca. Rối bị cướp nhuộm đen tím, có hoa trên đầu, dây nối về tay.
+- **Điệu bộ:** chậm, thanh lịch, tàn nhẫn; chỉ cử động ngón tay. **Không** dùng nét vui nhộn của Alice và Luca. Khi chạy có cánh hoa đen rơi sau bước chân; **Rối Bản Thân** giống hệt nhưng không có cánh hoa đó. Rối bị cướp nhuộm đen tím, có hoa trên đầu, dây nối về tay.
 
 ### Joker — Nữ quái bài bịp
 Khung **Gọn**, nữ. Màu `#ffd24a` / `#2f7a5a` / `#e0405a` / tóc nửa xanh lá nửa vàng `#3aa070`.

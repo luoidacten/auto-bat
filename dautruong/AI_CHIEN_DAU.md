@@ -47,7 +47,7 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Không nhận sát thương** (Đồng Hồ Cát, trứng, sương mù) | Ngừng mọi chiêu. Đứng vào vị trí đẹp, tụ sẵn chiêu lớn để nổ đúng lúc hết | Đặt bẫy, đặt trụ, nhặt đồ, hồi máu trong lúc chờ |
 | **Thế phản đòn** (Florian S3, Kazuki chiêu phụ, Luca S2) | **Ngừng đánh trong thời gian thế**, lùi 1 bước. Chỉ dùng thứ không kích hoạt phản: vùng trên sàn, vật triệu hồi, độc đang có sẵn | Cố ý ném một đòn yếu nhất từ xa nếu phản đòn chỉ choáng kẻ đứng gần |
 | **Giơ khiên phía trước** (Valerius S3, Caelus S2) | Vòng ra sau, hoặc chờ hết | Chiêu đánh từ trên xuống hoặc nổ sau lưng vẫn dùng |
-| **Gồng hút sát thương** (Borg S3, Gideon S1/S3, Batter) | Ngừng đánh, ra khỏi tầm đòn trả | Đòn khống chế nếu địch vẫn bị choáng được |
+| **Gồng hút sát thương** (Borg S2/S3, Gideon S1/S3, Batter) | Ngừng đánh, ra khỏi tầm đòn trả | Đòn khống chế nếu địch vẫn bị choáng được |
 | **Cường hóa có giờ hạn** (dạng thú, cuồng nộ, biến hình) | **Thả diều cho hết giờ**: giữ xa, dùng chiêu làm chậm, đổi Lá Chắn hoặc Kiệt Sức | Địch dưới 20% máu và tôi đủ sát thương |
 | **Không thể cản phá** | Không ném khống chế. Vẫn được gây sát thương | — |
 | **Không thể bị chọn** | Không bấm chiêu nhắm mục tiêu; đi khỏi chỗ địch sắp hiện ra | Đặt vùng sát thương vào điểm hiện ra nếu đã báo trước |
@@ -64,7 +64,7 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Sắp bị ngưng thời** | Seren | Rời khỏi vòng bom **trước**; lướt ra ngoài 6 đv trong 0.5s báo |
 | **Đủ tầng thì nổ** (độc, sóng, Điện, vạch cào) | Koda, Lyra, Galo, Tesla, Dahlia | Còn thiếu 1 tầng thì lùi hết thời gian của tầng. Riêng Dahlia: dùng chiêu quan trọng trước khi đủ 5 |
 | **Thanh đầy thì có đòn chí tử** | Ariston, Luca, Batter | Ngừng đòn lắt nhắt nuôi thanh. Dồn một lượt, hoặc rời đi cho thanh tụt |
-| **Vật của mình sắp bị cướp** | Dahlia S2 | Cho vật tự nổ hoặc thu về nếu làm được |
+| **Vật của mình sắp bị cướp** | Dahlia S2 | Cho vật tự nổ hoặc thu về nếu làm được. Rối mang hình mình chỉ có 10% chỉ số: phá nó từ xa, tránh vùng độc nó để lại |
 | **Đạn xuyên cột** | Sniper S1/S4, Raven cầm súng ngắm khi mình có Dấu Quạ | Không nấp cột. Đổi hướng lúc tia ngắm khóa |
 | **Địch đổi vũ khí** | Raven, Chrono & Neo | Đọc vũ khí đang cầm rồi đổi cự ly: súng tầm xa thì áp sát, súng tầm gần thì lùi ra ngoài tầm. Lượt đổi vừa dùng là lúc vào |
 | **Hồi sinh có hạn giờ** | Regina S4 (6s) | Sàn vực: đẩy xuống. Không đẩy được thì dừng đánh, chạy đủ 6s. Võ Đài: chuyển sang người không được bảo vệ |
@@ -73,6 +73,13 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Địch vừa vỡ Huyết Giáp** | Huyết Giáp | Lùi 2.5s cho khiên tan rồi vào kết thúc; đừng đứng gần cho địch hút máu |
 | **Mình vừa thoát chết nhờ trang bị** | — | Huyết Giáp: đủ sát thương thì đánh trả, không thì rút. Giáp Sinh Mệnh: sống lại là lướt ra hoặc bật khiên trước, rồi mới đánh |
 | **Địch mất kiểm soát** | Khan 100 Nộ | Lùi và thả diều 4s. Đây là lúc tốt nhất để khống chế, đẩy xuống vực |
+| **Võ đài có dây bật** | Borg S4 | Đứng gần giữa, giữ Borg không có tường dây sau lưng. Võ Đài: người bị đẩy ra ngoài bắn đạn vào Borg |
+| **Hồn bị kéo ra khỏi xác** | Death S4 | Máu trên 60%: thủ hết 6s cho Death tự trả giá. Dưới 60%: lướt tới chạm hồn đủ 0.8s |
+| **Nhiều bản giống hệt nhau, có bản đánh thật** | Mirage S4, Dahlia S3 và P | Mirage: dồn bản mỏng máu hơn. Dahlia: tìm bản có cánh hoa rơi theo bước chân; không chắc thì lùi, không đứng gần rối nào |
+| **Tia chiếu liên tục** | Justus S3 | Nấp cột, ngắt bằng khống chế, hoặc chạy vòng sát người Justus trước nhịp nổ mỗi 1s |
+| **Địch sửa địa hình** | Mira ⭐, Seren ⭐ | Tính lại đường đi mỗi khi vườn, cầu, bệ đất hoặc mảnh sân thay đổi. Mira: kéo giao tranh ra xa vườn. Seren: đừng tung chiêu đường thẳng khi Xoay Trang còn; bị nghiêng sân thì chạy ngược dốc |
+| **Càng thấp máu càng hồi nhiều** | Galo dạng thú | Đừng đổi đòn khi nó dưới 40% máu. Thả diều cho hết dạng, hoặc dồn chết trong một lượt khống chế |
+| **Vòng luyện kim đang thắp góc** | Aurum S4 | Đẩy Aurum ra khỏi vòng, hoặc ra ngoài 7 đv trước khi thắp góc thứ ba |
 | **Bị nhốt vào đấu trường riêng** | Vương Quốc của Antony | Không chạy ra được: dồn sát thương vào Antony (chết ở 5% máu). Mình dưới 20% máu thì giữ mọi chiêu thủ, khiên, hồi để không chạm 10% |
 | **Địch không thể chết** | Cassia hóa quỷ | Thả diều hoặc đẩy xuống vực. Không phí chiêu cuối, chiêu kết liễu; để dành cho lúc hết dạng |
 | **Địch bị xích một chỗ** | Khan Viêm Hình | Ra ngoài 6 đv quanh đại kiếm, để máu nó tự cháy. Quá 10s thì không ở trong 4 đv. Khan vừa về dạng thường thì phản công ngay: Suy Yếu 5s, sau Ràng Buộc còn choáng 1s tại đại kiếm |
@@ -84,7 +91,7 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Bị khiêu khích** | Regina S3 | Chạy ra quá 6 đv; tầm xa thì vừa lùi vừa bắn. Không đứng yên đổi đòn |
 | **Sắp bị nuốt** | Gorm S3 | Thấy há miệng thì bước ngang, ngừng bắn đạn. Đã bị nuốt: chuẩn bị Tốc Biến hoặc Neo Trọng Lực cho lúc bị phun |
 | **Đang mang dấu cộng dồn** | Helsa S1 | Lùi và thủ 5s; dùng khiên trong lúc này, không đổi đòn |
-| **Địch có kết liễu** | Helsa, Gorm S4, Galo S4 | Coi ngưỡng kết liễu là 0 máu: tính lui sớm hơn đúng bằng ngưỡng đó |
+| **Địch có kết liễu** | Helsa, Gorm S4, Galo S4, Death S4, Dahlia S4 | Coi ngưỡng kết liễu là 0 máu: tính lui sớm hơn đúng bằng ngưỡng đó |
 | **Bị đổi chỗ** | Mirage, Alice, Joker | Địch sát mép mà mình ở giữa sân: dịch sang để chỗ địch đứng không còn là chỗ chết. Giữ chiêu lướt |
 | **Bị trả về chỗ cũ** | Dr. Caelus | Trước khi lao vào, không xuất phát từ sát mép |
 | **Tài nguyên hiện ra ngoài** (đạn, xúc xắc, lá bài, quạt, kiếm, giáo, bình) | Zero, Clint, Jack, Joker, Thanh Phong, Bạch Diệp, Lôi Minh, Aurum | AI được đọc, vì người chơi cũng thấy. Vào lúc địch cạn, lùi lúc địch đầy |

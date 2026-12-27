@@ -59,6 +59,10 @@ Cả ba dùng **chung** tướng, chỉ số, trang bị và sàn đấu. Làm �
 - **Giảm hồi máu:** lấy mức cao nhất, không cộng dồn, trần **60%** *(trừ hiệu ứng ghi "không hồi máu được")*. Áp dụng cho hồi máu và hút máu, không áp dụng cho khiên và máu lúc hồi sinh.
 - **Phá Khiên:** khiên **mới nhận** ít đi theo % ghi, và sát thương lên khiên đang có tăng theo % ghi. Lấy mức cao nhất, không cộng dồn.
 
+### Chiêu cuối
+- Chiêu cuối là lúc **lật kèo**: gây rất nhiều sát thương, hồi rất nhiều máu, hoặc biến tướng thành thứ khác hẳn trong vài giây. Càng khó trúng hoặc càng phải đánh đổi thì càng mạnh.
+- **Trần an toàn:** một lần dùng chiêu cuối (kể cả mọi nhát, mọi quả của nó) không lấy quá **65% máu tối đa** của một tướng. Kết liễu và lá Thần Chết của Joker không tính vào trần này. Chiêu cuối kiểu cường hóa chỉ tính phần sát thương của chính chiêu, không tính đánh thường trong lúc đó.
+
 ## 4. Đẩy lùi, đập tường, rớt đài
 
 **Đẩy lùi chỉ đến từ chiêu.** Mỗi chiêu ghi sẵn quãng đẩy của nó, ví dụ "đẩy 2.5 đv" là đẩy đúng 2.5 đv.

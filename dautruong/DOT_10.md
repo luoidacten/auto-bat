@@ -24,7 +24,7 @@
 | S1 | **Phát Xuyên** | 8→6 · 50 | Ngắm 0.8s, tia đỏ, khóa 0.3s cuối (tia hóa trắng). Đường 14 đv **xuyên mọi thứ**, kể cả tường và khiên: 100→280 +105% SMVL. Bị choáng hoặc đẩy thì mất phát, hoàn nửa hồi |
 | S2 | **Dấu Cộng** | 18→14 · 60 | Dựng hai bức tường chữ thập, mỗi cánh 2 đv, 6s, tâm trong 5 đv: **tường thật**, chặn địch và đạn địch; đạn thường của Sniper xuyên qua |
 | S3 | **Giật Súng** | 13→10 · 40 | Bắn sát: nón 2.5 đv 60→180 +50% SMVL, **đẩy 1.5 đv**, Sniper bật lùi 4 đv |
-| S4 | **Phát Bắn Định Mệnh** | 110/95/80 · 100 | Ngắm 1.5s, sân tối: 450/650/850 +150% SMVL xuyên cả sân, **đẩy 3 đv** |
+| S4 | **Phát Bắn Định Mệnh** | 110/95/80 · 100 | Ngắm 1.5s, sân tối: 700/1000/1300 +220% SMVL xuyên cả sân, **đẩy 3 đv** |
 | P | **Bụi Lùm** | 16 | Ném hạt giống trong 4 đv: 0.4s sau mọc bụi cây 1.8 đv, sống 7s, tối đa 1 bụi. **Kẻ ngoài bụi không thấy người trong bụi**, đạn vẫn bay qua. Bụi tính là chỗ bám của Sniper. Bắn từ trong bụi lộ vị trí 1s. Chiêu lửa đốt cháy bụi |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
@@ -55,10 +55,23 @@
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
 | NT | **Ba Nguyên Chất** | — | Giữ 2 ô nguyên chất, địch thấy được. S1 lấy 🔥, S2 lấy 💧, S3 lấy 🧂. Đủ 2 ô: đòn thường kế thành **bình pha** ném 6 đv. **Đòn Phép:** các đòn thường khác thêm 5 +1/cấp +10% SMPT |
-| S1 | **Lưu Huỳnh** 🔥 | 5→3.5 · 35 | Tia lửa 6 đv: 55→155 +40% SMPT |
-| S2 | **Thủy Ngân** 💧 | 8→6 · 40 | Lướt 2.5 đv, để vệt bạc 2s chậm 30%, 40→120 +25% SMPT |
-| S3 | **Muối** 🧂 | 9→7 · 40 | Vỏ muối: khiên 60→180 +30% SMPT +5% máu tối đa, 2s |
-| S4 | **Đá Triết Gia** | 100/85/70 · 100 | Báo 0.6s, 7 đv: địch **hóa tượng vàng** 1.2/1.4/1.6s, nhận thêm 25% sát thương, 250/375/500 +80% SMPT. Lấp đầy 2 ô bằng nguyên chất tự chọn |
+| S1 | **Lưu Huỳnh** 🔥 | **3 lượt**, mỗi lượt 5→3.5 · 25 | Tia lửa 6 đv: 45→130 +34% SMPT |
+| S2 | **Thủy Ngân** 💧 | **3 lượt**, mỗi lượt 9→7 · 28 | Lướt 2.5 đv, để vệt bạc 2s chậm 30%, 40→115 +24% SMPT. Hai lần lướt cách nhau 0.6s |
+| S3 | **Muối** 🧂 | **3 lượt**, mỗi lượt 10→8 · 28 | Vỏ muối: khiên 50→150 +26% SMPT +4% máu tối đa, 2s. Bấm tiếp thì thay khiên cũ, không cộng |
+| S4 | **Đại Công Trình** | 100/85/70 · 100 | Báo 0.6s, vẽ **vòng luyện kim** 4.5 đv dưới chân mình, 7s, **đứng yên một chỗ**. Trong vòng: S1–S3 không tốn lượt và mana, bình ném ra ngay khi đủ 2 ô và mạnh ×1.3. Mỗi **công thức khác nhau** ném trúng địch thắp một góc vòng. **Hoàn thành:** địch trong 7 đv hóa tượng vàng rồi nổ. Bảng bên dưới |
+
+### S4 — Đại Công Trình
+| Góc đã thắp | Khi kết thúc |
+|---|---|
+| 0 | Không có gì |
+| 1 | 180/270/360 +60% SMPT, chậm 40% 1.5s |
+| 2 | 380/570/760 +110% SMPT, hóa vàng 0.8s |
+| **3: Đá Triết Gia** | **Nổ ngay lúc thắp góc thứ ba:** hóa vàng 1.2/1.4/1.6s, rồi 650/950/1250 +190% SMPT; Aurum hồi 20% máu tối đa |
+
+- Bình **Hồi Phục** thắp góc khi tự uống trên 50% khả năng hồi (đang mất đủ máu), không cần trúng địch.
+- Hóa vàng: đứng yên, nhận thêm 25% sát thương. Kết thúc cần địch trong 7 đv quanh Aurum; ra ngoài thì thoát.
+- Aurum bước ra khỏi vòng hoặc bị đẩy ra quá 1s: vòng tắt, tính theo số góc đã có. **Đẩy Aurum ra ngoài là cách phá chiêu.**
+- Bấm S1–S3 trong vòng cách nhau ít nhất 0.35s.
 
 | Công thức | Bình | Tác dụng *(cơ bản 60 +12/cấp +45% SMPT)* |
 |---|---|---|
@@ -72,7 +85,7 @@
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
 | **3** | **Ăn Mòn:** đòn thường −6% giáp 3s, dồn 3 lần | **Tay Nhanh:** bình bay nhanh hơn 40% | **Lọ Lớn:** vùng bình +25% |
-| **6** | **Hóa Vàng:** bình trúng công trình hoặc vật triệu hồi thì gấp ba sát thương, hồi 3% máu | **Xúc Tác:** 25% lấy 2 viên cùng lúc | **Dự Phòng:** dưới 35% máu tự uống Hồi Phục (mỗi 25s) |
+| **6** | **Hóa Vàng:** bình trúng công trình hoặc vật triệu hồi thì gấp ba sát thương, hồi 3% máu | **Xúc Tác:** tối đa 4 lượt mỗi chiêu | **Dự Phòng:** dưới 35% máu tự uống Hồi Phục (mỗi 25s) |
 | **9** | **Lò Luyện:** đứng yên 1s thì bình kế +30% | **Axit Đậm:** Axit −30% | **Thuốc Nổ Mạnh:** đập tường vì Thuốc Nổ choáng thêm 0.6s |
 | **12** | **Tam Nguyên:** 3 ô, bình gộp 2 công thức, mỗi phần 70% | **Trường Sinh:** đòn chí tử thì hóa vàng 2s, còn 20% máu (1 lần mỗi trận) | **Vàng Ròng:** mỗi hiệp có từ 5 bình trúng: +200 vàng |
 
@@ -80,10 +93,10 @@
 |---|---|---|---|
 | S1–S3 | Rút ống nghiệm | Viên ngọc cam, bạc, trắng bay lên quay trên vai | |
 | Pha | Hai viên nhập vào bình, sủi bọt 0.2s | Bình cong, **màu theo công thức** | Vỡ, mỗi loại một hình nổ |
-| S4 | Lấy viên đá đỏ, vòng luyện kim hiện | Đá bay | Địch hóa vàng từ chân lên, đứng nguyên dáng; hết giờ vỏ vàng nứt |
+| S4 | Quỳ, quẹt phấn đỏ, vòng luyện kim ba góc hiện | Mỗi công thức mới: một góc bùng sáng theo màu bình | Đủ ba góc: đá đỏ mọc giữa vòng, địch hóa vàng từ chân lên rồi vỡ tung thành xu |
 
-**🤖 Tự chơi** — Quyết định **công thức trước**, rồi mới bấm chiêu: địch có khiên → Axit; địch gần tường hoặc vực → Thuốc Nổ; bị áp sát → Thủy Ngân hoặc Hóa Đá; dưới 45% máu → Hồi Phục; còn lại → Lửa. S4 → Axit → Lửa là chuỗi kết. Cấm: bấm chiêu khi đủ 2 ô mà chưa ném bình.
-**👁 Gặp Aurum** — Nhìn **hai viên trên vai** để biết bình kế: 🔥🧂 thì tránh xa tường và vực, 💧🧂 thì dồn sát thương ngay. Bình bay cong, bước ngang là né được.
+**🤖 Tự chơi** — Quyết định **công thức trước**, rồi mới bấm chiêu: địch có khiên → Axit; địch gần tường hoặc vực → Thuốc Nổ; bị áp sát → Thủy Ngân hoặc Hóa Đá; dưới 45% máu → Hồi Phục; còn lại → Lửa. **S4** khi địch trong 5 đv và đang bị chậm hoặc trói: ném 🔥💧 Axit → 🧂🧂 Hóa Đá để giữ → 🔥🧂 Thuốc Nổ hoặc 🔥🔥 Lửa. Bị ép thì thay một bình bằng Hồi Phục. Cấm: bấm chiêu khi đủ 2 ô mà chưa ném bình; dùng hết cả 3 lượt Thủy Ngân, luôn giữ 1 lượt để thoát.
+**👁 Gặp Aurum** — Nhìn **hai viên trên vai** để biết bình kế: 🔥🧂 thì tránh xa tường và vực, 💧🧂 thì dồn sát thương ngay. Bình bay cong, bước ngang là né được. Vòng luyện kim đã thắp hai góc: chạy ra ngoài 7 đv, hoặc đẩy Aurum khỏi vòng.
 
 ---
 
@@ -98,7 +111,7 @@ Tạo hình: võ sĩ mặc đồ trắng trơn, mặt nạ tròn có hai chấm 
 | S1 | **Đấm Thẳng** | 6→4 · 35 | 3 đv: 70→200 +70% SMVL, tính 2 tầng |
 | S2 | **Lăn Bóng** | 11→8 · 45 | Cuộn tròn lăn 5 đv: 60→180 +55% SMVL, **đẩy 1.5 đv**. Chạm tường: **nảy ngược lại** một lượt |
 | S3 | **Phồng Lên** | 14→10 · 45 | 1.5s giảm 35% sát thương, không bị đẩy; hết giờ bật ra 2.5 đv, **đẩy 1.5 đv** |
-| S4 | **Cú Chạm Cuối** | 90/75/60 · 100 | Lao 6 đv: 275/400/525 +100% SMVL, +2.5% mỗi tầng, choáng 0.7s |
+| S4 | **Cú Chạm Cuối** | 90/75/60 · 100 | Lao 6 đv: 430/630/830 +150% SMVL, +3% mỗi tầng, choáng 0.7s |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|

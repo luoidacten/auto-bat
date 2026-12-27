@@ -96,7 +96,7 @@ Chọn nhánh ⭐ thì cả trận **không bao giờ hóa phù thủy**. Thanh 
 | S1 | **Tên Xuyên Sáng** | 7→5 · 45 | Đường 9 đv xuyên: 70→210 +55% SMPT, tới cuối đường tách 4 tia, mỗi tia 25% |
 | S2 | **Vòng Tên** | 11→8 · 50 | 12 tên quanh mình, 3.5 đv: 60→180 +40% SMPT, **đẩy 1.5 đv** |
 | S3 | **Bước Sáng** | 13→10 · 45 | Lướt 3.5 đv, 3 đòn kế +20% tốc đánh và chậm 20% |
-| S4 | **Nguyện Ước Cuối Cùng** | 90/75/60 · 100 · **+40 Ô Uế** | Mưa tên bám theo địch 2.5s: tổng 300/450/600 +100% SMPT, chậm 25% |
+| S4 | **Nguyện Ước Cuối Cùng** | 90/75/60 · 100 · **+40 Ô Uế** | Mưa tên bám theo địch 2.5s: tổng 480/720/960 +155% SMPT, chậm 25%. Mưa bám chậm hơn tốc chạy thường một chút, chạy thẳng thì né được phần sau |
 
 ### Phù thủy: Thiên Đường Đen
 Khổng lồ, tốc chạy còn 2.4, +60% Kháng Đẩy, đòn thường thành sóng 3 đv.
@@ -107,21 +107,27 @@ Khổng lồ, tốc chạy còn 2.4, +60% Kháng Đẩy, đòn thường thành 
 | W1 | **Bàn Tay Trắng** | 6s | Đường 8 đv, 100→260 +60% SMPT, kéo về 3 đv |
 | W2 | **Vòng Ôm** | 9s | Báo 0.7s quanh 3.5 đv, 120→320 +70% SMPT, trói 1s |
 | W3 | **Mưa Ngược** | 12s | 6 cột tối trồi từ sàn, mỗi cột 60→160 +30% SMPT |
-| **W4** | **Cứu Rỗi Tất Cả** | 30s | Báo 1s quanh 5 đv, rồi 1.5s hút mọi địch về cách mình 1.5 đv: 300/450/600 +100% SMPT. Kết thúc: địch còn dưới **6/8/10% máu** bị kết liễu |
+| **W4** | **Cứu Rỗi Tất Cả** | 30s | Báo 1s quanh 5 đv, rồi 1.5s hút mọi địch về cách mình 1.5 đv: 450/675/900 +150% SMPT. Kết thúc: địch còn dưới **8/11/14% máu** bị kết liễu |
 | **WP** | **Rễ Trồi** | 8s | Dựng tường rễ rộng 4 đv trong 6 đv, sống 3s. Là tường thật, chặn đường chạy của địch |
 
 ### ⭐ Dạng khác: Ánh Sáng Vĩnh Cửu
 *Không cứu bằng cách ôm lấy thế giới. Cứu bằng cách ở lại với từng người.*
-Thanh thành **Hy Vọng**: mỗi tia tách trúng +1, S4 +25. Khi hóa: bay là là trên sàn, đi xuyên cột, tầm +1, tốc chạy +10%. Vẫn bị đẩy xuống vực được.
+Thanh thành **Hy Vọng**: mỗi tia tách trúng +1, S4 +25. Khi hóa: bay là là trên sàn, đi xuyên cột, tầm +1, tốc chạy +10%. **Mira xây thế giới:** chiêu trồng ra **Vườn Sáng**, và Mira chiến đấu bằng các khu vườn đó.
+
+**Vườn Sáng:** vòng 2.5 đv, sống 8s, tối đa 4 vườn. Phe mình đứng trong hồi 1% máu tối đa mỗi giây. Đạn địch bay qua chậm đi 40%. **Vườn lấp vực:** ô vực nằm trong vườn thành sàn ánh sáng đi được. Vườn tan thì người đang đứng trên đó được đưa về mép an toàn gần nhất.
 
 | Ô | Chiêu | Hồi | Tác dụng |
 |---|---|---|---|
-| NT | **Vòng Tay Hy Vọng** | — | Đòn thường bắn thêm 2 tia tự tìm địch, mỗi tia 35% sát thương. Mira và đồng minh trong 5 đv hồi 0.8% máu tối đa mỗi giây. Phù thủy địch bị trúng: tự mất máu gấp đôi trong 2s |
-| L1 | **Ngàn Tia Sáng** | 4s | 5 tên hình quạt 9 đv, mỗi tên 38→105 +22% SMPT; từ tên thứ hai trên cùng địch 50% |
-| L2 | **Vòng Thanh Khiết** | 10s | Quanh 3.5 đv: xóa khống chế và khiên 60→170 +35% SMPT +5% máu tối đa cho mình và đồng minh, 3s; **đẩy địch 2 đv** |
-| L3 | **Đôi Cánh** | 8s | Lướt 5 đv, 0.4s không thể bị chọn. Để lại đường sáng 2.5s: phe mình +25% tốc chạy, địch chậm 25% |
-| L4 | **Bình Minh Cho Mọi Người** | 1 lần | Báo 0.9s, vùng 4 đv trong 9 đv: tên khổng lồ rơi xuống 340/500/660 +110% SMPT, choáng 0.8s. Phe mình trong vùng hồi 10/13/16% máu tối đa. **Dùng xong thì dạng còn tối đa 2s** |
-| LP | **Chạm Ngọc** | 10s | Chọn mình hoặc đồng minh trong 7 đv: chặn khống chế kế tiếp trong 4s. Đồng minh là thiếu nữ: −40 Ô Uế |
+| NT | **Vườn Đáp Lời** | — | Mỗi đòn thường trúng, **mỗi khu vườn** trong 7 đv quanh mục tiêu bắn thêm một tia vào nó: 25% sát thương đòn đó. Phù thủy địch bị trúng: tự mất máu gấp đôi trong 2s |
+| L1 | **Gieo Hy Vọng** | 3.5s | Tên 9 đv: 85→230 +52% SMPT. Dừng ở địch đầu tiên hoặc cuối đường, **trồng một Vườn Sáng** ở đó. Đang đủ 4 vườn: vườn cũ nhất nở tung, 40→120 +25% SMPT |
+| L2 | **Cầu Vồng** | 9s | Chọn hai điểm cách nhau tối đa 8 đv, dựng dải cầu vồng 4s. Phe mình đi trên đó +40% tốc chạy và **đi qua vực được**. Với địch là **bức màn**: chặn đạn, chạm vào bị **đẩy 1.5 đv** ra và nhận 60→170 +35% SMPT |
+| L3 | **Hoa Nở Nơi Người Đến** | 7s | Bay tới một Vườn Sáng bất kỳ trong 12 đv, không thể bị chọn 0.4s. Vườn đó nở rộ: xóa khống chế và khiên 60→170 +35% SMPT +5% máu tối đa cho phe mình trong vườn, **đẩy địch 2 đv** ra ngoài. Không có vườn nào: lướt 4 đv và trồng một vườn |
+| L4 | **Thế Giới Không Ai Phải Khóc** | 1 lần | Báo 1s, **cả sân thành đồng hoa** trong 5s: mọi vực được lấp, mọi vườn không tắt. Mỗi 0.5s một mũi tên sáng rơi xuống chỗ từng địch đang đứng, báo 0.4s, 1.2 đv: 70/105/140 +22% SMPT, 10 mũi. Phe mình hồi tổng 20/25/30% máu tối đa. **Dùng xong thì dạng còn tối đa 2s** |
+| LP | **Nâng Đất** | 9s | Nâng một bệ đất sáng 1.5 đv trong 7 đv, 4s: thành **cột thật**, chắn đạn và đập tường được. Địch đang đứng trên đó bị hất tung 0.5s |
+
+- Vườn, cầu và bệ **sửa địa hình thật**: AI và người chơi hai phe đều tính đường đi theo địa hình mới. Hết hiệu lực thì sân trở lại như cũ.
+- Sàn đã sập vĩnh viễn thì vườn chỉ lấp tạm. Bệ đất không mọc được trên vực.
+- Nhiều vườn cùng bắn một mục tiêu: đủ 4 tia, không giảm.
 
 ### Tiến hóa
 **Cây thiếu nữ**
@@ -131,7 +137,7 @@ Thanh thành **Hy Vọng**: mỗi tia tách trúng +1, S4 +25. Khi hóa: bay là
 | **3** | **Liên Tiễn:** cứ 2 đòn là tách tia thay vì 3 | **Nụ Sa Ngã:** hóa phù thủy từ 85 Ô Uế, hồi 35% thay vì 25% | ⭐ **Ánh Sáng Vĩnh Cửu:** không bao giờ hóa phù thủy, đổi sang dạng khác |
 | **6** | **Tên Dẫn Lối:** tia tách tự đuổi địch trong 4 đv | **Hoa Chữa Lành:** mỗi tia tách trúng hồi 8 +1/cấp +0.4% máu tối đa | **Ghim Sao:** S1 trúng địch đứng trong 1.5 đv trước tường: trói 0.7s |
 | **9** | **Vòng Kép:** S2 bắn hai vòng, vòng sau 50% và không đẩy | **Hộ Mệnh:** dưới 25% máu nhận khiên 20% máu tối đa 3s (mỗi hiệp 1 lần) | **Kéo Căng:** S1 giữ được tới 1s: tối đa +50% sát thương, +3 đv |
-| **12** | **Trời Đầy Sao:** S4 dài 4s, mỗi tia tách trúng trong lúc đó giảm 1s hồi S4 | **Bước Không Dừng:** S3 có 2 lượt, mỗi lần lướt hồi 3% máu | **Nguyện Ước Đơn Độc:** S4 thành **một** mũi tên xuyên cả sân: báo 0.8s, 400/600/800 +130% SMPT |
+| **12** | **Trời Đầy Sao:** S4 dài 4s, mỗi tia tách trúng trong lúc đó giảm 1s hồi S4 | **Bước Không Dừng:** S3 có 2 lượt, mỗi lần lướt hồi 3% máu | **Nguyện Ước Đơn Độc:** S4 thành **một** mũi tên xuyên cả sân: báo 0.8s, 600/900/1200 +200% SMPT |
 
 **Cây phù thủy — Thiên Đường Đen**
 
@@ -145,9 +151,9 @@ Thanh thành **Hy Vọng**: mỗi tia tách trúng +1, S4 +25. Khi hóa: bay là
 
 | Cấp | Nhánh 1 *(Xạ thủ)* | Nhánh 2 *(Che chở)* | Nhánh 3 *(Hy vọng)* |
 |---|---|---|---|
-| **6** | **Ba Tia:** nội tại bắn 3 tia | **Vòng Tay Rộng:** hồi 1.3% mỗi giây, bán kính 7 đv | **Khởi Đầu Sớm:** vào hiệp với 30 Hy Vọng |
-| **9** | **Tên Hội Tụ:** L1 thu hẹp dần, đứng yên 0.3s thì cả 5 tên vào một điểm | **Thanh Khiết Kép:** L2 dùng 2 lần trước khi hồi | **Giữ Lửa:** hết dạng còn lại 25 Hy Vọng |
-| **12** | **Mũi Tên Cuối:** L4 không rút ngắn dạng nữa | **Không Ai Bị Bỏ Lại:** một lần mỗi hiệp, khi đang ở dạng này, Mira hoặc đồng minh trong 6 đv chịu đòn chí tử thì còn 1 máu và hồi 20% | **Vĩnh Cửu:** dạng kéo dài 20s |
+| **6** | **Vườn Rậm:** tối đa 5 vườn | **Đất Lành:** vườn hồi 1.8% mỗi giây, rộng 3 đv | **Khởi Đầu Sớm:** vào hiệp với 30 Hy Vọng |
+| **9** | **Vườn Gai:** địch đứng trong vườn chậm 25%, mỗi giây 20 +4/cấp | **Hai Lối Về:** L3 có 2 lượt | **Giữ Lửa:** hết dạng còn lại 25 Hy Vọng |
+| **12** | **Mũi Tên Cuối:** L4 không rút ngắn dạng nữa, mũi tên thứ 10 to gấp đôi | **Không Ai Bị Bỏ Lại:** một lần mỗi hiệp, khi đang ở dạng này, Mira hoặc đồng minh trong 6 đv chịu đòn chí tử thì còn 1 máu và hồi 20% | **Vĩnh Cửu:** dạng kéo dài 20s |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
@@ -158,8 +164,8 @@ Thanh thành **Hy Vọng**: mỗi tia tách trúng +1, S4 +25. Khi hóa: bay là
 | Hóa | Ngọc nứt, hồng thành đen | Rễ và váy khổng lồ trồi, sân thành trời hoàng hôn | Im lặng 0.3s |
 | WP, W4 | Hai tay trắng nâng lên | Rễ đen đâm khỏi sàn / cả sân nghiêng về phía Mira | Vụn giấy đen bay vào thân |
 | ⭐ Hóa | Ngọc tan thành bụi sáng, không vỡ | Sáu dải lụa trắng mở ra sau lưng thành cánh, tóc dài tới gót | Hoa mọc dưới chỗ bay qua |
-| L1 – L3 | Tay kéo cung, cung là một nhành hoa lớn gấp đôi | Quạt sáng / vòng cánh hoa nở / vệt lụa trắng | Sao trắng 6 cánh |
-| L4 | Chỉ một ngón tay lên trời | Bầu trời rạng dần từ chân trời | Cột sáng hồng, bóng tối lùi khỏi sân |
+| L1 – L3, LP | Tay kéo cung, cung là một nhành hoa lớn gấp đôi | Hạt sáng rơi, vườn nở loang thành vòng / dải cầu vồng vắt qua sân / người tan thành cánh hoa, hiện ở vườn kia / đất trồi lên phủ rêu sáng | Mỗi đòn thường: các vườn cùng nhả một tia |
+| L4 | Chỉ một ngón tay lên trời | Đồng hoa lan từ chân Mira tới kín sân, vực khép lại, trời rạng | Từng mũi tên sáng rơi như mưa sao |
 
 ### Ngoại hình
 Khung **Gọn**. Màu `#ffd6f0` / `#fff8ec` / `#c9446e` / tóc màu đào nhạt cắt ngang vai `#f5b8a8`.
@@ -169,11 +175,11 @@ Khung **Gọn**. Màu `#ffd6f0` / `#fff8ec` / `#c9446e` / tóc màu đào nhạt
 
 **🤖 Tự chơi** — Cự ly 5.5–6 đv. S1 bắn khi địch đứng trước tường. S2 chỉ để đẩy kẻ áp sát. S4 khi địch bị chậm.
 - **Phù thủy:** đứng giữa sân. WP chặn đường lui → W1 kéo → W2 trói → W3. W4 khi địch dưới 35% máu.
-- **⭐:** L3 giữ cự ly 6–7 đv, L1 liên tục, L2 khi bị áp sát hoặc bị khống chế, L4 lúc còn 3–4s hoặc khi đủ giết.
+- **⭐:** **trồng 3 vườn trước**, quanh chỗ địch hay đứng, rồi mới đánh thường. L2 dựng giữa mình và kẻ lao vào. L3 để thoát hoặc cứu bạn. LP chặn đường lui, hoặc dựng sau lưng địch rồi đẩy vào. L4 lúc còn 5–6s hoặc khi mình dưới 40% máu.
 - **Chọn nhánh:** Solo gặp tướng áp sát thì Nụ Sa Ngã; Võ Đài thì ⭐; còn lại Liên Tiễn.
 - **Cấm:** L4 vào địch còn chiêu lướt mà không bị chậm; WP dựng tường chặn chính đường kéo của W1.
 
-**👁 Gặp Mira** — Áp sát sau khi S2 vừa dùng. Phù thủy: chạy **vòng ở rìa**, giữ chiêu lướt cho W4 (báo 1s). ⭐: dạng này tầm xa và hồi máu, nên nấp cột đủ 14s.
+**👁 Gặp Mira** — Áp sát sau khi S2 vừa dùng. Phù thủy: chạy **vòng ở rìa**, giữ chiêu lướt cho W4 (báo 1s). ⭐: đừng đánh ở nơi có nhiều vườn; kéo giao tranh **ra xa cụm vườn trên 7 đv**. Đồng hoa phủ sân: liên tục đổi hướng, mỗi mũi tên rơi vào chỗ vừa đứng.
 
 ---
 
@@ -188,7 +194,7 @@ Khung **Gọn**. Màu `#ffd6f0` / `#fff8ec` / `#c9446e` / tóc màu đào nhạt
 | S1 | **Bom Hẹn Giờ** | 8→6 · 45 | Ném 6 đv, nổ sau 1.5s hoặc ngay khi ngưng thời kết thúc: 2 đv, 80→240 +50% SMPT |
 | S2 | **Súng Ba Nòng** | 9→7 · 50 | Quạt 5 đv 3 viên, mỗi viên 40→110 +26% SMPT, viên sau cùng mục tiêu 60% |
 | S3 | **Tua Lại** | 16→12 · 55 · **+8 Ô Uế** | Về vị trí 2s trước, hồi 40→60% máu vừa mất trong 2s |
-| S4 | **Mưa Đạn Thời Gian** | 100/85/70 · 100 · **+30 Ô Uế** | Báo 0.5s quanh 6 đv: ngưng thời 1.2/1.4/1.6s; Seren xếp 12 viên quanh địch, hết giờ cùng bay: tổng 300/450/600 +90% SMPT |
+| S4 | **Mưa Đạn Thời Gian** | 100/85/70 · 100 · **+30 Ô Uế** | Báo 0.5s quanh 6 đv: ngưng thời 1.2/1.4/1.6s; Seren xếp 12 viên quanh địch, hết giờ cùng bay: tổng 450/675/900 +140% SMPT |
 
 ### Phù thủy: Đoàn Rước Đêm
 +20 giáp và kháng phép, 6 búp bê nối đuôi theo đúng đường vừa đi.
@@ -199,21 +205,26 @@ Khung **Gọn**. Màu `#ffd6f0` / `#fff8ec` / `#c9446e` / tóc màu đào nhạt
 | W1 | **Kim Đồng Hồ** | 6s | Quét 360° 3 đv, 90→250 +55% SMPT |
 | W2 | **Diễu Hành** | 10s | Lao 7 đv, cả đoàn đi theo, ai bị đâm choáng 0.8s |
 | W3 | **Giờ Chết** | 14s | Ngưng thời 0.8s kẻ đang trong vòng búp bê |
-| **W4** | **Đêm Hành Hình** | 30s | Báo 0.8s: búp bê bày vòng 4 đv quanh địch trong 7 đv, 1.5s bước dần vào. Hết giờ, hai kim khổng lồ khép lại: 320/480/640 +100% SMPT, choáng 0.8s. Ra khỏi vòng được bằng cách phá 1 búp bê hoặc lướt qua |
+| **W4** | **Đêm Hành Hình** | 30s | Báo 0.8s: búp bê bày vòng 4 đv quanh địch trong 7 đv, 1.5s bước dần vào. Hết giờ, hai kim khổng lồ khép lại: 500/750/1000 +155% SMPT, choáng 0.8s. Ra khỏi vòng được bằng cách phá 1 búp bê hoặc lướt qua |
 | **WP** | **Điểm Danh** | 10s | Gọi lại 2 búp bê đã gãy, rồi **đổi chỗ với búp bê cuối hàng** |
 
 ### ⭐ Dạng khác: Kẻ Cắp Bình Minh
 *Nếu thế giới không cho người ấy hạnh phúc, thì viết lại thế giới.*
-Thanh thành **Chấp Niệm**: mỗi lần ngưng thời trúng +10, S3 +10, S4 +25. Khi hóa: +15 giáp và kháng phép, tốc chạy +10%, hút máu phép 10%.
+Thanh thành **Chấp Niệm**: mỗi lần ngưng thời trúng +10, S3 +10, S4 +25. Khi hóa: +15 giáp và kháng phép, tốc chạy +10%, hút máu phép 10%. **Seren viết lại thế giới:** chiêu không chỉ gây sát thương mà xoay, gấp, nghiêng cả mảnh sân.
 
 | Ô | Chiêu | Hồi | Tác dụng |
 |---|---|---|---|
-| NT | **Thế Giới Của Riêng Tôi** | — | Vòng 5 đv quanh Seren: **hồi chiêu của địch chạy chậm 30%**, Hạt Thanh Tẩy trong vòng tự bay về Seren. Đòn Phép ×1.3 lên địch trong vòng |
-| B1 | **Lông Kim Giờ** | 4s | Phóng 7 lông vũ hình kim đồng hồ, quạt 7 đv: mỗi lông 30→80 +17% SMPT, từ lông thứ hai trên cùng địch 50%. Trúng từ 4 lông: chậm 35% 1.5s |
+| NT | **Thế Giới Của Riêng Tôi** | — | Vòng 5 đv quanh Seren: **hồi chiêu của địch chạy chậm 30%**, Hạt Thanh Tẩy trong vòng tự bay về Seren. Mỗi đòn thường thứ 3 phóng thêm 5 lông kim giờ hình quạt 6 đv, mỗi lông 12 +2/cấp +9% SMPT. Đòn Phép ×1.3 lên địch trong vòng |
+| B1 | **Xoay Trang** | 6s | Chọn một vòng sân 2.5 đv trong 7 đv, báo 0.4s, **xoay nửa vòng**: mọi địch, đạn, vật triệu hồi trong đó sang đúng phía đối diện qua tâm, quay lưng lại. 80→220 +50% SMPT. Địch đang lướt hoặc tụ chiêu thì hướng chiêu cũng bị xoay |
 | B2 | **Viết Lại** | 10s | Đánh dấu chỗ một địch trong 7 đv đang đứng. 2s sau địch bị **kéo về đúng chỗ đó**: 80→220 +50% SMPT, choáng 0.5s. Có vòng báo trên sàn suốt 2s |
-| B3 | **Kẽ Hở Của Giờ** | 7s | Dịch chuyển 4.5 đv. Chỗ cũ để lại bóng, 0.6s sau vỡ 2 đv: 50→140 +35% SMPT |
-| B4 | **Đêm Không Sáng** | 1 lần | Báo 0.7s quanh 6 đv, 3s: địch chậm 45%, **mọi đạn của địch bay vào thì đứng khựng**. Hết giờ, 14 lông vũ và các viên đạn bị bắt cùng lao vào địch: 310/470/630 +95% SMPT, mỗi đạn bắt được +5%, tối đa +25% |
+| B3 | **Gấp Sân** | 8s | Chọn một địch hoặc một điểm trong 8 đv, mảnh sân ở giữa **gấp lại**. **Bấm:** Seren tới đó ngay. **Giữ 0.3s:** địch trên đường gấp bị kéo tới cách Seren 2 đv, tối đa 4 đv. Cả hai: 60→170 +40% SMPT |
+| B4 | **Đêm Không Sáng** | 1 lần | Báo 0.8s, **cắt rời** mảnh sân 6.5 đv quanh Seren trong 5s, không ai ra vào. Seren cầm trọng lực: **chọn một hướng, đổi được mỗi 1s**, mọi địch bị trượt về đó 1.4 đv mỗi giây; chạm rìa mảnh sân nhận 60/90/120 +18% SMPT, choáng 0.3s, mỗi 1s. Đạn địch đứng khựng giữa không. Hết giờ, 14 lông vũ và số đạn bắt được cùng lao vào: 420/630/840 +130% SMPT, mỗi đạn +5%, tối đa +25% |
 | BP | **Búng Tay** | 12s | Địch trong 6 đv **đang lấy đà hoặc đang tụ chiêu** thì bị ngắt và câm lặng 0.7s. Không đang tung chiêu: chỉ chậm 20% 1s |
+
+- Xoay Trang, Gấp Sân, Viết Lại **không bao giờ đặt người lên vực**: chỗ tới không có sàn thì dừng ở mép an toàn. Trọng lực của B4 cũng dừng ở rìa mảnh sân, vì rìa là vách.
+- Địch đang không thể cản phá thì không bị xoay, gấp, kéo; vẫn nhận sát thương. Kháng Đẩy giảm quãng Gấp Sân và trọng lực.
+- Địch **chống lại trọng lực** được bằng cách chạy ngược hướng: tốc chạy trừ đi 1.4 đv mỗi giây.
+- Cột trong vòng Xoay Trang đứng yên. Địch rơi trúng chỗ cột thì đứng cạnh cột.
 
 ### Tiến hóa
 **Cây thiếu nữ**
@@ -237,8 +248,8 @@ Thanh thành **Chấp Niệm**: mỗi lần ngưng thời trúng +10, S3 +10, S4
 
 | Cấp | Nhánh 1 *(Chiếm Giữ)* | Nhánh 2 *(Viết Lại)* | Nhánh 3 *(Tội Lỗi)* |
 |---|---|---|---|
-| **6** | **Lãnh Địa Rộng:** vòng nội tại 6.5 đv | **Nét Bút Nhanh:** B2 chỉ chờ 1.4s | **Lông Hút Máu:** B1 trúng hồi 2% máu tối đa |
-| **9** | **Bình Minh Trễ:** địch trong vòng còn chậm hồi chiêu 40% | **Viết Hai Dòng:** B2 có 2 lượt | **Kẽ Hở Kép:** B3 có 2 lượt |
+| **6** | **Lãnh Địa Rộng:** vòng nội tại 6.5 đv | **Nét Bút Nhanh:** B2 chỉ chờ 1.4s | **Trang Rộng:** B1 vòng 3.5 đv |
+| **9** | **Bình Minh Trễ:** địch trong vòng còn chậm hồi chiêu 40% | **Viết Hai Dòng:** B2 có 2 lượt | **Gấp Đôi:** B3 có 2 lượt |
 | **12** | **Thế Giới Mới:** dạng kéo dài 20s | **Kết Cục Khác:** B2 kéo về còn tua **hồi chiêu vừa dùng** của địch thêm 3s | **Chuộc Tội:** hết dạng ⭐: hồi 15% máu và S3 hồi ngay |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
@@ -250,8 +261,8 @@ Thanh thành **Chấp Niệm**: mỗi lần ngưng thời trúng +10, S3 +10, S4
 | Hóa | Đồng hồ cát cạn | Đoàn búp bê đen bước ra theo nhịp trống | |
 | WP, W4 | Gõ gậy trống ba tiếng | Búp bê điểm danh từng con / hai kim khổng lồ xoay về số 12 | Tiếng "tích" cuối, lưỡi khép |
 | ⭐ Hóa | Khiên đồng hồ nứt, Seren mỉm cười lần đầu | **Hai cánh ghép từ kim đồng hồ đen** bung ra, trời sân thành lúc rạng đông đứng yên | Kim giây rơi như lông vũ |
-| B1 – B3 | Phẩy tay, không cần súng | Lông kim bay / nét bút tím vẽ vòng dưới chân địch / người gập lại như trang giấy | Địch bị giật ngược theo nét bút |
-| B4, BP | Nhấc tách trà lên / búng tay | Sân tím sẫm, đạn treo như sao / chớp một khung hình âm bản | Mọi thứ cùng rơi / chiêu của địch vỡ vụn |
+| B1 – B3 | Hai ngón tay xoay như vặn kim đồng hồ | Mảng sàn tách ra xoay nửa vòng / nét bút tím vẽ vòng dưới chân địch / sàn gấp lại như trang giấy rồi mở ra | Địch loạng choạng, quay lưng lại |
+| B4, BP | Nghiêng bàn tay / búng tay | Mảnh sân tách khỏi thế giới, lơ lửng trong trời đêm, **nghiêng theo hướng tay Seren** / chớp một khung hình âm bản | Mọi thứ cùng rơi / chiêu của địch vỡ vụn |
 
 ### Ngoại hình
 Khung **Gọn**. Màu `#a7a3c9` / `#1b1836` / `#ffd98a` / tóc bạc tím ngắn trước dài sau `#c4bfe0`.
@@ -261,11 +272,11 @@ Khung **Gọn**. Màu `#a7a3c9` / `#1b1836` / `#ffd98a` / tóc bạc tím ngắn
 
 **🤖 Tự chơi** — Cự ly 5–5.5 đv. **S1 trước, rồi mới ngưng thời**, để bom nổ đúng lúc hết ngưng. Đếm đòn nội tại để ngắt chiêu tụ của địch. S3 khi vừa mất trên 20% máu trong 2s. S4 khi địch vừa hết chiêu lướt.
 - **Phù thủy:** đi vòng quanh địch cho búp bê khép vòng → W3 → W1 → W2. W4 khi địch vừa dùng lướt. WP khi mất từ 2 búp bê hoặc cần thoát.
-- **⭐:** luôn giữ địch **trong vòng 5 đv**. B2 lúc địch đang đứng cạnh mép vực hoặc sát tường, rồi đánh cho địch chạy; nó vẫn bị kéo về. BP giữ cho chiêu tụ hoặc chiêu cuối. B4 khi địch bắn nhiều đạn.
+- **⭐:** luôn giữ địch **trong vòng 5 đv**. B2 lúc địch đang đứng cạnh mép vực hoặc sát tường, rồi đánh cho địch chạy; nó vẫn bị kéo về. B1 khi địch vừa tung chiêu theo hướng, để chiêu bay ngược, hoặc để đổi chỗ địch với góc tường. B3 kéo địch lại khi nó sắp ra khỏi vòng 5 đv, tự tới khi cần bám. Trong B4 đổi hướng trọng lực mỗi khi địch vừa chạy ngược quen hướng. BP giữ cho chiêu tụ hoặc chiêu cuối. B4 khi địch bắn nhiều đạn.
 - **Chọn nhánh:** địch có nhiều chiêu tụ, chiêu cuối mạnh thì ⭐; còn lại Nhịp Nhanh.
 - **Cấm:** BP khi địch không lấy đà; W3 khi vòng búp bê chưa khép.
 
-**👁 Gặp Seren** — Bom dưới chân thì ra khỏi vòng trước đòn nội tại. S4 báo 0.5s: lướt ra ngoài 6 đv. Phù thủy: phá búp bê. ⭐: đứng **ngoài 5 đv** để hồi chiêu chạy bình thường; thấy vòng tím dưới chân thì dùng chiêu thủ đúng giây thứ 2; đừng tụ chiêu khi Búng Tay còn.
+**👁 Gặp Seren** — Bom dưới chân thì ra khỏi vòng trước đòn nội tại. S4 báo 0.5s: lướt ra ngoài 6 đv. Phù thủy: phá búp bê. ⭐: đứng **ngoài 5 đv** để hồi chiêu chạy bình thường; thấy vòng tím dưới chân thì dùng chiêu thủ đúng giây thứ 2; đừng tung chiêu theo đường thẳng khi Xoay Trang còn; trong mảnh sân nghiêng thì chạy ngược hướng dốc; đừng tụ chiêu khi Búng Tay còn.
 
 ---
 
@@ -280,7 +291,7 @@ Khung **Gọn**. Màu `#a7a3c9` / `#1b1836` / `#ffd98a` / tóc bạc tím ngắn
 | S1 | **Kiếm Lượt** | 7→5 | Lao xuyên 5 đv: 60→180 +60% SMVL. **Chạm tường, cột hoặc Tường Kiếm:** khựng 0.15s rồi được lao ngay lượt nữa, tối đa 3 lượt; lượt sau 65% |
 | S2 | **Tường Kiếm** | 12→9 | Cắm tường kiếm rộng 2 đv **sau lưng địch**, 2.5s: tường thật, địch bị đẩy vào vẫn choáng. Ai chạm nhận 40→120 +30% SMVL |
 | S3 | **Gạt Nước** | 13→10 | 0.8s né mọi đòn thường, giảm 40% sát thương chiêu; chém trả 60→180 +50% SMVL |
-| S4 | **Kiếm Vũ Chiều Tà** | 90/75/60 · **+30 Ô Uế** | 6 lượt chém từ 6 hướng quanh địch trong 5 đv, không thể bị chọn 1.5s: tổng 300/450/600 +120% SMVL |
+| S4 | **Kiếm Vũ Chiều Tà** | 90/75/60 · **+30 Ô Uế** | 6 lượt chém từ 6 hướng quanh địch trong 5 đv, không thể bị chọn 1.5s: tổng 450/675/900 +170% SMVL |
 
 ### Phù thủy: Nhà Hát Tiên Cá
 Chậm lại (tốc chạy 3.0), tầm 2.6, +25% sát thương đòn thường.
@@ -291,7 +302,7 @@ Chậm lại (tốc chạy 3.0), tầm 2.6, +25% sát thương đòn thường.
 | W1 | **Bánh Xe** | 5s | Lăn 9 đv, bật tường 1 lần, 90→250 +60% SMVL, **đẩy 2 đv** |
 | W2 | **Đại Kiếm** | 8s | Bổ 4 đv, 120→320 +90% SMVL |
 | W3 | **Khúc Cao Trào** | 14s | Mọi nhạc công cùng nổ sóng 4 đv, 80→220, choáng 0.7s |
-| **W4** | **Màn Cuối Không Khán Giả** | 30s | Báo 0.6s, 3 vòng sóng âm lan ra 6 đv, cách nhau 0.6s. Mỗi vòng 110/165/220 +40% SMVL, chậm 30%; vòng thứ ba choáng 0.8s. Mỗi vòng có **một khe hở 60°** để né |
+| **W4** | **Màn Cuối Không Khán Giả** | 30s | Báo 0.6s, 3 vòng sóng âm lan ra 6 đv, cách nhau 0.6s. Mỗi vòng 160/240/320 +55% SMVL, chậm 30%; vòng thứ ba choáng 0.8s. Mỗi vòng có **một khe hở 60°** để né |
 | **WP** | **Vung Đũa** | 8s | Gọi lại 1 nhạc công đã gục, và dời mọi nhạc công thành vòng 4 đv quanh địch gần nhất |
 
 ### ⭐ Song Tấu: phù thủy ra đánh cùng
@@ -389,7 +400,7 @@ Khung **Gọn**. Màu `#6fb8ff` / `#10305e` / `#f2f6ff` / tóc xanh biển ngắ
 | S1 | **Ruy Băng Trói** | 11→8 · 50 | 7 đv: 70→190 +50% SMPT, trói 0.9→1.2s |
 | S2 | **Loạt Đạn** | 9→7 · 50 | Mọi súng bắn cùng lúc 8 đv: mỗi súng 45→125 +25% SMPT, viên sau cùng mục tiêu 60%. Không có súng thì gọi 2 khẩu |
 | S3 | **Đu Ruy Băng** | 13→10 · 45 | Đu tới tường, cột hoặc điểm trong 5 đv; ruy băng chắn 60→180 +30% SMPT 2s |
-| S4 | **Đại Pháo Ruy Băng** | 100/85/70 · 100 · **+35 Ô Uế** | Báo 0.8s, đường 14 đv rộng 2: 375/550/725 +115% SMPT, **đẩy 3 đv** |
+| S4 | **Đại Pháo Ruy Băng** | 100/85/70 · 100 · **+35 Ô Uế** | Báo 0.8s, đường 14 đv rộng 2: 550/825/1100 +170% SMPT, **đẩy 3 đv** |
 
 ### Phù thủy: Tiệc Trà Cô Đơn
 Nhỏ xíu, khó trúng, +25% tốc chạy; tự thân gây ít sát thương.
@@ -400,7 +411,7 @@ Nhỏ xíu, khó trúng, +25% tốc chạy; tự thân gây ít sát thương.
 | W1 | **Mời Trà** | 5s | Tách trà nóng 6 đv, 80→220 +55% SMPT, thiêu 3s |
 | W2 | **Thị Nữ** | 10s | 3 thị nữ (150 máu) bám địch, chậm 30%, mỗi con nổ 40→110 |
 | W3 | **Thắt Nơ** | 13s | Siết dây, kéo thẳng địch vào 2 đv, trói 1.2s, 100→280 +60% SMPT |
-| **W4** | **Không Ai Được Về** | 30s | Báo 0.7s, bàn tiệc 4 đv trong 7 đv, 3s. Địch trong đó bị buộc dây vào giữa bàn, ra tới mép thì bị kéo vào 2 đv; mỗi giây 80/120/160 +25% SMPT. Hết giờ, ấm trà khổng lồ úp xuống 2 đv giữa bàn: 120/180/240 +35% SMPT, choáng 0.8s |
+| **W4** | **Không Ai Được Về** | 30s | Báo 0.7s, bàn tiệc 4 đv trong 7 đv, 3s. Địch trong đó bị buộc dây vào giữa bàn, ra tới mép thì bị kéo vào 2 đv; mỗi giây 90/135/180 +28% SMPT. Hết giờ, ấm trà khổng lồ úp xuống 2 đv giữa bàn: 260/390/520 +80% SMPT, choáng 0.8s |
 | **WP** | **Trốn Vào Ấm** | 10s | 1.2s chui vào ấm trà: không thể bị chọn, trượt được 3 đv, ra ngoài hồi 5% máu tối đa |
 
 ### Tiến hóa
@@ -454,7 +465,7 @@ Khung **Cao**. Màu `#ffcf5a` / `#7a4a10` / `#fffaf0` / tóc vàng mật tết v
 | S1 | **Móc Xích** | 11→8 · 45 | Ném móc 7 đv. Trúng địch: bay tới, 70→190 +60% SMVL, choáng 0.4s. Trúng tường hoặc cột: đu tới đó |
 | S2 | **Thương Trận** | 9→7 · 50 | Báo 0.5s, 5 ngọn giáo trồi trong 2.5 đv quanh điểm 6 đv: 80→220 +65% SMVL, chậm 35% |
 | S3 | **Rào Xích** | 15→11 · 55 | Rào quanh mình 2.5 đv trong 2s: chặn đạn; địch chạm rào nhận 50→150, **đẩy 2 đv** theo phía nó đứng |
-| S4 | **Đại Thương Hồng Liên** | 90/75/60 · 100 · **+30 Ô Uế** | Báo 0.8s, 2.5 đv dưới chân địch: 325/475/625 +120% SMVL, hất tung 0.9s |
+| S4 | **Đại Thương Hồng Liên** | 90/75/60 · 100 · **+30 Ô Uế** | Báo 0.8s, 2.5 đv dưới chân địch: 530/780/1030 +180% SMVL, hất tung 0.9s |
 
 ### Phù thủy: Kỵ Sĩ Đèn Lồng
 Cưỡi ngựa, tốc chạy 4.4, tầm 2.8.
@@ -465,7 +476,7 @@ Cưỡi ngựa, tốc chạy 4.4, tầm 2.8.
 | W1 | **Xung Phong** | 6s | Phi 8 đv, giáo đâm 110→290 +90% SMVL, **đẩy 3 đv** |
 | W2 | **Phân Ảnh Kỵ** | 11s | 2 bóng kỵ sĩ phi chéo qua địch, mỗi cái 60→160 |
 | W3 | **Đèn Lồng Đỏ** | 13s | Ném đèn, 3 đv cháy 4s, tổng 120→320, địch trong đó giảm 40% hồi máu |
-| **W4** | **Đoàn Kỵ Binh Đỏ** | 30s | Báo 0.9s một dải rộng 5 đv, dài 14 đv. Năm kỵ sĩ lửa phi qua: 330/490/650 +120% SMVL, **đẩy 3 đv** theo hướng phi, để lửa 3s |
+| **W4** | **Đoàn Kỵ Binh Đỏ** | 30s | Báo 0.9s một dải rộng 5 đv, dài 14 đv. Năm kỵ sĩ lửa phi qua: 500/740/980 +175% SMVL, **đẩy 3 đv** theo hướng phi, để lửa 3s |
 | **WP** | **Dựng Vó** | 8s | Ngựa dựng lên, đổi hướng ngay lập tức: giẫm 2 đv, 50 +10/cấp +30% SMVL, choáng 0.5s. W1 kế tiếp trong 3s +25% sát thương |
 
 ### Tiến hóa
@@ -520,7 +531,7 @@ Khung **Gọn**. Màu `#e8443a` / `#4a0f0c` / `#ffd08a` / tóc đỏ gạch ng�
 | S1 | **Khúc Kèn Vui** | 9→7 · 45 | Thổi kèn, bầy kẹo chạy theo dải 7 đv rộng 1.5. Phe mình được chạm: **+12→24% sát thương** 4s. Địch: 45→125 +30% SMPT, chậm 25% 1.2s. Mochi luôn tự nhận nửa phần buff |
 | S2 | **Bong Bóng Ôm** | 14→10 · 55 | Bọc mình hoặc đồng minh trong 7 đv: khiên 90→230 +45% SMPT +8% máu tối đa 3s, **không bị đẩy, kéo** khi khiên còn. Bong bóng vỡ hoặc hết giờ: đẩy địch trong 2 đv ra 1 đv |
 | S3 | **Kẹo Dẻo Nhún** | 13→10 · 45 | Nhún 3.5 đv, chỗ cũ để đệm dẻo 2 đv 4s. Phe mình bước lên được **bật nhảy 3 đv** theo hướng đang đi (mỗi người 1 lần mỗi đệm). Địch: chậm 35% |
-| S4 | **Đại Tiệc Bánh Ngọt** | 100/85/70 · 100 · **+20 Ô Uế** | Đặt bánh kem 4 đv, 5s. Phe mình trong vùng: hồi 3/4/5% máu tối đa mỗi giây, +15/20/25% tốc đánh và sát thương. Địch: chậm 20%. Hết tiệc bánh nổ 100/150/200 +35% SMPT |
+| S4 | **Đại Tiệc Bánh Ngọt** | 100/85/70 · 100 · **+20 Ô Uế** | Đặt bánh kem 4 đv, 5s. Phe mình trong vùng: hồi 5/6/7% máu tối đa mỗi giây, +20/30/40% tốc đánh và sát thương. Địch: chậm 25%. Hết tiệc bánh nổ 220/330/440 +75% SMPT |
 
 **Yếu ở đâu:** không choáng, không trói, sát thương thấp nhất nhóm thiếu nữ, máu mỏng.
 
@@ -533,7 +544,7 @@ Dài 5 đv, tốc chạy 3.7. Đánh vào **thân** nhận 50%, đánh vào **đ
 | W1 | **Cắn** | 5s | Lao đầu 4 đv: 85→230 +50% SMPT. Địch đang bị chậm: ×1.25 |
 | W2 | **Cuộn Tròn** | 12s | Thân khép vòng 3 đv trong 2.5s. Phe mình trong vòng **giảm 30% sát thương nhận**, đạn địch bị thân chặn. Địch chạm thân: chậm 45%. Solo: đầu rắn nằm trong vòng, hưởng mức giảm |
 | W3 | **Phun Kem** | 9s | Nón 5 đv. Địch: 55→150 +35% SMPT, giảm tầm nhìn 1s. Phe mình: khiên 60→160 +30% SMPT +5% máu tối đa 3s |
-| **W4** | **Bụng Bánh Ấm** | 30s | Nuốt một đồng minh trong 3 đv, 2s: người đó không thể bị chọn, hồi 15/20/25% máu tối đa, rồi được phun ra 5 đv theo hướng chọn với +30% tốc chạy 3s. **Solo:** rắn tự cuộn kín 2s, không thể bị chọn, hồi 10/14/18%, rồi bung ra đẩy địch trong 3 đv ra 2 đv |
+| **W4** | **Bụng Bánh Ấm** | 30s | Nuốt một đồng minh trong 3 đv, 2s: người đó không thể bị chọn, hồi 25/32/40% máu tối đa, rồi được phun ra 5 đv theo hướng chọn với +30% tốc chạy 3s. **Solo:** rắn tự cuộn kín 2s, không thể bị chọn, hồi 18/25/32%, rồi bung ra 220/330/440 +70% SMPT, đẩy địch trong 3 đv ra 2 đv |
 | **WP** | **Lột Xác** | 12s | Miễn sát thương 0.5s, xóa khống chế, trườn tới 3 đv, để lại vỏ rắn 5 đv làm vật cản 2s |
 
 ### Tiến hóa
@@ -603,9 +614,11 @@ Chỉ là lời thoại và hình, **không cộng chỉ số**.
 
 **Mira, Seren**
 6. Chọn ⭐, thanh đầy: ra dạng mới, sau 14s trở lại thiếu nữ với thanh 0, không mất máu theo thời gian. Đầy lần nữa: hóa lần nữa.
-7. Mira dùng L4 ở giây thứ 3 của dạng: dạng kết thúc trước giây thứ 6.
+7. Mira dùng L4 ở giây thứ 3 của dạng: báo 1s, đồng hoa 5s, dạng kết thúc khoảng giây 11. Không có Mũi Tên Cuối mà dạng dài hơn 11s là lỗi.
 8. Seren B2 đánh dấu địch, địch lướt đi 6 đv: đúng 2s sau bị kéo về chỗ cũ. Chỗ cũ đã sập thành vực: kéo tới mép an toàn gần nhất.
 9. Địch đang tụ chiêu, Seren bấm BP: chiêu bị ngắt. Địch chỉ đang đi bộ: không câm lặng.
+   - Seren B1 lên địch đang lao thẳng về phía mình: địch sang phía đối diện và lao ra xa.
+   - Mira trồng vườn trên ô vực: đi qua được 8s; hết 8s ai đang đứng trên đó về mép an toàn, không chết.
 
 **Rinne**
 10. Kiếm Sắc, giữa sân trống: S1 trúng địch → kiếm mọc sau lưng → lao chạm kiếm → lao ngược lại. Đủ 3 lượt mà không cần tường.

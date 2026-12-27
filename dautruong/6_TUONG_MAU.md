@@ -26,7 +26,7 @@ Mana hồi 6 mỗi giây.
 | S1 | **Chém Vòng Cung** | 7/6.5/6/5.5/5 | 40 | Quạt 130°, 2.5 đv: 70/105/140/175/210 +70% SMVL, chậm 20% trong 1s |
 | S2 | **Đâm Thẳng** | 9/8.5/8/7.5/7 | 50 | Đường thẳng 5 đv: 60/95/130/165/200 +80% SMVL +8% máu đã mất của mục tiêu |
 | S3 | **Khiên Chắn** | 14/13/12/11/10 | 60 | Giơ khiên 1s, giảm 60% sát thương từ phía trước, không bị đẩy. Kết thúc bằng cú húc 2.5 đv: 60/95/130/165/200 +60% SMVL, **đẩy 2.5 đv**, choáng 0.5s, câm lặng 1s |
-| S4 | **Chiến Thần Bất Tử** | 90/75/60 | 100 | 3/3.5/4s máu không xuống dưới 1, +30% tốc chạy, +20% sát thương. **Vẫn chết nếu rớt vực** |
+| S4 | **Chiến Thần Bất Tử** | 90/75/60 | 100 | 4/4.5/5s máu không xuống dưới 1, +30% tốc chạy, +25/35/45% sát thương. Ghi lại sát thương phải chịu trong lúc đó. **Hết giờ: Phản Phán** nổ 3.5 đv, gây bằng 60% số đã ghi (tối đa 25/30/35% máu tối đa của Valerius) và hồi máu bằng nửa số vừa gây. **Vẫn chết nếu rớt vực** |
 | P | **Cuồng Phong** | 10 | 30 | +45% tốc chạy 1.5s, chém vòng tròn 2.4 đv: 40 +8/cấp +40% SMVL, chậm 30% |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
@@ -59,7 +59,7 @@ Mana hồi 6 mỗi giây.
 | S1 | **Nhất Đao** | 4/3.8/3.6/3.5/3.4 mỗi lượt, giữ 2 lượt | Vòng cung 2.2 đv: 50/70/90/110/130 +50% SMVL |
 | S2 | **Đột Thích** | 7/6.5/6/5.5/5 mỗi lượt, giữ 2 lượt | Đâm 4 đv: 40/60/80/100/120 +55% SMVL, đẩy 0.6 đv |
 | S3 | **Thuấn Bộ** | 8/7.5/7/6.5/6 mỗi lượt, giữ 2 lượt | Lướt 3.5 đv, chém kẻ trên đường: 40/60/80/100/120 +35% SMVL |
-| S4 | **Vô Ảnh Trảm** | 90/75/60 | Vào mục tiêu trong 5 đv, không thể bị chọn 1.2s: 5 nhát, mỗi nhát 30/45/60 +15% SMVL, rồi nhát cuối 200/300/400 +75% SMVL +10% máu đã mất, **đẩy 3 đv** |
+| S4 | **Vô Ảnh Trảm** | 90/75/60 | Vào mục tiêu trong 5 đv, không thể bị chọn 1.2s: 5 nhát, mỗi nhát 40/60/80 +18% SMVL, rồi nhát cuối 250/375/500 +90% SMVL +15% máu đã mất, **đẩy 3 đv** |
 | P | **Kiếm Khí** | 1, tốn 1 Kiếm Khí | Luồng chém 7 đv: 22 +2/cấp +40% SMVL, **phá đạn** trên đường bay |
 
 | Cặp | Combo |
@@ -102,7 +102,7 @@ Mana hồi 6 mỗi giây.
 | S1 | **Phi Dao Ảnh Bộ** | 9/8.5/8/7.5/7 | 45 | Ném dao 7/7.5/8/8.5/9 đv: 70/110/150/190/230 +80% SMVL, chậm 30% 2s. Trúng thì trong 4s dùng lại để hiện ra sau lưng mục tiêu |
 | S2 | **Xuyên Tâm** | 8/7.5/7/6.5/6 | 40 | Lao 4/4.5/5/5.5/6 đv xuyên qua địch: 45/80/115/150/185 +70% SMVL; từ sau lưng thì choáng 0.6s |
 | S3 | **Ẩn Thân** | 16/15/14/13/12 | 60 | Tàng hình 2.5/2.75/3/3.25/3.5s, +40% tốc chạy; đứng dưới 2 đv thì địch thấy bóng mờ. Đòn phá ẩn thân cộng 60/90/120/150/180 |
-| S4 | **Bão Phi Đao** | 90/75/60 | 100 | Phóng dao mọi hướng, bán kính 6 đv: 300/450/600 +100% SMVL. Trong 3s dùng lại để hiện sau lưng kẻ thấp máu nhất bị trúng |
+| S4 | **Bão Phi Đao** | 90/75/60 | 100 | Phóng dao mọi hướng, bán kính 6 đv: 400/600/800 +130% SMVL; địch **trong 2.5 đv ×1.3**. Trong 3s dùng lại để hiện sau lưng kẻ thấp máu nhất bị trúng, đâm thêm 100/150/200 +50% SMVL |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -133,7 +133,7 @@ Mana hồi 6 mỗi giây.
 | S1 | **Cầu Lửa** | 5.5/5/4.5/4/3.5 | 50 | Bay 9 đv, nổ 1.8 đv: 70/105/140/175/210 +55% SMPT |
 | S2 | **Đại Hỏa Cầu** | 10/9.5/9/8.5/8 | 75 | Tích tối đa 1.5s, vừa đi vừa tích (chậm 40%): 50→100% của 90/130/170/210/250 +80% SMPT. Tích đầy: nổ 3 đv, **đẩy 1.5 đv** |
 | S3 | **Dịch Chuyển** | 14/13/12/11/10 | 60 | Dịch chuyển 5 đv, điểm đến nổ 60/95/130/165/200 +30% SMPT, **đẩy 1.5 đv** |
-| S4 | **Thiên Thạch** | 90/75/60 | 100 | Báo trước 1s rồi rơi, bán kính 3.5 đv: 300/425/550 +90% SMPT, hất tung 0.75s, găm 6 tầng. Để dung nham 5s |
+| S4 | **Thiên Thạch** | 90/75/60 | 100 | Báo trước 1s rồi rơi, bán kính 3.5 đv: 500/750/1000 +155% SMPT, **tâm 1.5 đv ×1.25**, hất tung 0.75s, găm 6 tầng. Để dung nham 5s, mỗi giây 35/50/65 +10% SMPT |
 | P | **Vòng Lửa** | 12 | 40 | Quanh người 3 đv: 30 +8/cấp +30% SMPT, **đẩy 3 đv** |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
@@ -166,7 +166,7 @@ Mana hồi 6 mỗi giây.
 | S1 | **Liên Xạ** | 7/6.5/6/5.5/5 | 40 | 3 mũi liên tiếp, mỗi mũi 15/22/30/37/45 +40% SMVL |
 | S2 | **Kéo Căng Dây** | 12/11/10/9/8 | 60 | Tích tối đa 1.5s (chậm 40%), xuyên thấu 12 đv: 50→100% của 70/110/150/190/230 +100% SMVL. Tích đầy: **đẩy 2 đv** |
 | S3 | **Sao Băng Lùi** | 14/13/12/11/10 | 50 | Nhảy lùi 3.5 đv, bắn 3 sao hình nón: 60/90/120/150/180 +40% SMVL, chậm 40% 1.5s |
-| S4 | **Thần Tiễn** | 90/75/60 | 100 | Mũi tên lớn bay hết sân, trúng tướng đầu tiên: 300/450/600 +120% SMVL, choáng 0.5–1.25s theo quãng bay |
+| S4 | **Thần Tiễn** | 90/75/60 | 100 | Mũi tên lớn bay hết sân, trúng tướng đầu tiên: 450/675/900 +160% SMVL, **thêm 4% mỗi 1 đv đã bay**, tối đa +40%; choáng 0.5–1.25s theo quãng bay |
 | P | **Tên Hình Nón** | 10 | 30 | 3 mũi tỏa 3.4 đv, mỗi địch chỉ dính 1 lần: 30 +6/cấp +35% SMVL, **đẩy 1.6 đv** |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
@@ -199,7 +199,7 @@ Mana hồi 6 mỗi giây.
 | S1 | **Khai Hỏa** | 3 | Bắn pháo 7 đv: 70/95/120/145/170 +50% SMPT. **Có 2 bánh răng và chưa có ụ:** dựng Ụ Pháo (350 +50/cấp máu, 20s, mỗi giây bắn 12 +2/cấp +20% SMPT) |
 | S2 | **Khai Tâm** | 7/6.5/6/5.5/5 | Kích nổ ụ, bán kính 2.5: 90/130/170/210/250 +50% SMPT, **đẩy 2 đv**, hoàn 2 bánh răng. Không có ụ: ném mìn, 60% sát thương |
 | S3 | **Bất Ngờ Chưa** | 14/13/12/11/10 | Lộn lùi 3 đv, chỗ cũ nổ 80/120/160/200/240 +40% SMPT, choáng 0.7s. Dùng được khi đang bị khống chế |
-| S4 | **Thiết Vệ T-Zero** | 70/60/50, tính từ lúc robot nổ | Cần 3 Mảnh. Gọi T-Zero, cách dùng theo nhánh cấp 6 |
+| S4 | **Thiết Vệ T-Zero** | 70/60/50, tính từ lúc robot nổ | Cần 3 Mảnh. Gọi T-Zero, cách dùng theo nhánh cấp 6. **Lúc rơi xuống:** 3 đv, 200/300/400 +70% SMPT, đẩy 2 đv |
 | P | **Gia Công / Tự Hủy** | 3 | 3 bánh răng ghép thành 1 **Mảnh** (tối đa 3). Khi có T-Zero: cho robot nổ ngay |
 
 Mỗi hiệp bắt đầu với 3 bánh răng; từ hiệp có chiêu cuối thì thêm **2 Mảnh** sẵn.

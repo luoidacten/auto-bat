@@ -24,7 +24,7 @@
 | S1 | **Dấu Tà Ma** | 10→8 · 50 | Ném ấn theo đường 8 đv: 60→180 +50% SMPT, chậm 25% 1.5s. Dấu 5s: địch nhận thêm 8→14% sát thương từ Helsa. Hết 5s dấu nổ, gây phép bằng **25%** sát thương Helsa đã gây trong lúc đó; địch dưới 50% máu thì **40%** |
 | S2 | **Phán Quyết** | 12→9 · 55 | Bom 7 đv, nổ 1.8 đv: 70→210 +55% SMPT, giảm 15→25% giáp và kháng phép 4s. **Bị động:** sát thương của Helsa **kết liễu** kẻ còn dưới 4% máu, +1% mỗi 100 SMPT, tối đa 8% |
 | S3 | **Nhào Lộn** | 10→7 · 40 | Lộn 3 đv. 3 đòn kế trong 5s, mỗi đòn thêm 15→35 +12% SMPT; đòn đầu **chắc chắn chí mạng**, Đòn Phép của nó cũng ×1.5. Lộn **về phía địch** thì tàng hình 1s |
-| S4 | **Không Khoan Nhượng** | 100/85/70 · 100 | 8s: +15/22/30% tốc đánh. **S1** ném 3 ấn hình quạt, mỗi địch dính 1. **S2** nổ rộng 2.6 đv, ngưỡng kết liễu +2/3/4%. **S3** hồi còn 3s, hướng nào cũng tàng hình |
+| S4 | **Không Khoan Nhượng** | 100/85/70 · 100 | 8s: +30/40/50% tốc đánh. **S1** ném 3 ấn hình quạt, mỗi địch dính 1, dấu nổ mạnh thêm 15 điểm %. **S2** nổ rộng 2.6 đv, ngưỡng kết liễu +4/6/8%. **S3** hồi còn 3s, hướng nào cũng tàng hình |
 | P | **Vô Hình** | 24 | Tàng hình 2s, +20% tốc chạy. Bắn hoặc dùng chiêu thì lộ |
 
 | Cấp | Nhánh 1 *(Phán quan)* | Nhánh 2 *(Bóng đêm)* | Nhánh 3 *(Tay súng)* |
@@ -59,7 +59,7 @@
 | S1 | **Dịch Nhầy** | 9→7 · 45 | Phun 7 đv theo hướng: 60→180 +45% SMPT. Trong 4s địch −15→25% giáp và kháng phép, −12% sát thương, −20% tốc đánh, mất 1% máu tối đa mỗi giây (phép). Gorm +20% tốc chạy 2s |
 | S2 | **Nghiền Nát** | 13→10 · 55 | Nhảy tới điểm trong 5 đv, báo trước 0.5s, đáp 2 đv: 80→220 +55% SMPT +3% máu tối đa của Gorm, choáng 0.7→1s |
 | S3 | **Hấp Thụ** | 17→13 · 60 | Há miệng 0.35s, nhận khiên 80→220 +6% máu tối đa 3s rồi lao 5 đv, **nuốt** mọi đạn, vật triệu hồi nhỏ và tướng đầu tiên đụng phải. Giữ tướng tối đa 1.2s. **Dùng lại:** phun theo hướng chọn, 70→210 +50% SMPT, **đẩy 3 đv** |
-| S4 | **Ăn!** | 110/95/80 · 100 | Báo 0.5s, phóng đuôi 7 đv (cột chặn được). Trúng: kéo sát miệng rồi ngoạm 300/425/550 +80% SMPT +4% máu tối đa của Gorm. Sau cú ngoạm, địch dưới 10/13/16% máu bị **kết liễu**. Hạ gục thì hoàn 50% hồi |
+| S4 | **Ăn!** | 110/95/80 · 100 | Báo 0.5s, phóng đuôi 7 đv (cột chặn được). Trúng: kéo sát miệng rồi ngoạm 450/650/850 +125% SMPT +6% máu tối đa của Gorm. Sau cú ngoạm, địch dưới 12/16/20% máu bị **kết liễu**. Hạ gục thì hồi 25% máu tối đa và hoàn 50% hồi |
 
 **Luật nuốt**
 - Tướng trong bụng không hành động được và không nhận sát thương từ ai. Khăn Thủy Ngân và Thanh Tẩy thoát ra ngay.
@@ -99,7 +99,7 @@
 | S1 | **Bảo Hộ** | 13→10 · 50 | Cả hai nhận khiên 90→220 +8% máu tối đa. Sau 2s hoặc khi vỡ: nổ 2.2 đv, 50→150 +50% giáp (phép), choáng 0.6→0.9s | Khiên cho Regina và cờ, **nổ ở hai nơi** |
 | S2 | **Phục Sinh** | 14→11 · 60 | Cả hai hồi 4→6% máu tối đa và 12→20% máu đã mất, +25% tốc chạy 2s | Regina hồi 5→8% máu tối đa và 18→28% máu đã mất; cờ đầy máu lại |
 | S3 | **Bảo Vệ** | 15→12 · 50 | Lướt tới đồng minh, tối đa 7 đv, **khiêu khích** địch trong 3 đv 3s. Trong 3s đó Regina giảm 25→37% sát thương nhận | Lướt tới cờ, hoặc tới địch trong 5 đv |
-| S4 | **Bất Diệt** | 120/105/90 · 100 | 6s cho cả hai, +20/30/40 giáp và kháng phép. Máu về 0 thì **hồi sinh ngay** với 30% máu tối đa, mỗi người 1 lần. Hết 6s mà chưa ai phải hồi sinh: cả hai hồi 30% máu tối đa | Chỉ Regina, tác dụng như bên |
+| S4 | **Bất Diệt** | 120/105/90 · 100 | 6s cho cả hai, +30/45/60 giáp và kháng phép. Máu về 0 thì **hồi sinh ngay** với 40/50/60% máu tối đa, mỗi người 1 lần. Hết 6s mà chưa ai phải hồi sinh: cả hai hồi 35/40/45% máu tối đa | Chỉ Regina, tác dụng như bên |
 | P | **Gắn Kết** | 12 | **Chưa gắn:** chọn đồng minh trong 8 đv. **Đã gắn:** lao 4 đv, choáng 0.6s kẻ đầu tiên trước mặt | **Chưa có cờ:** cắm cờ trong 4 đv. **Có cờ:** lao như bên, cờ cách trên 8 đv thì bay theo |
 
 **Luật**

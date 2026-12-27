@@ -132,8 +132,23 @@ Mỗi mặt 0–3 điểm. **Tổng 7–9, và ít nhất một mặt là 0 ho�
 | **S1** | 50–70 → 130–210 | +50–80% | 5–10 → 3–8s | 35–50 |
 | **S2** | 70–100 → 200–280 | +50–100% | 9–16 → 7–12s | 45–60 |
 | **S3** *(thường là lướt, thủ)* | 0–70 → 0–210 | +25–55% | 10–17 → 7–13s | 40–60 |
-| **S4** | 250–350 → 500–650 | +80–120% | 90–120 → 60–90s | 100 |
+| **S4** | Xem bảng chiêu cuối ngay dưới | | 90–120 → 60–90s | 100 |
 | **P** | 30–40, +6–8/cấp | +30–40% | 4–30s | 0 |
+
+**Chiêu cuối phải lật được kèo.** Càng khó trúng càng mạnh, càng đánh đổi càng mạnh. Chọn đúng một nhóm:
+
+| Nhóm | Là gì | Cấp 1 / 2 / 3 | Hệ số |
+|---|---|---|---|
+| **Chắc trúng** | Khóa mục tiêu, địch khó né | 350 / 525 / 700 | +115% |
+| **Phải ngắm** | Báo 0.5–0.8s, né được | 450 / 675 / 900 | +140–155% |
+| **Rất khó trúng** | Báo từ 0.9s, đường hẹp, phải tụ | 600 / 900 / 1200 | +165–220% |
+| **Đánh đổi** | Mất máu, đứng yên, suy yếu, tự nhốt mình | Bằng nhóm trên | +145–210% |
+| **Cứu mạng** | Hồi máu, hồi sinh | 30–45% máu tối đa của người được cứu | — |
+| **Cường hóa** | Đổi dạng, tăng sức 6–10s | Tổng sát thương thêm trong lúc đó ngang nhóm Phải ngắm | — |
+
+- Có khống chế hoặc hồi máu kèm theo thì giảm 10–20%.
+- Phải kể được bằng một câu: *"đang thua, bấm S4 thì thắng lại bằng cách nào?"*
+- **Trần an toàn:** một lần dùng chiêu cuối (kể cả mọi nhát, mọi quả của nó) không lấy quá **65% máu tối đa** của một tướng. Kết liễu và lá Thần Chết của Joker không tính vào trần này. Chiêu cuối kiểu cường hóa chỉ tính phần sát thương của chính chiêu, không tính đánh thường trong lúc đó.
 
 Chiêu có thêm khống chế, đẩy, khiên thì lấy **nửa dưới** của khoảng sát thương. Chiêu dễ hụt lấy nửa trên.
 
@@ -147,11 +162,11 @@ Chiêu có thêm khống chế, đẩy, khiên thì lấy **nửa dưới** củ
 | Đẩy, chiêu thường | 1–2.5 đv | 3.5 đv |
 | Đẩy, chiêu cuối | 2.5–3.5 đv | 4.5 đv, báo trước ít nhất 0.8s |
 | Lướt | 2.5–5 đv | 6 đv |
-| Kết liễu | 4–10% máu | 16%, chỉ ở chiêu cuối |
+| Kết liễu | 4–10% máu | 20%, chỉ ở chiêu cuối |
 | Cộng dồn sát thương | +15–25% | +30% |
 | Báo trước, chiêu cuối hoặc chiêu quyết định hiệp | 0.4–0.6s | ít nhất 0.3s |
 
-Vài tướng cũ vượt trần vì đó là bản sắc riêng và chiêu rất dễ thấy trước: Harika S4 đẩy 5 đv, Batter S4 đẩy 6 đv, Sniper S4 gây tới 850, Yuki S4 tụ đầy gây tới 1000. Tướng mới muốn vượt thì chỉ được vượt **một** dòng, và phải trả bằng thời gian báo trước hoặc điểm yếu lớn hơn.
+Vài tướng cũ vượt trần vì đó là bản sắc riêng và chiêu rất dễ thấy trước: Harika S4 đẩy 5 đv, Batter S4 đẩy 6 đv, Joker S4 có lá choáng 2.5s, Sniper S4 và Yuki S4 tụ đầy gây tới 1300. Tướng mới muốn vượt thì chỉ được vượt **một** dòng, và phải trả bằng thời gian báo trước hoặc điểm yếu lớn hơn.
 
 **Luật cứng cho tướng mới:**
 - Đẩy chỉ từ chiêu, quãng **cố định**, không theo máu. Đánh thường không đẩy.

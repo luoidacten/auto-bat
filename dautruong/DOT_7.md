@@ -27,7 +27,7 @@
 | S1 | **Nốt Đỏ** | 6→4 · 40 | Oktava nhảy dậm vào địch 7 đv: 70→190 +50% SMPT, 2 đv, **đẩy 1 đv** |
 | S2 | **Nốt Xanh** | 9→7 · 40 | Cả hai +25% tốc chạy 2s; Aria xóa làm chậm và né 0.3s |
 | S3 | **Nốt Vàng** | 10→8 · 45 | Oktava lao về Aria, choáng 0.5s kẻ trên đường; khiên 70→200 +40% SMPT +7% máu tối đa, 3s |
-| S4 | **Giao Hưởng** | 90/75/60 · 100 | Cần đã xong 2 Bản Nhạc trong hiệp. Sóng 8 đv: 200/300/400 +70% SMPT, mê hoặc 1.2s. Oktava 6s +60% sát thương, +40% tốc đánh |
+| S4 | **Giao Hưởng** | 90/75/60 · 100 | Cần đã xong 2 Bản Nhạc trong hiệp. Sóng 8 đv: 350/525/700 +115% SMPT, mê hoặc 1.4s. Oktava **đứng dậy đầy máu**, 8s +80% sát thương, +50% tốc đánh |
 | P | **Gắn Kết** | 16 | Cưỡi Oktava 4s: mọi sát thương trúng Aria do Oktava chịu |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
@@ -54,23 +54,29 @@
 ## 2. VICTORIA — Nữ chỉ huy ba lính
 *Một người, ba lính, ba thế trận.*
 
-**Lính Tinh Nhuệ (2 người):** máu 300 +35/cấp, đánh 14 +2/cấp +12% SMVL mỗi giây; gục thì 14s sau trở lại.
+**Lính Tinh Nhuệ (3 người):** máu 240 +30/cấp, đánh 10 +1.6/cấp +10% SMVL mỗi giây, luôn đánh cùng mục tiêu với Victoria; gục thì 14s sau trở lại. Vào hiệp ở thế **Cờ**. Lính cầm vũ khí theo thế: kiếm, súng trường, súng lục.
 
 | Ô | Hồi · Mana | 🚩 Cờ *(cận chiến)* | 🔥 AR *(tầm trung)* | 🔫 Lục *(tầm xa)* |
 |---|---|---|---|---|
-| NT | — | +10% giảm sát thương, lính +20% tốc chạy | +15% sát thương lính | +12% tốc chạy, tầm 5 đv |
-| S1 | 6→4 · 40 | Quét vành 1.5–3.2 đv: 65→185 +55% SMVL, chậm 30% | 5 viên nón 5 đv, tổng 70→200 +60% SMVL | 1 phát 7 đv: 80→220 +70% SMVL |
-| S2 | 12→9 · 50 | Cắm cờ 5 đv: choáng 0.6s, **đẩy 1.5 đv**, 50→150 | Lựu đạn 6 đv, nổ 2 đv: 70→190 +50% SMVL, **đẩy 1.5 đv** | Lướt 3 đv, khiên 60→180 +6% máu tối đa |
-| S3 | 14→10 · 60 | Lính xung phong 6 đv, mỗi lính 40→110, choáng tổng 0.6s | Bão lửa 2.5 đv 3s: tổng 100→280 +70% SMVL | Pháo rơi sau 1.2s, 2.5 đv: 110→310 +80% SMVL, choáng 0.7s |
-| S4 | 100/85/70 · 100 | **Mệnh Lệnh Tuyệt Đối:** hồi sinh lính, 8s lính to ra: máu và sát thương +60/80/100%; mỗi 2s tên lửa rơi 60/90/120 +30% SMVL | như bên | như bên |
-| P | 4 | **Chuyển thế** Cờ → AR → Lục. Sang AR: chớp sáng làm mù 0.6s. Sang Lục: lướt 2 đv. Sang Cờ: +20% tốc chạy 1.5s | | |
+| NT | — | **Hào quang 6 đv** cho Victoria, lính, đồng minh: +12% tốc chạy, khống chế ngắn đi 25%. Lính +25% tốc chạy | **Hào quang:** +10% sát thương. Lính bắn xa 5 đv | **Hào quang:** +12 +1/cấp giáp và kháng phép. Victoria tầm 5 đv |
+| S1 | 6→4 · 40 | **Quét Cờ:** vành 1.5–3.5 đv: 65→185 +55% SMVL, chậm 30% | **Loạt AR:** 5 viên nón 5.5 đv, tổng 75→210 +65% SMVL | **Phát Chỉ Huy:** 1 phát 7 đv: 80→220 +70% SMVL |
+| S2 | 12→9 · 50 | **Cắm Cờ** trong 6 đv: 50→150 +40% SMVL, choáng 0.7s, **đẩy 1.5 đv**. Để lại **Vùng Đất Quân Lệnh** 3 đv 5s: phe mình trong đó +15% tốc đánh | **Lựu Đạn:** 6 đv, nổ 2 đv, 70→190 +50% SMVL, **đẩy 2 đv** | **Bọc Lót:** lướt 3 đv, khiên 60→180 +6% máu tối đa |
+| S3 | 14→10 · 60 | **Xung Phong:** lính lao 7 đv, mỗi lính 40→110 +15% SMVL; choáng 0.4s mỗi lính, tổng tối đa 1s | **Bão Lửa:** 3 đv trong 3s, tổng 100→280 +70% SMVL | **Pháo Điện Từ:** rơi sau 1.5s, 3 đv: 130→360 +95% SMVL, choáng 0.9s |
+| S4 | 100/85/70 · 100 | **Mệnh Lệnh Tuyệt Đối:** hồi sinh và hồi đầy toàn bộ lính; 8s lính hóa **Thiết Binh**: gấp đôi máu và sát thương, không bị khống chế. Mỗi 1.6s **tên lửa** rơi xuống địch thấp máu nhất trong 12 đv, báo 0.5s, 1.5 đv: 110/160/210 +45% SMVL, tổng 5 quả | như bên | như bên |
+| P | 4 | **Chuyển Đổi Quân Lệnh** Cờ → AR → Lục → Cờ. **Sang Cờ:** pháo hiệu nổ 2 đv quanh mình, 30 +6/cấp, chậm 30% 1s, lính +20% tốc chạy 1.5s | **Sang AR:** ném chớp sáng, mù 0.8s trong 3 đv phía trước | **Sang Lục:** lướt 2.5 đv, khiên 40 +8/cấp +3% máu tối đa 2s |
+
+**Luật lính**
+- Đổi thế thì lính đổi vũ khí ngay, không mất máu. Lính đứng trước Victoria ở thế Cờ, hai bên ở AR, phía sau ở Lục.
+- Lính chặn được đạn thường. Lính bị đẩy xuống vực thì mất, tính như gục.
+- Mục tiêu đang bị choáng thì mọi lính dồn vào nó trong 1s, +20% sát thương.
+- Solo: hào quang tính cho Victoria và lính.
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
 | **3** | **Tiếp Viện:** lính về sau 10s | **Giáp Chống Bạo Động:** lính +30% máu | **Cường Quang:** mù 1s |
 | **6** | **Lưới Đạn:** bão lửa chậm 40% | **Thu Hồi Cờ:** nhổ cờ kéo địch 2 đv | **Phá Giáp:** S1 Lục −15% giáp 3s |
-| **9** | **Donut Tử Thần:** vành quét +35% lên kẻ bị choáng | **Xuyên Âm:** pháo rơi sau 0.7s | **Quân Đội Thép:** thêm 1 lính |
-| **12** | **Thị Vệ:** đòn chí tử thì một lính chịu thay (1 lần mỗi hiệp) | **Bậc Thầy:** lính +40% sát thương, Victoria −25% | **Pháo Đài:** S4 thêm quét laser 180° 6 đv |
+| **9** | **Donut Tử Thần:** vành quét +35% lên kẻ bị choáng | **Xuyên Âm:** pháo rơi sau 0.7s | **Quân Đội Thép:** thêm 1 lính (4 người) |
+| **12** | **Thị Vệ:** đòn chí tử thì một lính chịu thay (1 lần mỗi hiệp) | **Bậc Thầy:** lính +50% sát thương, hồi sinh sau 9s; Victoria −25% sát thương | **Pháo Đài:** S4 thêm quét laser 180° 6 đv |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
@@ -80,7 +86,7 @@
 | S3 | Thổi còi | Lính lao / lửa / vệt pháo đỏ trên sàn | Nổ quân sự, khói |
 | S4 | 0.4s, giơ kiếm chỉ huy | Lính phủ giáp thép, tên lửa rít | Rung nhẹ mỗi quả |
 
-**🤖 Tự chơi** — Chọn thế theo khoảng cách: dưới 3 đv Cờ, 3–5 đv AR, trên 5 đv Lục. Chuỗi: Lục S3 pháo → P sang Cờ → S2 choáng giữ địch trong điểm pháo → S1. Lính còn dưới 1 thì thế Lục mà lùi. S4 khi mất lính hoặc khi vào giao tranh lớn. Cấm: đổi thế chỉ vì chiêu vừa hồi.
+**🤖 Tự chơi** — Chọn thế theo khoảng cách: dưới 3 đv Cờ, 3–5 đv AR, trên 5 đv Lục. **Càn lướt ở thế Cờ là chính.** Chuỗi: S3 xung phong → S2 cắm cờ → S1 quét, đánh trong Vùng Đất Quân Lệnh. Chuỗi xa: Lục S3 pháo → P sang Cờ → S2 giữ địch trong điểm pháo. Lính còn dưới 1 thì thế Lục mà lùi. S4 khi mất lính hoặc khi vào giao tranh lớn. Cấm: đổi thế chỉ vì chiêu vừa hồi.
 **👁 Gặp Victoria** — Quét diện rộng giết lính trước nếu có; không thì đánh thẳng Victoria. Đứng **sát trong 1.5 đv** để tránh vành quét. Vệt đỏ trên sàn: đi ngay, và coi chừng cờ choáng.
 
 ---
@@ -110,7 +116,7 @@ Hai người tựa lưng, **hợp nhất 5/5.5/6s**. Mỗi 0.5s xả **hai vòng
 | Viên nhẹ | 18/27/36 +7% SMVL | 25/36/47 +9% SMVL |
 | Trong lúc xả | Chậm 20%, giảm 20% sát thương nhận | **+10/14/18% tốc chạy** |
 | Thêm | — | **Ảnh Chiếu** không thể bị phá đứng ở chỗ bấm chiêu, cùng xả đạn 50% sát thương. **Bấm lại S4 để đổi chỗ** với nó, cách nhau 1.5s |
-| Kết thúc | **Nở Rộ:** 20 viên nặng tỏa tròn 8 đv, 80/120/160 +30% SMVL (mỗi địch 1 viên), **đẩy 3 đv** kẻ trong 3 đv | **Tàn Hoa:** 10/15/20 viên nhẹ tỏa tròn 8 đv, 50/75/100 +20% SMVL (mỗi địch 1 viên), rồi tự lướt 3 đv ra xa địch gần nhất |
+| Kết thúc | **Nở Rộ:** 20 viên nặng tỏa tròn 8 đv, 180/270/360 +65% SMVL (mỗi địch 1 viên), **đẩy 3 đv** kẻ trong 3 đv | **Tàn Hoa:** 10/15/20 viên nhẹ tỏa tròn 8 đv, 130/195/260 +50% SMVL (mỗi địch 1 viên), rồi tự lướt 3 đv ra xa địch gần nhất |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -137,12 +143,14 @@ Hai người tựa lưng, **hợp nhất 5/5.5/6s**. Mỗi 0.5s xả **hai vòng
 
 | Ô | 🧪 Dạng Người *(chiêu tốn máu hiện tại)* | 🐺 Dạng Thú *(không tốn gì)* |
 |---|---|---|
-| NT | Đòn trúng gắn **Tiêu Xương** (tối đa 6, 5s): mỗi tầng −3% giáp và kháng phép, 3 +0.6/cấp mỗi giây. **Đòn Phép:** 8 +1.5/cấp +12% SMPT | Cận chiến, +15 giáp và kháng phép, +8% tốc chạy; đánh kẻ có độc hồi 2% máu. **Đòn Phép:** 14 +2.5/cấp +25% SMPT |
+| NT | Đòn trúng gắn **Tiêu Xương** (tối đa 6, 5s): mỗi tầng −3% giáp và kháng phép, 3 +0.6/cấp mỗi giây, và **−8% hồi máu**, tối đa −48%. **Đòn Phép:** 8 +1.5/cấp +12% SMPT | Cận chiến, +15 giáp và kháng phép, +8% tốc chạy. **Khát Tủy:** hút máu từ mọi sát thương 12%, **thêm 0.4% cho mỗi 1% máu đã mất**, tối đa 45%. **Đòn Phép:** 14 +2.5/cấp +25% SMPT |
 | S1 | **Lọ Độc** (5→4s, 3% máu): 6 đv, nổ 1.8 đv, 60→180 +50% SMPT, 2 tầng | **Song Trảo** (4→3s): 2 nhát, tổng 60→180 +45% SMPT, 2 tầng |
 | S2 | **Bom Khí** (11→8s, 3%): vùng 2.5 đv 3s, chậm 30%, tổng 70→210 +50% SMPT | **Ngoạm Cắn** (8→6s): lao 4 đv, 80→220 +55% SMPT; đủ 6 tầng ×1.5 và tiêu hết |
 | S3 | **Nhảy Lùi** (13→10s, 3%): lùi 4 đv, để khói mù 1s | **Hống Xung Phong** (12→9s): choáng 0.5s nón 3 đv rồi vồ 4 đv, 50→150 |
-| S4 | **Đại Dịch** (100/85/70): sương 4 đv 5s, vào là đủ 5 tầng, 250/375/500 +80% SMPT | **Thợ Săn Tối Thượng** (chung hồi): 7s +30% tốc chạy, S2 kết liễu kẻ dưới 8% máu |
+| S4 | **Đại Dịch** (100/85/70): Galo **tự đập vỡ mọi bình**, mất 10% máu hiện tại; sương 4.5 đv 5s, vào là đủ 6 tầng, tổng 420/630/840 +130% SMPT, hồi máu của địch −60% | **Thợ Săn Tối Thượng** (chung hồi): 8s +35% tốc chạy, Khát Tủy gấp rưỡi (tối đa 60%), S2 +40% sát thương và **kết liễu** kẻ dưới 8/11/14% máu; S2 trúng thì hồi còn 2s |
 | P | **Quá Liều!** (30s): hóa thú **12s**, khiên 100 +15/cấp +6% máu tối đa | **Trở lại sớm**: hú choáng 0.6s quanh 3 đv. Hết giờ thì chậm 25% 1.5s |
+
+**Hút máu của dạng thú** tính trên sát thương thật gây ra, kể cả Đòn Phép. Đánh ảo ảnh, lính, vật triệu hồi chỉ hồi một phần ba. Vẫn chịu giảm hồi máu và luật giây 75. Còn 10% máu thì hút 45%: đây là lúc lật kèo, nên ở dạng thú **càng sắp chết càng phải cắn**.
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -159,8 +167,8 @@ Hai người tựa lưng, **hợp nhất 5/5.5/6s**. Mỗi 0.5s xả **hai vòng
 | S2 thú | Hàm mở rộng | Lao, cắn | Đủ tầng: hàm bóng khổng lồ khép, khựng mạnh |
 | S4 | Đập vỡ mọi bình | Sương phủ sân | Đầu lâu khói |
 
-**🤖 Tự chơi** — Dạng người 4–5 đv: S1, S2 đến khi địch có **5–6 tầng**, rồi P hóa thú → S3 choáng → S2 Ngoạm → S1. Hết giờ thú thì S3 người nhảy lùi. Dưới 30% máu dạng người: ngừng S2, ưu tiên hóa thú để có khiên. Cấm: hóa thú khi địch dưới 3 tầng, trừ khi cần sống.
-**👁 Gặp Galo** — Có 4 tầng độc: lùi cho tan, đừng để đủ 6. Vừa hóa thú: **thả diều 12s**, giữ khống chế cho cú vồ. Vừa trở lại người: đây là lúc giết.
+**🤖 Tự chơi** — Dạng người 4–5 đv: S1, S2 đến khi địch có **5–6 tầng**, rồi P hóa thú → S3 choáng → S2 Ngoạm → S1. Hết giờ thú thì S3 người nhảy lùi. Dưới 35% máu dạng người: ngừng S2, hóa thú ngay để hút máu. Cấm: hóa thú khi địch dưới 3 tầng, trừ khi cần sống.
+**👁 Gặp Galo** — Có 4 tầng độc: lùi cho tan, đừng để đủ 6. Vừa hóa thú: **thả diều 12s**, giữ khống chế cho cú vồ. Mang giảm hồi máu. Thú thấp máu hồi rất nhanh: hoặc dồn chết trong một lượt khống chế, hoặc đừng cho chạm vào. Vừa trở lại người: đây là lúc giết.
 
 ---
 
@@ -173,7 +181,7 @@ Hai người tựa lưng, **hợp nhất 5/5.5/6s**. Mỗi 0.5s xả **hai vòng
 | S1 | **Trảm** | 9→7 | Báo 1s vùng nón 3.5 đv 100°, khóa hướng 0.35s cuối: 130→350 +130% SMVL, **đẩy 3.5 đv** |
 | S2 | **Nhát Thăm Dò** | 8→6 | Đâm 3 đv: 50→150 +50% SMVL, chậm 45% 1.2s |
 | S3 | **Ý Chí Đao Phủ** | 15→11 | 2s giảm 30% sát thương, không bị ngắt; nếu bị đánh trên 8% máu: S1 kế chỉ báo 0.6s |
-| S4 | **Phán Quyết Định Mệnh** | 100/85/70 | Báo 1.2s đường 14 đv rộng 2 đv: 400/600/800 +150% SMVL, **đẩy 5 đv** |
+| S4 | **Phán Quyết Định Mệnh** | 100/85/70 | Báo 1.2s đường 14 đv rộng 2 đv: 650/950/1250 +220% SMVL, **đẩy 5 đv** |
 | P | **Chỉnh Bước** | 6 | Lướt nhẹ 1.5 đv theo hướng chọn. **Dùng được khi đang nâng đao** ở S1 hoặc S4, trước lúc khóa hướng: vùng đỏ đi theo và xoay về phía địch tối đa 60°. Không làm chậm nhát chém |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
@@ -205,7 +213,7 @@ Hai người tựa lưng, **hợp nhất 5/5.5/6s**. Mỗi 0.5s xả **hai vòng
 | S1 | **Liên Trảm** | 8→6 | 1.5s chém nón 2.4 đv trước mặt, tự xoay theo địch, vẫn đi được: **12 nhát**, mỗi nhát 9→25 +11% SMVL |
 | S2 | **Áp Sát** | 10→7 | Lướt 4 đv về địch, 40→120 +40% SMVL. Đủ 10 Nhịp: có thêm 1 lượt trong 3s |
 | S3 | **Gạt Đạn** | 14→10 | 1.5s chém tan mọi đạn phía trước, mỗi viên +2 Nhịp; giảm 25% sát thương cận chiến |
-| S4 | **Vô Tận Trảm** | 90/75/60 | 5s: Nhịp luôn tối đa, trần tốc đánh lên **4.0**, mỗi đòn thường thêm một nhát bóng 25/35/45% SMVL, hút máu 10% |
+| S4 | **Vô Tận Trảm** | 90/75/60 | 6s: Nhịp luôn tối đa, trần tốc đánh lên **4.0**, mỗi đòn thường thêm một nhát bóng 40/55/70% SMVL, hút máu 15% |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|

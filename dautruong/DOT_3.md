@@ -25,7 +25,7 @@
 | S1 | **Song Rìu Phi Phao** | 12→9 | Ném 2 rìu 8 đv, mỗi rìu 45→125 +40% SMVL. Rìu 1 chậm 35% 1.5s; rìu 2 trúng cùng người choáng 0.7s. Bấm lại trong 2.5s: giật xích bay tới, đạp thêm 50% |
 | S2 | **Cuồng Phong** | 11→8 | Xoay 2s vừa đi vừa chém 2.5 đv, 6 nhịp, mỗi nhịp 20→48 +18% SMVL |
 | S3 | **Tuyết Lở** | 14→10 | Nhảy tới 6 đv sau 0.5s báo, vùng 2.5 đv: 80→220 +60% SMVL, hất tung 0.6s, để băng trơn chậm 30% 2.5s |
-| S4 | **Băng Ma** | 90/75/60 | Cần 50 Nộ, tiêu hết. 8s hóa thú băng: miễn khống chế cứng, +20/30/40% xuyên giáp, +150/300/450 máu, đánh thường quét cung |
+| S4 | **Băng Ma** | 90/75/60 | Cần 50 Nộ, tiêu hết. Gầm 3.5 đv 200/300/400 +80% SMVL, rồi 9s hóa thú băng: miễn khống chế cứng, +25/35/45% xuyên giáp, +300/550/800 máu, đánh thường quét cung và thêm 3% máu tối đa của địch |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -56,7 +56,7 @@
 | S1 | **Toàn Phong Côn** | 7→5 | Xoay 0.5s, 2.3 đv, gạt đạn nhỏ: 70→190 +60% SMVL. Cường hóa: hút địch vào |
 | S2 | **Trực Thích** | 9→7 | Thúc 4 đv: 70→190 +60% SMVL, **đẩy 2 đv**. Cường hóa: dài 7 đv, xuyên |
 | S3 | **Kình Thiên Trụ** | 14→10 | Bật lên 0.8s không thể bị chọn, chọn điểm đáp trong 5 đv (lộ 0.3s trước): 80→220 +60% SMVL, hất tung 0.6s. Cường hóa: rộng gấp rưỡi |
-| S4 | **Đại Thánh Hàng Thế** | 100/85/70 | Sóng 3.5 đv: 150/250/350 +60% SMVL, **đẩy 2.5 đv**. Rồi 6s không thể cản phá, +25% tốc chạy, mọi chiêu tự cường hóa |
+| S4 | **Đại Thánh Hàng Thế** | 100/85/70 | Sóng 3.5 đv: 350/500/650 +120% SMVL, **đẩy 2.5 đv**. Rồi 7s không thể cản phá, +25% tốc chạy, +20% sát thương, mọi chiêu tự cường hóa |
 | P | **Định Thân Thuật** | 10 | Mục tiêu trong 5 đv có 2 Khí Ấn: hóa đá 1.3s |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
@@ -89,7 +89,7 @@
 | S1 | **Thiết Trảm** | 9→7 · 45 | Quét 160° 3.2 đv: 70→190 +65% SMVL, chậm 30%. Bấm lại trong 2s: nhảy 4 đv bổ đao, 60→180 +50% SMVL, choáng 0.7s |
 | S2 | **Thế Thủ Thánh Quan** | 14→10 · 50 | 1.75s giảm 55% sát thương, không bị đẩy; mỗi đòn trúng +8 Đức Tin; kẻ cận chiến đánh vào bị chậm 30% và nhận lại 15% |
 | S3 | **Lời Nguyện Bất Diệt** | 12 · 30 | Bật tối đa 5s: hồi 2→3.8% máu tối đa mỗi giây, tốn 15 mana mỗi giây |
-| S4 | **Đại Phán Quyết** | 60/50/40 | **Cần 100 Đức Tin**, tiêu hết. Khóa mục tiêu 5 đv, báo 0.6s, chém: 300/450/600 +100% SMVL, cộng chuẩn bằng 25/30/35% sát thương nó đã gây lên Ariston trong 5s |
+| S4 | **Đại Phán Quyết** | 60/50/40 | **Cần 100 Đức Tin**, tiêu hết. Khóa mục tiêu 5 đv, báo 0.6s, chém: 420/600/780 +140% SMVL, cộng chuẩn bằng **40/50/60%** sát thương nó đã gây lên Ariston trong 5s, phần cộng tối đa 25% máu tối đa của Ariston. Ariston hồi bằng phần cộng đó |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -120,7 +120,7 @@
 | S1 | **Móc Sắt** | 14→10 · 55 | Móc 8 đv: 60→180 +40% SMVL, giữ địch trong bán kính 8 đv 1s. Bấm lại: kéo về sát, chậm 30% |
 | S2 | **Bộc Phá Húc** | 11→8 · 50 | Lao 3.5 đv: 70→190 +50% SMVL, choáng 0.5s, **đẩy 1.5 đv**. Địch đang bị móc: co xích bay tới, nổ 2.5 đv, choáng 0.9s, không đẩy |
 | S3 | **Tử Xích** | 10→8 · 50 | Quay xích 3 đv: 60→180 +50% SMVL, kéo vào 1.5 đv, **ngắt chiêu** |
-| S4 | **Tàn Phá Thế Giới** | 100/85/70 · 100 | Cắm neo vào điểm 9 đv, báo 0.75s, bay tới: vùng 3.5 đv 300/450/600 +80% SMVL, hất tung 1s |
+| S4 | **Tàn Phá Thế Giới** | 100/85/70 · 100 | Cắm neo vào điểm 9 đv, báo 0.75s, bay tới: vùng 3.5 đv 500/725/950 +140% SMVL, hất tung 1s |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -151,7 +151,7 @@
 | S1 | **Tả Trảm** *(A)* | 4→3 · 10 | Nón 2.2 đv: 45→125 +40% SMVL, gạt đạn nhỏ |
 | S2 | **Hữu Trảm** *(B)* | 6→4 · 15 | Cung 2.6 đv: 60→160 +55% SMVL |
 | S3 | **Kiếm Thế Quyết** | 7→5 · 25 | Theo 2 nhịp trước: **AA** xoay tròn 2.8 đv · **AB** đâm 4.5 đv choáng 0.7s · **BA** chữ X giảm 40% hồi máu · **BB** lướt xuyên 4 đv. Đều 70→190 +60% SMVL. Đủ 5 Kiếm Ý: **Loạn Vũ** 5 nhát, tổng ×1.8, khóa 0.9s |
-| S4 | **Vạn Cảnh Trảm Vực** | 90/75/60 | Lướt 6 đv, để vùng 3 đv trong 4s: tổng 250/400/550 +100% SMVL, cấm lướt trong vùng |
+| S4 | **Vạn Cảnh Trảm Vực** | 90/75/60 | Lướt 6 đv, để vùng 3 đv trong 4s: tổng 300/450/600 +110% SMVL, cấm lướt trong vùng. **Tra kiếm:** hết 4s mọi vết chém nổ cùng lúc, 250/375/500 +80% SMVL |
 | P | **Nghịch Trảm** | 14 | Thủ 0.6s. Đỡ trúng: chặn đòn, choáng 0.8s, lướt xuyên, 60 +10/cấp +40% SMVL, S3 hồi ngay. Hụt: khựng 0.4s |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
@@ -175,24 +175,37 @@
 ---
 
 ## 6. TSUKIYO — Nhẫn giả ba nhánh
-*Chọn một nhẫn đạo mỗi hiệp: Kỹ Thuật, Tất Sát hay Ẩn Thân.*
+*Bốn chiêu, mỗi chiêu ba nhẫn đạo. Ghép thế nào là việc của bạn.*
 
-**Cách chọn:** trong pha chuẩn bị chọn **1 nhẫn đạo cho cả S1–S4**.
+**Cách chọn:** trong pha chuẩn bị, chọn nhẫn đạo **riêng cho từng chiêu** S1, S2, S3, S4. Đổi lại được mỗi hiệp. Nút chiêu mang màu nhẫn đạo đang lắp: tím, đỏ, xanh. **Nội Năng:** 100, không dùng mana.
 
 | Ô | Hồi · Nội Năng | 🔮 Kỹ Thuật *(phép)* | ⚔ Tất Sát *(vật lý)* | 🌪 Ẩn Thân *(cơ động)* |
 |---|---|---|---|---|
-| NT | — | Địch xa: ném phi tiêu; gần 2 đv: song đao +20%. Nội Năng hồi 10/giây, đòn trúng +5 | như bên | như bên |
-| S1 | 8→6 · 35 | **Hỏa Cầu:** 7 đv, nổ 2 đv, 80→220 +60% SMPT, thiêu 3s | **Loạn Vũ Phi Tiêu:** 4s +50% tốc đánh, mỗi đòn thêm 2 phi tiêu 20→44 | **Thuấn Trảm:** lướt 4.5 đv, 60→180 +60% SMVL, 2 lượt |
-| S2 | 11→8 · 40 | **Bẫy Trói:** lùi 3.5 đv, bẫy trói 1.2s, 60→180 +50% SMPT | **Tam Trọng Trảm:** 3 đòn kế: chậm 30%, phá khiên, chí mạng | **Song Nhận:** chữ X nón 3 đv, 50→150 +40% SMVL chuẩn một nửa |
-| S3 | 15→11 · 40 | **Thế Thân:** trong 1.5s trúng đòn thì dời 5 đv, để khói mù 1s | **Yên Mạc:** khói 3 đv 3s, đứng trong tàng hình | **Phản Pháo:** 1.2s phá đạn, giảm 50% sát thương |
-| S4 | 90/75/60 | **Hắc Nguyệt:** sau 1.2s nổ 4 đv, 300/450/600 +90% SMPT, choáng 1s | **Huyền Ảnh:** 6s mỗi đòn có hư ảnh chém thêm 35% | **Song Ảnh:** gọi 1 phân thân 8s, 40/50/60% sát thương |
+| NT | — | **Thích Ứng:** địch xa ném phi tiêu, gần 2 đv song đao +20%. Nội Năng hồi 10/giây, đòn trúng +8, S1 và S2 trúng tướng +12. **Nhẫn Đạo:** xem bảng dưới | như bên | như bên |
+| S1 | 8→6 · 35 | **Hỏa Cầu:** 7.5 đv, nổ 2.5 đv, 80→220 +60% SMPT, thiêu 3s | **Loạn Vũ Phi Tiêu:** 5s +60% tốc đánh, mỗi đòn thêm 2 phi tiêu 20→44 +8% SMVL; hết giờ xả một loạt phi tiêu tự tìm địch, 1 cây cho mỗi 2 cây đã ném, tối đa 8 | **Thuấn Trảm:** lướt 4.5 đv, 60→180 +60% SMVL, +35% tốc chạy 1.5s. Tích 3 lượt, mỗi lượt hồi 8→6s, tốn 25 |
+| S2 | 11→8 · 40 | **Bẫy Trói:** lùi 3.5 đv, bẫy ở chỗ cũ trói 1.2s, 60→180 +50% SMPT | **Tam Trọng Trảm:** 3 đòn kế trong 5s: nhát 1 chậm 40%, nhát 2 xóa 150 +10/cấp khiên, nhát 3 chí mạng ×2 | **Song Nhận:** chữ X nón 3 đv, 50→150 +45% SMVL, **toàn bộ là chuẩn** |
+| S3 | 15→11 · 40 | **Thế Thân:** trong 2s trúng đòn thì dời 6 đv tới chỗ an toàn, khúc gỗ ở lại nổ khói mù 1s | **Yên Mạc:** khói 3.5 đv 4s, địch trong khói bị mù, đứng trong thì tàng hình | **Phản Pháo:** thủ thế tối đa 1.5s. Đòn cận chiến đầu tiên: choáng kẻ đánh 0.8s. Đạn: chém ngược về kẻ bắn, giảm 60→80% sát thương |
+| S4 | 90/75/60 | **Hắc Nguyệt:** báo 1.2s, vùng 5 đv trong 7 đv: 550/825/1100 +165% SMPT, choáng 1.2s, mù 2s | **Huyền Ảnh:** 6/7/8s +40% tốc chạy, mỗi đòn có hư ảnh chém thêm **60%** và chậm 30%; hạ gục thì dài thêm 4s | **Song Ảnh:** gọi 1/1/2 phân thân lao lên trước, 12s, **50% chỉ số**, tự dùng S1 đang lắp |
+
+**Nhẫn Đạo: thưởng theo cách ghép**
+
+| Ghép | Thưởng |
+|---|---|
+| **2 chiêu cùng 🔮** | Phi tiêu và nhát chém thêm 10 +2/cấp +20% SMPT |
+| **2 chiêu cùng ⚔** | Mỗi 4s một đòn ném 3 phi tiêu hoặc chém 2 nhát, phần thêm 50% |
+| **2 chiêu cùng 🌪** | Mỗi 12s né một đòn thường |
+| **4 chiêu cùng màu** | Thưởng ở trên mạnh gấp đôi (🌪: còn 6s) |
+| **Đủ 3 màu – Toàn Giác** | Dùng chiêu khác màu với chiêu ngay trước đó trong 3s: hoàn 15 Nội Năng, chiêu đó +12% sát thương |
+
+Ghép 2-2 thì nhận cả hai thưởng. Đủ 3 màu thì có một cặp cùng màu, nhận cả thưởng cặp lẫn Toàn Giác.
+**Mẫu ghép cho AI:** địch chậm: 🔮 S1, S2, S4 và 🌪 S3. Địch giòn: cả bốn ⚔. Địch bắn đạn: 🌪 S1, S3 và ⚔ S2, S4. Địch lao vào: 🔮 S2, S3, S4 và 🌪 S1.
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
 | **3** | **Tuôn Trào:** hồi 14 mỗi giây | **Ám Tiêu:** phi tiêu tầm 6 đv | **Nhẫn Bộ:** +8% tốc chạy |
 | **6** | **Tâm Pháp:** S1 trúng hoàn 15 Nội Năng | **Hậu Thủ:** S3 kích hoạt xong, đòn kế +50% | **Lan Tỏa:** S1 rộng hoặc nhiều hơn 25% |
 | **9** | **Thuấn Niệm:** S4 bung nhanh hơn 40% | **Phá Giáp:** S2 bỏ qua 30% giáp hoặc kháng phép | **Dư Âm:** S4 dài hoặc để lại vùng chậm 2s |
-| **12** | **Vô Song:** đổi nhẫn đạo **giữa hiệp** bằng chiêu phụ (hồi 10s) | **Huyền Thiết:** +12% sát thương mọi loại | **Bất Diệt:** S3 thành công hồi 8% máu |
+| **12** | **Vô Song:** có chiêu phụ (hồi 8s): đổi **một chiêu** chọn trước sang nhẫn đạo kế tiếp ngay giữa hiệp | **Huyền Thiết:** +12% sát thương mọi loại | **Bất Diệt:** S3 thành công hồi 8% máu |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
@@ -202,5 +215,5 @@
 | Ẩn Thân | Khăn che mặt kéo lên | Thành vệt gió xanh | Vết cắt chữ thập |
 | S4 | Trăng đen / hai bóng / hai người | Sân tối 30% | Khựng cực mạnh |
 
-**🤖 Tự chơi** — Chọn nhẫn đạo theo địch: địch nặng, chậm → Kỹ Thuật; địch giòn → Tất Sát; địch bắn đạn → Ẩn Thân. Kỹ Thuật giữ 5 đv: S2 bẫy → S1 → S4. Tất Sát vào khói S3 rồi S1, S2. Ẩn Thân lướt vào bằng S1 thứ nhất, **giữ lượt thứ hai để ra**. Cấm: tiêu Nội Năng xuống dưới 40 khi S3 đã hồi.
-**👁 Gặp Tsukiyo** — Nhìn màu chữ ấn để biết nhẫn đạo ngay đầu hiệp. Kỹ Thuật: áp sát. Tất Sát: giữ xa khi hắn bật S1. Ẩn Thân: giữ khống chế cho lượt lướt thứ hai. Khúc gỗ rơi ra thì quay lưng tìm người.
+**🤖 Tự chơi** — Ghép theo bảng mẫu. S1 hoặc S2 Kỹ Thuật thì giữ 5 đv: S2 bẫy → S1 → S4. Yên Mạc rồi mới Loạn Vũ, Tam Trọng Trảm. Thuấn Trảm lướt vào, **luôn giữ một lượt để ra**. Toàn Giác thì xen kẽ màu. Cấm: tiêu Nội Năng xuống dưới 40 khi S3 đã hồi.
+**👁 Gặp Tsukiyo** — Nhìn **bốn chấm màu** dưới thanh máu để biết cách ghép ngay đầu hiệp. S1 tím: áp sát. S1 đỏ: giữ xa 5s. S3 xanh: đừng bắn đạn lớn khi Tsukiyo thủ thế. Khúc gỗ rơi ra thì quay lưng tìm người.

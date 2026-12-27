@@ -25,7 +25,7 @@
 | S1 | **Liên Hoàn Đâm** | 8→6 · 45 | 3 nhát thẳng 4.5 đv, mỗi nhát 28→76 +30% SMVL |
 | S2 | **Xung Phong** | 14→10 · 60 | Lao 7 đv, ủi tướng đầu tiên theo mình. Ủi trúng tường hoặc cột: choáng 1.3s, 80→220 +70% SMVL. Không trúng tường: hất tung 0.4s, 60% sát thương |
 | S3 | **Chống Thương Nhảy** | 13→9 · 50 | Bật lên 1s không thể bị chọn, vẫn đi chậm; dậm xuống 2.5 đv: 60→180 +40% SMVL, chậm 40% 1.5s |
-| S4 | **Mưa Thương** | 90/75/60 · 100 | Vùng 4 đv trong 3s: tổng 300→600 +120% SMVL; trúng lần đầu trói 0.75s |
+| S4 | **Mưa Thương** | 90/75/60 · 100 | Vùng 4 đv trong 3s: tổng 480/720/960 +155% SMVL; trúng lần đầu trói 0.75s. Địch đứng sát tường trong vùng nhận ×1.2 |
 | P | **Quét Chân** | 11 · 30 | Quanh thân 2.6 đv: 35 +7/cấp +40% SMVL, ngã 0.4s, **ngắt chiêu** |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
@@ -57,14 +57,14 @@
 | S1 | **Tứ Ấn** | 9→6 · 40 | Ném 7 đv: 60→180 +50% SMVL, đặt 4 ấn Đông Tây Nam Bắc 5s |
 | S2 | **Phân Ảnh** | 10→7 · 50 | Ảnh hiện ở phía đối diện địch, lao ngược về: 70→190 +60% SMVL, phá được ấn |
 | S3 | **Thế Thủ** | 15→11 · 50 | 0.9s chặn mọi sát thương và khống chế. Bị đánh: choáng kẻ đánh 1s, 60→180. Không ai đánh: hoàn 25% hồi |
-| S4 | **Kiếm Thế Tứ Ấn** | 90/75/60 · 100 | 5s: đặt ngay 4 ấn, phá hết thì đặt lại; phá trọn bộ tung nhát đâm 8 đv 100/160/220 +60% SMVL chuẩn |
+| S4 | **Kiếm Thế Tứ Ấn** | 90/75/60 · 100 | 6s: đặt ngay 4 ấn, phá hết thì đặt lại; phá trọn bộ tung nhát đâm 8 đv 170/255/340 +90% SMVL chuẩn và hồi 8/10/12% máu tối đa |
 | P | **Lướt** | 0, chỉ trong 1.5s sau một chiêu | Lướt 2.2 đv, né sát thương 0.2s |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
 | **3** | **Vũ Bước:** Đâm Lao và Lướt xa hơn 25% | **Chuẩn Xác:** phá ấn +25% tốc chạy 2s | **Khai Màn:** Thế Thủ thành công hồi ngay Đâm Lao |
 | **6** | **Trùng Điệp:** Phân Ảnh nổ khi tan, **đẩy 1 đv** | **Tử Huyệt:** phá ấn gây chảy máu 1% máu tối đa mỗi giây 3s | **Hồi Mã:** Thế Thủ thành công thì lướt ra sau lưng địch |
-| **9** | **Cao Trào:** S4 dài 7s | **Phản Đòn Hoàn Mỹ:** choáng 1.4s | **Nhịp Hoàn Hảo:** Đâm Lao không thể bị chọn khi lao |
+| **9** | **Cao Trào:** S4 dài 8s | **Phản Đòn Hoàn Mỹ:** choáng 1.4s | **Nhịp Hoàn Hảo:** Đâm Lao không thể bị chọn khi lao |
 | **12** | **Sân Khấu:** phá 3 ấn thì S1 hồi ngay | **Song Kiếm:** đánh thường thêm nhát 35% | **Bất Tử Khúc:** phá trọn 4 ấn miễn sát thương 0.8s (mỗi 12s) |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
@@ -89,7 +89,7 @@
 | S1 | **Quét Ngang** | 9→7 · 45 | Gồng 0.5s (giảm 35% sát thương), chém 180° 3 đv: 80→220 +80% SMVL |
 | S2 | **Bổ Dọc** | 11→8 · 55 | Đường 5.5 đv: 90→250 +90% SMVL. Trúng mũi kiếm: trói 0.6→1.2s |
 | S3 | **Địa Chấn** | 16→12 · 60 | Gồng tới 1.6s, giảm 40% sát thương, không thể cản phá; nổ 2→3.5 đv: 60→200 +50% SMVL, hất tung 0.5→0.9s theo thời gian gồng |
-| S4 | **Khai Thiên Lập Địa** | 100/85/70 · 100 | Nhảy tới điểm trong 9 đv sau 0.9s báo: tâm 3 đv 350/500/650 +120% SMVL, hất tung 1s; rìa 6 đv 50%, chậm 50% |
+| S4 | **Khai Thiên Lập Địa** | 100/85/70 · 100 | Nhảy tới điểm trong 9 đv sau 0.9s báo: tâm 3 đv 600/850/1100 +180% SMVL, hất tung 1s; rìa 6 đv 45%, chậm 50% |
 | P | **Cán Kiếm** | 9 · 25 | Húc sát thân: 30 +6/cấp, choáng 0.4s, **đẩy 2.7 đv**, vào đúng Điểm Ngọt |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
@@ -122,7 +122,7 @@
 | S1 | **Cào Loạn Xạ** | 6→4 | 2 nhát, mỗi nhát 40→100 +40% SMVL và 1 tầng |
 | S2 | **Xé Toạc** | 9→7 | Nổ mọi tầng: 40→120 +20% SMVL +15% cho mỗi tầng. Đủ 5 tầng: chậm 50% 1.5s, +8% máu đã mất |
 | S3 | **Vồ Mồi** | 12→8 | Nhảy 5 đv: 60→160 +50% SMVL, trói 0.5s. Chạm tường thì bám |
-| S4 | **Thú Tính** | 90/75/60 | 5s hóa bóng đen: +40% tốc chạy, đi xuyên người; mỗi lần lướt qua địch 60/90/120 +30% SMVL và 1 tầng (mỗi 0.6s) |
+| S4 | **Thú Tính** | 90/75/60 | 6s hóa bóng đen: +40% tốc chạy, đi xuyên người, hút máu 20%; mỗi lần lướt qua địch 85/125/165 +40% SMVL và 1 tầng (mỗi 0.7s) |
 | P | **Bám Tường** | 8 | Cạnh tường hoặc cột: bám tối đa 2.5s, không thể bị chọn. Bấm lại: lao xuống 7 đv, 60 +6/cấp +50% SMVL, S1 kế ×1.4 |
 
 Sàn không có tường: Koda bám được vào **cột** và vào **mặt ngoài mép vực** (treo mình bằng vuốt, vẫn an toàn).
@@ -153,17 +153,26 @@ Sàn không có tường: Koda bám được vào **cột** và vào **mặt ngo
 | Ô | Chiêu | Hồi | Tác dụng |
 |---|---|---|---|
 | NT | **Huyết Chiến** | — | Thêm sát thương theo máu đã mất, tối đa +30% khi dưới 30% máu. Đòn thường thứ 3 choáng 0.3s |
-| S1 | **Chộp & Quật** | 13→9 | Lao 4 đv, chộp và quật ra sau lưng 1.5 đv: 80→220 +60% SMVL, choáng 0.8s |
-| S2 | **Trả Đòn** | 8→6 | Nón 2.6 đv: 70→210 +70% SMVL. Trong 3s sau S3: cộng 40% sát thương đã hút (tối đa 15% máu tối đa của Borg) và **đẩy 2 đv** |
-| S3 | **Gồng Mình** | 14→10 | 1.5s giảm 50% sát thương, không bị đẩy |
-| S4 | **Đấu Trường La Mã** | 90/75/60 | Vòng rào 4.5 đv trong 4s: địch không ra được, chạm rào nhận 100/150/200 và choáng 0.4s (1 lần). Borg giảm 20% sát thương |
+| S1 | **Chộp & Quật** | 11→8 | Lao 4.5 đv, chộp và quật ra sau lưng: 80→220 +60% SMVL, choáng 0.7s, **đẩy 1.5 đv**. Đổi hướng được một lần giữa đường lao |
+| S2 | **Trả Đòn** | 8→6 | **Nội tại – Máu Nóng:** 60% sát thương nhận vào được giữ lại, tối đa 30% máu tối đa; không bị đánh 4s thì tụt dần. **Kích hoạt:** tiêu hết Máu Nóng, nhận khiên bằng 60% số đó trong 2.5s; 0.45s sau đấm nón 4 đv: 80→220 +70% SMVL +35% Máu Nóng, **đẩy 1.5 đv**. **Đường giữa nón** rộng 1 đv: toàn bộ thành sát thương chuẩn |
+| S3 | **Gồng Mình** | 13→9 | 1.5s giảm 50% sát thương, không bị đẩy, vẫn đi được. Sát thương nhận trong lúc Gồng vào Máu Nóng **gấp đôi**. Hết giờ hoặc bấm lại: bung sức quanh 2.5 đv, 40→120 +30% SMVL, **đẩy 1 đv** |
+| S4 | **Đấu Trường La Mã** | 90/75/60 | Nhảy lên, báo 0.7s, **đạp xuống** điểm chọn trong 7 đv: 3 đv, 450/650/850 +140% SMVL, choáng 0.6s. Võ đài 4.5 đv mọc lên **6/6.5/7s**, nhốt Borg và **một** địch. Luật bên dưới |
+
+**Luật Đấu Trường**
+- Nhốt địch gần tâm nhất trong 3 đv. **Những kẻ khác bị đẩy ra ngoài** cách mép võ đài 1 đv, không vào được; đạn của họ bay vào được. Không trúng ai: không có võ đài, hoàn 40% hồi chiêu.
+- **Địch chạm dây:** 80/120/160 +25% SMVL, bật vào trong 1.5 đv; mỗi 0.6s một lần. Không lướt, không Tốc Biến ra ngoài được.
+- **Borg chạm dây:** bật thẳng về phía địch tới 9 đv, tông trúng 100/150/200 +40% SMVL, **đẩy 2 đv**; mỗi 1.2s một lần. Cố ý lùi vào dây là một cách tấn công.
+- Trong võ đài mọi quãng đẩy của Borg **+1 đv**, Borg giảm 20% sát thương nhận. Dây thừng tính là tường: đập vào có choáng đập tường.
+- Đấu trường che vực bên trong. Võ đài tan thì đẩy người đang đứng trên vực về mép an toàn. Một trong hai gục thì võ đài tan ngay.
+
+**Cho mượt:** dùng chiêu xong đánh thường được ngay. Bấm S2 trong lúc lao S1 hoặc trong lúc Gồng đều được, chiêu nối luôn không khựng. Quay mặt được trong 0.45s lấy đà của S2.
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
 | **3** | **Kích Động:** dưới 60% máu +12% tốc chạy | **Cơ Bắp Thép:** +150 máu, +8% kháng hiệu ứng | **Móc Nhanh:** choáng mỗi đòn thứ 2, còn 0.2s |
-| **6** | **Hấp Thụ:** 50% sát thương hút thành khiên 3s | **Ném Tử Thần:** S1 thành ném về trước, **đẩy 4 đv** | **Adrenaline:** bị khống chế thì tự Gồng (mỗi 20s) |
-| **9** | **Bất Bại:** trong võ đài không thể cản phá | **Ngàn Cân:** S2 sau Gồng choáng 0.6s | **Nhiệt Lượng:** S2 gây thiêu 3s |
-| **12** | **Xe Bọc Thép:** S2 không Gồng thì lao 5 đv, **đẩy 1.5 đv** | **Khát Máu:** càng ít máu càng nhanh tay, tối đa +50% tốc đánh | **Vĩnh Cửu:** võ đài 5.5s, hồi 2% máu mỗi giây |
+| **6** | **Hấp Thụ:** khiên S2 bằng 90% Máu Nóng thay vì 60% | **Ném Tử Thần:** S1 thành ném về trước, **đẩy 3.5 đv** *(không cộng thêm trong võ đài)* | **Adrenaline:** bị khống chế thì tự Gồng (mỗi 20s) |
+| **9** | **Bất Bại:** trong võ đài không thể cản phá | **Ngàn Cân:** S2 từ nửa thanh Máu Nóng choáng 0.6s | **Nhiệt Lượng:** S2 gây thiêu 3s |
+| **12** | **Xe Bọc Thép:** S2 lao tới 3 đv trước khi đấm | **Khát Máu:** càng ít máu càng nhanh tay, tối đa +50% tốc đánh | **Vĩnh Cửu:** võ đài thêm 2s, trong đó Borg hồi 2% máu mỗi giây |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
@@ -171,31 +180,37 @@ Sàn không có tường: Koda bám được vào **cột** và vào **mặt ngo
 | S1 | Chà hai tay | Vồ tới, túm cổ | Quật qua vai, sàn lún |
 | S2 | Nắm tay đỏ rực theo lượng đã hút | Đấm thẳng | Vòng xung kích, địch bay |
 | S3 | Khoanh tay | Cơ bắp phồng, mỗi đòn trúng thêm vạch đỏ | Hơi nóng bốc |
-| S4 | 0.4s, đấm xuống sàn | Dây thừng và cọc võ đài mọc lên, khán giả bóng mờ | Địch chạm dây bật lại |
+| S4 | 0.7s, nhảy khỏi màn hình, bóng tròn hiện trên sàn | Đạp xuống bằng hai chân, cọc và dây thừng bật lên, khán giả bóng mờ gầm | Kẻ ngoài bay ra; ai chạm dây thì dây cong rồi bật |
 
 Máu càng thấp, da Borg càng đỏ và nét viền càng rung.
 
-**🤖 Tự chơi** — Áp sát 1–1.5 đv. Chuỗi: S1 → đánh thường ×3 → S3 **khi địch đánh trả** → S2. S4 khi địch vừa hết chiêu thoát và đứng trong 3 đv. Thấp máu thì đánh dữ hơn, chỉ lùi khi địch có đòn kết liễu sẵn. Cấm: Gồng khi địch không đánh.
-**👁 Gặp Borg** — Hắn Gồng: ngừng đánh, ra khỏi nón 2.6 đv. Khoảng 30% máu là lúc nguy hiểm nhất: **dồn sát thương một lượt** từ 40% về 0, đừng bào từng chút. Bị nhốt: đứng giữa, không chạm dây.
+**🤖 Tự chơi** — Áp sát 1–1.5 đv. Chuỗi: S1 → đánh thường ×3 → S3 **khi địch đánh trả** → S2, ngắm địch vào **đường giữa nón**. S4 khi địch vừa hết chiêu thoát, hoặc đang bị choáng bởi S1. Trong võ đài: đẩy địch vào dây; địch chạy xa thì lùi vào dây để bật tới. Thấp máu thì đánh dữ hơn, chỉ lùi khi địch có đòn kết liễu sẵn. Cấm: Gồng khi địch không đánh.
+**👁 Gặp Borg** — Đang Gồng hoặc thanh Máu Nóng đầy: ngừng đánh 4s cho tụt. Thấy lấy đà đấm thì bước **chéo**, tránh đường giữa. Khoảng 30% máu là lúc nguy hiểm nhất: **dồn sát thương một lượt** từ 40% về 0, đừng bào từng chút. Bị nhốt: giữ mình ở giữa, đừng để lưng gần dây.
 
 ---
 
 ## 6. DEATH — Người gặt hồn
-*Kéo về, bổ xuống. Ai dưới 30% máu coi như đã chết.*
+*Kéo về, bổ xuống. Càng gần chết càng khó sống lại.*
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Lưỡi Hái** | — | Đánh thường quét cung. Trúng bằng lưỡi (nửa ngoài tầm): +15% sát thương, hồi 8 +2/cấp +0.6% máu tối đa. **Đòn Phép:** mỗi đòn thường thêm 12 +2/cấp +20% SMPT. Trúng bằng lưỡi liềm: ×1.3 |
+| NT | **Lưỡi Hái** | — | Đánh thường quét cung. Trúng bằng lưỡi (nửa ngoài tầm): +15% sát thương, hồi 8 +2/cấp +0.6% máu tối đa. **Héo Hồn:** đòn thường và chiêu trúng địch dưới 50% máu thì giảm 30% hồi máu của nó trong 3s; dưới 30% máu thì giảm 50%. **Đòn Phép:** mỗi đòn thường thêm 12 +2/cấp +20% SMPT. Trúng bằng lưỡi liềm: ×1.3 |
 | S1 | **Đoạt Mệnh** | 13→9 · 50 | Quăng liềm 7 đv, kéo kẻ đầu tiên về sát: 70→190 +40% SMPT |
 | S2 | **Phán Quyết** | 8→6 · 45 | Bổ trước mặt và phóng cầu hắc ám 6 đv: 80→220 +55% SMPT; +40% lên kẻ dưới 30% máu |
 | S3 | **Xoay Liềm** | 13→10 · 55 | Thả liềm xoay trong 6 đv, 2s: tổng 80→240 +45% SMPT, chậm 25%. Bấm lại: dịch tới liềm |
-| S4 | **Gọi Hồn** | 90/75/60 · 100 | Đánh dấu một tướng 5s: hai bóng ma lặp lại 30/35/40% sát thương Death gây lên nó, chậm 20% |
+| S4 | **Giờ Đã Điểm** | 90/75/60 · 100 | Báo 0.6s, móc trúng địch trong 6 đv thì **giật hồn nó ra khỏi xác**, 6s. Hết giờ, Death bổ nhát **Gặt**: 350/525/700 +120% SMPT, cộng 30% sát thương đã gây lên xác và hồn trong 6s đó; địch còn dưới 12/16/20% máu thì bị **kết liễu**. Luật bên dưới |
+
+**Luật Giờ Đã Điểm**
+- **Hồn** đứng yên, cách xác 3 đv về phía Death, không bị đẩy. Đánh trúng hồn thì xác nhận 60% sát thương đó. Một chiêu trúng cả hai thì chỉ tính lên xác và cộng thêm 30%.
+- **Địch thoát bằng cách** đứng chạm vào hồn mình đủ 0.8s: hồn nhập lại, chiêu kết thúc, không có nhát Gặt. Muốn vậy phải đi về phía Death.
+- **Cái giá:** nhát Gặt trúng mà địch vẫn trên 50% máu thì Death mất 12% máu tối đa (không tự chết).
+- Gặt mà hạ gục: Death hồi 25% máu tối đa, S4 hoàn 40% hồi chiêu. Nhát Gặt chém tới xác ở bất cứ đâu trong 10 đv; xa hơn thì hụt.
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
 | **3** | **Lưỡi Dài:** phần lưỡi tính từ 40% tầm | **Mùi Máu:** +20% tốc chạy về kẻ dưới 50% máu | **Gặt Nhanh:** S2 hồi nhanh hơn 1.5s |
 | **6** | **Xoáy Hồn:** S3 hút về tâm | **Lưỡi Tàn Phế:** S1 trúng trói thêm 0.5s | **Hơi Thở:** địch trong 3 đv chậm 12% |
-| **9** | **Án Tử:** S2 tăng sát thương từ 40% máu | **Tam Vị:** 3 bóng ma, lặp thêm 10% | **Thu Hồi:** S3 bấm lại thì kéo địch trên đường về |
+| **9** | **Án Tử:** S2 tăng sát thương từ 40% máu | **Hồn Mỏng:** đánh trúng hồn truyền 85% sát thương thay vì 60% | **Thu Hồi:** S3 bấm lại thì kéo địch trên đường về |
 | **12** | **Trảm Quyết:** S2 kết liễu kẻ dưới 8% máu | **Xích Liềm:** +0.8 tầm đánh, S1 bay 9 đv | **Oan Hồn:** S2 trúng cho 1 linh hồn, chặn 1 đòn đánh thường (tối đa 2) |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
@@ -204,7 +219,7 @@ Máu càng thấp, da Borg càng đỏ và nét viền càng rung.
 | S1 | Xoay liềm trên đầu | Liềm bay có xích khói | Móc vào lưng, giật mạnh |
 | S2 | 0.25s, đồng hồ cát hiện sau lưng | Bổ dọc | Địch thấp máu: đồng hồ vỡ, chữ "PHÁN QUYẾT" |
 | S3 | Thả tay | Liềm xoay tự hát | Vệt cắt tròn trên sàn |
-| S4 | 0.4s, gõ cán ba tiếng | Hai bóng áo choàng bước ra | Mỗi đòn có hai đòn mờ lặp sau 0.1s |
+| S4 | 0.6s, gõ cán ba tiếng, đồng hồ cát lật | Hồn trắng xanh bị móc ra khỏi lưng địch, sợi khói nối hồn với xác, cát chảy 6s | Hạt cuối rơi: sân tối, một vầng trăng khuyết khổng lồ quét qua; hồn đứt sợi |
 
-**🤖 Tự chơi** — Cự ly 1.6–2.2 đv để trúng lưỡi. Chuỗi: S3 đặt **sau lưng địch** → S1 kéo → S2 → đánh thường. S4 dùng trước khi xả chuỗi, không dùng khi các chiêu đang hồi. S2 giữ lại khi địch ở 30–38% máu để ăn ngưỡng. Cấm: S1 khi có cột ở giữa.
-**👁 Gặp Death** — Nấp cột tránh móc. S1 vừa hụt là an toàn khoảng 9s. Giữ máu **trên 30%** bằng khiên hoặc hồi máu trước khi đổi đòn. Bị đánh dấu S4 thì chạy 5s.
+**🤖 Tự chơi** — Cự ly 1.6–2.2 đv để trúng lưỡi. Chuỗi: S3 đặt **sau lưng địch** → S1 kéo → S2 → đánh thường. S4 khi địch dưới 65% máu và S1, S2 đã sẵn sàng; sau đó đứng **giữa địch và hồn của nó** để chặn đường nhập lại. S2 giữ lại khi địch ở 30–38% máu để ăn ngưỡng. Cấm: S1 khi có cột ở giữa.
+**👁 Gặp Death** — Nấp cột tránh móc. S1 vừa hụt là an toàn khoảng 9s. Giữ máu **trên 30%** bằng khiên hoặc hồi máu trước khi đổi đòn. Bị giật hồn: hoặc lướt tới chạm hồn đủ 0.8s, hoặc giữ máu trên 50% để Death tự trả giá. Dưới 50% máu thì hồi máu kém, nên hồi sớm.

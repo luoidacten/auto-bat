@@ -2,7 +2,23 @@
 
 > Mỗi khi có thay đổi, cập nhật bảng này. **Chưa chắc AI kia đang có gì thì gửi theo cột "Gửi từ đầu".**
 
-## 0. Mới nhất: đợt 14
+## 0. Mới nhất: thay đổi lần 2
+| Gửi | Nội dung |
+|---|---|
+| **`THAY_DOI_2.md`** | 15 tướng đổi lớn, chiêu cuối mới của mọi tướng, bài thử |
+| **`6_TUONG_MAU.md`, `DOT_2.md` … `DOT_14.md`** *(không có `DOT_8.md`)* | Bộ chiêu đầy đủ, đã có số mới |
+| **`THIET_KE_TONG.md`, `AI_CHIEN_DAU.md`** | Thêm luật chiêu cuối và cách AI đối phó các chiêu mới |
+
+**Lời nhắn kèm:**
+```
+THAY_DOI_2.md ghi những gì vừa đổi. Đọc file này trước.
+Làm theo thứ tự: phần A (luật chiêu cuối) → phần C (chỉ đổi số và thêm hiệu ứng nhỏ) → phần B, từng tướng một.
+Trong phần B: Death, Joker, Bạch Diệp, Justus, Galo, Aurum, Borg, Tsukiyo, Victoria, Thanh Phong, Alice, Mirage, Dahlia, rồi Mira và Seren sau cùng vì có sửa địa hình.
+Hoạt ảnh và cách AI chơi của từng tướng nằm trong file DOT của tướng đó.
+Xong mỗi tướng thì chạy bài thử ở phần D và báo bài nào chưa đạt. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
+```
+
+## 0-1. Đợt 14
 **Chỉ gửi 1 file: `DOT_14.md`** (Mira, Seren, Rinne, Aurelia, Kurena, Mochi). Thay hoàn toàn `DOT_8.md`.
 
 **Lời nhắn kèm:**
@@ -65,6 +81,7 @@ Ba file này **đủ để làm 4 tướng**, với điều kiện AI kia đã l
 | File | Đổi gì |
 |---|---|
 | `6_TUONG_MAU.md`, `DOT_2.md` … `DOT_10.md` | Cột vai trò mới; 26 tướng phép có Đòn Phép; 5 tướng đổi từ vật lý sang phép (Dr. Vector, Seren, Death, Dracula, Galo) |
+| `6_TUONG_MAU.md`, `DOT_2.md` … `DOT_14.md` | Chiêu cuối mới của mọi tướng; 15 tướng đổi lớn (xem `THAY_DOI_2.md`) |
 | `DOT_4.md` | Raven làm lại hoàn toàn: hai súng, quạ đổi hình |
 | `DOT_11.md` | File mới: Helsa, Gorm, Regina (tách khỏi `DOT_10.md`) |
 | `VAI_TRO_VA_TRANG_BI.md` | File mới: 10 vai trò và 54 trang bị mới |

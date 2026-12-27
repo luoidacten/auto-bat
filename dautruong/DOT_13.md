@@ -131,7 +131,7 @@ Hệ số ghi theo SMVL; đánh ra bằng vũ khí phép (🏹 🔱 🗡) thì *
 ### S4 — Khai Mở Giới Luật: Vương Quốc Hoàng Kim
 | Hồi · Mana | Tác dụng |
 |---|---|
-| 110/95/80 · 100 | Báo 0.7s, kéo mọi tướng trong 5 đv vào **Vương Quốc**: đấu trường tròn bán kính 6 đv, tồn tại **12/14/16s**. Lúc mở: 180/270/360 +70% SMVL lên địch *(bấm khi cầm vũ khí phép: +42% SMPT, sát thương phép)* |
+| 110/95/80 · 100 | Báo 0.7s, kéo mọi tướng trong 5 đv vào **Vương Quốc**: đấu trường tròn bán kính 6 đv, tồn tại **12/14/16s**. Lúc mở: 320/480/640 +115% SMVL lên địch *(bấm khi cầm vũ khí phép: +69% SMPT, sát thương phép)* |
 
 **Luật của Vương Quốc:**
 - **Phán quyết:** địch còn **10% máu trở xuống** thì bị áp chế, quỳ xuống và **chết**. **Antony cũng chịu luật này, ở mức 5%.**
@@ -321,7 +321,7 @@ Nhận đòn chí tử khi bể còn từ 10% máu tối đa: Morvath đỡ Cass
 | Lâu nhất | Khoảng 8 / 10 / 12s | 7s |
 
 **Chung cho cả hai kiểu:**
-- Hóa thân gầm lên: 150/225/300 +50% SMPT quanh 3 đv.
+- Hóa thân gầm lên: 280/420/560 +95% SMPT quanh 3.5 đv.
 - +15/22/30% sát thương, +20/25/30% tốc chạy, tầm đánh 3 đv. S1–S3 **luôn ra bản Huyết, không mất máu, không tốn bể**, vẫn hồi máu khi trúng, hồi chiêu nhanh hơn 30%.
 - **Sát thương nhận vào không trừ máu** mà thành **Nợ Máu**. Khi bắt đầu cháy, mỗi giây cháy thêm 25% số Nợ Máu còn lại. Bị đánh nhiều thì bể cạn nhanh, dạng quỷ hết sớm.
 - Trong dạng quỷ, bể **không nạp thêm**. Hết dạng: Nợ Máu còn lại xóa.
