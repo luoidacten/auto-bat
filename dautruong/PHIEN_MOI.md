@@ -1,0 +1,59 @@
+# PHIÊN MỚI — ĐỌC FILE NÀY TRƯỚC
+
+> Dành cho AI **thiết kế**. Chỉ đọc file này là đủ để bắt đầu. **Đừng mở file tướng cũ** (`6_TUONG_MAU.md`, `DOT_2` … `DOT_14`, `THAY_DOI_*`) trừ khi người dùng nhắc đúng tướng đó.
+
+## 1. Cách làm việc
+- Trả lời **tiếng Việt**, ngắn. Chỉ **thiết kế, viết tài liệu, không viết code**. Một AI khác đọc tài liệu rồi code và vẽ.
+- AI kia không biết các bản trước: tài liệu không viết "như cũ", "bản cũ", mà ghi đủ và rõ.
+- Ít file: các tướng mới cùng đợt viết chung **một file** (chỉ số, chiêu, luật chạy, nhánh, hoạt ảnh, ngoại hình, AI chơi, bài thử).
+- Giữ đúng mô tả của người dùng. Phần tự thêm và chỗ đoán nghĩa thì nói rõ trong chat.
+- Người dùng gõ nhanh, hay sai dấu: đoán theo ngữ cảnh, hỏi lại chỗ đổi nghĩa.
+- Làm xong: commit, push nhánh `claude/esports-manager-moba-game-q1u4nf`, gửi file đã đổi. Không tạo PR, không force-push, không tự thêm agent phụ.
+
+## 2. Game trong vài dòng
+Auto-battler 1v1 có chỉ số kiểu MOBA, thêm Võ Đài 2v2 (4 đội) và chế độ tự điều khiển. Web, 3D tô kiểu truyện tranh bằng Three.js, hiệu ứng chiêu 2D.
+- Mỗi tướng: nội tại, S1–S3 (5 cấp), S4 (3 cấp, mở ở cấp 6), chiêu phụ P nếu có, 1 phép bổ trợ, 1 trang bị kích hoạt. Nhánh ở cấp 3/6/9/12, mỗi mốc 3 cột, mỗi cột một lối chơi.
+- 1 đv = bề ngang một tướng. Sát thương nhận = 100/(100 + giáp hoặc kháng phép). Hiệp 20–40s.
+- Chỉ **chiêu** mới đẩy, quãng đẩy cố định. **Rớt vực là chết**, không gì cứu.
+- Tướng dùng mana tự hồi 1% mana tối đa mỗi giây.
+
+## 3. Khung số khi tạo tướng
+| Ô | Khoảng |
+|---|---|
+| S1 | 50–70 → 130–210, +50–80% |
+| S2 | 70–100 → 200–280, +50–100% |
+| S3 | 0–70 → 0–210 |
+| S4 chắc trúng / phải ngắm / rất khó trúng | 350/525/700 +115% · 450/675/900 +140–155% · 600/900/1200 +165–220% |
+| S4 cứu mạng / cường hóa | 30–45% máu tối đa · kéo dài 6–10s |
+| Choáng | Thường 0.5–0.8s, tối đa 1.2s; chiêu cuối tối đa 1.8s; cả chuỗi tối đa 2.5s |
+| Đẩy | Thường tối đa 3.5 đv; chiêu cuối 4.5 đv, phải báo trước 0.8s |
+| Trần | Một S4 lấy tối đa 65% máu tối đa. Mỗi tướng tối đa một thanh riêng |
+
+S4 phải thể hiện chất tướng và tạo cảm giác lật kèo: càng khó trúng, càng đánh đổi thì càng mạnh.
+Đủ quy tắc: `HUONG_DAN_TAO_TUONG.md`. Khung chỉ số theo vai trò, trang bị: `VAI_TRO_VA_TRANG_BI.md` mục 1 và 4. **Chỉ mở đúng mục cần.**
+
+## 4. Đang làm: đợt 16 (`DOT_16.md`)
+Dùng file này làm **mẫu trình bày**. Tướng mới viết tiếp vào đây.
+
+| Tướng | Trạng thái |
+|---|---|
+| **Antony** | Xong. S1 giáo gấp đôi không trần, tốn mana; S2 mọi vùng vàng trồi giáo và thu giáo dưới đất về, gây sát thương, hồi mana; P trói; S4 hút giáo và vũng vàng |
+| **Augustus** | Xong. Paladin, Đức Tin, mọi chiêu tính theo giáp cộng kháng phép |
+| **Aurelion** *(file riêng `DOT_15.md`)* | Xong. Đại Tội Kiêu Ngạo, sáu vũ khí, Vương Quốc Hoàng Kim |
+
+**Chín bí danh chờ người dùng gửi mô tả:** Lưỡi Gươm Báo Thù · Đại Tội Lòng Tham · Đại Tội Đố Kỵ · Trỗi Dậy · Vị Vua Được Chọn · Thợ Săn Quỷ Quyệt · Vũ Công · Cung Thủ Diều Hâu · Người Gác Đền. *(Augustus được đoán là Thánh Hiệp Sĩ, chưa xác nhận.)* Không tự thiết kế khi chưa có mô tả.
+
+**Chưa được xác nhận:**
+1. Tên S1 của Antony: "Hòa Kim" đang hiểu là **Hoàng Kim**.
+2. S3 của Antony: cứ 10 giáo trúng thì hồi **ngay lập tức**.
+3. Giáp "vĩnh viễn" của Augustus: giữ tới **hết trận**.
+4. Mọi con số chưa đấu thử. Nên thử trước: mana hồi khi thu giáo.
+
+## 5. Tránh trùng
+**68 tướng đã có tên:** xem `DANH_SACH_TUONG.md`. Cơ chế đã có người giữ: `HUONG_DAN_TAO_TUONG.md` mục 6.1.
+Tên dễ lẫn: Aurelion, Aurelia, Aurum, Augustus. Đại Tội đã có: Phàm Ăn (Gorm), Kiêu Ngạo (Aurelion).
+
+## 6. Thêm một tướng thì cập nhật
+`DOT_16.md` · `DANH_SACH_TUONG.md` · `VAI_TRO_VA_TRANG_BI.md` mục 3 (và bảng Đòn Phép nếu là tướng phép) · `HUONG_DAN_TAO_TUONG.md` mục 6.1 · `AI_CHIEN_DAU.md` nếu có cơ chế lạ · số tổng tướng trong `THIET_KE_TONG.md` · lời nhắn ở đầu `BAN_GIAO.md` · mục 4 của file này.
+Kiểm bảng lệch cột (không in gì là đạt):
+`awk -F'|' 'FNR==1{p=0}/^\|/{if(p&&NF!=p)print FILENAME,FNR;p=NF;next}{p=0}' *.md`
