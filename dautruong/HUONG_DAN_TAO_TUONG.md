@@ -219,6 +219,7 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Tự chảy máu và hồi 100% sát thương gây ra, cướp chỉ số địch đang hơn mình | Livor |
 | Đứng yên canh vùng, địch bước vào hoặc dùng chiêu là bị chém | Yamada |
 | Tích của cải vô hạn cả trận, chí mạng kép cho mình và đồng đội, cho địch vay rồi siết nợ, làm kẹt chiêu | Pactum |
+| Hai dạng: dạng này gắn ấn, đổi sang dạng kia thì ấn nổ; ấn tích vô hạn | Cresia |
 | Chia sàn thành ô, tráo ô, nổ ô, giam trong khối lập phương | Euclid |
 | Bể máu dự trữ, tự hiến máu, hóa quỷ không chết rồi tự cháy | Cassia |
 | Biến thân mất kiểm soát | 6 thiếu nữ trong `DOT_14.md` |
@@ -241,7 +242,7 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Bám tường, tự dựng tường | Sniper |
 
 **Chỗ còn trống, rất hợp để tướng truyện lấp vào:**
-- **Vai trò:** Sát Thủ PT, Pháp Sư Dồn, Pháp Sư Cấu đang ít nhất, mỗi vai 5 tướng.
+- **Vai trò:** Pháp Sư Dồn, Pháp Sư Cấu đang ít nhất, mỗi vai 5 tướng.
 - **Cơ chế:** vẽ, viết chữ thành phép; đổi thời tiết cả sân; đánh bằng giọng nói; hai thân cùng đánh ở hai đầu sân.
 
 ## 6.2. Màu và dáng

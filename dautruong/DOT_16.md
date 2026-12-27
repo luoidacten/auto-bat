@@ -1,4 +1,4 @@
-# ĐỢT 16 — Antony, Augustus, Livor, Yamada, Pactum, Euclid
+# ĐỢT 16 — Antony, Augustus, Livor, Yamada, Pactum, Euclid, Cresia
 
 > Tài liệu ý tưởng, **không có code**. File này có đủ: chỉ số, chiêu, luật chạy từng bước, nhánh, hoạt ảnh, ngoại hình, cách AI chơi, bài thử.
 > **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều. `200/300/400` là chiêu cuối cấp 1/2/3. `30 +7/cấp` nhân với cấp tướng. "Hồi 7→5 · 40" là hồi chiêu giây và mana. SMVL = sát thương vật lý, SMPT = sức mạnh phép. 1 đv = bề ngang một tướng. Khiên = giáp ảo. **Song giáp = giáp + kháng phép cộng lại.**
@@ -13,6 +13,7 @@
 | **Yamada** | Đấu Sĩ VL | 1500 +168 | 64 +3.5 | 30 +3.9 | 31 +1.8 | 0.68 +2.5% | 3.5 | 2.0 | Mana 320 +40 | `#b3202c` |
 | **Pactum** | SP DPS | 1350 +155 | 54 +2.8 | 23 +3.7 | 30 +1.4 | 0.66 +2.5% | 3.35 | 5.8 | Mana 340 +42 | `#1fa37a` |
 | **Euclid** | Sát Thủ PT | 1400 +160 | 53 +2.8 | 25 +3.6 | 31 +1.6 | 0.68 +2% | 3.45 | 5.0 *(trong vùng 2.4)* | Mana 400 +45 | `#2fd6d0` |
+| **Cresia** | Sát Thủ PT | 1400 +160 | 54 +2.8 | 26 +3.6 | 31 +1.6 | 0.72 +2% | 3.5 | 5.5 *(Song Đao 1.7)* | Mana 360 +42 | `#f26fc0` |
 
 > **Tên dễ lẫn:** Augustus *(hiệp sĩ, file này)*, Aurelion *(sáu vũ khí, `DOT_15.md`)*, Aurelia *(thiếu nữ dùng súng, `DOT_14.md`)*, Aurum *(nhà giả kim, `DOT_10.md`)*. Trong code dùng tên đầy đủ, không viết tắt.
 
@@ -731,7 +732,116 @@ Mỗi chiêu có hai mặt, tùy Euclid đứng đâu. **Hai mặt dùng chung h
 
 ---
 
-## 7. Bài thử
+## 7. CRESIA — Vũ Công Nhật Nguyệt
+*Một bước là trăng, một bước là mặt trời. Đứng lại là hết điệu múa.*
+
+> **Cách chơi trong ba câu:** cầm **Nhật Cung** bắn xa để gắn Ấn Nguyệt, rồi lướt vào đổi sang **Nguyệt Song Đao** cho ấn nổ thành Mưa Tên. Cầm Song Đao chém để gắn Ấn Nhật, rồi nhảy lùi đổi về Cung cho ấn nổ thành choáng. **Dạng này gieo, dạng kia gặt**, nên phải đổi liên tục.
+
+### Nội tại
+| Phần | Tác dụng |
+|---|---|
+| **Vũ khí hai dạng** | ☀️ **Nhật Cung:** tầm 5.5 đv, mỗi đòn gắn 1 **Ấn Nguyệt**. 🌙 **Nguyệt Song Đao:** tầm 1.7 đv, +35% tốc đánh, mỗi đòn 75% sát thương, gắn 1 **Ấn Nhật**. Đầu hiệp cầm Cung |
+| **Ấn Nhật Nguyệt** | Tối đa **5 ấn mỗi loại** trên một địch, kéo dài 6s, thêm ấn thì làm mới loại đó. Đổi dạng bằng S3 là **gặt ấn** trên mọi địch trong 9 đv |
+| **Gặt Ấn Nguyệt** *(khi đổi sang Đao)* | 🌙 **Mưa Tên:** mỗi ấn gọi 3 mũi tên trăng rơi xuống, tổng mỗi ấn 8 +1.5/cấp +7% SMPT |
+| **Gặt Ấn Nhật** *(khi đổi sang Cung)* | ☀️ **Lóe Nắng:** mỗi ấn 6 +1.2/cấp +6% SMPT, **choáng 0.2s + 0.1s mỗi ấn** *(5 ấn: 0.7s)*. Cresia +25% tốc chạy 1.5s |
+| **Nhật Thực** *(địch có cả hai loại)* | 🌗 Đổi sang dạng nào cũng **gặt cả hai loại một lượt**, nổ thêm **sát thương chuẩn** 15 +3/cấp +0.5% máu tối đa mỗi ấn. Mỗi địch cách nhau ít nhất 5s |
+| **Bước Đổi Điệu** *(Đòn Phép)* | Đòn thường kế trong 4s sau mỗi lần đổi dạng thêm **30 +6/cấp +45% SMPT**. Các đòn khác thêm 5 +1/cấp +10% SMPT |
+
+### Ba chiêu và chiêu cuối
+S1 và S4 có hai mặt theo dạng đang cầm, dùng chung hồi. S2 dùng được ở cả hai dạng.
+
+| Ô | ☀️ Cầm **Nhật Cung** | 🌙 Cầm **Nguyệt Song Đao** |
+|---|---|---|
+| **S1** · 8→6s · 40 | **Nguyệt Quang Tiễn:** 5 mũi tỏa quạt 50°, bay 6.5 đv, xuyên người. Mỗi mũi 25→75 +25% SMPT, cùng một người thì mũi sau 40%, tối đa 3 mũi, gắn **2 Ấn Nguyệt**. **3 đòn thường kế** thành liên thanh 3 mũi: +40% sát thương và mỗi đòn gắn 2 ấn | **Vòng Múa:** xoay hai vòng trong 0.6s, vẫn đi được, chém trong 2.4 đv: 2 lần × (30→85 +28% SMPT), mỗi vòng gắn **1 Ấn Nhật** và chậm 25% trong 1s. **3 đòn thường kế** chém cả địch quanh 2 đv và gắn 2 ấn |
+| **S2** · 14→10s · 50 | **Nguyệt Luân Hộ Thể:** nhận giáp ảo 60→180 +40% SMPT trong 4s, gọi **3 lưỡi trăng** xoay quanh người ở 1.6 đv trong 6s, **giữ nguyên khi đổi dạng**. Mỗi lưỡi chặn được 1 viên đạn thường. Chạm địch: 15→35 +10% SMPT, chậm 20% trong 1s, gắn 1 ấn **trái với dạng đang cầm**; mỗi địch một lần mỗi 1s | *(như bên trái)* |
+| **S3** · 7→4.5s · 20 | **Bước Trăng** → thành Song Đao: lướt 3 đv, xuyên người và cột, đang lướt thì **né mọi đạn**, chém 20→80 +20% SMPT người lướt qua. Trong 1.1s được **lướt tiếp lần hai** 3 đv, không chém lại cùng người | **Bước Nắng** → thành Cung: nhảy lùi 3 đv, giữa không trung bắn **Nguyệt Tiễn** 7 đv xuyên người: 40→140 +35% SMPT, **mù 1→1.5s** |
+
+**S4 — Nhật Nguyệt Đồng Vũ** *(110/95/80s · 100 mana)*
+| Nửa | Tác dụng |
+|---|---|
+| ☀️ **Nguyệt Thực Tiễn** *(đang cầm Cung)* | Báo 0.6s, bắn một mũi tên dài 12 đv, xuyên người và cột: 250/375/500 +80% SMPT, mù 1s. Người trúng vào trạng thái **Vô Hạn Nguyệt** |
+| 🌙 **Nhật Diệu Trảm** *(đang cầm Đao)* | Báo 0.5s, lướt chém 5 đv, rộng 1.6 đv: 250/375/500 +80% SMPT, chậm 40% 1.5s; địch **đang bị chậm sẵn** thì choáng 0.8s. Người trúng vào trạng thái **Vô Hạn Nhật** |
+| 🌗 **Nửa còn lại** | Nửa đầu trúng một tướng **đang có ấn**: ăn 1 ấn và **mở nửa còn lại** trong 7s, miễn phí. Phải đổi dạng bằng S3 mới dùng được |
+
+**Vô Hạn:** loại ấn đó trên người trúng **không còn trần 5**, muốn gắn bao nhiêu cũng được. Hết khi **2s không có ấn mới** hoặc khi Cresia gặt. Hết mà chưa gặt thì tự nổ 60%. Trong lúc Vô Hạn, Cresia +30% tốc đánh. Ấn thứ 6 trở đi mạnh 70% ấn thường.
+
+### Chuỗi mẫu
+| Chuỗi | Các bước |
+|---|---|
+| **Gieo trăng gặt trăng** | *(Cung)* bắn 2 đòn → S1 → 1 đòn liên thanh, đủ 5 ấn → S3 lướt vào, Mưa Tên → đòn Bước Đổi Điệu |
+| **Gieo nắng gặt nắng** | *(Đao)* S1 → 2 đòn, đủ 5 ấn → S3 nhảy lùi, choáng 0.7s và mù → bắn Cung |
+| **Nhật Thực** | *(Cung)* S2 → lưỡi trăng chạm địch gắn Ấn Nhật, bắn gắn Ấn Nguyệt → S3 gặt cả hai |
+| **Đồng Vũ** | *(Cung)* bắn vài đòn → S4 trúng → bắn liên thanh khi Vô Hạn → S3 lướt vào, Mưa Tên lớn → S4 nửa kia → chém → S3 lùi, gặt lần nữa |
+| **Thoát** | *(Đao)* S3 nhảy lùi, mù kẻ đuổi. *(Cung)* S3 lướt hai lần ra xa, rồi đánh Đao tiếp hoặc chờ hồi |
+
+### Luật chạy
+1. **Đổi dạng chỉ bằng S3**, xảy ra ngay lúc bắt đầu lướt hoặc nhảy. S3 không trúng ai vẫn đổi. Không có độ bền, không hết đạn.
+2. **Gặt** đúng lúc đổi dạng, địch phải trong 9 đv quanh Cresia. Đổi sang Đao chỉ gặt Nguyệt, sang Cung chỉ gặt Nhật; có cả hai loại thì Nhật Thực gặt hết, gồm cả choáng. Nhật Thực còn trong 5s chờ: gặt như bình thường, loại kia giữ lại.
+3. **Mưa Tên** tự rơi theo địch, trong 0.4s, không né được bằng đi bộ; hóa vàng hoặc đang lướt thì tránh được phần rơi lúc đó. Tính là chiêu.
+4. **Lướt lần hai** không bấm trong 1.1s thì mất. Lần hai không gặt lại, không cho thêm Bước Đổi Điệu. S3 bắt đầu hồi từ lần lướt đầu.
+5. **Lướt và nhảy** bay qua được vực, nhưng chỗ đáp phải có sàn, không thì dừng ở mép gần nhất. Không xuyên tường biên sân.
+6. **Mù:** đánh thường của kẻ bị mù **trượt**, chiêu vẫn dùng được. Kháng Hiệu Ứng rút ngắn. Tối đa 1.5s, không áp lại lên cùng người trong 4s.
+7. **Nửa còn lại của S4** không kích lại S4 lần nữa. Nửa đầu trượt, hoặc trúng người không có ấn: S4 kết thúc, hoàn 30% hồi. Người trúng vẫn vào Vô Hạn.
+8. **Trần 65% máu tối đa** tính gồm: hai nửa S4 và phần ấn thứ 6 trở đi gặt được nhờ Vô Hạn, kể cả tự nổ. Đòn thường, 5 ấn đầu và chiêu khác không tính vào.
+9. **Choáng của Lóe Nắng** tối đa 0.7s, trong Vô Hạn Nhật tối đa 1.1s. Mọi choáng từ Cresia lên một người tối đa **2.2s trong mỗi 6s**, vượt thì đổi thành chậm 30%.
+10. **Lưỡi trăng** không chặn chiêu, tia, vùng. Lưỡi đã chặn đạn thì vỡ. "Trái với dạng đang cầm": cầm Cung gắn Nhật, cầm Đao gắn Nguyệt.
+11. Đòn cường hóa sau S1 giữ 5s, đổi dạng thì **mất**. Ấn trên địch thì không mất khi đổi dạng ngoài phần vừa gặt.
+12. Ảo ảnh và vật triệu hồi vẫn nhận ấn, nhưng gặt chỉ gây sát thương, không kích Nhật Thực, không mở nửa còn lại.
+13. Đĩa ấn hiện trên đầu địch: nửa trái là trăng, nửa phải là mặt trời, mỗi nửa 5 cánh. Cả hai bên đều thấy.
+
+| Cấp | Nhánh 1 *(Vũ Điệu Trăng: Mưa Tên)* | Nhánh 2 *(Vũ Điệu Nắng: áp sát, khống chế)* | Nhánh 3 *(Đổi Điệu: xoay vòng)* |
+|---|---|---|---|
+| **3** | **Dây Cung Bạc:** tầm Cung 5.5→6 đv | **Mũi Chân:** cầm Đao +8% tốc chạy | **Ngân Dư:** ấn kéo dài 6→8s |
+| **6** | **Trăng Lan:** Mưa Tên trúng địch khác trong 1.5 đv quanh mục tiêu, 50% | **Máu Nóng:** Đao hồi máu 12% sát thương gây ra | **Nối Nhịp:** gặt từ 5 ấn trở lên giảm 1.5s hồi S3 |
+| **9** | **Dây Không Dứt:** S1 Cung cường hóa 5 đòn thay vì 3 | **Chói Lòa:** Lóe Nắng từ 4 ấn trở lên giảm 20% giáp và kháng phép 3s | **Thông Thạo:** đòn cường hóa của S1 **giữ lại** khi đổi dạng |
+| **12** | **Mưa Trăng Tròn:** Mưa Tên để lại 1 Ấn Nguyệt mỗi 2 ấn đã gặt | **Vũ Điệu Cuối:** cầm Đao, dưới 35% máu: đòn thường gắn 2 Ấn Nhật và mỗi đòn hồi 2% máu đã mất | **Nhật Nguyệt Hợp Nhất:** Nhật Thực chờ 5→2.5s; mỗi lần Nhật Thực giảm 3s hồi S1, S2 |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đánh Cung | Một chân nhón, cung vòng tròn vàng | Dây cung là tia sáng, tên bạc | Cánh hoa trăng mở ra trên địch |
+| Đánh Đao | Hai tay bắt chéo | Chém trái phải theo nhịp, đòn thứ tư xoay cả người | Cánh hoa nắng mở ra trên địch |
+| S1 Cung | Xoay nửa vòng, năm ngón tay kẹp năm tên | Quạt tên bạc xòe ra | Vệt sáng mảnh như dải lụa |
+| S1 Đao | Hạ thấp, một chân quét | Hai vòng xoay, tà váy và lưỡi đao thành vòng tròn | Bụi vàng cuốn theo |
+| S2 | Hai tay nâng lên | Ba vầng trăng khuyết bay quanh người | Chặn đạn: tiếng "keng", lưỡi vỡ thành hạt bạc |
+| S3 Bước Trăng | Nhún mũi chân | Người thành dải lụa bạc, cung tách đôi thành hai đao | Mưa Tên rơi theo nhịp trống |
+| S3 Bước Nắng | Lộn ngược ra sau | Hai đao ghép lại thành cung, bắn khi đầu chúc xuống | Chớp nắng trắng, mắt địch có vòng tối |
+| Nhật Thực | — | Trăng và mặt trời trên đĩa ấn trượt chồng lên nhau | Vành sáng đen viền vàng nổ ra, khựng mạnh |
+| S4 Nguyệt Thực Tiễn | Quỳ một gối, kéo cung dài, sân tối dần | Mũi tên để lại đường trăng khuyết | Đĩa ấn trên địch vỡ khung, cánh hoa mọc tràn |
+| S4 Nhật Diệu Trảm | Hai đao chéo trước ngực, sàn sáng | Lướt như tia nắng qua khe cửa | Vết chém cháy vàng, khựng mạnh |
+
+### Ngoại hình
+**Ba điểm 🔑:** **vũ khí vòng cung vàng, tách ra thành hai đao trăng khuyết** · **hai dải lụa dài** buộc ở cổ tay, một vàng một bạc, luôn bay sau động tác · **trâm cài tóc hình nhật thực**.
+
+| | |
+|---|---|
+| Khung | Dáng vũ công trưởng thành, 1,72 đv, vai 0,54, chân dài, luôn đứng trên mũi chân |
+| Màu | Chủ hồng sen `#f26fc0` · nhấn vàng nắng `#ffc861` · nhấn bạc trăng `#bcd0f2` · tóc nâu đỏ sẫm `#5a2a35` |
+| Trang phục | Váy múa xẻ tà dài tới gối ngoài quần bó, vai áo có lớp vảy kim loại mỏng, vòng chân có chuông nhỏ |
+| Theo dạng | Cung: dải lụa vàng sáng, nền chân có vòng nắng. Đao: dải lụa bạc sáng, vòng trăng dưới chân |
+| Lưỡi trăng | Ba lưỡi khuyết 0,35 đv xoay ngang hông |
+| Thấp máu | Tóc xổ ra, một dải lụa rách, chuông không còn kêu |
+
+**Khác với các tướng gần giống:** Tsukiyo là nhẫn giả tím, chọn sẵn chiêu trước hiệp; Raven, Chrono & Neo đổi súng để đổi cự ly. Cresia **hồng, có dải lụa**, và việc **đổi dạng chính là đòn đánh**.
+**Tên dễ lẫn:** Cassia *(quỷ máu, `DOT_13.md`)*. Trong code dùng tên đầy đủ.
+**Điệu bộ:** không bao giờ đứng yên, nghỉ thì đung đưa theo nhịp. Đổi dạng 3 lần liền không bị trúng đòn thì có tiếng nhạc nhỏ. Thắng thì cúi chào khán giả.
+**Thoại:** "Theo kịp nhịp của ta không?" · đổi dạng: "Đổi điệu." · Nhật Thực: "Trăng che mặt trời rồi." · S4: "Điệu cuối, xem cho kỹ nhé."
+
+**🤖 Tự chơi**
+- **Vòng lặp chính:** gắn **từ 4 ấn** rồi mới đổi dạng. Đổi sớm hơn chỉ khi cần né, đuổi, hoặc đủ giết.
+- **Cầm Cung:** cự ly 4.5–5.5 đv. Đủ ấn và địch đã dùng chiêu khống chế: S3 lướt vào. Lướt lần hai dùng để ra sau lưng địch hoặc né, không lướt theo thói quen.
+- **Cầm Đao:** ở sát tối đa khoảng 3s. Đủ 4–5 Ấn Nhật thì S3 lùi. Địch bắt đầu chiêu lớn thì lùi ngay dù ít ấn.
+- **Giữ S3** khi đang cầm Đao cạnh đấu sĩ: đó là đường thoát duy nhất.
+- **S2** ngay trước khi lướt vào, hoặc khi địch có đạn thường dày. Muốn Nhật Thực thì bật S2 lúc cầm Cung và địch đang ở gần.
+- **S4** chỉ khi mục tiêu **đang có ít nhất 1 ấn** và S3 sẵn sàng hoặc còn dưới 2s hồi. Trúng Cung: bắn tới khi sắp mất nhịp 2s hoặc đủ giết rồi mới S3.
+- **Mua đồ:** giày Pháp Sư → Kiếm Phù Phép → Dao Nguyệt Thực → Mũ Đại Pháp → Quyền Trượng Hư Không; kích hoạt Đai Tên Lửa.
+- **Cấm:** nhảy lùi khi sau lưng 3 đv là vực và địch còn chiêu đẩy; đổi dạng khi không có ấn nào chỉ để lấy Bước Đổi Điệu, trừ lúc kết thúc.
+
+**🤝 Võ Đài** — Vai Sát thương. Gắn ấn lên **cả hai** địch bằng S1 rồi mới gặt, vì gặt trúng mọi người trong 9 đv. Mù là món cứu bạn: nhảy lùi bắn Nguyệt Tiễn vào kẻ đang đánh thường bạn mình.
+**👁 Gặp Cresia** — **Nhìn đĩa ấn.** Đủ 4–5 cánh trăng thì sắp bị lướt vào, đủ cánh nắng thì sắp bị choáng: lùi quá 9 đv hoặc khống chế trước lúc đó. Vừa thấy đổi sang Đao mà lướt hai lần rồi: S3 đang hồi, **đây là lúc dồn**. Bị Vô Hạn: nấp cột 2s cho đứt nhịp. Bị mù thì dùng chiêu, đừng đánh thường.
+
+---
+
+## 8. Bài thử
 **Antony**
 1. S1 cấp 3 gọi 4 cây, trúng 4: S1 hồi ngay, lần sau 8 cây, tốn 80 mana. Trúng 6: lần sau 12 cây, tốn 120. Trúng 5: vào hồi chiêu, lần sau 4 cây.
 2. Gọi 4 cây, đánh thường trúng 1, ném hết 3 cây trúng 1: tổng 2, đủ một nửa, lần sau 4 cây.
@@ -823,3 +933,19 @@ Mỗi chiêu có hai mặt, tùy Euclid đứng đâu. **Hai mặt dùng chung h
 11. S4 hai bước cộng lại lên một địch: không quá 65% máu tối đa.
 12. Chuỗi S2, S3, S4: tổng khống chế không quá 2.5s trong 6s.
 13. AI: ít nhất 60% thời gian có vùng thì Euclid đứng trong đó; ít nhất một phần ba số lần Kích Nổ có dùng Ô Nổ trúng người.
+
+**Cresia**
+1. Cấp 9, 300 SMPT, địch 0 kháng phép có 5 Ấn Nguyệt, đổi sang Đao: Mưa Tên 5 × 42.5 = 212.5. Ấn Nhật trên địch khác không bị gặt.
+2. 5 Ấn Nhật, đổi sang Cung: choáng 0.7s. 2 ấn: 0.4s.
+3. Địch 3000 máu có 5 ấn mỗi loại, cấp 9: Nhật Thực thêm 42 + 150 = 192 sát thương chuẩn, mọi ấn mất. 3s sau lại có đủ hai loại: chỉ gặt một loại, không nổ chuẩn.
+4. Địch cách 10 đv lúc đổi dạng: ấn không bị gặt, vẫn còn.
+5. S1 Cung trúng cả 5 mũi vào một người ở sát: chỉ tính 3 mũi, gắn 2 ấn. Cấp 5, 400 SMPT: 175 + 70 + 70 = 315.
+6. Lướt 1 lần rồi chờ 1.2s: không lướt lần hai được, vẫn là Song Đao.
+7. Đang lướt thì viên đạn bay qua: không trúng. Vùng cháy đang nằm sẵn: vẫn trúng.
+8. Nhảy lùi khi sau lưng là vực: đáp ở mép, không rơi. Bị đẩy trong lúc lùi: bình thường.
+9. S2 bật lúc cầm Cung: lưỡi gắn Ấn Nhật. Đổi sang Đao: lưỡi vẫn quay, gắn Ấn Nguyệt.
+10. S4 Cung trúng địch không có ấn: vào Vô Hạn, không mở nửa còn lại, hoàn 30% hồi.
+11. Vô Hạn Nguyệt, gắn 12 ấn rồi đổi dạng: 5 ấn đủ + 7 ấn × 70%. Dừng 2s không gắn: tự nổ 60%.
+12. Hai nửa S4 cộng ấn thứ 6 trở đi: không quá 65% máu tối đa của mỗi người.
+13. Bị mù: đòn thường trượt, chiêu vẫn trúng.
+14. AI: trung bình ít nhất 3.5 ấn mỗi lần gặt; mỗi hiệp đổi dạng ít nhất 4 lần; không quá 10% số lần đổi mà không có ấn nào.

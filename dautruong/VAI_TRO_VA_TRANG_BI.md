@@ -20,7 +20,7 @@
 | 🔥 **Pháp Sư Cấu Rỉa** | Bào máu từ xa bằng nhiều chiêu nhỏ, để lại vùng và vệt cháy | Bị áp sát nhanh, hồi máu nhiều | SMPT, tăng tốc chiêu |
 
 ### Khung chỉ số *(cấp 1, mức tăng mỗi cấp)*
-Tướng mới phải nằm trong khung này. 72 tướng hiện có giữ số riêng ở từng file đợt.
+Tướng mới phải nằm trong khung này. 73 tướng hiện có giữ số riêng ở từng file đợt.
 
 | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm |
 |---|---|---|---|---|---|---|---|
@@ -59,7 +59,7 @@ Tướng mới phải nằm trong khung này. 72 tướng hiện có giữ số 
 5. Ảo ảnh, lính, ụ, robot không có Đòn Phép.
 6. "Đòn kế" giữ được 4s; dùng thêm chiêu thì không cộng dồn.
 
-### Bảng Đòn Phép của 34 tướng
+### Bảng Đòn Phép của 35 tướng
 | Tướng | Mỗi đòn thường | Khi đạt điều kiện |
 |---|---|---|
 | **Mira** | 10 +2/cấp +22% SMPT | Đòn thứ 3 tách 4 tia: thêm 20 +4/cấp +25% SMPT |
@@ -78,6 +78,7 @@ Tướng mới phải nằm trong khung này. 72 tướng hiện có giữ số 
 | **Alice** | 8 +1/cấp +12% SMPT | Đánh từ sau lưng: ×2.5 |
 | **Mirage** | 5 +1/cấp +10% SMPT | Đòn kế sau khi lướt hoặc đổi chỗ: 40 +7/cấp +55% SMPT |
 | **Euclid** | 6 +1/cấp +12% SMPT | Đòn kiếm thứ 3 trong vùng: 25 +5/cấp +40% SMPT |
+| **Cresia** | 5 +1/cấp +10% SMPT | Đòn kế sau khi đổi dạng: 30 +6/cấp +45% SMPT |
 | **Dahlia** | 8 +1/cấp +12% SMPT, kèm 1 tầng Độc | Địch đang câm lặng: ×2 |
 | **Thanh Phong** | Thuận, Bão Hòa: 6 +1/cấp +12% SMPT | Nghịch: 12 +2/cấp +28% SMPT |
 | **Bạch Diệp** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT |
@@ -101,7 +102,7 @@ Tướng mới phải nằm trong khung này. 72 tướng hiện có giữ số 
 
 ---
 
-## 3. Xếp 72 tướng
+## 3. Xếp 73 tướng
 | Vai trò | Số | Tướng |
 |---|---|---|
 | 🏹 **Xạ Thủ VL** | 8 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh |
@@ -110,7 +111,7 @@ Tướng mới phải nằm trong khung này. 72 tướng hiện có giữ số 
 | 🩸 **Đấu Sĩ PT** | 7 | Luca, **Death**, **Dracula**, **Galo**, Gorm, Cassia, Livor |
 | ⚜ **Đấu Sĩ Hỗn Hợp** | 1 | Aurelion |
 | 🗡 **Sát Thủ VL** | 6 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh |
-| 🌘 **Sát Thủ PT** | 5 | Alice, Mirage, Dahlia, Thanh Phong, Euclid |
+| 🌘 **Sát Thủ PT** | 6 | Alice, Mirage, Dahlia, Thanh Phong, Euclid, Cresia |
 | 💚 **SP Buff** | 7 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan, Mochi |
 | 💰 **SP DPS** | 1 | Pactum |
 | 🛡 **SP Tank** | 6 | Valerius, Gideon, Ariston, Ratok, Regina, Augustus |
@@ -132,7 +133,7 @@ Tướng mới phải nằm trong khung này. 72 tướng hiện có giữ số 
 | Roxie | Nhánh Cyborg thành **Đấu Sĩ PT** |
 | Victoria | Lên Cờ Lệnh thành tướng dồn lính, lên chí mạng thành **Xạ Thủ VL** ở thế Lục |
 
-**Chỗ còn mỏng:** Đấu Sĩ VL có 15 người; Sát Thủ PT, Pháp Sư Dồn, Pháp Sư Cấu mỗi vai chỉ có 5. Tướng mới nên ưu tiên ba vai này.
+**Chỗ còn mỏng:** Đấu Sĩ VL có 15 người; Pháp Sư Dồn, Pháp Sư Cấu mỗi vai chỉ có 5. Tướng mới nên ưu tiên hai vai này.
 
 ---
 
@@ -323,6 +324,7 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 - **Livor:** hút máu từ trang bị không có tác dụng. Ma Vực Chùy → Giáp Phù Văn → Quyền Trượng Hư Không → Trái Tim Núi.
 - **Pactum:** Vật Sở Hữu cho chí mạng không giới hạn. Mua theo hai hàng SP DPS ở bảng trên; chí mạng quá 80% thì đổi món chí mạng chưa mua thành Cung Diệt Khổng Lồ.
 - **Yamada:** Rìu Đồ Tể → Huyết Kiếm → Giáp Cuồng Chiến → Lưỡi Hái Tàn Cuộc.
+- **Cresia:** Kiếm Phù Phép → Dao Nguyệt Thực → Mũ Đại Pháp → Quyền Trượng Hư Không; kích hoạt Đai Tên Lửa.
 - **Euclid:** Kiếm Phù Phép → Mũ Đại Pháp → Quyền Trượng Hư Không → Dao Nguyệt Thực.
 - **Minh:** đã có 50% chí mạng, nên chỉ mua tối đa **hai** món chí mạng (Vô Cực Cung, Tên Xuyên Tâm), rồi Súng Bão và Cung Diệt Khổng Lồ.
 - **Yuki:** Kính Nguyệt thay Cung Tinh Tú nếu đi Nhánh Mưa tên.
