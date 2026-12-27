@@ -19,7 +19,7 @@
 | 🔥 **Pháp Sư Cấu Rỉa** | Bào máu từ xa bằng nhiều chiêu nhỏ, để lại vùng và vệt cháy | Bị áp sát nhanh, hồi máu nhiều | SMPT, tăng tốc chiêu |
 
 ### Khung chỉ số *(cấp 1, mức tăng mỗi cấp)*
-Tướng mới phải nằm trong khung này. 68 tướng hiện có giữ số riêng ở từng file đợt.
+Tướng mới phải nằm trong khung này. 72 tướng hiện có giữ số riêng ở từng file đợt.
 
 | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm |
 |---|---|---|---|---|---|---|---|
@@ -50,14 +50,14 @@ Tướng mới phải nằm trong khung này. 68 tướng hiện có giữ số 
 | 💚 SP Buff | Mỗi đòn, ít | 15–25% |
 
 **Luật:**
-1. Đòn Phép cộng **thêm** vào đánh thường. Phần SMVL gốc vẫn là vật lý *(trừ Alice, Lan, Yuki, Antony, và Aurelion khi cầm Cung, Thương, Dao Găm: cả đòn là phép)*, phần Đòn Phép giảm theo kháng phép.
+1. Đòn Phép cộng **thêm** vào đánh thường. Phần SMVL gốc vẫn là vật lý *(trừ Alice, Lan, Yuki, Antony, Livor, và Aurelion khi cầm Cung, Thương, Dao Găm: cả đòn là phép)*, phần Đòn Phép giảm theo kháng phép.
 2. Đòn Phép **không chí mạng**, trừ Dr. Vector và đòn đầu sau Nhào Lộn của Helsa.
 3. Một lần đánh thường chỉ kèm 1 Đòn Phép lên mỗi mục tiêu, dù bắn ra nhiều viên.
 4. Đòn Phép hưởng xuyên phép và hút máu phép. Nó **không** tính là chiêu, nên không kích các món ghi "chiêu trúng".
 5. Ảo ảnh, lính, ụ, robot không có Đòn Phép.
 6. "Đòn kế" giữ được 4s; dùng thêm chiêu thì không cộng dồn.
 
-### Bảng Đòn Phép của 32 tướng
+### Bảng Đòn Phép của 34 tướng
 | Tướng | Mỗi đòn thường | Khi đạt điều kiện |
 |---|---|---|
 | **Mira** | 10 +2/cấp +22% SMPT | Đòn thứ 3 tách 4 tia: thêm 20 +4/cấp +25% SMPT |
@@ -72,8 +72,10 @@ Tướng mới phải nằm trong khung này. 68 tướng hiện có giữ số 
 | **Galo** | Người: 8 +1.5/cấp +12% SMPT | Thú: 14 +2.5/cấp +25% SMPT |
 | **Gorm** | 8 +1.5/cấp +10% SMPT +0.8% máu tối đa của Gorm | — |
 | **Cassia** | 8 +1.5/cấp +15% SMPT, hồi 15% phần này | — |
+| **Livor** | Cả đòn là phép, thêm 8 +1.5/cấp +15% SMPT, kèm 1 tầng Ăn Mòn | — |
 | **Alice** | 8 +1/cấp +12% SMPT | Đánh từ sau lưng: ×2.5 |
 | **Mirage** | 5 +1/cấp +10% SMPT | Đòn kế sau khi lướt hoặc đổi chỗ: 40 +7/cấp +55% SMPT |
+| **Euclid** | 6 +1/cấp +12% SMPT | Đòn kiếm thứ 3 trong vùng: 25 +5/cấp +40% SMPT |
 | **Dahlia** | 8 +1/cấp +12% SMPT, kèm 1 tầng Độc | Địch đang câm lặng: ×2 |
 | **Thanh Phong** | Thuận, Bão Hòa: 6 +1/cấp +12% SMPT | Nghịch: 12 +2/cấp +28% SMPT |
 | **Bạch Diệp** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT |
@@ -97,16 +99,16 @@ Tướng mới phải nằm trong khung này. 68 tướng hiện có giữ số 
 
 ---
 
-## 3. Xếp 68 tướng
+## 3. Xếp 72 tướng
 | Vai trò | Số | Tướng |
 |---|---|---|
-| 🏹 **Xạ Thủ VL** | 8 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh |
+| 🏹 **Xạ Thủ VL** | 9 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh, Pactum |
 | 🔮 **Xạ Thủ PT** | 6 | Mira, **Dr. Vector**, **Seren**, Aurelia, Helsa, Yuki |
-| ⚔ **Đấu Sĩ VL** | 14 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic, Khan |
-| 🩸 **Đấu Sĩ PT** | 6 | Luca, **Death**, **Dracula**, **Galo**, Gorm, Cassia |
+| ⚔ **Đấu Sĩ VL** | 15 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic, Khan, Yamada |
+| 🩸 **Đấu Sĩ PT** | 7 | Luca, **Death**, **Dracula**, **Galo**, Gorm, Cassia, Livor |
 | ⚜ **Đấu Sĩ Hỗn Hợp** | 1 | Aurelion |
 | 🗡 **Sát Thủ VL** | 6 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh |
-| 🌘 **Sát Thủ PT** | 4 | Alice, Mirage, Dahlia, Thanh Phong |
+| 🌘 **Sát Thủ PT** | 5 | Alice, Mirage, Dahlia, Thanh Phong, Euclid |
 | 💚 **SP Buff** | 7 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan, Mochi |
 | 🛡 **SP Tank** | 6 | Valerius, Gideon, Ariston, Ratok, Regina, Augustus |
 | 💥 **Pháp Sư Dồn Dame** | 5 | Bạch Diệp, Dr. Caelus, Joker, Rannata, Antony |
@@ -127,7 +129,7 @@ Tướng mới phải nằm trong khung này. 68 tướng hiện có giữ số 
 | Roxie | Nhánh Cyborg thành **Đấu Sĩ PT** |
 | Victoria | Lên Cờ Lệnh thành tướng dồn lính, lên chí mạng thành **Xạ Thủ VL** ở thế Lục |
 
-**Chỗ còn mỏng:** Đấu Sĩ VL có 14 người, trong khi Sát Thủ PT chỉ có 4 và các vai trò còn lại có 5–8. Tướng mới nên ưu tiên Sát Thủ PT.
+**Chỗ còn mỏng:** Đấu Sĩ VL có 15 người; Sát Thủ PT, Pháp Sư Dồn, Pháp Sư Cấu mỗi vai chỉ có 5. Tướng mới nên ưu tiên ba vai này.
 
 ---
 
@@ -313,6 +315,10 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 - **Lan:** Trâm Sao vô dụng vì không có mana. Sách Vạn Trang cho +1 lá bùa. Ưu tiên tăng tốc chiêu để bùa hồi nhanh.
 - **Antony:** cần mana nhất, vì mana cộng thêm biến thành SMPT và số giáo. Lõi Linh Hải → Sách Vạn Trang → Mũ Đại Pháp → Quyền Trượng Hư Không. Trâm Sao chỉ hoàn mana theo số giáo gốc.
 - **Augustus:** mọi chiêu tính theo giáp cộng kháng phép, nên ưu tiên món có cả hai: Tường Thành trước.
+- **Livor:** hút máu từ trang bị không có tác dụng. Ma Vực Chùy → Giáp Phù Văn → Quyền Trượng Hư Không → Trái Tim Núi.
+- **Pactum:** Vật Sở Hữu đã cho tới 40% chí mạng. Lưỡi Gặt Hồn *(chỉ hiệp 1–2)* → Vô Cực Cung → Súng Bão → Tên Xuyên Tâm; chí mạng quá 80% thì đổi món chí mạng kế tiếp thành Cung Diệt Khổng Lồ.
+- **Yamada:** Rìu Đồ Tể → Huyết Kiếm → Giáp Cuồng Chiến → Lưỡi Hái Tàn Cuộc.
+- **Euclid:** Kiếm Phù Phép → Mũ Đại Pháp → Quyền Trượng Hư Không → Dao Nguyệt Thực.
 - **Minh:** đã có 50% chí mạng, nên chỉ mua tối đa **hai** món chí mạng (Vô Cực Cung, Tên Xuyên Tâm), rồi Súng Bão và Cung Diệt Khổng Lồ.
 - **Yuki:** Kính Nguyệt thay Cung Tinh Tú nếu đi Nhánh Mưa tên.
 - **Helsa:** đi Nhánh Bóng đêm thì đổi Kính Nguyệt lấy Dao Nguyệt Thực.
@@ -328,7 +334,7 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 **AI đổi món khi thấy:**
 | Địch | Mua thay món 3 hoặc 4 |
 |---|---|
-| Hồi máu nhiều (Olivia, Lan, Regina, Ariston, Dracula, Rinne, Boran) | **Từ món 2**: Xạ Thủ: Nỏ Tẩm Độc. Đấu Sĩ, Sát Thủ VL: Răng Hút Mạch hoặc Đao Cắt Mạch. Vai PT: Đèn Dịch Hạch hoặc Sách Nguyền. Tank: Giáp Ôn Dịch hoặc Giáp Gai. Cả đội mua **một** món là đủ, trừ khi hai người đánh hai mục tiêu |
+| Hồi máu nhiều (Olivia, Lan, Regina, Ariston, Dracula, Rinne, Boran, Livor) | **Từ món 2**: Xạ Thủ: Nỏ Tẩm Độc. Đấu Sĩ, Sát Thủ VL: Răng Hút Mạch hoặc Đao Cắt Mạch. Vai PT: Đèn Dịch Hạch hoặc Sách Nguyền. Tank: Giáp Ôn Dịch hoặc Giáp Gai. Cả đội mua **một** món là đủ, trừ khi hai người đánh hai mục tiêu |
 | Khiên nhiều (Justus, Lyra, Aria, Regina, Lan, Yuki) | Búa Nghiền Giáp hoặc Quyền Trượng Xé Màn |
 | Từ 120 giáp trở lên | Tên Xuyên Tâm hoặc Rìu Đồ Tể |
 | Từ 100 kháng phép trở lên | Quyền Trượng Hư Không hoặc Kính Nguyệt |

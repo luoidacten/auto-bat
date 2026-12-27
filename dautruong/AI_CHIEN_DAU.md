@@ -87,6 +87,11 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Có lớp chặn chiêu** | Augustus, Khiên Phù Thủy, Áo Choàng Đêm | Dùng chiêu nhỏ phá lớp chặn trước, rồi mới dùng chiêu lớn |
 | **Tụ lực miễn khống chế** | Antony S4 | Đừng phí khống chế. Chạy ngang đường bay, lướt ra trong 0.4s cuối khi hướng đã khóa. Ném xong có 0.8s để đánh trả |
 | **Vùng miễn khống chế** | Augustus S4 | Ra ngoài chờ 7–9s, hoặc đẩy khỏi vùng, đẩy xuống vực. Không dùng choáng, trói vào người trong vùng |
+| **Địch tự chảy máu, sống nhờ gây sát thương** | Livor | Thả diều, đừng đổi đòn. Chưa bật giáp ảo khi S2 của nó còn. Đủ 6 tầng Ăn Mòn thì rời ra 4s. Hóa rắn khổng lồ thì chạy và đẩy |
+| **Địch tra kiếm đứng yên giữa một vòng đỏ** | Yamada S3, S4 | Đứng ngoài 7 đv. Lỡ ở trong: chỉ đi bộ và đánh thường, không lướt, không dùng chiêu. Có khống chế tầm xa thì phá từ ngoài vùng |
+| **Bị cho vay** | Pactum S2 | Đang sát Pactum: đánh đủ 5 đòn hoặc 3 chiêu để trả nợ. Không tới được: lùi quá 9 đv trước khi hết 5s |
+| **Đòn kế sẽ kẹt** (xúc xắc nứt trên đầu) | Pactum S3 | Xả bằng một đòn thường, hoặc chờ hết 3s. Không dùng chiêu lướt, chiêu quan trọng để thử |
+| **Sàn bị chia ô** | Euclid | Ra khỏi vùng. Phải ở trong: tránh ô đỏ, giẫm vỡ khối vũ khí, ô viền sáng thì bước sang ô khác trong 0.35s. Bị vách giam: đứng ô góc chờ Sụp Đổ |
 | **Địch không thể chết** | Cassia hóa quỷ | Thả diều hoặc đẩy xuống vực. Không phí chiêu cuối, chiêu kết liễu; để dành cho lúc hết dạng |
 | **Địch bị xích một chỗ** | Khan Viêm Hình | Ra ngoài 6 đv quanh đại kiếm, để máu nó tự cháy. Quá 10s thì không ở trong 4 đv. Khan vừa về dạng thường thì phản công ngay: Suy Yếu 5s, sau Ràng Buộc còn choáng 1s tại đại kiếm |
 | **Địch hết đạn dược riêng** | Lan hết bùa, Minh hết lượt lướt | Vào ngay; nhìn số lá và số lượt hiện trên người |

@@ -54,7 +54,7 @@
 
 | Ô | Chiêu | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| NT | **Đại Tội Phàm Ăn** | — | Mỗi chiêu trúng tướng: +15 +2/cấp máu tối đa tới hết hiệp, tối đa 15 lần, hồi luôn phần vừa tăng. Mỗi mạng hạ gục: +40 máu tối đa tới hết trận, tối đa 200. Càng ăn càng to, tối đa ×1.25 (dễ trúng đòn hơn). **Đòn Phép:** mỗi đòn thường thêm 8 +1.5/cấp +10% SMPT +0.8% máu tối đa của Gorm |
+| NT | **Đại Tội: Phàm Ăn** | — | Mỗi chiêu trúng tướng: +15 +2/cấp máu tối đa tới hết hiệp, tối đa 15 lần, hồi luôn phần vừa tăng. Mỗi mạng hạ gục: +40 máu tối đa tới hết trận, tối đa 200. Càng ăn càng to, tối đa ×1.25 (dễ trúng đòn hơn). **Đòn Phép:** mỗi đòn thường thêm 8 +1.5/cấp +10% SMPT +0.8% máu tối đa của Gorm |
 | NT | **Cơ Thể Bất Diệt** | — | Mỗi 1 SMPT cho 1.5 máu tối đa. 4s không nhận sát thương: mỗi giây hồi 1.5% máu tối đa, +0.6% mỗi 100 SMPT |
 | S1 | **Dịch Nhầy** | 9→7 · 45 | Phun 7 đv theo hướng: 60→180 +45% SMPT. Trong 4s địch −15→25% giáp và kháng phép, −12% sát thương, −20% tốc đánh, mất 1% máu tối đa mỗi giây (phép). Gorm +20% tốc chạy 2s |
 | S2 | **Nghiền Nát** | 13→10 · 55 | Nhảy tới điểm trong 5 đv, báo trước 0.5s, đáp 2 đv: 80→220 +55% SMPT +3% máu tối đa của Gorm, choáng 0.7→1s |

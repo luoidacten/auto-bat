@@ -2,7 +2,25 @@
 
 > Mỗi khi có thay đổi, cập nhật bảng này. **Chưa chắc AI kia đang có gì thì gửi theo cột "Gửi từ đầu".**
 
-## 0. Mới nhất: Aurelion, Antony, Augustus
+## 0. Mới nhất: Livor, Yamada, Pactum, Euclid
+| Gửi | Nội dung |
+|---|---|
+| **`DOT_16.md`** | Mục 3 tới 6: bốn tướng mới. Bài thử: mục 7 |
+| **`VAI_TRO_VA_TRANG_BI.md`** | Vai trò, Đòn Phép, đồ gợi ý của bốn tướng |
+| **`AI_CHIEN_DAU.md`** | Mục 3.1b: cách đánh khi gặp bốn tướng này |
+
+**Lời nhắn kèm:**
+```
+Thêm 4 tướng, đọc DOT_16.md mục 3 tới 7, làm lần lượt từng tướng.
+1. Livor: làm mất máu mỗi giây và hồi 100% sát thương trước, rồi tầng Ăn Mòn, cướp chỉ số (S2), S1, S3, cuối cùng là S4 hóa rắn.
+2. Yamada: làm Dấu Báo Thù và Vùng Cấm Kiếm (S3) trước, vì S4 dùng lại cùng bộ kiểm tra "bước vào, lướt, dùng chiêu".
+3. Pactum: làm Vật Sở Hữu (lưu qua các hiệp), Vận May, Chí Mạng Kép và màu xu báo trước. Sau đó Đồng Xu Mammon, S1, S2, S3, S4.
+4. Euclid: làm vùng 3x3 ô trước, rồi mới tới hai mặt của từng chiêu, khối vũ khí, và S4 lưới 5x5.
+Gorm: đổi tên nội tại "Đại Tội Phàm Ăn" thành "Đại Tội: Phàm Ăn", số liệu giữ nguyên; thêm Dấu Đại Tội hình cái miệng đầy răng giữa bụng.
+Xong mỗi tướng thì chạy bài thử ở mục 7 và báo bài nào chưa đạt. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
+```
+
+## 0-00. Aurelion, Antony, Augustus
 | Gửi | Nội dung |
 |---|---|
 | **`DOT_15.md`** | Aurelion: sáu vũ khí, Vương Quốc Hoàng Kim |

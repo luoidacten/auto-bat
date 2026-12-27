@@ -1,4 +1,4 @@
-# ĐỢT 16 — Antony, Augustus
+# ĐỢT 16 — Antony, Augustus, Livor, Yamada, Pactum, Euclid
 
 > Tài liệu ý tưởng, **không có code**. File này có đủ: chỉ số, chiêu, luật chạy từng bước, nhánh, hoạt ảnh, ngoại hình, cách AI chơi, bài thử.
 > **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều. `200/300/400` là chiêu cuối cấp 1/2/3. `30 +7/cấp` nhân với cấp tướng. "Hồi 7→5 · 40" là hồi chiêu giây và mana. SMVL = sát thương vật lý, SMPT = sức mạnh phép. 1 đv = bề ngang một tướng. Khiên = giáp ảo. **Song giáp = giáp + kháng phép cộng lại.**
@@ -9,8 +9,14 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Antony** | Pháp Sư Dồn Dame | 1400 +160 | 53 +2.8 | 25 +3.6 | 30 +1.5 | 0.70 +1.8% | 3.4 | 5.5 | Mana 480 +55 | `#ffc53a` |
 | **Augustus** | SP Tank | 1580 +178 | 64 +3.3 | 36 +4.2 | 33 +2.0 | 0.62 +1.5% | 3.4 | 2.2 | Đức Tin 100 | `#e9edf2` |
+| **Livor** | Đấu Sĩ PT | 1480 +168 | 54 +2.9 | 29 +3.8 | 32 +1.8 | 0.70 +2.5% | 3.5 | 1.8 | Không có *(tự mất máu)* | `#8bd13a` |
+| **Yamada** | Đấu Sĩ VL | 1500 +168 | 64 +3.5 | 30 +3.9 | 31 +1.8 | 0.68 +2.5% | 3.5 | 2.0 | Mana 320 +40 | `#b3202c` |
+| **Pactum** | Xạ Thủ VL | 1350 +155 | 56 +3.0 | 23 +3.7 | 30 +1.4 | 0.66 +2.5% | 3.35 | 5.8 | Mana 340 +42 | `#1fa37a` |
+| **Euclid** | Sát Thủ PT | 1400 +160 | 53 +2.8 | 25 +3.6 | 31 +1.6 | 0.68 +2% | 3.45 | 5.0 *(trong vùng 2.4)* | Mana 400 +45 | `#2fd6d0` |
 
 > **Tên dễ lẫn:** Augustus *(hiệp sĩ, file này)*, Aurelion *(sáu vũ khí, `DOT_15.md`)*, Aurelia *(thiếu nữ dùng súng, `DOT_14.md`)*, Aurum *(nhà giả kim, `DOT_10.md`)*. Trong code dùng tên đầy đủ, không viết tắt.
+
+> **Luật chung của các Đại Tội:** tướng Đại Tội nào cũng có một nội tại mang tên **Đại Tội: [tên tội]** và một **Dấu Đại Tội** trên người. Hiện có: Gorm *(Phàm Ăn, `DOT_11.md`)*, Aurelion *(Kiêu Ngạo, `DOT_15.md`)*, Livor *(Đố Kỵ)*, Pactum *(Lòng Tham)*. Dấu của Gorm: **cái miệng đầy răng nhọn** giữa bụng, há rộng dần theo số lần ăn.
 
 ---
 
@@ -281,7 +287,440 @@ Số giáo tăng gấp đôi thì sát thương tăng thêm một nấc đều n
 
 ---
 
-## 3. Bài thử
+## 3. LIVOR (LEVIATHAN) — Đại Tội Đố Kỵ
+*"Ăn mòn hết. Chỉ có mỗi ta." Thứ gì ngươi có mà ta không có, ta lấy. Không lấy được thì ta làm nó mục nát.*
+
+> **Cách chơi trong ba câu:** máu Livor luôn chảy ra, chỉ gây sát thương mới sống được. Bám sát địch, phủ Ăn Mòn cho giáp nó tan. Địch hơn mình ở chỗ nào thì cướp đúng chỗ đó, rồi hiện nguyên hình kết thúc.
+
+### Nội tại
+| Phần | Tác dụng |
+|---|---|
+| **Đại Tội: Đố Kỵ** | Đánh thường gây **toàn bộ sát thương phép**, thêm Đòn Phép 8 +1.5/cấp +15% SMPT. Livor luôn so mình với địch gần nhất ở năm thứ: **giáp, kháng phép, tốc đánh, tốc chạy, giáp ảo**. Thứ nào địch **hơn** thì biểu tượng thứ đó sáng xanh trên đầu địch, và S2 cướp thứ đó mạnh **×1.5** *(riêng giáp ảo: thêm 15 điểm %, luật 6)* |
+| **Ăn Mòn** | Mỗi đòn thường và mỗi chiêu trúng đặt 1 tầng, kéo dài 4s, tối đa **6 tầng**. Mỗi tầng: **giảm 3% giáp và kháng phép**, đốt **0.2% máu tối đa mỗi giây** (+0.02% mỗi 100 SMPT), sát thương phép |
+| **Khế Ước Ác Quỷ** | Không có mana. Từ giây thứ 3 của hiệp, Livor **mất 3% máu tối đa mỗi giây**. Bù lại, hồi máu bằng **100% sát thương gây ra**, kể cả sát thương đốt |
+
+### Ba chiêu và chiêu cuối
+| Ô | Tên | Hồi | Tác dụng |
+|---|---|---|---|
+| **S1** | **Vùng Acid** | 9→6s | Tiết acid thành vùng bán kính 2.8 đv, **đi theo người** trong 3s. Mỗi 0.5s gây 10→30 +10% SMPT *(tổng 60→180 +60%)*, chậm 25%. Mỗi 1s đặt 1 tầng Ăn Mòn |
+| **S2** *(lần 1)* | **Của Ta** | 14→10s | Hít vào 0.35s rồi hấp thụ mọi địch trong 3.5 đv: 70→190 +50% SMPT, 1 tầng Ăn Mòn. **Cướp trong 5s:** 10→18% giáp và kháng phép, 10→20% tốc đánh, 8→14% tốc chạy. **Cướp giáp ảo:** 40→70% giáp ảo địch đang có chuyển thành của Livor trong 4s. Địch đủ 6 tầng Ăn Mòn thì cướp kéo dài thêm 2s |
+| **S2** *(lần 2)* | **Giờ Là Của Ta** | trong 4s | Nhảy lùi 4 đv, để lại vũng acid 1.5 đv trong 2s: chậm 25%, 1 tầng Ăn Mòn |
+| **S3** | **Trườn** | 15→11s | Hóa rắn 1.5→2.5s: **+40→60% tốc chạy, giảm 40→60% sát thương nhận**, đi xuyên người, không bị làm chậm. Trườn qua ai thì cắt 30→90 +25% SMPT và 1 tầng, mỗi người một lần. Đánh thường để kết thúc sớm: chồm tới 1.5 đv **cắn**, đòn đó thêm 40→120 +30% SMPT và 2 tầng |
+| **S4** | **Hiện Nguyên Hình: Leviathan** | 110/95/80s | Lột xác 0.6s, gầm trong 4 đv: 150/225/300 +50% SMPT và 3 tầng. Thành **rắn quái khổng lồ 8/9/10s**: +20/25/30% sát thương gây ra, +30/40/50% tốc đánh, +20% tốc chạy, tầm đánh 1.8→3 đv, đòn thường quét hình quạt 90°. Ăn Mòn tối đa **10 tầng**. Đổi lại Khế Ước đòi **5% máu mỗi giây** thay vì 3% |
+
+**Chiêu liên kết với nhau:**
+| Đang có | Làm thêm | Thành ra |
+|---|---|---|
+| S1 đang bật | S3 | Acid chảy theo đường trườn, để lại **vệt acid** rộng 1.2 đv trong 2s, sát thương và tầng như S1 |
+| S1 đang bật | S2 lần 1 | Vùng acid bị hút ngược vào: S2 rộng **4.5 đv**, S1 kết thúc ngay và gây nốt phần sát thương còn lại lên người trúng S2 |
+| S3 | Cắn trúng | S2 giảm 2s hồi |
+| Đang là Leviathan | S1 | Vùng rộng 4 đv |
+| Đang là Leviathan | S2 | Đồ cướp được **không trả** cho tới khi hết dạng. Dùng lại S2 thì cộng thêm, tối đa 2 lần cướp mỗi người |
+
+### Chuỗi mẫu
+| Chuỗi | Các bước |
+|---|---|
+| **Vào trận** | S1 → S3 trườn vào *(vệt acid)* → cắn → đánh thường tới đủ 6 tầng |
+| **Cướp khiên** | Chờ địch bật giáp ảo → S2 lần 1 → đánh → S2 lần 2 khi địch phản công |
+| **Rút** | S2 lần 2 nhảy lùi → S3 trườn vòng qua cột |
+| **Lật kèo** | Máu 30–50%: S4 → S1 → S2 → đánh thường. Đủ 10 tầng, giáp địch mất 30%, mỗi nhát hồi gấp mấy lần máu đang chảy |
+
+### Luật chạy
+1. **Mất máu của Khế Ước** không phải sát thương: không giảm được, không kích món đồ nào, **không kéo xuống dưới 10% máu tối đa**. Tạm ngưng khi hai bên chưa vào hiệp hoặc Livor đang hóa vàng.
+2. **Hồi máu** tính trên máu và giáp ảo địch **thật sự mất**, sau giáp và kháng phép. Phần vượt quá máu còn lại của địch không tính. Trúng vật triệu hồi, ảo ảnh: hồi 30%. Một chiêu trúng hai tướng: người thứ hai hồi 50%.
+3. Hiệu ứng **giảm hồi máu** có tác dụng đầy đủ lên Khế Ước. Hút máu từ trang bị **không cộng thêm** cho Livor.
+4. **Ăn Mòn** dùng một đồng hồ chung cho mọi tầng, tầng mới làm mới 4s. Một lần dùng chiêu chỉ đặt đúng số tầng đã ghi. Địch rời khỏi, đồng hồ hết thì mất mọi tầng.
+5. **So kè của Đố Kỵ** dùng chỉ số hiện tại của hai bên, trước khi cướp. Giáp ảo: địch đang có nhiều hơn Livor là hơn.
+6. **Cướp** tính % trên chỉ số của địch **chưa trừ Ăn Mòn**. Địch mất bao nhiêu, Livor được bấy nhiêu. Giáp ảo cướp được không nhân 1.5 mà cướp thêm **15 điểm %** nếu địch hơn. Trúng hai địch: cướp cả hai, mỗi chỉ số Livor nhận tối đa bằng 150% người bị cướp nhiều nhất.
+7. **Nhảy lùi** hướng ra xa địch gần nhất, bay qua được người và vực. Chỗ đáp không có sàn thì đáp ở điểm có sàn gần nhất trên đường bay. Không có lần 1 trúng ai thì vẫn nhảy được.
+8. **Trườn:** không dùng được chiêu khác, trừ S2. Choáng, hất tung thì ngắt. Vẫn bị đẩy, vẫn rớt vực. Khế Ước vẫn chảy.
+9. **S4:** trong 0.6s lột xác miễn khống chế nhưng vẫn bị đẩy. Hồi chiêu S4 đếm từ lúc hết dạng. Leviathan to gấp 1.6 nên dễ trúng đòn hơn. Tiếng gầm tính vào trần 65% máu của chiêu cuối. Hết dạng: trả hết đồ cướp, về người trong 0.3s.
+10. Hai Livor đánh nhau: cả hai cướp được của nhau, đồ đang cướp không bị cướp lại.
+
+| Cấp | Nhánh 1 *(Acid: làm mục nát)* | Nhánh 2 *(Kẻ Cướp: lấy của người)* | Nhánh 3 *(Rắn Quỷ: bám và sống)* |
+|---|---|---|---|
+| **3** | **Acid Đặc:** S1 chậm 25→35% | **Tay Dài:** S2 rộng 3.5→4.2 đv | **Da Trơn:** S3 thêm 0.5s |
+| **6** | **Ăn Tới Xương:** tầng Ăn Mòn kéo dài 6s | **Thèm Muốn:** địch hơn mình từ 3 thứ trở lên: Livor +10% sát thương lên nó | **Nọc:** cú cắn S3 giảm 40% hồi máu của địch trong 3s |
+| **9** | **Vỡ Vụn:** đủ 6 tầng: gây thêm 6% máu tối đa một lần, mỗi địch cách nhau 8s | **Không Trả:** S2 hồi nhanh hơn 1s cho **mỗi thứ** cướp được với hệ số 1.5 | **Lột Da:** dùng S3 thì xóa làm chậm, trói và hồi 6% máu đã mất |
+| **12** | **Chỉ Còn Mỗi Ta:** khi là Leviathan, mỗi tầng Ăn Mòn giảm 4% giáp và kháng phép thay vì 3% | **Ta Hơn Ngươi:** hiện ra Leviathan thì cướp ngay một lần như S2, miễn phí | **Khế Ước Mới:** là Leviathan mà máu chạm 0 thì còn 1 máu và **sống tiếp 2.5s**; không hồi lên quá 15% lúc hết giờ thì chết. Mỗi hiệp một lần |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đánh thường | Tay rụt về, móng ướt acid | Vả ngang, vệt xanh nhớt | Giáp địch xèo khói, bong một mảng |
+| Khế Ước | — | Máu đen nhỏ giọt sau mỗi bước, dây xích mờ thắt ở cổ | Gây sát thương thì sợi máu xanh bay về miệng |
+| S1 | Khom người, lưng phồng | Acid tràn ra quanh chân, bong bóng nổ lách tách | Mép áo, vũ khí địch rỗ lỗ |
+| S2 lần 1 | Há miệng quá cỡ, hít sâu | Biểu tượng chỉ số bị giật khỏi người địch, bay vào ngực | Địch xám màu đi, Livor hiện một mảnh giáp giống của địch |
+| S2 lần 2 | Cười, lùi vai | Bật ngược ra sau, tay ôm chặt thứ vừa cướp | Vũng acid nổ nhỏ |
+| S3 | Thân đổ sấp, chân dính lại | Rắn dài trườn sát đất hình chữ S | Cắn: ngoi lên phập hàm, khựng vừa |
+| S4 | Ôm mặt, da rách từ sống lưng | Leviathan chui ra khỏi lớp da người, vươn cao | Gầm rung màn hình, sàn ướt acid, khựng mạnh |
+
+### Ngoại hình
+**Ba điểm 🔑:** **thân trên người gầy, cổ dài bất thường** · **áo choàng chắp vá từ giáp của kẻ khác**, mỗi mảnh một màu · **đôi mắt xanh lè lệch cỡ**, mắt trái to hơn.
+
+| | |
+|---|---|
+| Khung | Gầy, cao 1,85 đv, vai 0,6, lưng gù, tay dài quá gối. Leviathan: thân rắn dài 4,5 đv, phần dựng lên cao 2,9 đv |
+| Màu | Chủ xanh acid `#8bd13a` · phụ rêu đen `#24301f` · nhấn tím bầm `#6d4a7c` · da xám ngà `#b9b79f` |
+| Đầu | Tóc đen ướt bết, miệng rách tới mang tai, lưỡi chẻ. Leviathan: đầu rắn có sáu mắt lệch, vây cổ xòe |
+| Dấu Đại Tội | **Con mắt bị rắn quấn**, trên cổ phải. Mỗi thứ địch hơn mình thì một vòng quấn sáng lên, đủ năm vòng thì mắt mở trừng |
+| Đồ cướp được | Trong lúc giữ: vai hoặc tay mọc một mảnh giáp mang **màu chủ của địch** |
+| Thấp máu | Xích ở cổ thắt chặt, da nứt lộ vảy |
+
+**Khác với các quái vật khác:** Gorm béo tròn, bụng phệ; Galo là thú bốn chân; Dracula thanh lịch, đỏ. Livor **gầy, dài, xanh acid, mặc đồ chắp vá**.
+**Điệu bộ:** nghiêng đầu nhìn trang bị của địch, bắt chước nửa chừng tư thế của địch trước hiệp. Thắng thì ôm đồ cướp được, không nhìn ai.
+**Thoại:** "Đẹp đấy. Của ta." · "Sao ngươi lại có, còn ta thì không?" · S4: "Ăn mòn hết... chỉ có mỗi ta!" · Gặp Aurelion: "Đứng cao thế... ngã xuống đi." · Gặp Gorm: "Ngươi ăn. Ta thèm." · Gặp Pactum: "Kho của ngươi, ta muốn hết."
+
+**🤖 Tự chơi**
+- **Không bao giờ đứng ngoài.** Quá 4s không gây sát thương thì phải vào, trừ khi địch đang ở dạng chỉ có vài giây.
+- **Vào** bằng S1 rồi S3. Không trườn thẳng vào khi địch còn chiêu đẩy và mình đứng gần mép.
+- **S2 lần 1** ưu tiên: địch vừa bật giáp ảo → địch hơn mình từ 3 thứ → địch đủ 6 tầng. Không có điều nào thì giữ tối đa 4s rồi dùng.
+- **S2 lần 2** giữ lại, chỉ nhảy khi địch bắt đầu chiêu lớn hoặc mình dưới 35% máu.
+- **S3** để né chiêu lớn hoặc để đuổi. Đủ gần 1.5 đv và địch hết chiêu lướt thì cắn.
+- **S4** khi máu 30–60%, địch trong 3.5 đv, và S1 hoặc S2 sẵn sàng. Không mở khi địch đang chạy và còn 2 chiêu lướt.
+- **Mua đồ:** giày Thủy Ngân → Ma Vực Chùy → Giáp Phù Văn → Quyền Trượng Hư Không → Trái Tim Núi; kích hoạt Đai Tên Lửa. Không mua món hút máu.
+- **Cấm:** dùng S4 khi máu dưới 15% và không có địch trong 3 đv; nhảy lùi về phía vực.
+
+**🤝 Võ Đài** — Vai Sát thương. Bám **người nhiều giáp nhất**, vì ở đó cướp được nhiều nhất và làm mềm cho đồng đội. Bạn dồn ai thì phủ tầng lên người đó.
+**👁 Gặp Livor** — **Thả diều.** Không chạm được ai thì nó tự chảy hết máu. Mua giảm hồi máu từ món 2. Đừng bật khiên khi S2 của nó còn; chờ nó hít xong rồi mới bật. Đủ 6 tầng thì rời ra 4s. Leviathan hiện hình: chạy, dùng đẩy và choáng, vì nó mất 5% máu mỗi giây.
+
+---
+
+## 4. YAMADA — Lưỡi Gươm Báo Thù
+*Kẻ nào chạm vào ta, tên kẻ đó được khắc lên lưỡi kiếm.*
+
+> **Cách chơi trong ba câu:** để địch ra tay trước, nó sẽ mang Dấu Báo Thù. Lùi lại, tra kiếm, mở Vùng Cấm Kiếm rồi ép địch phải bước vào hoặc dùng chiêu trong đó. Máu càng thấp kiếm càng sắc, và kiếm trận S4 biến cả khoảng sân thành cái bẫy.
+
+### Nội tại — Oán Niệm Trỗi Dậy
+| Phần | Tác dụng |
+|---|---|
+| **Dấu Báo Thù** | Kẻ địch **đầu tiên** gây sát thương lên Yamada, hoặc bị S2 trúng, bị khắc Dấu 6s: nhận thêm **10% sát thương** từ Yamada. Hạ gục kẻ mang Dấu: hồi **15% máu tối đa** và giảm **50% hồi** các chiêu thường |
+| **Trả Đủ** | Trong 6s của một Dấu, Yamada gây được từ **15% máu tối đa** của kẻ đó: hồi 5% máu tối đa, giảm 20% hồi các chiêu thường. Mỗi Dấu một lần. *(Phần này để Dấu có ích ở Solo, nơi hạ gục là hết hiệp)* |
+| **Kiếm Ý Bất Khuất** | Máu càng thấp càng sắc: tăng đều tới **+15% sát thương và +18% hút máu** khi còn 35% máu trở xuống |
+
+### Ba chiêu và chiêu cuối
+| Ô | Tên | Hồi · Mana | Tác dụng |
+|---|---|---|---|
+| **S1** | **Đoạn Nghĩa Trảm** | 6.5→5s · 30 | Kiếm khí đen đỏ dài 5.5 đv, rộng 1 đv: 55→155 +65% SMVL, **kéo địch về phía mình 1.2 đv**. Dùng được khi đang đứng trong S3 mà không hủy vùng, khi đó dài **7 đv** |
+| **S2** | **Truy Hồn Bộ** | 10→8s · 40 | Lướt xuyên địch 4 đv: 70→190 +65% SMVL, khắc Dấu Báo Thù. Trúng kẻ vừa ăn nhát chém của S3 hoặc S4 trong 3s qua: **giảm ngay 50% hồi S2** và thêm 6→10% máu đã mất của nó |
+| **S3** | **Vùng Cấm Kiếm** | 13→10s · 45 | Lùi nhanh 2.5 đv, tra kiếm, **đứng yên tối đa 2.5s**, mở vùng bán kính **4.2 đv**. Địch bước vào, lướt, hoặc dùng chiêu trong vùng: bị rút kiếm chém ngay 30→70 +40% SMVL, **ngắt lướt**, chậm 35% trong 1s. Tối đa **3 nhát**. Trong lúc đứng yên: giảm 25% sát thương từ kẻ ở trong vùng |
+| **S3** *(nhát cuối)* | **Đoạn Tội** | — | Nhát thứ 3, nếu trúng kẻ mang Dấu: thêm 20→60 +3% máu tối đa, **sát thương chuẩn**, và **đẩy lùi 1.5 đv** |
+| **S4** | **Kiếm Trủng Trỗi Dậy** | 100/85/70s · 100 | Cắm kiếm 0.5s, tàn kiếm trồi lên thành Vùng Cấm Kiếm bán kính **6 đv trong 5s**, Yamada **tự do di chuyển**. Địch lướt, dùng chiêu, hoặc đánh trúng Yamada trong vùng: tàn ảnh chém 50/75/100 +20% SMVL. Địch ở rìa ngoài 1 đv bị chậm 30% |
+| **S4** *(bấm lại hoặc hết 5s)* | **Trảm Báo Thù** | — | Kiếm trận khép vào tâm trong 0.6s: 250/375/500 +90% SMVL **+12/16/20% máu đã mất**. Cả chiêu tối đa 65% máu tối đa mỗi người |
+
+### Chuỗi mẫu
+| Chuỗi | Các bước |
+|---|---|
+| **Kéo vào vùng** | S3 lùi, mở vùng → địch đứng ngoài rìa → S1 kéo 1.2 đv → bị kéo qua rìa là tính bước vào, chém |
+| **Đòi nợ** | S3 chém trúng → bấm lại S3 để hủy sớm → S2 lướt theo *(giảm 50% hồi)* → đánh thường → S2 lần nữa |
+| **Rớt vực** | S2 lướt ra phía trong của địch *(có Dấu)* → S3, lùi về phía giữa sân → nhát thứ 3 đẩy 1.5 đv ra mép |
+| **Đại chiến** | S4 → S2 vào → đánh thường, S1 → địch phải chọn đứng im hoặc bị chém → bấm lại khi máu địch thấp nhất |
+
+### Luật chạy
+1. **Dấu:** một lúc chỉ một kẻ mang. Dấu mất thì 3s sau mới khắc được kẻ đánh trước tiên; S2 thì khắc ngay và chuyển Dấu sang người mới. Cháy, độc, vật triệu hồi đánh trúng thì khắc lên **chủ** của chúng.
+2. **Trả Đủ và hạ gục** cùng xảy ra: nhận phần hạ gục, không cộng.
+3. **Kiếm Ý** tăng đều từ 100% xuống 35% máu, ví dụ ở 67.5% máu được một nửa.
+4. **Kéo và đẩy** lấy hướng từ Yamada. Kéo dừng khi cách Yamada 1 đv. Giữa hai người là vực thì địch bị kéo rơi thật.
+5. **S3 kích khi nào:**
+    - **Bước vào:** chân đi từ ngoài vào trong, gồm cả bị kéo, bị đẩy vào, dịch chuyển vào. Kẻ đứng sẵn trong vùng lúc mở **không** bị chém cho tới khi làm một trong ba việc.
+    - **Lướt:** chém ngay lúc bắt đầu, địch dừng tại chỗ. Lướt từ ngoài vào: dừng ở 0.5 đv bên trong rìa.
+    - **Dùng chiêu:** nhát chém tới khi chiêu vừa bắt đầu, **không hủy** chiêu đó.
+    - Đánh thường, phép bổ trợ và trang bị không dịch chuyển thì **không** kích.
+    - Cùng một người cách nhau ít nhất 0.4s. Hết 3 nhát thì vùng đóng.
+6. **Phá thế S3:** bị choáng, hất tung, đẩy **từ kẻ ngoài vùng** thì vùng tắt, hồi còn 60%. Kẻ **trong vùng** dùng khống chế: bị chém trước, rồi khống chế vẫn có tác dụng và vùng tắt.
+7. **Lùi 2.5 đv** ra xa địch gần nhất. Sau lưng là vực thì dừng ở mép, cách 0.5 đv. Tự đi, đánh thường, S2 hoặc bấm lại đều hủy đứng yên.
+8. **Nhát rút kiếm** tính là chiêu, không chí mạng, không đánh trượt, không bị tường chặn. Vùng Cấm Kiếm hiện rõ dưới sàn cho cả hai bên.
+9. **S4:** choáng trong 0.5s cắm kiếm thì hủy, hoàn nửa hồi. Mở xong thì choáng Yamada không tắt vùng, Yamada **chết thì tắt**, không có Trảm Báo Thù. Mỗi người bị tàn ảnh chém tối đa **4 lần**, cách nhau 0.6s. Tàn ảnh không ngắt lướt.
+10. **S3 trong lúc S4:** được dùng. Một hành động của địch chỉ bị **một** nhát, lấy nhát của S3.
+11. **Trảm Báo Thù** trúng mọi địch còn trong vùng lúc khép xong; kiếm đang khép nhìn thấy được 0.6s, ra khỏi vùng là thoát. Đòn này tính "máu đã mất" lúc trúng.
+
+| Cấp | Nhánh 1 *(Rút Kiếm: canh vùng)* | Nhánh 2 *(Truy Sát: đuổi theo)* | Nhánh 3 *(Oan Hồn: càng gần chết càng mạnh)* |
+|---|---|---|---|
+| **3** | **Vùng Rộng:** S3 bán kính 4.2→4.7 đv | **Dai Dẳng:** Dấu 6→8s | **Máu Nóng:** Kiếm Ý đạt tối đa từ 45% máu |
+| **6** | **Tĩnh Tâm:** đứng yên trong S3 giảm sát thương 25→35% | **Bước Theo:** nhát chém S3 cho +30% tốc chạy 1.5s về phía kẻ bị chém | **Uống Hận:** S1 trúng kẻ mang Dấu hồi 4% máu đã mất |
+| **9** | **Bốn Nhát:** S3 tối đa 4 nhát, nhát thứ 4 mới là Đoạn Tội | **Song Hồn:** S2 có 2 lượt, hồi riêng +2s | **Không Buông:** dưới 35% máu, S3 không bị phá bởi khống chế từ ngoài vùng |
+| **12** | **Kiếm Trủng Bất Động:** S4 kéo dài 7s, tàn ảnh chém tối đa 6 lần | **Truy Hồn Trảm:** bấm lại S4 thì Yamada dịch tới kẻ mang Dấu trong vùng, vùng khép quanh kẻ đó | **Chết Cũng Đòi:** nhận đòn chí tử khi S4 đang mở: Yamada thành oan hồn tới lúc Trảm Báo Thù chém xong. Hạ được kẻ mang Dấu bằng đòn đó thì **sống lại với 20% máu**, không thì chết. Mỗi hiệp một lần |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đánh thường | Kiếm hạ sau hông | Chém chéo, vệt đen viền đỏ | Tia máu mảnh như nét mực |
+| Dấu Báo Thù | — | Chữ 仇 đỏ hiện trên ngực địch | Lưỡi kiếm khắc thêm một vạch |
+| S1 | Xoay cổ tay, lưỡi kiếm tối đi | Kiếm khí dài, giữa đen rìa đỏ | Địch bị giật về phía trước, áo bay ngược |
+| S2 | Hạ người, một gối gần đất | Người thành vệt đen, hiện ra sau lưng địch | Vết chém hiện trễ 0.1s, khựng vừa |
+| S3 mở | Trượt lùi, tra kiếm, tiếng "cạch" | Vòng đỏ mảnh lan ra, xung quanh lặng tiếng | Yamada nhắm mắt, áo ngừng bay |
+| S3 chém | Không thấy lấy đà | Một đường trắng cắt ngang, kiếm đã về vỏ | Khựng 0.08s, màu quanh nhát chém đảo đen trắng |
+| Đoạn Tội | Mở mắt, mắt đỏ | Rút kiếm cả vòng | Địch bật lùi, chữ 仇 vỡ, khựng mạnh |
+| S4 mở | Cắm kiếm xuống sàn | Hàng chục kiếm gãy trồi lên theo vòng, tro đen bay | Sàn nứt đỏ |
+| Trảm Báo Thù | Rút kiếm khỏi sàn | Mọi kiếm bay vào tâm thành một nét chém khổng lồ | Khựng mạnh, tàn kiếm rơi leng keng |
+
+### Ngoại hình
+**Ba điểm 🔑:** **vỏ kiếm dài đỏ son** luôn ở tay trái · **áo tang trắng rách vạt, nhuộm đen từ gấu lên** · **mảnh kiếm gãy cài sau lưng xòe như cánh**.
+
+| | |
+|---|---|
+| Khung | Thon, cao 1,85 đv, vai 0,68, đứng nghiêng người, trọng tâm thấp |
+| Màu | Chủ đỏ son `#b3202c` · phụ đen tro `#1d1b20` · nhấn trắng tang `#e6e1d8` · tóc bạc xám `#8e8c93` |
+| Đầu | Tóc dài buộc thấp, một lọn che mắt trái, sẹo ngang sống mũi |
+| Vũ khí | Kiếm dài 1,25 đv, lưỡi đen có các vạch khắc; vỏ 1,3 đv |
+| Dấu | Có kẻ mang Dấu thì các vạch trên lưỡi kiếm phát đỏ |
+| Thấp máu | Màu đen lan lên hết áo, mắt đỏ, tàn kiếm sau lưng lơ lửng |
+
+**Khác với các kiếm khách khác:** Ryoma đeo khăn đỏ; Kazuki bịt mắt, hai kiếm; Hakari áo trắng, kiếm cực dài. Yamada **áo trắng loang đen, vỏ đỏ son, tàn kiếm sau lưng**, và kiếm gần như lúc nào cũng nằm trong vỏ.
+**Điệu bộ:** đứng im hơn mọi tướng khác, chỉ ngón cái đẩy nhẹ chuôi kiếm. Thắng thì lau kiếm, xóa một vạch.
+**Thoại:** "Ngươi ra tay trước. Nhớ lấy." · S3: "Một bước nữa thôi." · S4: "Tất cả những kẻ đã ngã xuống... đứng dậy."
+
+**🤖 Tự chơi**
+- **Đầu hiệp chờ** ở ngoài tầm tới khi địch đánh trước, tối đa 4s, sau đó tự vào bằng S2.
+- **S3** khi: địch cận chiến đang lao tới · địch còn chiêu lướt và cách 3–6 đv · mình vừa dùng S2 và cần chờ hồi. Đã mở thì dùng **S1 kéo** kẻ đứng ngoài rìa trong 0.5–1.3 đv.
+- **Hủy S3 sớm** khi đã chém 1–2 nhát và S2 sẵn sàng, hoặc khi địch tầm xa đứng ngoài 7 đv bắn vào.
+- **S2** ưu tiên trong 3s sau nhát rút kiếm. Để dành khi địch sắp có Dấu nhờ đánh mình.
+- **S4** khi địch trong 4 đv và: máu địch dưới 60%, hoặc mình dưới 50%. **Bấm lại** ngay khi đủ giết, hoặc khi địch sắp ra tới rìa; không thì để hết 5s.
+- **Mua đồ:** giày Thép hoặc Thủy Ngân → Rìu Đồ Tể → Huyết Kiếm → Giáp Cuồng Chiến → Lưỡi Hái Tàn Cuộc; kích hoạt Rìu Lốc.
+- **Cấm:** S3 khi hai địch tầm xa đang nhìn thấy mình từ ngoài vùng; S3 với lưng cách vực dưới 1 đv khi địch còn chiêu đẩy.
+
+**🤝 Võ Đài** — Vai Sát thương, canh chỗ. Mở S3 **chắn giữa địch và bạn** để cắt pha lao vào. Bạn có chiêu đẩy, kéo: đẩy địch vào vùng là một nhát chém.
+**👁 Gặp Yamada** — **Đứng ngoài 7 đv** khi Yamada tra kiếm. Lỡ ở trong thì **đi bộ và đánh thường**, đừng lướt, đừng dùng chiêu. Khống chế từ ngoài phá được thế. Trong S4 cũng vậy: bớt bấm chiêu, đi thẳng ra rìa trước giây thứ 5. Đánh Yamada từ 50% xuống 0 trong một lượt, đừng rỉa.
+
+---
+
+## 5. PACTUM (MAMMON) — Đại Tội Lòng Tham
+*"Chào. Lần này ngươi muốn trao đổi gì nào?"*
+
+> **Cách chơi trong ba câu:** gom **Vật Sở Hữu** suốt trận, càng nhiều của thì càng may, càng may thì càng chí mạng. Cho địch vay rồi đòi cả gốc lẫn lãi. Đầu trận yếu và phải sống sót; cuối trận, vận may của cả sân đấu là của Pactum.
+
+### Nội tại
+| Phần | Tác dụng |
+|---|---|
+| **Đại Tội: Lòng Tham** | **Vật Sở Hữu** giữ qua các hiệp tới hết trận, không có trần. Mỗi Vật: **+0.5 SMVL, +0.4% tỉ lệ chí mạng** *(phần này tối đa +40%)* và **+0.2% Vận May** |
+| **Vận May** | Gốc 10%, tối đa **60%**. Mỗi đòn chí mạng có [Vận May] % thành **Chí Mạng Kép**. Chí mạng vượt quá 100% thì phần dư đổi thành Vận May |
+| **Chí Mạng Kép** | Sát thương bằng chí mạng thường **×1.5** *(×1.75 thành ×2.6; có Vô Cực Cung thì ×2.0 thành ×3.0)*. Đồng xu trúng hai lần, chữ "KÉP" hiện vàng |
+| **Đồng Xu Mammon** | Vật phẩm **chỉ Pactum có**: có sẵn từ đầu, không chiếm ô đồ, không bán được. Mỗi 8s đồng xu tung một lần, **mặt nào hiện trên mũ cho cả hai thấy**. **NGỬA** *(tỉ lệ 50% + nửa Vận May)*: đòn thường kế chắc chắn chí mạng. **SẤP:** đòn thường kế không chí mạng được, nhưng trúng tướng thì +2 Vật Sở Hữu |
+
+**Đồng Xu Mammon lớn dần theo của cải:**
+| Vật Sở Hữu | Tên | Thêm |
+|---|---|---|
+| 0 | Xu Đồng | — |
+| 20 | Xu Bạc | Tung mỗi 6.5s |
+| 50 | Xu Vàng | NGỬA cho luôn **Chí Mạng Kép** |
+| 90 | Xu Đen | Tung mỗi 5s, SẤP vẫn chí mạng được |
+
+**Cách kiếm và mất Vật Sở Hữu:**
+| Việc | Được |
+|---|---|
+| Đòn chí mạng trúng tướng | +1 *(Kép: +2)*, cách nhau ít nhất 1s |
+| Nhặt đồng xu của S1 | +1 |
+| Giao Kèo S2 kết thúc, dù địch trả hay bị siết nợ | +2 |
+| Hạ gục tướng | +5 |
+| Tối đa trong một hiệp | **18** |
+| **Pactum chết** | **Mất 10%, tối đa 8.** Kẻ hạ Pactum nhận 60 vàng |
+
+### Ba chiêu và chiêu cuối
+| Ô | Tên | Hồi · Mana | Tác dụng |
+|---|---|---|---|
+| **S1** | **Đồng Xu Lăn** | 6.5→4.5s · 35 | Bật xu bằng đầu gậy, bay 7 đv, dừng ở tướng đầu tiên: 55→155 +70% SMVL. Trúng rồi xu **văng ra rơi cách địch 1.5 đv**, nằm 4s. Pactum chạm vào: +1 Vật Sở Hữu, S1 giảm 2s hồi. Địch giẫm lên thì xu mất |
+| **S2** *(lên địch)* | **Giao Kèo** | 14→10s · 50 | Ném khế ước khóa một địch trong 6 đv. **Cho vay 5s:** địch +15% tốc chạy và tốc đánh. **Cái giá:** tỉ lệ chí mạng của Pactum lên nó +20→40%. **Hết 5s, siết nợ:** 80→220 +70% SMVL, địch bị lấy lại gấp đôi: −30% tốc chạy và tốc đánh trong 2.5s |
+| **S2** *(lên đồng đội)* | **Đầu Tư** | như trên | Đồng đội +15% tốc chạy và tốc đánh, **+15→25% tỉ lệ chí mạng** trong 5s, không phải trả. Solo hoặc bấm lên chính mình: được một nửa |
+| **S3** | **Hết Vận Rồi** | 17→13s · 45 | Biến mất, hiện ra **sau lưng** một địch trong 5 đv, hoặc tới một điểm trong 4 đv. Địch trong 2 đv quanh chỗ Pactum **rời đi và chỗ hiện ra** dính **Vận Rủi** 3s: đòn thường hoặc chiêu thường kế tiếp của nó **kẹt**, không ra |
+| **S4** | **Tất Tay** | 110/95/80s · 100 | Đặt cược 10 Vật Sở Hữu, tung xu khổng lồ xuống vùng bán kính 2.5 đv trong 8 đv, báo **0.9s**; mặt xu hiện từ giây 0.4. **THẮNG** *(tỉ lệ 50% + Vận May)*: 350/525/700 +115% SMVL, choáng 0.7s, lấy lại cược và lời +5, mở **Giờ Vàng 5s**: +30% tốc đánh, mọi đòn chí mạng đều là **Chí Mạng Kép**. **THUA:** 70% sát thương, mất cược, không choáng, và **S4 chỉ hồi một nửa** |
+
+**Chiêu cũng chí mạng được:** S1 và siết nợ của S2 dùng chung tỉ lệ chí mạng, nhưng chỉ ×1.4, Kép ×1.8. S4 không chí mạng.
+
+### Chuỗi mẫu
+| Chuỗi | Các bước |
+|---|---|
+| **Kiếm ăn** | S1 trúng → đánh thường → bước chéo nhặt xu → lùi |
+| **Cho vay nặng lãi** | S2 → đánh thường dồn trong 5s vì chí mạng cao → S1 → nợ siết đúng lúc địch bỏ chạy |
+| **"Cô không may mắn rồi"** | Địch lao tới, sắp dùng chiêu → S3 ra sau lưng → chiêu của nó kẹt → S1 và đánh thường vào lưng |
+| **Tất tay** | S2 lấy lại tốc chạy *(địch bị chậm 30%)* → S4 → THẮNG thì đứng bắn hết Giờ Vàng |
+
+### Luật chạy
+1. **Kết quả luôn hiện trước.** Trước mỗi đòn thường, đồng xu trên tay Pactum đã có màu: xám là thường, vàng là chí mạng, vàng viền đen là Kép. Kết quả đòn kế quay ngay sau đòn trước, dùng tỉ lệ lúc đó.
+2. **Giao Kèo làm đổi tỉ lệ** thì đòn đang chờ được quay lại một lần khi khế ước dính. Đòn nhắm người không vay dùng tỉ lệ không cộng.
+3. **NGỬA và SẤP** đè lên kết quả đòn kế, giữ tới khi đánh. Chưa đánh mà tới lượt tung mới thì tung lại, không cộng dồn.
+4. **Vật Sở Hữu** đổi thành chỉ số ngay. Trần 18 mỗi hiệp tính cả lời của S4, không tính lấy lại cược và hạ gục. Pactum chết vì rớt vực cũng mất của.
+5. **Địch trả nợ sớm:** đánh trúng Pactum bằng **5 đòn thường hoặc 3 chiêu** trong lúc vay, đếm chung: một chiêu bằng 5/3 đòn. Trả đủ thì khế ước cháy: **không bị siết nợ**, giữ phần tăng tốc tới hết 5s. Số còn nợ hiện trên khế ước.
+6. **Xù nợ:** ở xa Pactum quá 9 đv lúc hết 5s thì chỉ chịu 50% sát thương siết nợ, vẫn bị chậm. Lớp chặn chiêu chặn được lúc dán khế ước, không chặn được siết nợ. Pactum chết thì nợ xóa.
+7. **Vận Rủi:**
+    - **Đòn thường kẹt:** mất đòn đó, 0.6s sau mới đánh lại được.
+    - **Chiêu thường kẹt:** chiêu không ra, **mana trả lại, chiêu hồi 3s**. Chiêu lướt kẹt thì đứng yên tại chỗ.
+    - **Chiêu cuối không kẹt**, nhưng làm mất Vận Rủi.
+    - Phép bổ trợ và trang bị không bị ảnh hưởng, không làm mất Vận Rủi.
+    - Biểu tượng xúc xắc nứt hiện trên đầu suốt 3s. Mỗi người dính lại sau ít nhất 6s.
+8. **S3** không tới được chỗ không có sàn. Sau lưng địch là vực hoặc tường thì hiện ra bên cạnh. Bị choáng thì không dùng được. Đòn đang bay về phía Pactum lúc biến mất thì trượt.
+9. **S4:** không đủ 10 Vật thì cược hết số đang có, vẫn tung được. Tỉ lệ thắng tối đa **90%**. Kết quả quay lúc bấm. Choáng Pactum không làm xu dừng.
+10. **Giờ Vàng** không tăng tỉ lệ chí mạng, chỉ biến chí mạng thành Kép.
+11. Chỉ số từ Vật Sở Hữu của Pactum không bị cướp, không bị sao chép. Luca chép được chiêu nhưng coi như có 0 Vật.
+
+| Cấp | Nhánh 1 *(Chủ Nợ: Giao Kèo)* | Nhánh 2 *(Con Bạc: Vận May)* | Nhánh 3 *(Kẻ Tích Trữ: Vật Sở Hữu)* |
+|---|---|---|---|
+| **3** | **Lãi Cao:** siết nợ −30→−40% tốc chạy | **Tay Đỏ:** Vận May +8% | **Nhặt Nhạnh:** chạm xu từ 1.2 đv xa hơn |
+| **6** | **Điều Khoản Nhỏ:** địch cần 7 đòn hoặc 4 chiêu mới trả đủ | **Gỡ Gạc:** SẤP thì lần tung kế chắc chắn NGỬA | **Két Sắt:** chết chỉ mất 5%, tối đa 4 |
+| **9** | **Tịch Thu:** siết nợ xóa mọi giáp ảo của địch trước khi gây sát thương | **Xui Lây:** Vận Rủi kẹt được thì địch gần nhất trong 3 đv cũng dính | **Hai Xu:** S1 bật 2 xu, xu thứ hai 40% sát thương, rơi ra hai chỗ |
+| **12** | **Khế Ước Vĩnh Viễn:** S2 không tự hết, kéo dài tới khi địch trả đủ hoặc 12s. Càng lâu siết càng đau, tối đa +60% | **Nhà Cái:** S4 THUA thì tung lại miễn phí một lần sau 2s ở chỗ địch đang đứng | **Mua Mạng:** nhận đòn chí tử thì **trả 25 Vật Sở Hữu** để còn 15% máu và biến tới chỗ cách 4 đv. Mỗi hiệp một lần, không đủ Vật thì không mua được, không cứu được rớt vực |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đánh thường | Xu hiện trên đốt ngón tay | Búng ngón cái, xu kéo vệt vàng | Tiếng "keng" |
+| Chí mạng · Kép | Xu vàng · vàng viền đen | Vệt dày hơn | Mưa xu nhỏ · hai nhát nối nhau, chữ KÉP, khựng mạnh |
+| Tung xu | Xu nảy khỏi vành mũ | Xoay trên mũ 0.5s | Đáp ngửa hoặc sấp, sáng vàng hoặc tối |
+| S1 | Đặt xu xuống, gậy kéo ra sau | Gạt gậy như đánh gôn | Xu bật vòng cung rồi rơi, còn xoay |
+| S2 | Mở áo khoác lấy khế ước và bút lông | Tờ giấy bay, tự ký tên địch | Xích giấy quấn cổ tay; siết nợ: con dấu đỏ đóng xuống đầu |
+| S3 | Nghiêng mũ chào | Người gập lại như tờ giấy, biến mất; mở ra sau lưng địch | Xúc xắc trên đầu địch nứt; lúc kẹt có tiếng "cạch" khô |
+| S4 | Gõ gậy hai lần, dang tay | Xu to bằng căn nhà rơi, mặt đang xoay chậm dần | Thắng: mưa vàng, sân ánh kim. Thua: xu vỡ thành than, Pactum nhún vai |
+
+### Ngoại hình
+**Ba điểm 🔑:** **mũ chóp rất cao**, đồng xu xoay trên vành · **gậy chống đen đầu bàn tay vàng nắm chặt** · **áo khoác dài, lót trong đầy tờ khế ước**.
+
+| | |
+|---|---|
+| Khung | Cao gầy, 1,9 đv chưa tính mũ, mũ thêm 0,45; vai 0,62; lưng thẳng, luôn ung dung |
+| Màu | Chủ lục ngọc sẫm `#1fa37a` · phụ đen than `#17181c` · nhấn vàng cũ `#d9a93a` · da tái `#d8c9b4` |
+| Đầu | Tóc đen chải ngược, ria mảnh, một mắt kính tròn; tròng kính hiện mặt xu. Nụ cười không đổi |
+| Dấu Đại Tội | **Bàn tay nắm đồng xu**, trên mu bàn tay phải. Càng nhiều Vật Sở Hữu ngón tay càng nắm chặt; Xu Đen thì chảy vàng |
+| Vật Sở Hữu | 20: thêm nhẫn. 50: dây xích vàng và đồng hồ. 90: bóng dưới chân hiện sừng và một đống của, là bóng của **Mammon** |
+| Thấp máu | Mũ lệch, khế ước rơi lả tả, nụ cười vẫn vậy nhưng mắt đỏ |
+
+**Khác với các tướng gần giống:** Joker là hề, dùng bài, màu sặc sỡ; Clint, Jack là tay súng. Pactum **cao, tối, mũ chóp, không bao giờ vội**: chỉ đi bộ, không có dáng chạy.
+**Điệu bộ:** đếm xu trong lúc đứng yên. Địch dính Vận Rủi thì lắc đầu tặc lưỡi. Thắng thì ghi vào sổ.
+**Thoại:** S2: "Ký vào đây." · siết nợ: "Tới hạn rồi." · S3: "Có vẻ ngươi không may mắn rồi." · S4: "Tất tay."
+**Gặp Helsa:**
+| Lúc | Pactum | Helsa |
+|---|---|---|
+| Vào trận | "Chào Helsa. Lần này người muốn trao đổi gì nào?" | "Pactum. Hay ta nên gọi là Mammon?" |
+| Helsa đánh trước | "Thôi nào, cô vẫn nóng tính nhỉ. Giống hệt hắn." | — |
+| Súng Helsa kẹt vì Vận Rủi | "Ô, có vẻ cô không MAY MẮN rồi." | "Kẹt đạn...? Súng này bắn bằng ma lực cơ mà!" |
+| Pactum hạ Helsa | "Đến đây thôi. Tạm biệt, cô bé." | — |
+| Helsa hạ Pactum | "Khoản này... ta ghi nợ." | "Hết giờ trao đổi." |
+
+**🤖 Tự chơi**
+- Cự ly **5–5.8 đv**. Dưới 50 Vật Sở Hữu: chơi an toàn, ưu tiên nhặt xu và sống. Từ 50: chủ động bắt.
+- **Nhặt xu** khi xu cách mình dưới 3 đv, địch vừa dùng chiêu khống chế, và đường tới xu không sát mép vực. Dưới 40% máu thì bỏ.
+- **S2** ngay trước khi định đánh dài, khi địch hết hoặc sắp hết chiêu. Không cho **đấu sĩ đang đứng sát mình** vay, vì nó sẽ trả đủ trong 5s.
+- **S3** giữ để phá pha lao vào: dùng khi địch trong 3 đv và chiêu nguy hiểm nhất của nó sẵn sàng. Không dùng để vào trước.
+- **S4** khi địch đang chậm, choáng, hoặc vừa dùng lướt. Dưới 10 Vật vẫn dùng nếu đủ giết ở mức THUA.
+- Mặt xu NGỬA: để dành cho địch đang vay. SẤP: bắn ngay vào bất kỳ tướng nào.
+- **Mua đồ:** giày Cuồng Nộ → Lưỡi Gặt Hồn *(chỉ hiệp 1–2)* → Vô Cực Cung → Súng Bão → Tên Xuyên Tâm; kích hoạt Cung Phong Thần. Tỉ lệ chí mạng quá 80% thì đổi món chí mạng kế tiếp thành Cung Diệt Khổng Lồ.
+- **Cấm:** cược S4 khi đang có 20–29, 50–59 hoặc 90–99 Vật Sở Hữu, vì thua thì tụt cấp Đồng Xu, trừ khi đủ giết.
+
+**🤝 Võ Đài** — Vai Sát thương. Có đồng đội xạ thủ hoặc sát thủ chí mạng: **Đầu Tư** cho họ khi họ đang dồn người. Chế độ dài nên Vật Sở Hữu lên cao nhất ở đây.
+**👁 Gặp Pactum** — **Thắng sớm.** Mỗi lần hạ là lấy mất của cải. Giẫm lên xu khi tiện đường. Bị cho vay thì có hai cách: **lao vào trả nợ** đủ 5 đòn, tận dụng tốc độ được cho, hoặc lùi quá 9 đv. Dính Vận Rủi: đánh **một đòn thường** để xả, đừng đem chiêu quan trọng ra thử. Xu trên mũ NGỬA thì bật khiên hoặc lùi. Giáp, Giày Thép là món nên mua.
+
+---
+
+## 6. EUCLID — Kẻ Bẻ Gãy Không Gian
+*Với người khác, đây là sàn đấu. Với Euclid, đây là một khối lập phương có thể xoay, gấp và đập vỡ.*
+
+> **Cách chơi trong ba câu:** ném khối ra, nở thành **Không Gian Lập Thể**, rồi bước vào đánh trong đó. Trong vùng thì mạnh, hồi nhanh, dời được cả ô sàn lẫn người đứng trên. Ngoài vùng thì yếu, nên trận đấu xoay quanh việc **ai đứng trong khối**.
+
+### Nội tại
+| Phần | Tác dụng |
+|---|---|
+| **Không Gian Lập Thể** | Vùng vuông **6 × 6 đv**, chia **3 × 3 ô**, mỗi ô 2 đv. Mỗi lúc chỉ có một vùng. **Euclid ở trong vùng:** +12% sát thương gây ra, −12% sát thương nhận, chiêu hồi nhanh hơn 20%. Euclid ở ngoài: vùng tan nhanh gấp đôi |
+| **Khối và Kiếm** | **Ngoài vùng:** ném khối, tầm **5 đv**. **Trong vùng:** đổi sang **Không Gian Kiếm**, tầm **2.4 đv**, tốc đánh +20%; đòn thứ ba chém **cả hàng 3 ô** trước mặt. Đòn Phép: 6 +1/cấp +12% SMPT; đòn thứ ba thay bằng 25 +5/cấp +40% SMPT |
+| **Khối Vũ Khí** | Trong vùng, mỗi 3s một khối rơi xuống một ô *(ô sáng trước 1s)*, tối đa 2 khối. Euclid chạm vào thì **một đòn thường kế** đổi thành vũ khí đó. Thứ tự cố định: **Khiên → Súng → Ngắm → Pháo**, khối kế tiếp là gì hiện cạnh thanh máu |
+
+**Bốn khối vũ khí** *(mỗi khối dùng đúng một đòn, giữ 6s, chạm khối mới thì thay)*
+| Khối | Đòn đó thành |
+|---|---|
+| 🛡 **Khiên** | Húc tới 2 đv: 30 +5/cấp +30% SMPT, nhận giáp ảo 50 +10/cấp +30% SMPT trong 3s |
+| 🔫 **Súng** | 3 viên, mỗi viên 14 +3/cấp +15% SMPT, nảy tường vùng một lần, tầm 6 đv |
+| 🎯 **Ngắm** | Một tia xuyên người, 8 đv: 45 +8/cấp +45% SMPT, trói 0.5s người đầu tiên |
+| 📡 **Pháo** | Báo 0.6s, ba quả rơi vào ba ô của địch và ô kề: 25 +4/cấp +25% SMPT mỗi quả, một người chịu tối đa 2 quả |
+
+**Hai ô đặc biệt** mỗi lần mở vùng *(hiện ngay khi vùng nở)*: **Ô Nổ** 💣 màu đỏ, chờ S3 kích · **Ô Cột** 🧊 có khối cao chặn địch và đạn của địch, Euclid và đồng đội đi xuyên qua.
+
+### Ba chiêu, chiêu phụ và chiêu cuối
+Mỗi chiêu có hai mặt, tùy Euclid đứng đâu. **Hai mặt dùng chung hồi chiêu.**
+
+| Ô | Euclid ở **ngoài** vùng | Euclid ở **trong** vùng |
+|---|---|---|
+| **S1** · 9→7s · 45 | **Gieo Khối:** ném 6 đv, bay 0.35s, trúng địch 50→150 +50% SMPT. Chỗ rơi **nở ra vùng** trong 8s. Đang có vùng cũ thì vùng cũ thu về | **Tam Trảm:** dịch chuyển chém qua tối đa 3 ô có địch, mỗi nhát 40→110 +35% SMPT, trúng cùng người thì nhát sau 50%. Dừng ở ô cuối. Vùng thêm 2s |
+| **S2** · 13→9s · 50 | **Hoán Đổi:** đổi chỗ với địch gần nhất trong 5 đv, 70→190 +50% SMPT, choáng 0.5s. *Đang có vùng mà không ai trong tầm:* **Xuyên Không**, nhảy vào ô giữa, choáng 0.5s địch trong ô đó | **Dời Ô:** chọn hai ô, báo 0.35s, **tráo mọi thứ** trên hai ô: người, khối, Ô Nổ, Ô Cột. Địch bị dời: 70→190 +50% SMPT, choáng 0.6s |
+| **S3** · 14→10s · 50 | **Bước Gãy:** dịch chuyển 3.5 đv, để lại một khối vỡ gây 40→120 +30% SMPT trong 1.5 đv sau 0.5s | **Kích Nổ:** chọn tối đa 2 ô, báo 0.5s rồi nổ 60→180 +50% SMPT. **Ô Nổ** được tính miễn phí thành ô thứ ba, đau thêm 50% và choáng 0.5s. Ô vừa nổ bị **Khóa** 2s: địch đứng trong bị câm lặng, tối đa 1s mỗi người |
+| **P** · 16s · 0 | **Tiếp Tế:** nhận ngay khối vũ khí kế tiếp | **Tiếp Tế:** khối kế tiếp rơi ngay xuống ô kề Euclid, không chờ 3s |
+
+**S4 — Thiên Lao Lập Thể** *(120/105/90s · 100 mana)*
+| Bước | Tác dụng |
+|---|---|
+| **1. Giam** | Chọn điểm trong 8 đv, báo **0.8s**, mở vùng **10 × 10 đv, 5 × 5 ô** trong 8s: 150/225/300 +50% SMPT. **Bốn vách khép lại: không ai ra được, kể cả Euclid.** Có 4 Ô Nổ, 3 Ô Cột, khối vũ khí rơi mỗi 2s |
+| **2. Sụp Đổ** *(bấm lại sau 3s, hoặc hết giờ)* | Báo 0.8s, cả vùng gấp về tâm: kéo địch vào giữa, nổ 300/450/600 +100% SMPT, **choáng 0.9s**. Đứng ở **bốn ô góc** lúc gấp thì chỉ chịu 50%, không bị kéo, không choáng |
+
+### Chuỗi mẫu
+| Chuỗi | Các bước |
+|---|---|
+| **Mở trận** | S1 ném trúng, vùng nở → bước vào → nhặt khối → ba đòn kiếm |
+| **Đặt lên bom** | *(trong vùng)* S2 tráo ô của địch với **Ô Nổ** → S3 kích nổ → S1 Tam Trảm |
+| **Kéo bom tới** | Địch đứng yên: S2 tráo Ô Nổ sang ô kề địch → S3 chọn ô của địch, Ô Nổ nổ cùng |
+| **Lật thế** | Địch áp sát ngoài vùng: S2 đổi chỗ, choáng → S1 gieo khối vào nó → bước vào |
+| **Đại chiến** | S4 giam → S3 → S2 dời địch khỏi ô góc về giữa → bấm lại S4 |
+
+### Luật chạy
+1. **Vùng** nằm theo trục sân, không xoay. Tâm là chỗ khối chạm địch, chạm tường hoặc hết tầm. Vùng tràn ra ngoài tường hay ngoài mép vẫn được, nhưng **ô có hơn nửa diện tích không có sàn là ô chết**: không chọn được bằng S1, S2, S3, không có khối rơi.
+2. **Ở trong** tính theo tâm người. Euclid ra vào không giới hạn. S1 không trúng ai vẫn nở vùng.
+3. **Thời gian vùng** tối đa 12s sau mọi lần cộng thêm. Vùng thường **không** nhốt ai. Euclid chết thì mọi vùng tan ngay, S4 cũng vậy.
+4. **Ô Nổ và Ô Cột** không bao giờ hiện dưới chân ai, không trùng nhau. Vị trí ngẫu nhiên nhưng **thấy ngay** khi vùng nở. Cột có 25% máu tối đa của Euclid, địch phá được.
+5. **Địch chạm khối vũ khí** thì khối vỡ, không ai được gì.
+6. **Hoán Đổi** không dùng được nếu chỗ đứng của một trong hai không có sàn. Đang giữa không trung thì không bị đổi. Không tính là đẩy.
+7. **Dời Ô:** người giữ nguyên vị trí tương đối trong ô. Trong 0.35s báo, ai ra khỏi ô thì thoát. Dời xa tối đa **2 ô** *(4 đv)*. Không dời được sang ô chết, nên **chiêu này không tự làm địch rớt vực**. Euclid và đồng đội dời được, không bị choáng. Địch bị dời chồng vào cột thì bị đặt sát cạnh cột.
+8. **Kích Nổ:** một người đứng giữa hai ô chỉ chịu ô có tâm người. Ô Nổ nổ xong thì thành ô thường. Địch ra khỏi Ô Khóa là hết câm lặng ngay.
+9. **Tam Trảm** ưu tiên ô có tướng, rồi ô gần nhất. Không có địch trong vùng: dịch chuyển tới ô chọn, hồi còn một nửa. Bị choáng giữa chừng thì dừng.
+10. **Vách của S4** chặn đi bộ, lướt, dịch chuyển của **người bên trong**, cả hai phe. Bị đẩy vào vách tính là đập tường. Người ngoài không vào được, nhưng **đạn và chiêu đường thẳng từ ngoài vẫn bay xuyên qua**. Mép vực nằm trong vùng thì vẫn là vực.
+11. **S4** thay vùng đang có. Choáng Euclid trong 0.8s báo đầu thì hủy, hoàn nửa hồi. Mọi chiêu mặt trong đều dùng được với lưới 5 × 5. Cả hai bước cộng lại không quá 65% máu tối đa.
+12. **Khống chế** từ Euclid lên một người: tối đa **2.5s trong mỗi 6s**, vượt thì đổi thành chậm 30%.
+13. Vào ra khỏi vùng: đang chém dở thì đòn đó vẫn tính là kiếm. Đếm đòn thứ ba giữ 3s sau khi ra ngoài.
+
+| Cấp | Nhánh 1 *(Kiếm Sĩ: đánh trong vùng)* | Nhánh 2 *(Kiến Trúc Sư: chơi với ô)* | Nhánh 3 *(Kho Vũ Khí: khối rơi)* |
+|---|---|---|---|
+| **3** | **Lưỡi Mỏng:** đòn thứ ba thêm 15% SMPT | **Thêm Bom:** vùng thường có 2 Ô Nổ | **Đúng Hẹn:** khối rơi mỗi 2.2s |
+| **6** | **Nhà Của Ta:** trong vùng, đòn kiếm hồi 12% sát thương gây ra | **Nền Lún:** ô vừa dời làm chậm 30% trong 1.5s | **Hộp Đôi:** mỗi khối dùng được 2 đòn, đòn sau 60% |
+| **9** | **Tứ Trảm:** Tam Trảm thêm 1 nhát, trúng cùng người thì 60% thay vì 50% | **Dời Từ Xa:** đứng ngoài vùng trong 6 đv vẫn dùng được Dời Ô và Kích Nổ *(giữ nút, bấm thường thì ra mặt ngoài)* | **Chọn Món:** bấm P lần hai trong 1s để bỏ qua khối đó, lấy khối sau |
+| **12** | **Khối Mang Theo:** vùng thường **đi theo Euclid**, nhưng chỉ dài 5s | **Khóa Cả Lưới:** Sụp Đổ không còn ô góc an toàn, chỉ giảm còn 75% sát thương ở góc | **Cùng Sụp Đổ:** đang trong Thiên Lao, giữ nút S4 1s: Euclid **trả 25% máu hiện có**, vùng gấp ngay không báo lại, sát thương Sụp Đổ +35%, bốn khối vũ khí bắn cùng lúc |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đánh ngoài vùng | Khối xoay trên lòng bàn tay | Đẩy tay, khối bay thẳng, không có vòng cung | Khối vỡ thành mặt phẳng rồi ráp lại |
+| Đánh trong vùng | Rút một cạnh sáng ra khỏi không khí làm kiếm | Chém ngang, dọc, rồi cả hàng ô | Vết cắt lệch: nửa hình của địch trượt đi 0.1s rồi khớp lại |
+| Nở vùng | Khối chạm đất, bung sáu mặt | Lưới sáng lan từng ô, có tiếng tách tách | Màu trong vùng lạnh hơn, đường kẻ sàn thẳng tắp |
+| S1 trong | Người gãy thành mảnh | Ba vệt chém ở ba ô gần như cùng lúc | Ráp lại ở ô cuối |
+| S2 ngoài | Xoay cổ tay nửa vòng | Hai bóng người đổi chỗ như lật thẻ | Khựng nhẹ, địch loạng choạng |
+| S2 trong | Hai ô sáng viền | Hai ô nhấc lên, tráo nhau như trò xếp hình | Sập xuống, bụi vuông bay |
+| S3 ngoài | Bước vào một khe nứt | Hiện ra ở khe khác | Khe cũ vỡ như gương |
+| S3 trong | Chỉ tay, ô đỏ dần | Cột sáng vuông bắn lên | Ô nứt, hiện ổ khóa 2s |
+| S4 giam | Khối to dần trên đầu, sân tối | Bốn vách dựng lên, trời thành trần lưới | Rung mạnh, tiếng ngoài nhỏ lại |
+| Sụp Đổ | Nắm bàn tay lại | Lưới gấp từng lớp vào tâm, hình ảnh méo | Lặng 0.15s rồi nổ trắng, khựng mạnh |
+
+### Ngoại hình
+**Ba điểm 🔑:** **khối lập phương xoay lơ lửng** trên vai phải · **cánh tay trái bị cắt rời thành từng khúc vuông**, các khúc lơ lửng khớp nhau · **mặt nạ phẳng nửa trắng nửa rỗng**.
+
+| | |
+|---|---|
+| Khung | Cao mảnh, 1,85 đv, vai 0,66, áo dài vạt cắt vuông góc như giấy gấp |
+| Màu | Chủ lam ngọc `#2fd6d0` · phụ xám đá đền `#4a4f5a` · nhấn trắng `#f1f5f7` · tím sâu bên trong các vết cắt `#3a2a66` |
+| Đầu | Mặt nạ đá của người gác đền xưa, một nửa bị cắt phẳng, bên trong là khoảng không có sao |
+| Vũ khí | Khối 0,45 đv, sáu mặt khắc hoa văn đền; Không Gian Kiếm dài 1,3 đv, chỉ là một cạnh sáng, nhìn ngang gần như không thấy |
+| Trong vùng | Thêm hai khối nhỏ xoay quanh, viền áo sáng |
+| Thấp máu | Các khúc tay trôi xa nhau, thân thể lệch từng mảng |
+
+**Khác với các tướng gần giống:** Aurelion đổi sáu vũ khí thật và kéo địch sang đấu trường riêng, màu vàng; Mirage đổi chỗ bằng ảo ảnh; Dr. Caelus trả người về chỗ cũ. Euclid **không rời sàn đấu, mà cắt sàn đấu ra ô**; khối vũ khí chỉ dùng một đòn.
+**Lai lịch gợi ý:** từng là người gác một ngôi đền giữ khối lập phương. Khối vỡ, đền biến mất, chỉ còn người gác và khoảng không bên trong. Vì vậy lúc đứng yên vẫn đứng nghiêm như canh cửa.
+**Điệu bộ:** chỉ nói và cử động bằng góc vuông, xoay khối bằng một ngón tay. Thắng thì gấp hình địch thành khối nhỏ, cất vào tay áo.
+**Thoại:** "Ngươi đang đứng sai ô." · S2: "Đổi." · S4: "Khép lại." · Sụp Đổ: "Không gian này... hết hạn."
+
+**🤖 Tự chơi**
+- **Không có vùng:** giữ 5–6 đv, S1 vào **địch hoặc chỗ địch sắp đứng**, ưu tiên chỗ vùng nằm trọn trên sàn. S2, S3 để dành tự vệ.
+- **Có vùng, địch trong hoặc cách rìa dưới 2 đv:** bước vào đánh kiếm. **Địch đã chạy ra xa:** không đuổi ra ngoài; đứng trong nhặt khối, dùng Ngắm hoặc Pháo bắn theo.
+- **Dời Ô** theo thứ tự: địch vào Ô Nổ khi S3 sẵn sàng → địch từ rìa vào ô giữa → tự tráo mình ra khi bị dồn góc.
+- **Kích Nổ** ngay sau khi địch bị choáng, trói, hoặc vừa bị dời. Địch đang tự do thì chọn ô đang đứng và ô nó sắp chạy qua.
+- **Khối vũ khí:** Khiên khi dưới 50% máu; Ngắm khi địch chạy; Súng, Pháo thì nhặt ngay. Không băng qua địch chỉ để nhặt.
+- **S4** khi: địch hết chiêu lướt hoặc sắp chạy với máu 40–70% · mình trên 35% máu, vì mình cũng bị nhốt. Bấm lại khi địch ở ngoài ô góc và đang choáng hoặc bị câm lặng; giữ tối đa tới hết 8s.
+- **Mua đồ:** giày Pháp Sư → Kiếm Phù Phép → Mũ Đại Pháp → Quyền Trượng Hư Không → Dao Nguyệt Thực; kích hoạt Đồng Hồ Cát.
+- **Cấm:** Hoán Đổi khi chỗ địch đứng gần mép vực hơn mình và địch còn chiêu đẩy; S4 một mình với hai đấu sĩ đầy máu.
+
+**🤝 Võ Đài** — Vai Mở và Sát thương. S4 nhốt **một** địch và để đồng đội tầm xa bắn xuyên vách từ ngoài. Đồng đội sắp chết trong vùng: Dời Ô tráo họ ra ô xa địch.
+**👁 Gặp Euclid** — **Đánh ở ngoài khối.** Vùng nở thì bước ra, Euclid ở ngoài vùng yếu hẳn. Buộc phải ở trong: tránh Ô Nổ, giẫm vỡ khối vũ khí, thấy hai ô sáng viền thì bước sang ô khác trong 0.35s. Bị giam bởi S4: **đứng ở ô góc**, giữ chiêu lướt cho lúc bị dời ra giữa; nhớ là Euclid cũng không chạy được.
+
+---
+
+## 7. Bài thử
 **Antony**
 1. S1 cấp 3 gọi 4 cây, trúng 4: S1 hồi ngay, lần sau 8 cây, tốn 80 mana. Trúng 6: lần sau 12 cây, tốn 120. Trúng 5: vào hồi chiêu, lần sau 4 cây.
 2. Gọi 4 cây, đánh thường trúng 1, ném hết 3 cây trúng 1: tổng 2, đủ một nửa, lần sau 4 cây.
@@ -316,3 +755,59 @@ Số giáo tăng gấp đôi thì sát thương tăng thêm một nấc đều n
 12. Ngoài giao tranh 4s, cấp 9, song giáp 250, Đức Tin 100: mỗi giây hồi 68, hết Đức Tin sau 10s. Bị trúng một đòn: dừng ngay.
 13. Võ Đài: đồng đội ở góc sân xa vẫn nhận Ban Phước khi S4 mở, nhưng không được miễn khống chế.
 14. Đấu 50 trận với từng tướng trong 6 tướng mẫu. Nếu hiệp trung bình dài quá 45s thì giảm khiên S2 và Hồi Phục trước.
+
+**Livor**
+1. 2800 máu tối đa, từ giây 3: mất 84 máu mỗi giây. Không đánh ai: dừng ở 280 máu, không chết.
+2. Gây 150 sau kháng phép lên địch còn 100 máu: hồi 100. Địch có hiệu ứng giảm 40% hồi máu lên Livor: hồi 60.
+3. 6 tầng, 300 SMPT, địch 3000 máu, 0 kháng phép: đốt 1.56% là 46.8 mỗi giây; giáp và kháng phép của địch giảm 18%.
+4. S2 cấp 5, địch 100 giáp và 50 kháng phép, Livor 60 giáp và 62 kháng phép: cướp 27 giáp *(địch hơn, ×1.5)* và 9 kháng phép. Hết 5s trả lại đúng.
+5. Địch có 300 giáp ảo, Livor không có, S2 cấp 5: cướp 85%, Livor được 255.
+6. Bật S1 rồi S2 sau 1s: S2 rộng 4.5 đv, gây nốt 4 nhịp acid còn lại lên người trúng.
+7. Trườn khi S1 bật: có vệt acid 2s. Bị đẩy khỏi mép lúc trườn: rơi và chết.
+8. Nhảy lùi khi sau lưng là vực: đáp ở chỗ có sàn, không rơi.
+9. Leviathan dùng S2 hai lần lên một địch: giữ cả hai lần cướp tới hết dạng, lần ba không cướp thêm.
+10. Đấu 50 trận với từng tướng trong 6 tướng mẫu. Thắng quá 55% hoặc hiệp dài quá 45s: tăng mất máu 3→3.5% trước, **không** đụng con số 100%. Dưới 45%: giảm còn 2.5%.
+
+**Yamada**
+1. Địch đánh trước: mang Dấu ngay. Người thứ hai đánh trong lúc đó: không có Dấu.
+2. Yamada 35% máu: +15% sát thương, +18% hút máu. 67.5% máu: +7.5% và +9%.
+3. S3 cấp 5, 250 SMVL, địch 0 giáp mang Dấu, Yamada đầy máu, đủ 3 nhát: 3 × 170 × 1.1 = 561, cộng thêm phần chuẩn của Đoạn Tội (60 +3% máu tối đa) × 1.1, rồi bị đẩy 1.5 đv.
+4. Địch đứng sẵn trong vùng, chỉ đi bộ và đánh thường: không bị chém nhát nào.
+5. Địch đứng cách 5 đv, S1 kéo 1.2 đv: vào vùng ở 3.8 đv, bị chém.
+6. Địch lướt 5 đv qua vùng: dừng 0.5 đv bên trong rìa.
+7. Choáng từ ngoài vùng: vùng tắt, S3 hồi còn 60%. Choáng từ trong vùng: kẻ đó bị chém rồi vùng mới tắt.
+8. S2 trúng sau nhát S3 1s: hồi S2 giảm nửa. Trúng sau 3.5s: không giảm.
+9. S4: địch dùng 6 chiêu trong 5s: bị chém 4 lần. Đứng im và ra khỏi vùng trước lúc khép: không bị nhát nào.
+10. S4 cấp 3 lên địch còn 20% máu: mọi nhát cộng lại không quá 65% máu tối đa.
+11. Solo, gây 15% máu tối đa trong thời gian Dấu: hồi 5% máu, chiêu giảm 20% hồi, chỉ một lần mỗi Dấu.
+12. AI: trong 20 hiệp, ít nhất 60% số lần S3 chém được từ 1 nhát; ít nhất một nửa số lần S2 dùng trong 3s sau nhát chém.
+
+**Pactum**
+1. 50 Vật Sở Hữu: +25 SMVL, +20% chí mạng, Vận May 20%. 200 Vật: +100 SMVL, chí mạng dừng ở +40%, Vận May 50%.
+2. 250 SMVL, địch 0 giáp: thường 250, chí mạng 437.5, Kép 656. Có Vô Cực Cung: Kép 750.
+3. Màu xu hiện trước khớp với kết quả đòn trong 1000 đòn thử.
+4. Chí mạng 115%, Vận May 30%: tính là 100% và 45%.
+5. Một hiệp kiếm quá 18 Vật: dừng ở 18, hạ gục vẫn cộng 5.
+6. Chết khi có 100 Vật: còn 92. Chết khi có 40: còn 36.
+7. Địch đang vay, đánh trúng 2 đòn thường và 2 chiêu: đủ (2 + 3.33 ≥ 5), không bị siết. Pactum vẫn +2 Vật.
+8. Địch cách 10 đv lúc hết 5s: chịu 50% sát thương siết nợ.
+9. Vận Rủi: địch dùng chiêu lướt: đứng yên, mana trả lại, chiêu hồi 3s. Dùng chiêu cuối: chiêu ra bình thường, Vận Rủi mất.
+10. Helsa bắn khi dính Vận Rủi: đòn không ra, có thoại kẹt súng.
+11. S4 với Vận May 45%: tỉ lệ thắng 90%, không hơn. Có 6 Vật: cược 6.
+12. Xu Vàng, cược 10 khi có 55, thua: còn 45, về Xu Bạc ngay.
+13. Đấu 50 trận Solo: tỉ lệ thắng hiệp 1–2 khoảng 40–45%, hiệp 4–5 khoảng 55–60%. Võ Đài: nếu quá 200 Vật mà không ai cản được thì giảm SMVL mỗi Vật còn 0.4.
+
+**Euclid**
+1. S1 ném xa hết tầm không trúng ai: vùng vẫn nở, 9 ô, 1 Ô Nổ, 1 Ô Cột, không ô nào dưới chân người.
+2. Đứng ngoài vùng: vùng 8s tan sau 4s. Vào trong: đếm lại bình thường.
+3. Tam Trảm cấp 5, 400 SMPT, một địch 0 kháng phép: 250 + 125 + 125 = 500, nhân 1.12 vì đang trong vùng = 560.
+4. Dời Ô: địch bước khỏi ô trong 0.35s thì không bị dời. Chọn ô không có sàn: không cho.
+5. Tráo địch vào Ô Nổ rồi Kích Nổ chọn ô khác: Ô Nổ nổ cùng, sát thương ×1.5, choáng 0.5s.
+6. Đứng trong Ô Khóa 2s: câm lặng đúng 1s. Bước ra: hết ngay.
+7. Khối rơi theo đúng thứ tự Khiên, Súng, Ngắm, Pháo, kể cả khi dùng P.
+8. Hoán Đổi với địch đang đứng trên sàn: đổi. Địch đang bay: không đổi.
+9. S4: địch Tốc Biến ra ngoài: bị vách chặn, đứng sát vách. Euclid cũng vậy. Đạn đồng đội từ ngoài bay vào trúng.
+10. Sụp Đổ, địch ở ô góc: 50% sát thương, không kéo, không choáng.
+11. S4 hai bước cộng lại lên một địch: không quá 65% máu tối đa.
+12. Chuỗi S2, S3, S4: tổng khống chế không quá 2.5s trong 6s.
+13. AI: ít nhất 60% thời gian có vùng thì Euclid đứng trong đó; ít nhất một phần ba số lần Kích Nổ có dùng Ô Nổ trúng người.
