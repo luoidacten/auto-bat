@@ -19,7 +19,7 @@
 | 🔥 **Pháp Sư Cấu Rỉa** | Bào máu từ xa bằng nhiều chiêu nhỏ, để lại vùng và vệt cháy | Bị áp sát nhanh, hồi máu nhiều | SMPT, tăng tốc chiêu |
 
 ### Khung chỉ số *(cấp 1, mức tăng mỗi cấp)*
-Tướng mới phải nằm trong khung này. 67 tướng hiện có giữ số riêng ở từng file đợt.
+Tướng mới phải nằm trong khung này. 68 tướng hiện có giữ số riêng ở từng file đợt.
 
 | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm |
 |---|---|---|---|---|---|---|---|
@@ -50,7 +50,7 @@ Tướng mới phải nằm trong khung này. 67 tướng hiện có giữ số 
 | 💚 SP Buff | Mỗi đòn, ít | 15–25% |
 
 **Luật:**
-1. Đòn Phép cộng **thêm** vào đánh thường. Phần SMVL gốc vẫn là vật lý *(trừ Alice, Lan, Yuki, và Aurelion khi cầm Cung, Thương, Dao Găm: cả đòn là phép)*, phần Đòn Phép giảm theo kháng phép.
+1. Đòn Phép cộng **thêm** vào đánh thường. Phần SMVL gốc vẫn là vật lý *(trừ Alice, Lan, Yuki, Antony, và Aurelion khi cầm Cung, Thương, Dao Găm: cả đòn là phép)*, phần Đòn Phép giảm theo kháng phép.
 2. Đòn Phép **không chí mạng**, trừ Dr. Vector và đòn đầu sau Nhào Lộn của Helsa.
 3. Một lần đánh thường chỉ kèm 1 Đòn Phép lên mỗi mục tiêu, dù bắn ra nhiều viên.
 4. Đòn Phép hưởng xuyên phép và hút máu phép. Nó **không** tính là chiêu, nên không kích các món ghi "chiêu trúng".
@@ -79,7 +79,7 @@ Tướng mới phải nằm trong khung này. 67 tướng hiện có giữ số 
 | **Bạch Diệp** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT |
 | **Dr. Caelus** | — | Địch đang choáng hoặc đứng trong Ma Trận (mỗi 3s): 30 +6/cấp +50% SMPT |
 | **Joker** | — | Đòn kế sau khi ném bài (mỗi 2s): 25 +5/cấp +40% SMPT |
-| **Antony** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT; địch có kim loại bám trên người ×1.3 |
+| **Antony** | Cả đòn là phép, thêm 15% SMPT | Đang có giáo S1: ném kèm một cây, 18→40 +10% SMPT |
 | **Mochi** | 5 +1/cấp +10% SMPT | — |
 | **Rannata** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT; địch đứng trên ray ×1.3 |
 | **Ignatius** | Hỏa Ấn: 1 tầng cháy | Đủ 6 tầng nổ Hỏa Bạo |
@@ -97,7 +97,7 @@ Tướng mới phải nằm trong khung này. 67 tướng hiện có giữ số 
 
 ---
 
-## 3. Xếp 67 tướng
+## 3. Xếp 68 tướng
 | Vai trò | Số | Tướng |
 |---|---|---|
 | 🏹 **Xạ Thủ VL** | 8 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh |
@@ -108,7 +108,7 @@ Tướng mới phải nằm trong khung này. 67 tướng hiện có giữ số 
 | 🗡 **Sát Thủ VL** | 6 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh |
 | 🌘 **Sát Thủ PT** | 4 | Alice, Mirage, Dahlia, Thanh Phong |
 | 💚 **SP Buff** | 7 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan, Mochi |
-| 🛡 **SP Tank** | 5 | Valerius, Gideon, Ariston, Ratok, Regina |
+| 🛡 **SP Tank** | 6 | Valerius, Gideon, Ariston, Ratok, Regina, Augustus |
 | 💥 **Pháp Sư Dồn Dame** | 5 | Bạch Diệp, Dr. Caelus, Joker, Rannata, Antony |
 | 🔥 **Pháp Sư Cấu Rỉa** | 5 | Ignatius, Roxie, Tesla, July, Aurum |
 
@@ -207,6 +207,8 @@ Ngoài 22 món thường, 8 món kích hoạt và 5 giày ở `THIET_KE_TONG.md`
 |---|---|---|---|
 | Nhẫn Bùng Nổ | 3000 | +90 SMPT | Trúng 3 chiêu hoặc Đòn Phép trong 3s: nổ 70 +10/cấp +20% SMPT (mỗi 12s) |
 | Cầu Tích Tụ | 2800 | +80 SMPT, +10 xuyên phép | 5s không dùng chiêu: chiêu kế +18% sát thương |
+| **Lõi Linh Hải** | 2900 | +55 SMPT, +600 mana | Mỗi chiêu trúng tướng: +8 mana tối đa tới hết trận, tối đa +400 |
+| **Giáp Suối Nguồn** | 2600 | +300 máu, +35 giáp, +500 mana | Tụt dưới 35% máu: tiêu 20% mana đang có, nhận khiên bằng đúng số đó cộng 5% máu tối đa, 3s (mỗi 25s) |
 
 ### 4.10. Pháp Sư Cấu Rỉa
 | Món | Vàng | Chỉ số | Nội tại |
@@ -309,7 +311,8 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 - **Hakari:** nhiều nhát nên tích Búa Nghiền Giáp rất nhanh; không cần quá một món tốc đánh.
 - **Lôi Minh:** ưu tiên tăng tốc chiêu để Thu Thương hồi nhanh: Móng Săn Mồi, Lưỡi Hái Tàn Cuộc.
 - **Lan:** Trâm Sao vô dụng vì không có mana. Sách Vạn Trang cho +1 lá bùa. Ưu tiên tăng tốc chiêu để bùa hồi nhanh.
-- **Antony:** ra chiêu liên tục nên Cầu Tích Tụ không kích được. Mũ Đại Pháp → Quyền Trượng Hư Không → Nhẫn Bùng Nổ → Sách Vạn Trang.
+- **Antony:** cần mana nhất, vì mana cộng thêm biến thành SMPT và số giáo. Lõi Linh Hải → Sách Vạn Trang → Mũ Đại Pháp → Quyền Trượng Hư Không. Trâm Sao chỉ hoàn mana theo số giáo gốc.
+- **Augustus:** mọi chiêu tính theo giáp cộng kháng phép, nên ưu tiên món có cả hai: Tường Thành trước.
 - **Minh:** đã có 50% chí mạng, nên chỉ mua tối đa **hai** món chí mạng (Vô Cực Cung, Tên Xuyên Tâm), rồi Súng Bão và Cung Diệt Khổng Lồ.
 - **Yuki:** Kính Nguyệt thay Cung Tinh Tú nếu đi Nhánh Mưa tên.
 - **Helsa:** đi Nhánh Bóng đêm thì đổi Kính Nguyệt lấy Dao Nguyệt Thực.

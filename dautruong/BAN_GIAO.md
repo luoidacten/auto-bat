@@ -2,18 +2,22 @@
 
 > Mỗi khi có thay đổi, cập nhật bảng này. **Chưa chắc AI kia đang có gì thì gửi theo cột "Gửi từ đầu".**
 
-## 0. Mới nhất: Aurelion và Antony
+## 0. Mới nhất: Aurelion, Antony, Augustus
 | Gửi | Nội dung |
 |---|---|
-| **`DOT_15.md`** | Aurelion, tướng mới: sáu vũ khí, Vương Quốc Hoàng Kim |
-| **`DOT_13.md`** | Antony với bộ chiêu mới (điều khiển kim loại). Cassia không đổi |
+| **`DOT_15.md`** | Aurelion: sáu vũ khí, Vương Quốc Hoàng Kim |
+| **`DOT_13.md`** | Antony: chuỗi giáo vàng gấp đôi. Cassia không đổi |
+| **`DOT_16.md`** | Augustus: Paladin chùy xích |
+| **`VAI_TRO_VA_TRANG_BI.md`** | Hai món mới cho mana: Lõi Linh Hải, Giáp Suối Nguồn (mục 4.9) |
 
 **Lời nhắn kèm:**
 ```
-Có 2 việc, làm đúng thứ tự.
-1. Aurelion là tướng mới, đọc DOT_15.md. Nếu trong code Antony đang dùng bộ sáu vũ khí thì chuyển nguyên bộ đó sang Aurelion, đổi tên và thêm Dấu Đại Tội vào ngoại hình. Chưa làm thì làm mới theo DOT_15.md.
-2. Antony dùng bộ chiêu hoàn toàn khác, đọc DOT_13.md mục 1. Bỏ hết chiêu, chỉ số và ngoại hình sáu vũ khí khỏi Antony.
-Với Antony: làm hệ thống khối kim loại trước (Lỏng, Rắn, Chảy về, Thủy Kim, Búng Tay), rồi S1, S2, S3, cuối cùng S4.
+Có 4 việc, làm đúng thứ tự.
+1. Aurelion, đọc DOT_15.md. Nếu trong code Antony đang dùng bộ sáu vũ khí thì chuyển nguyên bộ đó sang Aurelion, đổi tên và thêm Dấu Đại Tội vào ngoại hình. Chưa có thì làm mới theo DOT_15.md.
+2. Antony, đọc DOT_13.md mục 1. Xóa mọi chiêu, chỉ số, ngoại hình Antony đang có trong code rồi làm theo file này. Nếu code có Thủy Kim, Búng Tay, Dòng Ngân, Đóa Kim, Vạn Kim Triều Bái thì cũng xóa.
+   Làm trước: gọi giáo, đếm giáo trúng, nhân đôi, trừ mana. Sau đó S2 và P, rồi S3, cuối cùng S4.
+3. Thêm món Lõi Linh Hải, Giáp Suối Nguồn. Tướng dùng mana tự hồi 1% mana tối đa mỗi giây, riêng Antony 2%.
+4. Augustus, đọc DOT_16.md. Làm Đức Tin và Khiên Phép trước, rồi S1, S2, S3, S4.
 Xong mỗi tướng thì chạy bài thử ở cuối file và báo bài nào chưa đạt. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
 ```
 
@@ -85,7 +89,7 @@ Ba file này **đủ để làm 4 tướng**, với điều kiện AI kia đã l
 | 3 | `VAI_TRO_VA_TRANG_BI.md` | Vai trò, Đòn Phép, trang bị |
 | 4 | `DO_HOA.md`, `TAO_HINH_TUONG.md` | Phong cách và ngoại hình 60 tướng đợt 1–11 |
 | 5 | `6_TUONG_MAU.md` | 6 tướng làm trước |
-| 6 | `DOT_2.md` … `DOT_11.md`, `DOT_13.md` … `DOT_15.md` *(không còn `DOT_8.md`)* | Tướng các đợt sau, làm tới đâu gửi tới đó |
+| 6 | `DOT_2.md` … `DOT_11.md`, `DOT_13.md` … `DOT_16.md` *(không còn `DOT_8.md`)* | Tướng các đợt sau, làm tới đâu gửi tới đó |
 | 7 | Ba file đợt 12 ở mục 1 | 4 tướng từ truyện |
 | 8 | `AI_VO_DAI.md` | Khi bắt đầu làm Võ Đài 2v2 |
 

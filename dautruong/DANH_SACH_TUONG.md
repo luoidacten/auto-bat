@@ -1,4 +1,4 @@
-# DANH SÁCH ĐỦ 67 TƯỚNG
+# DANH SÁCH ĐỦ 68 TƯỚNG
 
 | File | Tướng |
 |---|---|
@@ -16,5 +16,6 @@
 | `DOT_13.md` | Antony *(từ truyện)*, Cassia |
 | `DOT_14.md` | Mira, Seren, Rinne, Aurelia, Kurena, Mochi *(thay `DOT_8.md`, file đó không còn)* |
 | `DOT_15.md` | Aurelion |
+| `DOT_16.md` | Augustus |
 
 Vai trò từng tướng: `VAI_TRO_VA_TRANG_BI.md` mục 3. Ngoại hình: `TAO_HINH_TUONG.md`. Tạo tướng mới: `HUONG_DAN_TAO_TUONG.md`.

@@ -7,173 +7,147 @@
 
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Antony** | Pháp Sư Dồn Dame | 1420 +160 | 53 +2.8 | 25 +3.6 | 30 +1.5 | 0.66 +1.8% | 3.4 | 5.2 | Thủy Kim 100 | `#c4d0de` |
+| **Antony** | Pháp Sư Dồn Dame | 1400 +160 | 53 +2.8 | 25 +3.6 | 30 +1.5 | 0.70 +1.8% | 3.4 | 5.5 | Mana 480 +55 | `#ffc53a` |
 | **Cassia** | Đấu Sĩ PT | 1550 +170 | 54 +2.9 | 28 +3.8 | 31 +1.8 | 0.68 +2.5% | 3.45 | 2.2 | Bể Máu | `#b3122e` |
 
 ---
 
-## 1. ANTONY — Kẻ Uốn Nắn Kim Loại
-*Kim loại trên đời đều nghe lời một người. Antony không vung tay, không chạy, không nhìn lại: chỉ búng một cái, thứ đang chảy hóa thành lưỡi gươm, thứ đang đứng sừng sững tan ra và chảy về dưới chân.*
+## 1. ANTONY — Hunter 2, Ngọn Giáo Hoàng Kim
+*Vàng lỏng chảy dưới chân, giáo vàng mọc lên theo ý muốn. Bốn cây trúng thì tám cây mọc, tám cây trúng thì mười sáu. Antony không hỏi có giết được không, chỉ hỏi cần bao nhiêu cây.*
 
-> **Cách chơi trong ba câu:** ba chiêu đều tung ra **kim loại Lỏng**, chưa đau lắm. Bấm **P (Búng Tay)** thì mọi khối **Lỏng hóa Rắn**, đó mới là đòn thật. Búng lần nữa thì khối **Rắn tan thành Lỏng chảy về** Antony, cắt qua mọi kẻ trên đường.
-
-### Thủy Kim — tài nguyên thay cho mana
-- Tối đa **100**, đầu hiệp đầy. Hiện bằng dải bạc lượn quanh người: càng nhiều càng dày.
-- Tự hồi **4 mỗi giây**. Dùng chiêu thì tiêu, vì chính số kim loại đó nằm ra sân.
-- **Thu về bằng Búng Tay: lấy lại 100%** số đã tiêu cho khối đó. **Để tự tan: chỉ lấy lại 50%.** Khối bị địch đập vỡ: mất hết.
+> **Cách chơi trong ba câu:** gọi giáo, ném trúng từ **một nửa** trở lên thì được gọi tiếp ngay với **số giáo gấp đôi số cây vừa trúng**, không có giới hạn. Mỗi cây tốn mana, nên **mana chính là sức mạnh**. Giáo đang đứng và vũng vàng trên sàn là nhiên liệu cho chiêu cuối.
 
 ### Nội tại
 | Nội tại | Tác dụng |
 |---|---|
-| **Kim Loại Biết Cúi Đầu** | Giáp của địch nghe lời Antony: mỗi lần kim loại **hóa Rắn trúng tướng**, gây thêm sát thương phép bằng **20% giáp của địch**, tối đa 60. Mặc càng nhiều sắt càng đau |
-| **Không Đáng Bận Tâm** | Mỗi **8s**, viên đạn bay đầu tiên của địch tới gần Antony **khựng lại, chảy ra và nhập vào dải bạc**: không gây sát thương, Antony nhận 10 Thủy Kim. Không chặn chiêu cuối và tia chiếu |
-| **Ung Dung** | **4s không trúng chiêu nào của địch** thì vào trạng thái Ung Dung: +6% tốc chạy, và lần Búng Tay kế có phần hóa Rắn **+20% sát thương**. Trúng một chiêu là mất. Đánh thường không làm mất: thứ đó không đáng để ý |
-| **Đòn Phép** | Đòn thường kế sau khi dùng chiêu (mỗi 2s): 25 +5/cấp +40% SMPT. Địch đang có kim loại bám trên người: ×1.3 |
+| **Linh Lực Cuồn Trào** | Tự hồi **2% mana tối đa mỗi giây** *(tướng khác: 1%)*. Mana nhận từ **mọi nguồn được nhân 1.5**: mana tối đa trên trang bị, mana hoàn lại, mana đồng đội cho |
+| **Đồng Phân Kiêu Ngạo** | Mỗi 100 **mana cộng thêm** *(phần trang bị cho, sau khi đã nhân 1.5)*: **+5 SMPT**. Đánh thường là **sát thương phép**: 100% SMVL +15% SMPT, vẫn chí mạng được |
+| **Kiêu Ngạo** *(bị động của S1)* | Mọi sát thương của Antony đau hơn lên kẻ thấp máu: tăng đều theo máu đã mất, **tối đa +25%** khi địch còn 30% máu. **Kẻ bị giáo S1 giết trả lại 60% mana** đã tốn cho cả chuỗi giáo đang chạy *(vật triệu hồi: 20 mana)* |
 
-### Chiêu phụ — Búng Tay
-| Ô | Hồi | Tác dụng |
-|---|---|---|
-| P | 4 | Mọi khối kim loại của Antony trên sân đổi trạng thái **cùng một lúc: Lỏng → Rắn, Rắn → Lỏng rồi chảy về**. Không tốn Thủy Kim. Vừa đi vừa búng được |
-
-Một cái búng làm được cả hai việc: khối cũ đang Rắn thì tan và chảy về, khối mới đang Lỏng thì cứng lại. Người chơi giỏi luôn để hai khối **lệch nhịp** để mỗi lần búng đều có một đòn cứng và một đòn chảy.
-
-**Vòng đời của một khối:** Lỏng *(tối đa 5s)* → búng → Rắn *(tối đa 4s)* → búng → chảy về, hết. Không quay lại Rắn lần hai.
-
-### Ba chiêu, mỗi chiêu ba nhịp
-| Ô | Hồi | Thủy Kim | Lượt |
+### Ba chiêu, chiêu phụ và chiêu cuối
+| Ô | Tên | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| **S1 Dòng Ngân** | 6→4.5s mỗi lượt | 20 | 2 |
-| **S2 Đóa Kim** | 11→8s | 30 | 1 |
-| **S3 Gót Bạc** | 13→10s | 25 | 1 |
+| **S1** | **Ngọn Giáo Hoàng Kim** | 7→5s · **10 mỗi cây** | Gọi **3/3/4/4/5** cây giáo từ mặt đất lên quanh mình, đứng chờ 6s. **Đánh thường:** ném một cây, tầm 6.5 đv. **Bấm lại:** chọn hướng, ném **toàn bộ** giáo còn lại, bay 8 đv. Mỗi cây: 18→40 +10% SMPT |
+| **S2** | **Trồi Lên** | 14→11s · 70 | Phủ vàng lỏng lên vùng bán kính 2.2 đv trong tầm 7 đv, chậm 25%. **Sau 1s**, hàng ngàn ngọn giáo vàng trồi lên: 80→210 +75% SMPT. Để lại **vũng vàng 2s**: chậm 30%, 15→30 +6% SMPT mỗi giây. **Mỗi cây giáo S1 trúng tướng giảm hồi S2 0.25/0.4/0.6/0.8/1s** |
+| **S3** | **Bộ Ảnh Pháp** | 14→10s · 40 | Lướt lùi 3.5 đv, để lại bóng vàng ở chỗ cũ. Nhận khiên 60→180 +40% SMPT trong 2.5s. **Cứ 10 cây giáo S1 trúng tướng thì S3 hồi ngay** |
+| **P** | **Ràng Buộc** | 10s · 30 | Mọi vùng vàng lỏng trên sàn **hóa cứng 0.9s**, **trói chân** kẻ đang đứng trong đó. Các vùng đó được kéo dài thành còn **3s** |
+| **S4** | **Ngọn Giáo Bình Minh — TUYỆT DIỆT** | 110/95/80s · 120 | Lướt lùi 3 đv rồi tụ lực 1–2.5s: **miễn khống chế, miễn đẩy, giảm 50% sát thương nhận**. Hút hết giáo và vũng vàng trên sân vào một ngọn giáo, rồi ném xuyên 14 đv: 320/470/620 +90% SMPT |
 
-**S1 — Dòng Ngân.** Phẩy hai ngón tay, một dòng bạc chảy sát mặt đất.
-| Nhịp | Tác dụng |
+### S1 — Chuỗi giáo không giới hạn
+**x là số giáo gọi lên.** Chốt sổ khi cây cuối cùng đã trúng, trượt hoặc hết giờ:
+| Kết quả | Chuyện gì xảy ra |
 |---|---|
-| 💧 **Lỏng** | Chảy 7 đv, rộng 0.8 đv, tự uốn nhẹ theo địch *(bẻ tối đa 35°)*, xuyên qua người: 25→70 +25% SMPT. Để lại **vệt bạc** dọc đường đi. Địch trúng thì bị **Bám Kim** 4s: chậm 15% |
-| 🗡 **Rắn** | Vệt bạc dựng thành hàng gai, kim loại bám trên người địch cũng đóng cứng: 40→105 +40% SMPT, **trói 0.5s** |
-| ↩ **Chảy về** | Gai tan, chảy về Antony trong 0.6s: 15→35 +15% SMPT lên kẻ trên đường, chậm 30% 1s |
+| Trúng **từ một nửa** số giáo trở lên | S1 **hồi ngay**. Lần gọi kế: **x = số cây vừa trúng × 2**, không có trần, không thấp hơn số gốc |
+| Trúng dưới một nửa | S1 vào hồi chiêu. Lần gọi kế về số gốc |
 
-**S2 — Đóa Kim.** Buông một giọt kim loại lớn xuống chỗ chọn.
-| Nhịp | Tác dụng |
-|---|---|
-| 💧 **Lỏng** | Rơi trong 6 đv sau 0.5s, loang thành vũng bán kính 1.8 đv: 15→40 +15% SMPT, đứng trong vũng chậm 25% |
-| 🌸 **Rắn** | Cánh hoa kim loại khép từ ngoài vào giữa trong 0.25s: 60→170 +65% SMPT, kẻ ở trong 1 đv giữa vũng **choáng 0.7s**. Đóa hoa cứng đứng lại, bán kính 0.9 đv: **là một bức tường**, chặn đường và chặn đạn |
-| ↩ **Chảy về** | Hoa sụp xuống thành sóng: 10→30 +10% SMPT, **kéo địch quanh hoa 1 đv** về phía Antony |
+*Ví dụ:* gọi 4, trúng 4 → gọi 8, trúng 6 → gọi 12, trúng 5 → đứt chuỗi, lần sau về 4.
 
-**S3 — Gót Bạc.** Không chạy. Mặt đất tự chảy đưa Antony đi.
-| Nhịp | Tác dụng |
-|---|---|
-| 💧 **Lỏng** | Đứng trên dải bạc trượt 4 đv trong 0.5s, không bị làm chậm. Dải bạc nằm lại sau lưng. Qua được khoảng vực nếu chỗ đáp có sàn. Antony đi trên bạc Lỏng của mình: +20% tốc chạy |
-| 🪞 **Rắn** | Dải bạc vút lên thành **tấm rèm kim loại** dài 4 đv, cao quá đầu: chặn đường, chặn đạn. Kẻ đang đứng trên dải: 40→110 +35% SMPT, **đẩy 1.5 đv** sang phía nó đang đứng |
-| ↩ **Chảy về** | Rèm buông xuống, quấn quanh người thành **khiên**: 40→140 +35% SMPT +3% máu tối đa, 3s |
+**Mana:** 10 mỗi cây. 4 cây tốn 40, 8 cây 80, 16 cây 160, 32 cây 320, 64 cây 640. **Không đủ mana thì gọi được bao nhiêu cây hay bấy nhiêu**, và số đó thành x. Dưới số gốc thì không gọi được.
 
-### S4 — Vạn Kim Triều Bái
-| Hồi · Thủy Kim | Tác dụng |
-|---|---|
-| 100/85/70 · 0 | Ngửa một bàn tay lên trong 0.6s. **Biển bạc** loang từ chân Antony ra bán kính 6 đv trong 1s, đi theo Antony, kéo dài tối đa **4s**. Bấm S4 lần nữa để **đóng cứng cả biển** |
+**Sát thương khi nhiều cây trúng cùng một người trong một lượt gọi:**
+| Cây thứ | 1–4 | 5–8 | 9–16 | 17–32 | 33–64 | Từ đó trở đi |
+|---|---|---|---|---|---|---|
+| Mỗi cây gây | 100% | 50% | 25% | 12% | 6% | Mỗi lần gấp đôi số cây lại giảm một nửa |
 
-**Khi biển còn Lỏng:**
-- Áo giáp và vũ khí của địch trong biển mềm ra: **giáp và kháng phép −20%**, đánh thường của chúng **−30% sát thương**, chậm 25%.
-- Antony nhận **ít hơn 25%** sát thương. S1, S2, S3 không tốn Thủy Kim. P hồi chỉ còn **1.5s**.
+Số giáo tăng gấp đôi thì sát thương tăng thêm một nấc đều nhau. Giáo nhiều vô hạn vẫn được, mà không có lượt nào bốc hơi địch từ đầy máu. **Mọi cây vẫn được đếm đủ** để tính x, hồi S2, S3 và nạp S4.
 
-**Khi bấm lần hai:** chọn một điểm trong biển, vòng báo hiện **0.8s**, rồi cả biển hóa Rắn trong một nhịp.
-| Phần | Tác dụng |
-|---|---|
-| **Mặt biển cứng lại** | Mọi địch còn trong biển: 180/270/360 +58% SMPT |
-| **Đỉnh Kim** | Tháp kim loại mọc lên ở điểm đã chọn, bán kính 1.6 đv: **thêm** 270/405/540 +87% SMPT, **choáng 1.2s** |
+### S4 — nạp bằng gì
+| Hút vào | Sát thương | Kích cỡ |
+|---|---|---|
+| Mỗi cây giáo S1 **đang đứng** *(gọi rồi chưa ném)* | +5% | +4% |
+| Mỗi cây giáo S1 **ném trượt**, còn cắm trên sàn 3s | +5% | +4% |
+| Mỗi vùng vàng lỏng | +15% | +12% |
 
-- **Đỉnh Kim trúng tướng:** biển rút về, Antony đầy 100 Thủy Kim, vào Ung Dung ngay, S1 đầy lượt.
-- **Đỉnh Kim trượt:** mất mặt. Ung Dung không trở lại trong 8s, và không lấy lại được Thủy Kim.
+- Ngọn giáo gốc rộng 1.4 đv. Tối đa **+100% sát thương**, tức 640/940/1240 +180% SMPT, và **rộng 3.5 đv**.
+- Xuyên mọi tướng, tường, cột và vật triệu hồi. Phá luôn công trình của địch trên đường bay.
+- **Cái giá:** ném xong Antony đứng yên 0.8s, không còn miễn nhiễm. Giáo đã hút là mất, chuỗi S1 về số gốc.
 
 ### Chuỗi mẫu
 | Chuỗi | Các bước |
 |---|---|
-| **Vào trận** | S1 trúng *(Bám Kim)* → đòn thường → P: gai trói → S2 thả lên người đang bị trói → chờ P → P: hoa khép, gai cũ chảy về |
-| **Lệch nhịp** | S1 → P *(gai)* → S1 lượt hai và S2 → P: gai cũ chảy về, dòng mới và hoa cùng đóng cứng |
-| **Thoát thân** | S3 lướt đi → P: rèm chặn kẻ đuổi → P: rèm thành khiên |
-| **Đẩy xuống vực** | S3 lướt **sát qua** địch đang đứng gần mép, dải bạc nằm dưới chân nó → P: rèm hất nó 1.5 đv |
-| **Kết thúc** | S4 → S1 → P *(trói)* → bấm S4 lần hai, đặt Đỉnh Kim ngay kẻ bị trói |
+| **Mở chuỗi** | S2 lên người địch → P trong lúc còn cảnh báo: địch bị trói, chắc chắn ăn giáo trồi lên → S1, ném hết khi địch còn bị trói → S1 gấp đôi |
+| **Giữ chuỗi** | S1 → ném hết ở cự ly 3–4 đv → S1 → … Mỗi lượt lại rút ngắn S2 và S3 |
+| **Bắn dè** | S1 → đánh thường từng cây khi địch còn chiêu lướt, đủ một nửa rồi mới ném hết |
+| **Bị áp sát** | S3 lùi → S2 xuống chỗ địch đuổi tới → P trói |
+| **Tuyệt Diệt** | S2 → S1 gọi thật nhiều, **không ném** → P trói → S4 hút tất cả, ném thẳng |
 
 ### Luật chạy
-1. **Một khối chỉ đổi trạng thái một lần cho mỗi cái búng.** Tính trạng thái của mọi khối ngay lúc bấm, rồi đổi tất cả cùng lúc.
-2. Dòng S1 đang chảy, giọt S2 đang rơi, dải S3 đang trượt mà bị búng: khối đó **ghi nhớ** và hóa Rắn ngay khi chảy xong, chạm đất hoặc trượt xong. S1, S2, S3 không cắt được bằng búng.
-3. P không có khối nào để đổi: không cho bấm, không mất hồi. P bị câm lặng và choáng chặn, bị trói thì vẫn búng được.
-4. **Bám Kim** thuộc về dòng S1 đã tạo ra nó. Địch đứng trên vệt bạc và cũng đang bị bám của cùng một dòng: chỉ chịu một lần sát thương Rắn. Hai dòng S1 khác nhau thì chịu cả hai.
-5. **Trói của S1** lên một địch: tối đa 1 lần mỗi 3s. Trong thời gian đó dòng thứ hai chỉ gây sát thương.
-6. **Hết giờ:** khối Lỏng quá 5s hoặc khối Rắn quá 4s thì tự tan, trả 50% Thủy Kim, không gây gì.
-7. **Chảy về:** đi đường thẳng từ khối tới chỗ Antony **đang đứng**, cập nhật theo bước đi. Mỗi khối trúng mỗi địch một lần. Đi xuyên qua cột và khối khác. Thủy Kim, khiên của S3 nhận khi dòng **chạm tới Antony**.
-8. **Khối Rắn của S2 và S3 có độ bền:** chịu **3 đòn thường** hoặc **1 chiêu** của địch thì vỡ, không trả Thủy Kim. Gai S1 không chặn đường và không đập được.
-9. Khối Rắn không mọc đè lên người: kẻ đứng đúng chỗ hoa S2 bị dạt ra mép hoa, không tính là đẩy. Antony và đồng đội đi xuyên qua khối Rắn, đạn của phe mình cũng xuyên qua. Địch bị đẩy vào khối Rắn thì tính là **đập tường**.
-10. Dòng S1 và dải S3 dừng ở tường. S1 dừng ở mép vực. Dải S3 trượt qua vực thì chỉ phần nằm trên sàn được giữ lại. Chỗ đáp không có sàn: lướt dừng ở mép.
-11. **Rèm S3 đẩy** địch vuông góc với dải, về phía tâm người nó đang lệch; đúng chính giữa thì về phía xa Antony. Đẩy xuống vực được.
-12. **Không Đáng Bận Tâm:** chỉ xét đạn **sẽ trúng Antony** khi còn cách 1.5 đv. Đạn chùm thì chặn một viên. Nếu đang có khối Rắn đỡ thay thì không tốn lượt chặn.
-13. **Ung Dung** tính cả chiêu đánh vào khiên. Chiêu bị chặn, bị né thì không làm mất. Mất rồi đếm lại 4s từ đầu. Thưởng 20% áp cho toàn bộ khối hóa Rắn trong một cái búng; biển của S4 không hưởng.
-14. **Biển bạc:**
-    - Bị choáng trong 0.6s ngửa tay: hủy, hoàn nửa hồi. Biển đã loang rồi thì khống chế không làm mất biển.
-    - Chưa bấm lần hai mà hết 4s: tự đóng cứng, Đỉnh Kim mọc ở địch gần nhất trong biển, vẫn báo 0.8s.
-    - Trong 0.8s báo, biển **đứng yên**, không đi theo Antony nữa. Mép biển cứng dần từ ngoài vào để địch thấy. Kẻ ra khỏi biển trước khi hết 0.8s thì không trúng gì.
-    - Các khối S1–S3 trong biển vẫn là khối riêng, vẫn cần P để đổi trạng thái.
-    - Kẻ đang bay hoặc không thể chọn làm mục tiêu lúc biển đóng: không trúng.
-    - Khối đặt miễn phí trong biển khi thu về không trả Thủy Kim.
-    - Antony chết: biển và mọi khối tan ngay.
-15. **Trần khống chế:** trói và choáng từ Antony lên một địch cộng lại tối đa **2.5s trong mỗi 6s**. Vượt thì đổi thành chậm 30%.
-16. **Trang bị:** mana từ trang bị đổi sang Thủy Kim, mỗi 300 mana thành +10 tối đa. Hóa Rắn và Chảy về tính là sát thương của **chính chiêu đó**, không tính là dùng chiêu mới. Búng Tay không tính là dùng chiêu.
+1. **Một lượt gọi** là từ lúc bấm S1 tới khi cây cuối cùng xong việc. Cây ném bằng đánh thường và cây ném đồng loạt tính chung một lượt.
+2. "Một nửa" làm tròn lên: 3 cây cần 2, 5 cây cần 3. Chỉ trúng **tướng** mới đếm. Vật triệu hồi, ảo ảnh chặn giáo nhưng không đếm. Trúng khiên hoặc bị giảm sát thương vẫn đếm; bị chặn hẳn hoặc né thì không.
+3. Mỗi cây dừng ở tướng đầu tiên trúng. Võ Đài: trúng ai cũng đếm, và bậc giảm sát thương tính riêng từng người.
+4. **Ném đồng loạt:** mỗi đợt tối đa 8 cây bay song song thành hàng rộng 1.6 đv, các đợt cách nhau 0.06s. Từ 33 cây trở lên thì gộp đợt sao cho cả lượt ném không quá 0.5s. Hướng chốt lúc bấm. Bay 16 đv/giây, dừng ở tường, bay qua được vực.
+5. **Đánh thường ném giáo:** gây đủ sát thương đánh thường **cộng** sát thương cây giáo. Hết giáo thì đánh thường bằng tia vàng, tầm 5.5.
+6. Còn giáo mà hết 6s: giáo rơi xuống, tính là trượt. Đang bị choáng thì đồng hồ 6s dừng lại. Cây ném trượt nằm trên sàn 3s, không chặn đường, chỉ để S4 hút.
+7. **Chuỗi nhớ 8s.** Quá 8s không gọi giáo thì x về số gốc. Hồi ngay của S1 không tính lại trang bị theo kiểu "dùng chiêu mới"; mỗi lượt gọi tính là một lần dùng chiêu.
+8. **Trâm Sao** *(hoàn 60% mana khi chiêu trúng)*: với S1 chỉ tính trên **số cây gốc**, rồi nhân 1.5. Không có luật này thì chuỗi giáo gần như miễn phí.
+9. **Giảm hồi S2:** đếm mọi cây S1 trúng tướng. Hai lần dùng S2 vẫn phải cách nhau ít nhất **3s**. Giáo trồi lên của S2 không phải giáo S1, không đếm vào đâu cả.
+10. **Bộ đếm 10 cây của S3:** đếm dồn qua nhiều lượt, dư thì giữ lại. S3 đang sẵn sàng thì bộ đếm dừng ở 10 và dùng ngay khi S3 vừa vào hồi. Lướt lùi là lùi **ra xa địch gần nhất**; tự điều khiển thì theo hướng chọn. Dừng ở mép vực và tường.
+11. **Ràng Buộc:**
+    - Dùng được cả lúc S2 đang trong 1s cảnh báo lẫn lúc đã thành vũng. Không có vùng vàng nào thì không bấm được.
+    - Mỗi lần bấm trói mỗi địch một lần, dù đứng trong nhiều vùng. Kẻ đi vào sau khi vùng đã cứng thì không bị trói.
+    - Bấm lúc cảnh báo: giáo vẫn trồi lên đúng giờ, vũng sau đó kéo dài 3s.
+    - Vùng cứng rồi mềm lại sau 0.9s. Mỗi vùng chỉ cứng được một lần.
+12. **S4:**
+    - Tụ tối thiểu 1s, tối đa 2.5s, bấm lại để ném. Hút xong mọi thứ trong 1s đầu. Tới 2.5s thì tự ném.
+    - Trong lúc tụ xoay hướng được; **0.4s cuối hướng khóa lại**, đường bay hiện trên sàn cho cả hai bên thấy.
+    - Mọi địch trên đường trúng một lần. Một lần ném không lấy quá 65% máu tối đa của một tướng, đã tính cả Kiêu Ngạo.
+    - S4 không phải S1: không tạo chuỗi, không giảm hồi S2, S3.
+    - Vùng S2 đang trong 1s cảnh báo cũng bị hút, và lúc đó giáo của nó không trồi lên.
+13. **Mana cộng thêm** chỉ tính mana tối đa từ trang bị và hiệu ứng, không tính mana gốc theo cấp. SMPT tính lại khi mana tối đa đổi, không phụ thuộc mana hiện có.
+14. **Trả 60% mana khi giết:** tính trên tổng mana S1 đã tốn từ đầu chuỗi tới lúc đó, rồi nhân 1.5. Không vượt mana tối đa.
 
-| Cấp | Nhánh 1 *(Dòng Chảy: đánh lâu, xoay vòng)* | Nhánh 2 *(Đông Cứng: nổ một nhịp)* | Nhánh 3 *(Khinh Mạn: đứng yên mà thắng)* |
+| Cấp | Nhánh 1 *(Vô Tận: kéo dài chuỗi giáo)* | Nhánh 2 *(Vàng Lỏng: giữ sân)* | Nhánh 3 *(Bình Minh: kiêu ngạo, một đòn)* |
 |---|---|---|---|
-| **3** | **Nước Vòng:** S1 dài 8.5 đv, tự uốn tối đa 60° | **Đúng Nhịp:** búng trong 1s sau khi khối vừa chạm đất hoặc vừa trúng: khối đó +12% sát thương Rắn | **Chẳng Buồn Né:** chặn đạn hồi 8→6s |
-| **6** | **Triều Rút:** mỗi lần búng có khối chảy về tới nơi: hồi 25 +4/cấp +10% SMPT máu | **Hoa Gai:** Đóa Kim lúc hóa Rắn bắn 6 gai dài 1.5 đv quanh hoa: 25 +5/cấp +20% SMPT, mỗi địch trúng một gai | **Nhìn Xuống:** Ung Dung trở lại sau 2.5s |
-| **9** | **Dòng Không Dứt:** S1 tích được 3 lượt | **Đông Sâu:** choáng của S2 thành 0.9s; địch choáng nhận thêm 8% sát thương từ Antony trong 2s | **Gương Bạc:** rèm S3 dội đạn về chỗ bắn với 60% sát thương |
-| **12** | **Triều Lên Triều Xuống:** dòng chảy về trúng tướng thì **bám lại**, lần búng sau đóng cứng: 50% sát thương Rắn của S1, trói 0.3s | **Kiệt Tác:** một cái búng làm hai khối khác chiêu cùng hóa Rắn trúng một địch: nổ thêm 60 +8/cấp +40% SMPT | **Ta Đứng Đây:** trong biển bạc Antony miễn khống chế, giảm sát thương nhận 25%→40%, nhưng không dùng được S3 |
+| **3** | **Sẵn Trong Đất:** số giáo gốc +1 | **Loang Rộng:** S2 bán kính 2.2→2.7 đv | **Vượt Trội:** mỗi 100 mana cộng thêm cho 7 SMPT thay vì 5 |
+| **6** | **Của Rẻ:** từ lượt thứ hai của chuỗi, mỗi cây tốn 8 mana | **Vàng Nung:** vũng vàng gây thêm 50% sát thương, giảm 30% hồi máu của kẻ đứng trong | **Bóng Vàng:** S3 để lại một vũng vàng nhỏ 1.5 đv tại chỗ cũ, 2s |
+| **9** | **Bấy Nhiêu Là Đủ:** chỉ cần trúng 40% số giáo | **Hai Tầng Xiềng:** Ràng Buộc tích được 2 lượt | **Nhìn Xuống:** thưởng lên kẻ thấp máu tối đa 25%→35% |
+| **12** | **Thiên Giáo:** một địch trúng 8 cây trong một lượt: giảm 20% kháng phép 3s | **Biển Vàng:** S2 phủ thêm một vùng thứ hai cách 2.5 đv theo hướng chọn, 60% sát thương | **Bình Minh Thứ Hai:** S4 hút từ 12 cây giáo trở lên: hoàn 40% hồi chiêu và nhận khiên 15% máu tối đa 3s |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
-| Đánh thường | Một ngón tay gẩy nhẹ, tay kia để sau lưng | Sợi bạc mảnh vút ra rồi tự cuộn về | Vạch sáng mảnh, giọt bạc văng |
-| S1 Lỏng | Hai ngón phẩy ngang như gạt bụi | Dòng bạc lượn chữ S sát đất, phản chiếu màu trời | Giọt bạc dính lên vai, tay địch |
-| S1 Rắn | — | Gai mọc nối nhau từ gần ra xa trong 0.15s, mặt cắt như pha lê | Khựng vừa, "keng" thanh, trong |
-| S2 Lỏng | Lật úp bàn tay, một giọt rơi khỏi đầu ngón | Giọt nở thành vũng gương, gợn ba vòng tròn | — |
-| S2 Rắn | — | Tám cánh khép từ ngoài vào, sáng lạnh ở mép | Khựng mạnh, im tiếng 0.1s rồi mới vang |
-| S3 | Không nhún, chỉ nghiêng người | Trượt thẳng lưng, tà áo bay sau, bóng in trên dải bạc | Rèm vút lên như lụa bị kéo, đứng sững |
-| Chảy về | Ngửa lòng bàn tay | Kim loại mềm ra từ ngọn xuống gốc, chảy về nhập vào dải quanh người | Vệt nước bạc cắt ngang chân địch |
-| **P Búng Tay** | Giơ tay ngang vai, 0.05s | Vòng sóng mảnh tỏa cả sân, mọi khối đổi cùng một nhịp | Tiếng búng rõ, mọi âm khác nhỏ đi 0.15s |
-| S4 mở | Ngửa một bàn tay, mắt nhìn đối thủ | Biển bạc loang, soi ngược cả sân đấu; giáp địch nhỏ giọt | — |
-| S4 đóng | Tay khép lại thành nắm, chậm rãi | Mép biển trắng dần vào trong; Đỉnh Kim mọc như ngọn tháp nhiều mặt | Khựng mạnh nhất, sân đứng hình 0.2s, rồi biển vỡ thành bụi bạc |
+| Đánh thường | Hai ngón tay gẩy nhẹ, tay kia để sau lưng | Không giáo: tia vàng mảnh. Có giáo: cây gần nhất tự xoay mũi rồi lao đi | Vạch sáng thẳng, giọt vàng văng |
+| S1 gọi | Lật ngửa bàn tay | Mặt đất gợn như nước, giáo vàng trồi lên thành vòng quanh người, mũi hướng trời | — |
+| S1 ném hết | Tay phẩy ngang một đường | Mọi mũi giáo quay đồng loạt trong 0.1s rồi bay thành hàng, vệt vàng song song | Tiếng "keng" nối nhau, cao dần theo số cây |
+| Chuỗi tăng | — | 8 cây một vòng, 16 cây hai vòng, 32 cây kín nền sau lưng. Từ 64 cây: cả một bức tường giáo | Số cây trúng hiện to cạnh địch |
+| S2 | Úp bàn tay xuống | Vàng loang thành gương, gợn sóng 1s, rồi giáo đâm lên kín vùng như sóng thần | Khựng vừa, địch bị nâng nhẹ khỏi sàn |
+| P | Khép các ngón tay | Vàng đổi từ bóng sang phẳng, có cạnh, bò lên cổ chân địch | Tiếng kim loại siết |
+| S3 | Không nhún, nghiêng người | Trượt lùi thẳng lưng; bóng vàng đứng lại chỗ cũ, chảy tan sau 0.5s | Khiên là lớp vàng mỏng ôm người |
+| S4 tụ | Lùi, giơ một tay lên trời | Giáo và vàng lỏng khắp sân bay về, xoắn thành một ngọn giáo lớn dần; trời tối đi, chân trời hửng vàng | — |
+| S4 ném | Mắt mở hẳn, một ngón tay chỉ thẳng | Ngọn giáo lao đi, sau lưng là vầng mặt trời mọc | Trắng màn hình 0.1s, khựng mạnh nhất, sàn nứt vàng dọc đường bay |
 
-**Mọi động tác đều ngắn, tròn và không thừa.** Không gồng, không hét, không vung cả cánh tay. Đòn càng mạnh thì tay càng ít cử động.
+**Động tác ngắn, tròn, không thừa.** Đòn càng lớn tay càng ít cử động. Chỉ S4 mới được phép giơ cả cánh tay.
 
 ### Ngoại hình
-**Ba điểm 🔑:** **dải thủy ngân** lượn quanh người như khăn lụa không trọng lượng · áo đuôi tôm đen, dáng rất mảnh và thẳng · **găng bạc** ở một bàn tay, dài tới khuỷu.
+**Ba điểm 🔑:** **dải vàng lỏng** lượn quanh người như khăn lụa · áo đuôi tôm đen, dáng rất mảnh và thẳng · **vòng giáo vàng** dựng quanh người khi S1 đang chờ.
 
 | | |
 |---|---|
 | Khung | Cao 1,9 đv, vai 0,58, eo thon, chân dài; cằm hơi hất |
-| Màu | Chủ bạc thủy ngân `#c4d0de` · phụ đen xanh `#171b28` · nhấn xanh thép `#5f7fa6` · tóc đen ánh lam `#20263a` |
-| Mặt, tóc | Tóc dài ngang vai buộc thấp, một lọn rủ bên má; mắt xám nhạt, mí hạ nửa chừng |
-| Dựng khối | Áo khoác đuôi tôm hai tà 〰, cổ dựng, cúc bạc; quần thẳng, giày gót nhọn |
-| Dải thủy ngân | Ống mềm bóng như gương, dài 3 đv lúc đầy, mỏng và ngắn dần theo Thủy Kim. Đầu dải luôn nhỏ ngược lên trên |
-| Dưới chân | Vũng gương nhỏ bán kính 0,4; gót giày không chạm đất, cách 0,05 đv |
-| Lỏng và Rắn | Lỏng: tròn, bóng, phản chiếu, viền xanh nhạt. Rắn: phẳng, nhiều cạnh, mờ hơn, **viền trắng sáng**. Phải phân biệt được trong một cái liếc |
-| Ung Dung | Dải bạc trôi chậm và rộng, mép có ánh sáng. Mất Ung Dung: dải co sát người, một lọn tóc rơi, chân mày nhíu |
-| Thấp máu | Dáng vẫn thẳng, nhưng tay sau lưng nắm chặt |
+| Màu | Chủ vàng nóng chảy `#ffc53a` · phụ đen `#17151c` · nhấn cam than hồng `#e8772e` · tóc đen `#231f2b`, ngọn tóc ánh vàng |
+| Mặt, tóc | Tóc dài ngang vai buộc thấp, một lọn rủ bên má; mắt vàng, mí hạ nửa chừng |
+| Dựng khối | Áo khoác đuôi tôm hai tà 〰, cổ dựng, cúc vàng; một găng vàng dài tới khuỷu ở tay ra chiêu |
+| Dải vàng | Dài theo mana hiện có: đầy thì 3 đv, cạn thì chỉ còn một vòng ở cổ tay |
+| Giáo | Dài 1,8 đv, thân trơn, mũi lá hẹp, không hoa văn. Mọi cây giống hệt nhau |
+| Vàng lỏng và vàng cứng | Lỏng: bóng, tròn, phản chiếu. Cứng: phẳng, nhiều cạnh, viền trắng sáng |
+| Thấp máu | Dáng vẫn thẳng, tay sau lưng nắm chặt |
 
-**Điệu bộ:** một tay luôn ở sau lưng; đi bộ, không bao giờ chạy; quay lưng lại khi đòn vừa búng, không nhìn kết quả. Đạn bị chặn thì liếc nó một cái. Thắng: chỉnh cổ tay áo. Thua: vẫn đứng, dải bạc rơi xuống trước, rồi mới quỳ một gối.
-**Thoại:** "Sắt thép cũng biết phải cúi trước ai." · "Đừng làm bẩn tay áo ta." · "Đẹp chưa? Đó là lần cuối ngươi thấy."
+**Điệu bộ:** một tay luôn sau lưng; đi bộ, không chạy; quay mặt đi khi giáo còn đang bay. Thắng: chỉnh cổ tay áo. Thua: dải vàng rơi xuống trước, rồi mới quỳ một gối.
+**Thoại:** "Bốn cây là đã nể mặt ngươi." · "Lại gấp đôi." · S4: "Tuyệt diệt."
 
 **🤖 Tự chơi**
-- **Giữ cự ly 4–5.5 đv.** Đi bộ ngang, không lao vào. S3 không dùng để đuổi, trừ khi đủ giết hoặc để đặt dải bạc dưới chân địch gần vực.
-- **Không búng khi chưa có gì đáng.** Búng khi: khối Lỏng đang chạm hoặc bám địch; hoặc khối Rắn đang nằm giữa địch và Antony; hoặc cần rèm, cần khiên gấp.
-- **S1 trước, S2 sau.** Chỉ thả S2 lên địch đang trói, đang chậm, đang ra đòn, hoặc ở chỗ nó buộc phải đi qua. Thả S2 không trúng người thì giữ đó làm bẫy tối đa 5s.
-- **Chen một đòn thường** sau mỗi chiêu để ăn Đòn Phép.
-- **Thu về trước khi khối tự tan.** Dưới 30 Thủy Kim: ưu tiên búng thu về hơn là tung khối mới.
-- **Ung Dung còn thì chờ:** để dành cho cái búng có S2 trúng, đừng phí vào mỗi gai S1.
-- **S3 giữ lại** cho lúc bị áp sát dưới 2.5 đv. Đã có rèm chắn thì đứng sau rèm mà đánh.
-- **S4** khi địch trong 4.5 đv và còn 35–70% máu, S1 còn ít nhất 1 lượt, P đã hồi. Phải trói hoặc choáng được địch rồi mới bấm lần hai. Địch còn lướt trong tay: ép nó dùng trước. Không trói được thì đặt Đỉnh Kim vào **đường ra** gần nhất của địch.
-- S4 thủ: máu dưới 35% mà địch là tướng đánh thường, mở biển để giảm sát thương rồi dùng S3 hai nhịp lấy khiên.
-- **Mua đồ:** giày Pháp Sư → Mũ Đại Pháp → Quyền Trượng Hư Không → Nhẫn Bùng Nổ → Sách Vạn Trang; kích hoạt Đồng Hồ Cát. Không cần Cầu Tích Tụ, vì Antony ra chiêu liên tục.
-- **Cấm:** búng hai lần liền làm khối vừa Rắn tan ngay, trừ khi cần kéo hoặc cần khiên; đứng cách vực dưới 1.5 đv khi S3 đang hồi; mở S4 khi Thủy Kim đã đầy, chưa dùng chiêu nào và địch còn trên 80% máu.
+- **Giữ cự ly 3.5–5.5 đv.** Gần quá thì bị áp sát, xa quá thì giáo dễ trượt.
+- **Trước khi ném hết, tự hỏi có trúng được một nửa không.** Địch đang trói, choáng, chậm, đang ra đòn hoặc cách dưới 4 đv: ném hết. Địch còn chiêu lướt: đánh thường từng cây để ép nó lướt, rồi mới ném.
+- **Tính mana trước khi gọi.** Luôn chừa 120 cho S4 khi S4 sắp hồi, và 40 cho S3. Chuỗi đang ở 16 cây trở lên và địch dưới 40% máu thì bỏ luật này, dồn hết.
+- Còn dưới 2s là hết giờ mà chưa có thời cơ: ném hết, đừng để giáo rơi.
+- **S2 rồi P ngay trong 0.3s đầu** là cách mở chuỗi chắc nhất. Không phí P khi trong vùng không có ai.
+- **S3** khi địch vào dưới 2 đv hoặc sắp trúng chiêu lớn. S3 đang hồi mà đã đếm 7 cây trở lên: ném nốt để lấy lại S3 trước khi lùi.
+- **S4** khi có ít nhất 8 cây giáo hoặc 1 vũng vàng kèm 4 cây, và địch đang bị trói, đứng ở hành lang hẹp, hoặc đang lao thẳng vào. Hoặc khi sắp ăn một chuỗi khống chế: miễn nhiễm và giảm 50% là lá chắn tốt nhất.
+- Địch lướt giỏi: ném S4 ở giây 1–1.3. Địch chậm: tụ đủ để nhắm cho chắc.
+- **Mua đồ:** giày Pháp Sư → Lõi Linh Hải → Sách Vạn Trang → Mũ Đại Pháp → Quyền Trượng Hư Không; kích hoạt Đồng Hồ Cát. Bị áp sát nhiều: thay một món bằng Giáp Suối Nguồn.
+- **Cấm:** S4 khi trên sân không có giáo, không có vũng, trừ lúc cần miễn khống chế để sống; gọi giáo khi địch ngoài 9 đv; lướt lùi khi sau lưng là góc tường.
 
-**🤝 Võ Đài** — Vai Sát thương, phụ Mở. Đóa Kim và rèm S3 chia đôi sân, tách hai địch ra khỏi nhau. Bạn có chiêu đẩy thì đẩy địch vào khối Rắn để đập tường. Cứu bạn: đặt rèm giữa bạn và kẻ đuổi, đồng đội đi xuyên qua được. Biển bạc mở khi bạn đã giữ chân được một địch.
-**👁 Gặp Antony** — **Nhìn mặt sàn chứ đừng nhìn Antony.** Vũng và vệt bạc viền xanh là chưa đau: bước ra trước khi nghe tiếng búng. Vừa búng xong là có **4s** an toàn: vào lúc đó. Khối cứng nằm sau lưng bạn sẽ chảy ngược về, nên đừng đứng trên đường thẳng giữa nó và Antony. **Đập vỡ hoa và rèm** (3 đòn thường) là Antony mất hẳn Thủy Kim. **Trúng một chiêu bất kỳ là phá Ung Dung**, nên cứ dùng chiêu nhỏ để chọc. Tướng bắn đạn: thả một viên nhỏ trước để lấy mất lượt chặn. Trong biển bạc: chạy ra mép ngay, giữ lướt cho lúc vòng báo Đỉnh Kim hiện; né được là Antony mất thế trong 8s. Tướng nhiều giáp nên mua thêm kháng phép, vì giáp chỉ làm gai đau hơn.
+**🤝 Võ Đài** — Vai Sát thương. Bạn khống chế thì Antony ném hết. Đứng sau đồng đội một khoảng 3 đv. Hạ được một người bằng giáo là lấy lại 60% mana, dùng ngay cho người thứ hai. S4 nhắm đường thẳng xuyên cả hai địch.
+**👁 Gặp Antony** — **Đếm giáo.** Mỗi lần Antony ném hết, chỉ cần **bước ngang để trúng dưới một nửa** là chuỗi đứt và S1 phải hồi 5–7s: lao vào lúc đó. Giữ chiêu lướt cho lúc giáo quay mũi, đừng lướt sớm. Trốn sau cột chặn được S1 nhưng không chặn được S4. Thấy vàng loang dưới chân thì ra ngay, vì Ràng Buộc có thể tới trong 1s đó. **Nhìn dải vàng quanh người:** ngắn là gần cạn mana. Giữ máu cao, dưới 30% là mọi cây đau hơn 25%. S4: đừng phí khống chế, hãy chạy ngang; 0.4s cuối hướng đã khóa thì lướt ra. Vừa ném xong Antony đứng yên 0.8s.
 
 ---
 
@@ -313,19 +287,19 @@ Nhận đòn chí tử khi bể còn từ 10% máu tối đa: Morvath đỡ Cass
 
 ## 3. Bài thử
 **Antony**
-1. S1 trúng địch, bấm P: gai và kim loại bám đóng cứng, địch chịu đúng **một** lần sát thương Rắn, trói 0.5s. Bấm P lần nữa: gai chảy về, Thủy Kim nhận lại 20.
-2. Để dòng S1 tự tan: nhận lại 10. Đóa Kim Rắn bị đánh 3 đòn thường: vỡ, nhận lại 0.
-3. S1 → P → S1 lượt hai → P: dòng cũ chảy về và dòng mới hóa Rắn **trong cùng một nhịp**.
-4. Bấm P khi giọt S2 còn đang rơi: hoa khép ngay sau khi chạm đất, P chỉ mất một lần hồi.
-5. S1 cấp 5, 200 SMPT, trúng đủ ba nhịp vào địch 0 giáp 0 kháng phép, không Ung Dung: 120 + 185 + 65 = 370. Địch 100 giáp, 0 kháng phép: thêm 20.
-6. Hai dòng S1 cùng đóng cứng lên một địch: hai lần sát thương, một lần trói.
-7. Địch bắn 2 viên cách nhau 1s: viên đầu tan và cho 10 Thủy Kim, viên sau trúng. Chiêu cuối bay tới: không chặn.
-8. Bị đánh thường liên tục 4s, không trúng chiêu: vẫn vào Ung Dung. Trúng một chiêu khi đang có khiên: mất Ung Dung.
-9. S3 lướt qua khoảng vực 2 đv có sàn bên kia: qua được. Bên kia không có sàn: dừng ở mép.
-10. Địch đứng trên dải S3 cách vực 1 đv, búng: bị đẩy 1.5 đv và rơi. Địch bị đẩy vào Đóa Kim Rắn: tính đập tường.
-11. S4 cấp 3, 200 SMPT, đứng giữa Đỉnh Kim, địch 0 kháng phép: 476 + 714 = 1190. Bước ra khỏi biển trong 0.8s: 0 sát thương.
-12. S4 không bấm lần hai: sau 4s tự đóng, vẫn báo 0.8s. Đỉnh Kim trượt: 8s sau mới có thể vào lại Ung Dung.
-13. Hỏi 5 người chưa đọc tài liệu: chỉ nhìn ảnh chụp sân, ít nhất 4 người nói đúng khối nào đang Lỏng, khối nào đang Rắn.
+1. S1 cấp 3 gọi 4 cây, trúng 4: S1 hồi ngay, lần sau 8 cây, tốn 80 mana. Trúng 6: lần sau 12 cây, tốn 120. Trúng 5: vào hồi chiêu, lần sau 4 cây.
+2. Gọi 4 cây, đánh thường trúng 1, ném hết 3 cây trúng 1: tổng 2, đủ một nửa, lần sau 4 cây.
+3. Cần gọi 32 cây mà còn 200 mana: gọi 20 cây, mana về 0. Trúng 10: được tính là đủ một nửa.
+4. S1 cấp 5, 400 SMPT, 16 cây trúng một địch đầy máu, 0 kháng phép: (4 × 80) + (4 × 40) + (8 × 20) = 640.
+5. Gọi 128 cây trên máy yếu: không giật, cả lượt ném xong trong 0.5s, đếm đúng số cây trúng.
+6. Mang Sách Vạn Trang (+300 mana): mana tối đa tăng 450, SMPT tăng thêm 22.5 ngoài chỉ số của món.
+7. S2 cấp 5 còn 9s hồi, 6 cây S1 trúng: còn 3s. Bấm S2 hai lần trong 3s: lần hai không cho.
+8. 13 cây trúng khi S3 đang hồi: S3 hồi ngay, bộ đếm còn 3.
+9. Bấm P trong lúc S2 cảnh báo: địch bị trói 0.9s, giáo vẫn trồi lên đúng 1s, vũng sau đó tồn tại 3s.
+10. S4 cấp 3, 400 SMPT, hút 14 cây đứng và 2 vùng vàng: 70% + 30% = +100%, tức 1960 lên địch đầy máu 0 kháng phép, rồi mới áp trần 65% máu tối đa.
+11. Bị choáng, bị đẩy lúc đang tụ S4: không có tác dụng. Bị choáng trong 0.8s sau khi ném: dính bình thường.
+12. Võ Đài: chuỗi đã tốn 280 mana, giáo hạ một tướng: nhận 280 × 60% × 1.5 = 252 mana.
+13. Trâm Sao, ném trúng 32 cây, số gốc 5: hoàn 5 × 10 × 60% × 1.5 = 45 mana.
 
 **Cassia**
 14. Bể 1%, bấm S1: bể vẫn 1%, máu thật mất 4%, ra bản thường. Bể 10%, bấm S1: bể còn 8%, máu thật không mất, ra bản Huyết.
@@ -339,5 +313,5 @@ Nhận đòn chí tử khi bể còn từ 10% máu tối đa: Morvath đỡ Cass
 22. Cassia đang hóa quỷ trong Vương Quốc của Aurelion (`DOT_15.md`), máu 8%: chưa bị phán quyết. Hết dạng: bị phán quyết ngay, bể đã cạn nên không hồi sinh.
 
 **Trận đấu**
-23. AI cầm Antony: trong 10 hiệp, ít nhất 70% số lần búng có một khối chạm địch hoặc một khối thu về; không lần nào búng khi sân trống.
+23. AI cầm Antony: trong 20 hiệp, ít nhất 60% lượt ném hết trúng từ một nửa trở lên; ít nhất một hiệp lên tới 16 cây.
 24. Đấu mỗi tướng 50 trận với 6 tướng mẫu, báo tỉ lệ thắng và thời gian trung bình mỗi hiệp.

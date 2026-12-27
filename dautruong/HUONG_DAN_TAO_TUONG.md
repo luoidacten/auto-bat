@@ -214,7 +214,8 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 |---|---|
 | Đổi vũ khí, đổi dạng | Raven, Chrono & Neo, Galo, Tsukiyo |
 | Kho 6 vũ khí ra ngẫu nhiên, chỉ số tự chuyển theo vũ khí, nối đòn khi đổi, nhốt địch vào đấu trường riêng | Aurelion |
-| Kim loại Lỏng hóa Rắn rồi chảy về, mọi khối đổi cùng một nhịp | Antony |
+| Số đạn gấp đôi không giới hạn khi trúng, mana là sức mạnh, hút đạn trên sân vào chiêu cuối | Antony |
+| Mọi chiêu tính theo giáp và kháng phép, giáp tăng vĩnh viễn, tặng lớp chặn chiêu cho bạn | Augustus |
 | Bể máu dự trữ, tự hiến máu, hóa quỷ không chết rồi tự cháy | Cassia |
 | Biến thân mất kiểm soát | 6 thiếu nữ trong `DOT_14.md` |
 | Ảo ảnh, đổi chỗ, lừa đòn | Alice, Mirage, Luca, Joker |

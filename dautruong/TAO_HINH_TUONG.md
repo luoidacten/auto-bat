@@ -464,7 +464,7 @@ Khung **Vạm vỡ**, nữ. Màu `#c83c50` / `#f2ead8` (ngà) / `#2a2226` (ô đ
 ---
 
 ## ĐỢT 12 — TỪ TRUYỆN
-Khan, Lan, Yuki, Minh nằm ở file riêng: `TAO_HINH_DOT_12.md`. Antony, Cassia: mục Ngoại hình trong `DOT_13.md`. Aurelion: mục Ngoại hình trong `DOT_15.md`.
+Khan, Lan, Yuki, Minh nằm ở file riêng: `TAO_HINH_DOT_12.md`. Antony, Cassia: mục Ngoại hình trong `DOT_13.md`. Aurelion: mục Ngoại hình trong `DOT_15.md`. Augustus: `DOT_16.md`.
 
 ---
 
@@ -486,7 +486,8 @@ Khan, Lan, Yuki, Minh nằm ở file riêng: `TAO_HINH_DOT_12.md`. Antony, Cassi
 | Raven, Sniper, Zero | Mũ rộng và quạ · áo lá rêu · áo khoác xám, súng ngắn |
 | Dr. Vector, Dr. Caelus, Galo, Tesla (khoa học) | Blouse trắng, kính lam · áo đồng hồ, quả cầu · bình độc, gù · cuộn đồng sau vai |
 | Jack, Clint | Xúc xắc và ria cong · súng ghém và áo choàng một vai |
-| Antony, Bạch Diệp (điều khiển từ xa, tông lạnh) | Áo đuôi tôm đen, dải thủy ngân mềm · áo trắng, quạt kiếm sau lưng |
+| Antony, Aurelion (vàng, dùng giáo) | Áo đuôi tôm **đen**, dáng mảnh, dải vàng lỏng, giáo giống hệt nhau · giáp và áo choàng **trắng** lót tím, vòng năm vũ khí khác nhau |
+| Augustus, Valerius (hiệp sĩ cầm khiên) | Trắng và xanh ngọc, chùy xích, hào quang thép · khiên to xanh dương |
 | Aurelion, Ariston, Aurum (vàng) | Vòng năm vũ khí, áo choàng trắng lót tím · hào quang nến, râu trắng · bình bay quanh người |
 | Vesper, Tsukiyo, Kip (tím) | Mũ mỏ chim, dao cong · khăn đổi màu · tóc nhọn, khăn ô vuông |
 

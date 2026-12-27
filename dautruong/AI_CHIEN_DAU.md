@@ -81,8 +81,11 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Càng thấp máu càng hồi nhiều** | Galo dạng thú | Đừng đổi đòn khi nó dưới 40% máu. Thả diều cho hết dạng, hoặc dồn chết trong một lượt khống chế |
 | **Vòng luyện kim đang thắp góc** | Aurum S4 | Đẩy Aurum ra khỏi vòng, hoặc ra ngoài 7 đv trước khi thắp góc thứ ba |
 | **Bị nhốt vào đấu trường riêng** | Vương Quốc của Aurelion | Không chạy ra được: dồn sát thương vào Aurelion (chết ở 5% máu). Mình dưới 20% máu thì giữ mọi chiêu thủ, khiên, hồi để không chạm 10% |
-| **Kim loại lỏng trên sàn hoặc bám trên người** | Antony | Viền xanh là chưa đau: ra khỏi vũng và vệt bạc trước khi Antony búng tay. Vừa búng xong thì có 4s để vào. Không đứng giữa khối cứng và Antony. Khối cứng chặn đường: đánh 3 đòn thường cho vỡ |
-| **Sàn hóa biển rồi đóng cứng** | Antony S4 | Chạy ra khỏi 6 đv ngay. Giữ lướt cho lúc vòng báo 0.8s hiện ra |
+| **Chuỗi đạn tăng gấp đôi** | Antony S1 | Mỗi lượt ném chỉ cần trúng dưới một nửa là chuỗi đứt: bước ngang, giữ lướt cho lúc giáo quay mũi. Chuỗi vừa đứt thì lao vào, S1 phải hồi 5–7s |
+| **Vàng lỏng dưới chân** | Antony S2, P | Ra ngay trong 1s cảnh báo, vì có thể bị trói tại chỗ |
+| **Có lớp chặn chiêu** | Augustus, Khiên Phù Thủy, Áo Choàng Đêm | Dùng chiêu nhỏ phá lớp chặn trước, rồi mới dùng chiêu lớn |
+| **Tụ lực miễn khống chế** | Antony S4 | Đừng phí khống chế. Chạy ngang đường bay, lướt ra trong 0.4s cuối khi hướng đã khóa. Ném xong có 0.8s để đánh trả |
+| **Vùng miễn khống chế** | Augustus S4 | Ra ngoài chờ 7–9s, hoặc đẩy khỏi vùng, đẩy xuống vực. Không dùng choáng, trói vào người trong vùng |
 | **Địch không thể chết** | Cassia hóa quỷ | Thả diều hoặc đẩy xuống vực. Không phí chiêu cuối, chiêu kết liễu; để dành cho lúc hết dạng |
 | **Địch bị xích một chỗ** | Khan Viêm Hình | Ra ngoài 6 đv quanh đại kiếm, để máu nó tự cháy. Quá 10s thì không ở trong 4 đv. Khan vừa về dạng thường thì phản công ngay: Suy Yếu 5s, sau Ràng Buộc còn choáng 1s tại đại kiếm |
 | **Địch hết đạn dược riêng** | Lan hết bùa, Minh hết lượt lướt | Vào ngay; nhìn số lá và số lượt hiện trên người |
