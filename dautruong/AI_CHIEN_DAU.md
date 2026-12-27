@@ -74,7 +74,7 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Mình vừa thoát chết nhờ trang bị** | — | Huyết Giáp: đủ sát thương thì đánh trả, không thì rút. Giáp Sinh Mệnh: sống lại là lướt ra hoặc bật khiên trước, rồi mới đánh |
 | **Địch mất kiểm soát** | Khan 100 Nộ | Lùi và thả diều 4s. Đây là lúc tốt nhất để khống chế, đẩy xuống vực |
 | **Võ đài có dây bật** | Borg S4 | Đứng gần giữa, giữ Borg không có tường dây sau lưng. Võ Đài: người bị đẩy ra ngoài bắn đạn vào Borg |
-| **Hồn bị kéo ra khỏi xác** | Death S4 | Máu trên 60%: thủ hết 6s cho Death tự trả giá. Dưới 60%: lướt tới chạm hồn đủ 0.8s |
+| **Hồn bị kéo ra khỏi xác** | Death S4 | Máu trên 65%: thủ hết 6s cho Death tự trả giá. Dưới mức đó: lướt tới chạm hồn đủ 0.8s |
 | **Nhiều bản giống hệt nhau, có bản đánh thật** | Mirage S4, Dahlia S3 và P | Mirage: dồn bản mỏng máu hơn. Dahlia: tìm bản có cánh hoa rơi theo bước chân; không chắc thì lùi, không đứng gần rối nào |
 | **Tia chiếu liên tục** | Justus S3 | Nấp cột, ngắt bằng khống chế, hoặc chạy vòng sát người Justus trước nhịp nổ mỗi 1s |
 | **Địch sửa địa hình** | Mira ⭐, Seren ⭐ | Tính lại đường đi mỗi khi vườn, cầu, bệ đất hoặc mảnh sân thay đổi. Mira: kéo giao tranh ra xa vườn. Seren: đừng tung chiêu đường thẳng khi Xoay Trang còn; bị nghiêng sân thì chạy ngược dốc |
