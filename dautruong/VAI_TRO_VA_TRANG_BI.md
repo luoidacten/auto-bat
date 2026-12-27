@@ -19,7 +19,7 @@
 | 🔥 **Pháp Sư Cấu Rỉa** | Bào máu từ xa bằng nhiều chiêu nhỏ, để lại vùng và vệt cháy | Bị áp sát nhanh, hồi máu nhiều | SMPT, tăng tốc chiêu |
 
 ### Khung chỉ số *(cấp 1, mức tăng mỗi cấp)*
-Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số riêng ở từng file đợt.
+Tướng mới phải nằm trong khung này. 67 tướng hiện có giữ số riêng ở từng file đợt.
 
 | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm |
 |---|---|---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 ---
 
 ## 2. Đòn Phép: đánh thường kèm sát thương phép
-**Mọi tướng PT đều có Đòn Phép trong nội tại** *(Antony thì không: vũ khí phép của Antony biến cả đòn đánh thành phép)*. Mỗi vai trò nhận theo một kiểu, nhiều hay ít khác nhau.
+**Mọi tướng PT đều có Đòn Phép trong nội tại** *(Aurelion thì không: vũ khí phép của Aurelion biến cả đòn đánh thành phép)*. Mỗi vai trò nhận theo một kiểu, nhiều hay ít khác nhau.
 
 | Vai trò | Kiểu | Phần của đánh thường trong tổng sát thương *(mục tiêu)* |
 |---|---|---|
@@ -50,14 +50,14 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 | 💚 SP Buff | Mỗi đòn, ít | 15–25% |
 
 **Luật:**
-1. Đòn Phép cộng **thêm** vào đánh thường. Phần SMVL gốc vẫn là vật lý *(trừ Alice, Lan, Yuki, và Antony khi cầm Cung, Thương, Dao Găm: cả đòn là phép)*, phần Đòn Phép giảm theo kháng phép.
+1. Đòn Phép cộng **thêm** vào đánh thường. Phần SMVL gốc vẫn là vật lý *(trừ Alice, Lan, Yuki, và Aurelion khi cầm Cung, Thương, Dao Găm: cả đòn là phép)*, phần Đòn Phép giảm theo kháng phép.
 2. Đòn Phép **không chí mạng**, trừ Dr. Vector và đòn đầu sau Nhào Lộn của Helsa.
 3. Một lần đánh thường chỉ kèm 1 Đòn Phép lên mỗi mục tiêu, dù bắn ra nhiều viên.
 4. Đòn Phép hưởng xuyên phép và hút máu phép. Nó **không** tính là chiêu, nên không kích các món ghi "chiêu trúng".
 5. Ảo ảnh, lính, ụ, robot không có Đòn Phép.
 6. "Đòn kế" giữ được 4s; dùng thêm chiêu thì không cộng dồn.
 
-### Bảng Đòn Phép của 31 tướng
+### Bảng Đòn Phép của 32 tướng
 | Tướng | Mỗi đòn thường | Khi đạt điều kiện |
 |---|---|---|
 | **Mira** | 10 +2/cấp +22% SMPT | Đòn thứ 3 tách 4 tia: thêm 20 +4/cấp +25% SMPT |
@@ -79,6 +79,7 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 | **Bạch Diệp** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT |
 | **Dr. Caelus** | — | Địch đang choáng hoặc đứng trong Ma Trận (mỗi 3s): 30 +6/cấp +50% SMPT |
 | **Joker** | — | Đòn kế sau khi ném bài (mỗi 2s): 25 +5/cấp +40% SMPT |
+| **Antony** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT; địch có kim loại bám trên người ×1.3 |
 | **Mochi** | 5 +1/cấp +10% SMPT | — |
 | **Rannata** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT; địch đứng trên ray ×1.3 |
 | **Ignatius** | Hỏa Ấn: 1 tầng cháy | Đủ 6 tầng nổ Hỏa Bạo |
@@ -96,19 +97,19 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 
 ---
 
-## 3. Xếp 66 tướng
+## 3. Xếp 67 tướng
 | Vai trò | Số | Tướng |
 |---|---|---|
 | 🏹 **Xạ Thủ VL** | 8 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh |
 | 🔮 **Xạ Thủ PT** | 6 | Mira, **Dr. Vector**, **Seren**, Aurelia, Helsa, Yuki |
 | ⚔ **Đấu Sĩ VL** | 14 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic, Khan |
 | 🩸 **Đấu Sĩ PT** | 6 | Luca, **Death**, **Dracula**, **Galo**, Gorm, Cassia |
-| ⚜ **Đấu Sĩ Hỗn Hợp** | 1 | Antony |
+| ⚜ **Đấu Sĩ Hỗn Hợp** | 1 | Aurelion |
 | 🗡 **Sát Thủ VL** | 6 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh |
 | 🌘 **Sát Thủ PT** | 4 | Alice, Mirage, Dahlia, Thanh Phong |
 | 💚 **SP Buff** | 7 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan, Mochi |
 | 🛡 **SP Tank** | 5 | Valerius, Gideon, Ariston, Ratok, Regina |
-| 💥 **Pháp Sư Dồn Dame** | 4 | Bạch Diệp, Dr. Caelus, Joker, Rannata |
+| 💥 **Pháp Sư Dồn Dame** | 5 | Bạch Diệp, Dr. Caelus, Joker, Rannata, Antony |
 | 🔥 **Pháp Sư Cấu Rỉa** | 5 | Ignatius, Roxie, Tesla, July, Aurum |
 
 **Năm tướng in đậm gây sát thương phép:**
@@ -117,7 +118,7 @@ Tướng mới phải nằm trong khung này. 66 tướng hiện có giữ số 
 **Lối phụ qua nhánh hoặc trang bị:**
 | Tướng | Lối phụ |
 |---|---|
-| Antony | Kiếm, Rìu, Khiên là vật lý; Cung, Thương, Dao Găm là phép. Mang được cả đồ vật lý lẫn đồ phép |
+| Aurelion | Kiếm, Rìu, Khiên là vật lý; Cung, Thương, Dao Găm là phép. Mang được cả đồ vật lý lẫn đồ phép |
 | Tsukiyo | Từ 3 chiêu 🔮 Kỹ Thuật trở lên thành **Sát Thủ PT**; chọn nhẫn đạo cho bốn chiêu trước, rồi mới mua đồ. Đòn Phép chỉ có khi ghép từ 2 chiêu 🔮 |
 | Lyra | Lên SMPT và xuyên phép thành **Pháp Sư Cấu Rỉa** |
 | Justus | Lên máu và kháng thành **SP Tank** |
@@ -290,7 +291,7 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 | Xạ Thủ PT | Cuồng Nộ | Nanh Hư Vô | Cung Tinh Tú | Mũ Đại Pháp | Kính Nguyệt | Súng Ma Thuật |
 | Đấu Sĩ VL | Thép hoặc Thủy Ngân | Rìu Đồ Tể | Giáp Cuồng Chiến | Huyết Kiếm | Búa Tam Hợp | Rìu Lốc |
 | Đấu Sĩ PT | Thép hoặc Thủy Ngân | Huyết Thư | Ma Vực Chùy | Giáp Phù Văn | Quyền Trượng Hư Không | Đai Tên Lửa |
-| Đấu Sĩ Hỗn Hợp *(Antony)* | Thép hoặc Thủy Ngân | Ma Vực Chùy | Kiếm Song Sinh | Giáp Phù Văn | Giáp Cuồng Chiến | Rìu Lốc |
+| Đấu Sĩ Hỗn Hợp *(Aurelion)* | Thép hoặc Thủy Ngân | Ma Vực Chùy | Kiếm Song Sinh | Giáp Phù Văn | Giáp Cuồng Chiến | Rìu Lốc |
 | Sát Thủ VL | Thủy Ngân | Dao Găm Bóng Đêm | Vuốt Trăng | Kiếm Song Sinh | Lưỡi Hái Tàn Cuộc | Gươm Tàn Bạo |
 | Sát Thủ PT | Pháp Sư | Kiếm Phù Phép | Dao Nguyệt Thực | Mũ Đại Pháp | Hoa Tử Dạ | Đồng Hồ Cát |
 | SP Buff | Tĩnh Tâm | Chuông Ban Mai | Chén Thánh | Gương Trả Lễ *(Solo)* hoặc Lư Hương Nhiệt Huyết *(Võ Đài)* | Áo Choàng Hộ Giới | Đồng Hồ Ân Huệ |
@@ -308,6 +309,7 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 - **Hakari:** nhiều nhát nên tích Búa Nghiền Giáp rất nhanh; không cần quá một món tốc đánh.
 - **Lôi Minh:** ưu tiên tăng tốc chiêu để Thu Thương hồi nhanh: Móng Săn Mồi, Lưỡi Hái Tàn Cuộc.
 - **Lan:** Trâm Sao vô dụng vì không có mana. Sách Vạn Trang cho +1 lá bùa. Ưu tiên tăng tốc chiêu để bùa hồi nhanh.
+- **Antony:** ra chiêu liên tục nên Cầu Tích Tụ không kích được. Mũ Đại Pháp → Quyền Trượng Hư Không → Nhẫn Bùng Nổ → Sách Vạn Trang.
 - **Minh:** đã có 50% chí mạng, nên chỉ mua tối đa **hai** món chí mạng (Vô Cực Cung, Tên Xuyên Tâm), rồi Súng Bão và Cung Diệt Khổng Lồ.
 - **Yuki:** Kính Nguyệt thay Cung Tinh Tú nếu đi Nhánh Mưa tên.
 - **Helsa:** đi Nhánh Bóng đêm thì đổi Kính Nguyệt lấy Dao Nguyệt Thực.

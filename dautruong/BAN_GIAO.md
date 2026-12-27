@@ -2,7 +2,22 @@
 
 > Mỗi khi có thay đổi, cập nhật bảng này. **Chưa chắc AI kia đang có gì thì gửi theo cột "Gửi từ đầu".**
 
-## 0. Mới nhất: thay đổi lần 2
+## 0. Mới nhất: Aurelion và Antony
+| Gửi | Nội dung |
+|---|---|
+| **`DOT_15.md`** | Aurelion, tướng mới: sáu vũ khí, Vương Quốc Hoàng Kim |
+| **`DOT_13.md`** | Antony với bộ chiêu mới (điều khiển kim loại). Cassia không đổi |
+
+**Lời nhắn kèm:**
+```
+Có 2 việc, làm đúng thứ tự.
+1. Aurelion là tướng mới, đọc DOT_15.md. Nếu trong code Antony đang dùng bộ sáu vũ khí thì chuyển nguyên bộ đó sang Aurelion, đổi tên và thêm Dấu Đại Tội vào ngoại hình. Chưa làm thì làm mới theo DOT_15.md.
+2. Antony dùng bộ chiêu hoàn toàn khác, đọc DOT_13.md mục 1. Bỏ hết chiêu, chỉ số và ngoại hình sáu vũ khí khỏi Antony.
+Với Antony: làm hệ thống khối kim loại trước (Lỏng, Rắn, Chảy về, Thủy Kim, Búng Tay), rồi S1, S2, S3, cuối cùng S4.
+Xong mỗi tướng thì chạy bài thử ở cuối file và báo bài nào chưa đạt. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
+```
+
+## 0-0. Thay đổi lần 2
 | Gửi | Nội dung |
 |---|---|
 | **`THAY_DOI_2.md`** | 15 tướng đổi lớn, chiêu cuối mới của mọi tướng, bài thử |
@@ -34,8 +49,7 @@ Xong mỗi phần thì chạy bài thử ở cuối file và báo bài nào chư
 **Lời nhắn kèm:**
 ```
 Thêm 2 tướng mới: Antony và Cassia. Mọi thứ cần biết nằm trong DOT_13.md.
-Làm Cassia trước, Antony sau. Với Antony: làm khung bốc vũ khí ngẫu nhiên, giữ S2 để chọn, chuyển chỉ số, Đòn Xuất Trận và Vết Vàng trước,
-rồi mới thêm từng vũ khí một. Xong mỗi tướng thì chạy bài thử ở mục 3 và báo bài nào chưa đạt.
+Làm Cassia trước, Antony sau. Xong mỗi tướng thì chạy bài thử ở mục 3 và báo bài nào chưa đạt.
 Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
 ```
 
@@ -71,7 +85,7 @@ Ba file này **đủ để làm 4 tướng**, với điều kiện AI kia đã l
 | 3 | `VAI_TRO_VA_TRANG_BI.md` | Vai trò, Đòn Phép, trang bị |
 | 4 | `DO_HOA.md`, `TAO_HINH_TUONG.md` | Phong cách và ngoại hình 60 tướng đợt 1–11 |
 | 5 | `6_TUONG_MAU.md` | 6 tướng làm trước |
-| 6 | `DOT_2.md` … `DOT_11.md`, `DOT_13.md`, `DOT_14.md` *(không còn `DOT_8.md`)* | Tướng các đợt sau, làm tới đâu gửi tới đó |
+| 6 | `DOT_2.md` … `DOT_11.md`, `DOT_13.md` … `DOT_15.md` *(không còn `DOT_8.md`)* | Tướng các đợt sau, làm tới đâu gửi tới đó |
 | 7 | Ba file đợt 12 ở mục 1 | 4 tướng từ truyện |
 | 8 | `AI_VO_DAI.md` | Khi bắt đầu làm Võ Đài 2v2 |
 

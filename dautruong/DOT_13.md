@@ -7,261 +7,173 @@
 
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Antony** | **Đấu Sĩ Hỗn Hợp** | 1520 +172 | 62 +3.5 | 30 +3.9 | 31 +1.8 | 0.68 +2.5% | 3.45 | theo vũ khí | Mana 330 +40 | `#d9a21b` |
+| **Antony** | Pháp Sư Dồn Dame | 1420 +160 | 53 +2.8 | 25 +3.6 | 30 +1.5 | 0.66 +1.8% | 3.4 | 5.2 | Thủy Kim 100 | `#c4d0de` |
 | **Cassia** | Đấu Sĩ PT | 1550 +170 | 54 +2.9 | 28 +3.8 | 31 +1.8 | 0.68 +2.5% | 3.45 | 2.2 | Bể Máu | `#b3122e` |
 
 ---
 
-## 1. ANTONY — Quân Vương Hoàng Kim
-> **Đấu Sĩ Hỗn Hợp** là vai trò đặc biệt, hiện chỉ Antony có: **ba vũ khí vật lý** (⚔ Trường Kiếm, 🪓 Rìu, 🛡 Kiếm Khiên) và **ba vũ khí phép** (🏹 Cung, 🔱 Thương, 🗡 Dao Găm).
+## 1. ANTONY — Kẻ Uốn Nắn Kim Loại
+*Kim loại trên đời đều nghe lời một người. Antony không vung tay, không chạy, không nhìn lại: chỉ búng một cái, thứ đang chảy hóa thành lưỡi gươm, thứ đang đứng sừng sững tan ra và chảy về dưới chân.*
 
-*Sáu vũ khí, một người cầm. Không biết món nào sẽ ra, nhưng món nào ra cũng giết được. Dùng chiêu, đổi vũ khí, dùng chiêu tiếp: chuỗi không đứt thì địch không kịp thở.*
+> **Cách chơi trong ba câu:** ba chiêu đều tung ra **kim loại Lỏng**, chưa đau lắm. Bấm **P (Búng Tay)** thì mọi khối **Lỏng hóa Rắn**, đó mới là đòn thật. Búng lần nữa thì khối **Rắn tan thành Lỏng chảy về** Antony, cắt qua mọi kẻ trên đường.
 
-### Nội tại 1 — Đại Tội: Kiêu Ngạo
-- **Càng đánh càng cứng:** mỗi 3s giao tranh nhận 1 tầng, tối đa 10. Mỗi tầng: +2 +0.2/cấp **giáp và kháng phép**. Rời giao tranh 5s thì mất 1 tầng mỗi giây.
-- **Khinh kẻ yếu:** so **% máu hiện tại**. Địch có % máu thấp hơn Antony: nhận **thêm 10%** sát thương từ Antony, và gây **ít hơn 10%** lên Antony.
-- **Điểm yếu:** Antony thấp % máu hơn địch thì phần thứ hai tắt hẳn.
+### Thủy Kim — tài nguyên thay cho mana
+- Tối đa **100**, đầu hiệp đầy. Hiện bằng dải bạc lượn quanh người: càng nhiều càng dày.
+- Tự hồi **4 mỗi giây**. Dùng chiêu thì tiêu, vì chính số kim loại đó nằm ra sân.
+- **Thu về bằng Búng Tay: lấy lại 100%** số đã tiêu cho khối đó. **Để tự tan: chỉ lấy lại 50%.** Khối bị địch đập vỡ: mất hết.
 
-### Nội tại 2 — Đạo Của Quân Vương: sáu vũ khí
-Đang cầm vũ khí nào thì có thưởng của vũ khí đó.
+### Nội tại
+| Nội tại | Tác dụng |
+|---|---|
+| **Kim Loại Biết Cúi Đầu** | Giáp của địch nghe lời Antony: mỗi lần kim loại **hóa Rắn trúng tướng**, gây thêm sát thương phép bằng **20% giáp của địch**, tối đa 60. Mặc càng nhiều sắt càng đau |
+| **Không Đáng Bận Tâm** | Mỗi **8s**, viên đạn bay đầu tiên của địch tới gần Antony **khựng lại, chảy ra và nhập vào dải bạc**: không gây sát thương, Antony nhận 10 Thủy Kim. Không chặn chiêu cuối và tia chiếu |
+| **Ung Dung** | **4s không trúng chiêu nào của địch** thì vào trạng thái Ung Dung: +6% tốc chạy, và lần Búng Tay kế có phần hóa Rắn **+20% sát thương**. Trúng một chiêu là mất. Đánh thường không làm mất: thứ đó không đáng để ý |
+| **Đòn Phép** | Đòn thường kế sau khi dùng chiêu (mỗi 2s): 25 +5/cấp +40% SMPT. Địch đang có kim loại bám trên người: ×1.3 |
 
-| Vũ khí | Tầm | Sát thương mỗi đòn | Tốc đánh | Chuỗi đánh thường | Thưởng khi cầm |
-|---|---|---|---|---|---|
-| ⚔ **Trường Kiếm** | 2.0 | 100% SMVL | ×1.0 | Chém → đâm → chém | +8% sát thương, giảm 8% sát thương nhận |
-| 🏹 **Cung** | 5.5 | 45% SMPT *(phép)* | ×1.2 | Bắn tên | Cứ 3s cầm cung: +0.5 tầm, tối đa **7.0**. +5% sát thương |
-| 🔱 **Thương** | 2.8 | 57% SMPT *(phép)* | ×1.0 | Đâm → xoay → quét | +10% tốc chạy, +12% sát thương **chiêu** |
-| 🪓 **Rìu** | 2.0 | 125% SMVL | ×0.8 | Bổ → bổ → vung ngang | Cứ 3s: đòn kế **lao tới** địch trong 4 đv. Hút máu 10%, giảm 10% sát thương nhận |
-| 🛡 **Kiếm Khiên** | 1.8 | 85% SMVL | ×1.0 | Chém → ủi → quét | +15 +1.5/cấp giáp và kháng phép, giảm 20% sát thương từ kẻ ở xa hơn 4 đv |
-| 🗡 **Dao Găm** | 1.5 | 42% SMPT *(phép)* | ×1.3 | Đâm liên tục | Cứ 3s: đòn kế **dịch chuyển ra sau lưng** địch trong 4 đv. +12% tốc chạy; mỗi đòn thêm 6 +1/cấp +5% SMPT sát thương **chuẩn** |
-
-Đòn thứ ba của Thương (quét) và Kiếm Khiên (quét) trúng mọi địch trong tầm. Đòn ủi làm chậm 20% trong 0.5s, **không** đẩy.
-
-### Nội tại 3 — Thân Theo Binh Khí: chỉ số tự chuyển
-Cầm vũ khí nào, cơ thể Antony **tự dồn chỉ số** sang thứ vũ khí đó cần. Đánh thường, Đòn Xuất Trận và cả bộ chiêu đều dùng chỉ số **sau khi chuyển**.
-
-| Vũ khí | Loại sát thương | Mất | Nhận |
-|---|---|---|---|
-| ⚔ **Trường Kiếm** | Vật lý | 25% giáp, **toàn bộ SMPT** | SMPT thành SMVL. Mỗi 1 giáp mất: **+0.5 SMVL** |
-| 🏹 **Cung** | **Phép**, kể cả đánh thường | 35% giáp, **toàn bộ SMVL** | SMVL thành SMPT. Mỗi 10 giáp mất: **+2% tốc chạy**, tối đa 15% |
-| 🔱 **Thương** | **Phép**, kể cả đánh thường | 25% giáp, **toàn bộ SMVL** | SMVL thành SMPT. Mỗi 1 giáp mất: **+0.5 tăng tốc chiêu** |
-| 🪓 **Rìu** | Vật lý | 30% kháng phép, toàn bộ SMPT | SMPT thành SMVL. Mỗi 10 kháng phép mất: **+1.5% hút máu**, tối đa 8% |
-| 🛡 **Kiếm Khiên** | Vật lý | Toàn bộ SMPT, rồi 25% SMVL | SMPT thành SMVL trước. Sau đó mỗi 1 SMVL mất: **+0.5 giáp và +0.5 kháng phép** |
-| 🗡 **Dao Găm** | **Phép**, kể cả đánh thường; kèm chuẩn | 40% giáp, **toàn bộ SMVL** | SMVL thành SMPT. Mỗi 1 giáp mất: **+0.5% tốc đánh**, tối đa 25% |
-
-**Tỉ lệ đổi:** 1 SMPT = **0.6 SMVL** · 1 SMVL = **1.6 SMPT**. Mua đồ vật lý hay phép đều không phí.
-**Cầm vũ khí phép** (🏹 🔱 🗡) thì hút máu thành hút máu phép, xuyên giáp thành xuyên phép. **Cầm vũ khí vật lý** (⚔ 🪓 🛡) thì ngược lại.
-
-**Ví dụ** *(cấp 9, đồ cho +75 SMVL, +70 SMPT, +40 giáp; làm tròn)*:
-| | SMVL | SMPT | Giáp | Kháng phép | Nhận thêm |
-|---|---|---|---|---|---|
-| Chỉ số gốc | 165 | 70 | 101 | 45 | — |
-| ⚔ Trường Kiếm | **220** | 0 | 76 | 45 | — |
-| 🏹 Cung | 0 | **334** | 66 | 45 | +7% tốc chạy |
-| 🔱 Thương | 0 | **334** | 76 | 45 | +13 tăng tốc chiêu |
-| 🗡 Dao Găm | 0 | **334** | 61 | 45 | +20% tốc đánh |
-| 🛡 Kiếm Khiên | 155 | 0 | **127** | **71** | — |
-
-*(Bảng chưa cộng tầng Kiêu Ngạo và thưởng khi cầm.)*
-
-### Chiêu phụ — Biến Chuyển
+### Chiêu phụ — Búng Tay
 | Ô | Hồi | Tác dụng |
 |---|---|---|
-| P | 2 | Đổi sang vũ khí **kế tiếp**, tung ngay **Đòn Xuất Trận** của vũ khí đó. **Dùng S1, S2 hoặc S3 thì P hồi ngay** |
+| P | 4 | Mọi khối kim loại của Antony trên sân đổi trạng thái **cùng một lúc: Lỏng → Rắn, Rắn → Lỏng rồi chảy về**. Không tốn Thủy Kim. Vừa đi vừa búng được |
 
-- **Vũ khí kế tiếp là ngẫu nhiên**, bốc ngay khi vũ khí trước vừa ra. Không bao giờ ra lại món đang cầm hoặc món vừa cất. Món nào vắng mặt 8 lần đổi liên tiếp thì lần sau chắc chắn ra.
-- **Muốn chọn thì dùng S2:** nhấn giữ để chọn vũ khí ra trận kế tiếp.
-- Trên màn hình luôn hiện vũ khí **đang cầm** và vũ khí **kế tiếp**, cả hai bên đều thấy.
+Một cái búng làm được cả hai việc: khối cũ đang Rắn thì tan và chảy về, khối mới đang Lỏng thì cứng lại. Người chơi giỏi luôn để hai khối **lệch nhịp** để mỗi lần búng đều có một đòn cứng và một đòn chảy.
 
-**Vết Vàng — thứ nối các vũ khí với nhau.** S1, S2, S3 trúng địch thì để lại **Vết Vàng** 3s. Đòn Xuất Trận trúng kẻ có Vết Vàng thì **Nối Đòn**: có thêm hiệu ứng ở cột cuối và xóa vết.
+**Vòng đời của một khối:** Lỏng *(tối đa 5s)* → búng → Rắn *(tối đa 4s)* → búng → chảy về, hết. Không quay lại Rắn lần hai.
 
-Mọi Đòn Xuất Trận gây 30 +6/cấp +35% SMVL. Vũ khí phép (🏹 🔱 🗡): 30 +6/cấp **+21% SMPT**, sát thương phép.
-
-| Rút ra | Đòn Xuất Trận | ✨ Nối Đòn thêm |
-|---|---|---|
-| ⚔ Trường Kiếm | Lướt chém 2.5 đv | +50% sát thương đòn này, S1 đang hồi giảm 1s |
-| 🏹 Cung | Nhảy lùi 2.5 đv, bắn một tên 7 đv | Trói 0.6s |
-| 🔱 Thương | Đâm dài 4 đv | Kéo địch lại 1.5 đv |
-| 🪓 Rìu | Nhảy bổ xuống trong 3 đv, trúng vùng 1.5 đv | Hất tung 0.4s |
-| 🛡 Kiếm Khiên | Ủi khiên 2 đv; khiên 40 +8/cấp +3% máu tối đa, 2s | **Đẩy 1.5 đv** |
-| 🗡 Dao Găm | Hiện ra sau lưng địch trong 4 đv, đâm một nhát | Câm lặng 0.5s |
-
-### Ba chiêu, mỗi chiêu sáu bản
-**Sáu vũ khí dùng chung lượt và hồi chiêu** của từng ô: dùng S1 bằng Cung là mất một lượt S1 của cả bộ.
-
-| Ô | Lượt tích trữ *(theo cấp chiêu 1→5)* | Hồi mỗi lượt | Mana |
+### Ba chiêu, mỗi chiêu ba nhịp
+| Ô | Hồi | Thủy Kim | Lượt |
 |---|---|---|---|
-| **S1** | **3 / 3 / 4 / 4 / 5** | 6→4.5s | 25. Riêng Thương: **40, tăng dần** |
-| **S2** | **1 / 1 / 2 / 2 / 2** | 11→8s | 40 |
-| **S3** | 1 | 13→10s | 40 |
+| **S1 Dòng Ngân** | 6→4.5s mỗi lượt | 20 | 2 |
+| **S2 Đóa Kim** | 11→8s | 30 | 1 |
+| **S3 Gót Bạc** | 13→10s | 25 | 1 |
 
-**S1 — Vương Lệnh:** đòn chính của vũ khí. Đầu hiệp đầy lượt, hai lần dùng cách nhau ít nhất 0.4s. **Dùng lại cùng một vũ khí** lên cùng một địch trong 3s: chỉ còn 75% sát thương *(trừ Thương)*, nên xen kẽ vũ khí luôn đau hơn.
-| Vũ khí | Tác dụng |
+**S1 — Dòng Ngân.** Phẩy hai ngón tay, một dòng bạc chảy sát mặt đất.
+| Nhịp | Tác dụng |
 |---|---|
-| ⚔ | **Trảm Vương:** chém thẳng dài 4 đv, rộng 1.2 đv: 50→135 +48% SMVL. Trúng ở 1 đv cuối: +25% |
-| 🏹 | **Xuyên Vân:** kéo cung 0.4s, tên xuyên 9 đv: 45→130 **+25% SMPT**, sát thương phép, càng xa càng đau, tối đa +25% ở 7 đv |
-| 🔱 | **Kim Thương:** ném giáo 7 đv: cây đầu 42→112 **+21% SMPT**, mỗi cây thêm gây 25% cây đầu, sát thương phép. **Trúng từ một nửa số giáo trở lên:** trả lại ngay lượt vừa dùng, và lần sau ném thêm 1 cây, tối đa 4. **Rất hao mana:** 40, mỗi lần ném tiếp trong 4s tốn thêm 20 |
-| 🪓 | **Bổ Núi:** báo 0.4s, bổ vùng 2 đv trước mặt: 60→150 +52% SMVL, hất tung 0.5s |
-| 🛡 | **Khiên Xung:** lao 3 đv, dừng ở địch đầu tiên: 38→100 +32% SMVL, **đẩy 2 đv** |
-| 🗡 | **Bão Dao:** ném 5 dao hình quạt 4.5 đv: tổng 42→120 **+23% SMPT**, sát thương phép. Từ sau lưng địch: +30% |
+| 💧 **Lỏng** | Chảy 7 đv, rộng 0.8 đv, tự uốn nhẹ theo địch *(bẻ tối đa 35°)*, xuyên qua người: 25→70 +25% SMPT. Để lại **vệt bạc** dọc đường đi. Địch trúng thì bị **Bám Kim** 4s: chậm 15% |
+| 🗡 **Rắn** | Vệt bạc dựng thành hàng gai, kim loại bám trên người địch cũng đóng cứng: 40→105 +40% SMPT, **trói 0.5s** |
+| ↩ **Chảy về** | Gai tan, chảy về Antony trong 0.6s: 15→35 +15% SMPT lên kẻ trên đường, chậm 30% 1s |
 
-**S2 — Ấn Vũ Khí:** một chiêu làm hai việc.
-1. **Chạm hoặc giữ đều cường hóa 3 đòn đánh thường kế** trong 5s, theo vũ khí **đang cầm**. **Đổi vũ khí thì ấn vẫn giữ**, nên lấy được sức của vũ khí này đánh bằng vũ khí kia.
-2. **Nhấn giữ để chọn vũ khí kế tiếp:** năm vũ khí không cầm lần lượt sáng lên, **mỗi món sáng 0.75s**. **Buông ra lúc món nào đang sáng thì món đó ra trận kế tiếp**, rồi bấm P để rút. Chạm nhanh thì giữ nguyên món ngẫu nhiên.
-
-Hệ số ghi theo SMVL; đánh ra bằng vũ khí phép (🏹 🔱 🗡) thì **nhân 0.6 và tính theo SMPT**, là sát thương phép. Ví dụ +20% SMVL thành +12% SMPT.
-| Bấm khi cầm | Mỗi đòn trong 3 đòn kế |
+**S2 — Đóa Kim.** Buông một giọt kim loại lớn xuống chỗ chọn.
+| Nhịp | Tác dụng |
 |---|---|
-| ⚔ | Thêm 25→65 +20% SMVL, chậm 25% 1s |
-| 🏹 | Một mũi tên vàng tự bay theo vào địch trong 7 đv: 20→60 +18% SMVL |
-| 🔱 | Quét thêm vòng 2.5 đv quanh người: 20→60 +20% SMVL; đòn thứ ba kéo địch trúng lại 1 đv |
-| 🪓 | Hút máu thêm 15%, gây thêm 4% máu đã mất của địch |
-| 🛡 | Khiên 25→65 +2% máu tối đa, 3s. Đòn thứ ba choáng 0.4s |
-| 🗡 | +40% tốc đánh, thêm 12→36 +8% SMVL sát thương chuẩn |
+| 💧 **Lỏng** | Rơi trong 6 đv sau 0.5s, loang thành vũng bán kính 1.8 đv: 15→40 +15% SMPT, đứng trong vũng chậm 25% |
+| 🌸 **Rắn** | Cánh hoa kim loại khép từ ngoài vào giữa trong 0.25s: 60→170 +65% SMPT, kẻ ở trong 1 đv giữa vũng **choáng 0.7s**. Đóa hoa cứng đứng lại, bán kính 0.9 đv: **là một bức tường**, chặn đường và chặn đạn |
+| ↩ **Chảy về** | Hoa sụp xuống thành sóng: 10→30 +10% SMPT, **kéo địch quanh hoa 1 đv** về phía Antony |
 
-**S3 — Vương Bộ** *(hồi 13→10 · 40 mana)*: sống sót, di chuyển, giành thế.
-| Vũ khí | Tác dụng |
+**S3 — Gót Bạc.** Không chạy. Mặt đất tự chảy đưa Antony đi.
+| Nhịp | Tác dụng |
 |---|---|
-| ⚔ | **Thế Thủ:** giơ kiếm 0.8s, giảm 60% sát thương nhận. Bị đánh trúng thì chém trả ngay 2.5 đv: 60→160 +50% SMVL, choáng 0.5s |
-| 🏹 | **Bật Lùi:** nhảy lùi 4 đv, rải tên xuống chỗ cũ vùng 2 đv: 45→125 **+21% SMPT**, sát thương phép, chậm 35% 1.5s |
-| 🔱 | **Chống Thương:** chống giáo nhảy qua đầu địch 4.5 đv, trong lúc nhảy không thể cản phá; đáp xuống 1.5 đv: 45→125 **+21% SMPT**, sát thương phép |
-| 🪓 | **Gầm Vang:** miễn khống chế 1.2s, hồi 4% máu tối đa + 12% máu đã mất; địch trong 3 đv chậm 30% 1.5s |
-| 🛡 | **Khiên Vàng:** giơ khiên 1.5s, chặn mọi đạn bay từ 120° trước mặt, giảm 50% sát thương cận chiến từ phía đó. Đi được, chậm 30%. Kết thúc: đập khiên 2 đv, 45→125 +35% SMVL |
-| 🗡 | **Bóng Vàng:** biến mất 0.4s, hiện ra trong 4 đv, tàng hình 1s. Đòn đầu từ tàng hình để lại Vết Vàng |
+| 💧 **Lỏng** | Đứng trên dải bạc trượt 4 đv trong 0.5s, không bị làm chậm. Dải bạc nằm lại sau lưng. Qua được khoảng vực nếu chỗ đáp có sàn. Antony đi trên bạc Lỏng của mình: +20% tốc chạy |
+| 🪞 **Rắn** | Dải bạc vút lên thành **tấm rèm kim loại** dài 4 đv, cao quá đầu: chặn đường, chặn đạn. Kẻ đang đứng trên dải: 40→110 +35% SMPT, **đẩy 1.5 đv** sang phía nó đang đứng |
+| ↩ **Chảy về** | Rèm buông xuống, quấn quanh người thành **khiên**: 40→140 +35% SMPT +3% máu tối đa, 3s |
 
-### S4 — Khai Mở Giới Luật: Vương Quốc Hoàng Kim
-| Hồi · Mana | Tác dụng |
+### S4 — Vạn Kim Triều Bái
+| Hồi · Thủy Kim | Tác dụng |
 |---|---|
-| 110/95/80 · 100 | Báo 0.7s, kéo mọi tướng trong 5 đv vào **Vương Quốc**: đấu trường tròn bán kính 6 đv, tồn tại **12/14/16s**. Lúc mở: 320/480/640 +115% SMVL lên địch *(bấm khi cầm vũ khí phép: +69% SMPT, sát thương phép)* |
+| 100/85/70 · 0 | Ngửa một bàn tay lên trong 0.6s. **Biển bạc** loang từ chân Antony ra bán kính 6 đv trong 1s, đi theo Antony, kéo dài tối đa **4s**. Bấm S4 lần nữa để **đóng cứng cả biển** |
 
-**Luật của Vương Quốc:**
-- **Phán quyết:** địch còn **10% máu trở xuống** thì bị áp chế, quỳ xuống và **chết**. **Antony cũng chịu luật này, ở mức 5%.**
-- Mọi thứ của Antony mạnh lên:
+**Khi biển còn Lỏng:**
+- Áo giáp và vũ khí của địch trong biển mềm ra: **giáp và kháng phép −20%**, đánh thường của chúng **−30% sát thương**, chậm 25%.
+- Antony nhận **ít hơn 25%** sát thương. S1, S2, S3 không tốn Thủy Kim. P hồi chỉ còn **1.5s**.
 
-| Thứ | Bình thường | Trong Vương Quốc |
-|---|---|---|
-| Tầng Kiêu Ngạo | 3s một tầng, tối đa 10 | 1.5s một tầng, tối đa 15 |
-| Khinh kẻ yếu | 10% / 10% | 18% / 18% |
-| Thưởng vũ khí | ×1 | **×1.5** *(tầm, sát thương mỗi đòn và nhịp 3s giữ nguyên)* |
-| Phần chỉ số bị mất khi chuyển | Mất đủ | **Chỉ mất một nửa**, phần nhận giữ nguyên *(SMVL, SMPT vẫn đổi hết)* |
-| P Biến Chuyển | 2s | 1s |
-| S1, S2, S3 | — | +10/15/20% sát thương, hồi nhanh hơn 25% |
+**Khi bấm lần hai:** chọn một điểm trong biển, vòng báo hiện **0.8s**, rồi cả biển hóa Rắn trong một nhịp.
+| Phần | Tác dụng |
+|---|---|
+| **Mặt biển cứng lại** | Mọi địch còn trong biển: 180/270/360 +58% SMPT |
+| **Đỉnh Kim** | Tháp kim loại mọc lên ở điểm đã chọn, bán kính 1.6 đv: **thêm** 270/405/540 +87% SMPT, **choáng 1.2s** |
 
-### Nối đòn: món nào ra cũng dùng được
-Vũ khí kế ngẫu nhiên, nên **mỗi Đòn Xuất Trận tự đưa Antony về đúng cự ly của vũ khí đó**. Không cần đúng thứ tự.
+- **Đỉnh Kim trúng tướng:** biển rút về, Antony đầy 100 Thủy Kim, vào Ung Dung ngay, S1 đầy lượt.
+- **Đỉnh Kim trượt:** mất mặt. Ung Dung không trở lại trong 8s, và không lấy lại được Thủy Kim.
 
-| Món ra | Tự đưa về cự ly | Đánh tiếp bằng |
-|---|---|---|
-| ⚔ Trường Kiếm | Lướt vào sát | S1 Trảm Vương |
-| 🏹 Cung | Nhảy ra xa, trói địch | S1 Xuyên Vân vào kẻ đang bị trói |
-| 🔱 Thương | Kéo địch vào tầm trung | S1 Kim Thương, khó trượt vì địch vừa bị kéo |
-| 🪓 Rìu | Nhảy vào, hất tung | S1 Bổ Núi ngay khi địch rơi xuống |
-| 🛡 Kiếm Khiên | Ủi vào, đẩy địch ra | S1 Khiên Xung nếu sau lưng địch là tường hoặc vực |
-| 🗡 Dao Găm | Ra sau lưng địch | S1 Bão Dao, +30% vì từ sau lưng |
-
-**Khi có thời gian chọn bằng S2, đây là các cặp mạnh nhất:**
+### Chuỗi mẫu
 | Chuỗi | Các bước |
 |---|---|
-| **Vào trận** | 🏹 S1 Xuyên Vân → S2 giữ, chọn 🔱 → P *(kéo)* → S1 Kim Thương, trúng thì ném tiếp |
-| **Dứt điểm** | 🪓 S1 Bổ Núi → S2 giữ, chọn 🗡 → P ra sau lưng → 3 đòn dao nhanh mang ấn Rìu → S1 Bão Dao |
-| **Đẩy xuống vực** | S1 bất kỳ để lại vết → S2 giữ, chọn 🛡 → P đẩy 1.5 đv → S1 Khiên Xung đẩy thêm |
-| **Thoát thân** | S2 giữ, chọn 🏹 → S1 để lại vết → P nhảy lùi trói → S3 Bật Lùi |
+| **Vào trận** | S1 trúng *(Bám Kim)* → đòn thường → P: gai trói → S2 thả lên người đang bị trói → chờ P → P: hoa khép, gai cũ chảy về |
+| **Lệch nhịp** | S1 → P *(gai)* → S1 lượt hai và S2 → P: gai cũ chảy về, dòng mới và hoa cùng đóng cứng |
+| **Thoát thân** | S3 lướt đi → P: rèm chặn kẻ đuổi → P: rèm thành khiên |
+| **Đẩy xuống vực** | S3 lướt **sát qua** địch đang đứng gần mép, dải bạc nằm dưới chân nó → P: rèm hất nó 1.5 đv |
+| **Kết thúc** | S4 → S1 → P *(trói)* → bấm S4 lần hai, đặt Đỉnh Kim ngay kẻ bị trói |
 
 ### Luật chạy
-1. **P cắt đoạn thu chiêu:** S1–S3 đã ra đòn thì bấm P được ngay, bỏ phần thu tay về. Không cắt được đoạn lấy đà. Đây là chỗ làm chuỗi mượt, phải làm đúng.
-2. Đổi vũ khí mất 0.15s, Đòn Xuất Trận ra trong 0.1s sau đó. Không có địch trong tầm: vẫn đổi, vẫn di chuyển theo hướng đang quay.
-3. **P hồi ngay** khi S1, S3 **bắt đầu tung** hoặc S2 **buông ra**, không cần trúng. Bị ngắt lúc lấy đà thì không được hồi.
-4. Đòn Xuất Trận không tính là S1–S3: không tạo Vết Vàng, không làm P hồi. Mana 0.
-5. **Vết Vàng:** một địch chỉ có một vết, trúng thêm thì làm mới 3s. S2 để lại vết ở **mỗi đòn cường hóa**. S3 Gầm Vang không gây sát thương nên không để lại vết.
-6. Đòn Xuất Trận trúng nhiều người: ai có vết thì người đó chịu Nối Đòn.
-7. **S2 nhấn giữ:**
-    - Giữ quá 0.2s là vào chế độ chọn. Vẫn đi và đánh thường được; không dùng S1, S3, S4, P cho tới khi buông.
-    - Thứ tự sáng luôn cố định để dễ nhớ: ⚔ → 🪓 → 🛡 → 🏹 → 🔱 → 🗡, bỏ qua món đang cầm, bắt đầu từ ⚔. Mỗi món đổi có một tiếng "tách".
-    - Hết một lượt năm món (3.75s) mà chưa buông thì tự chọn món đang sáng cuối cùng.
-    - Mana, lượt, ấn và việc làm P hồi đều tính **lúc buông**. Bị choáng, hất tung, câm lặng khi đang giữ: hủy, không mất gì, món kế vẫn như cũ.
-    - Món đã chọn thay cho món ngẫu nhiên, và **không bị luật "không ra lại món vừa cất"**. Rút xong thì món sau lại ngẫu nhiên.
-    - Địch thấy vòng vũ khí đang chạy và thấy món được chọn.
-    - **Ấn:** chỉ có một ấn cùng lúc, bấm lại là thay ấn cũ. Đòn trượt không mất lượt. Ấn không tính là chiêu với trang bị.
-8. **Nhịp 3s** của Rìu và Dao: đếm khi đang cầm, đầy thì chờ tới đòn kế; đổi đi rồi đổi lại thì đếm tiếp chỗ cũ. Tầm cộng thêm của Cung mất khi cất cung.
-9. **Kim Thương:**
-    - "Từ một nửa" làm tròn lên: 1 cây cần trúng 1, 2 cần 1, 3 cần 2, 4 cần 2. Chỉ tính trúng **tướng**; vật triệu hồi, ảo ảnh không tính.
-    - Trúng ít nhất 1 nhưng chưa đủ nửa: không trả lượt, số giáo giữ nguyên. Trượt hết: không trả lượt, về 1 cây.
-    - Trả lượt ngay khi cây quyết định vừa trúng. Các cây ném cách nhau 0.12s, xòe nhẹ 6° để không tự động trúng hết.
-    - Mana: 40 → 60 → 80 → 100… không có trần. Sau 4s không ném thì về 40. **Không đủ mana thì không ném được**, đây là thứ duy nhất chặn chuỗi ném.
-    - Số giáo nhớ khi đổi vũ khí, hiện bằng giáo nhỏ sau lưng. 15s không ném thì về 1 cây.
-    - **Khống chế và đẩy của S1:** mỗi địch chỉ bị hất tung bởi Bổ Núi và bị đẩy bởi Khiên Xung **1 lần mỗi 4s** cho mỗi loại; những lần sau chỉ có sát thương. Nhờ vậy không thể dùng 5 lượt đẩy liền ra vực.
-10. Chiêu đang bay (tên, giáo, dao) giữ bản đã bắn, dù Antony đã đổi vũ khí.
-11. **Trần khống chế:** choáng, trói, hất tung, câm lặng từ Antony lên một địch cộng lại tối đa **2s trong mỗi 5s**. Vượt thì đổi thành chậm 30% cùng thời lượng. Kéo và đẩy vẫn chạy.
-12. **Chuyển chỉ số:**
-    - Luôn tính lại từ **chỉ số gốc** = tướng + cấp + trang bị *(đã nhân các món tăng theo %)*. **Không** tính từ kết quả của vũ khí trước, nếu không đổi vài vòng là số phình ra.
-    - Tầng Kiêu Ngạo, giáp thưởng của Kiếm Khiên, tăng giảm tạm thời cộng **sau** khi chuyển, không bị lấy đi.
-    - Đổi ngay lúc vũ khí mới vào tay, **trước** Đòn Xuất Trận. Máu tối đa và mana không bao giờ bị chuyển.
-    - Tên, giáo, dao đang bay giữ chỉ số và loại sát thương lúc bắn ra. Nhát phụ của ấn 🏹 tính theo vũ khí **đang cầm** lúc đánh.
-    - Hồi chiêu chốt theo tăng tốc chiêu **lúc bấm**. Bấm chiêu bằng Thương thì hồi nhanh hơn, đổi vũ khí sau đó không làm đổi.
-    - Phần sát thương chuẩn của Dao Găm và của ấn 🗡 luôn là chuẩn, dù cầm vũ khí nào.
-    - Đòn thường bằng 🏹 🔱 🗡 là phép nhưng **vẫn chí mạng được** và vẫn kích nội tại đánh trúng của trang bị. Đây **không** phải Đòn Phép cộng thêm; cả đòn là phép.
-    - **Trang bị ghi theo % SMVL hoặc % SMPT** mà chỉ số đó đang bằng 0: đổi ngược theo tỉ lệ ở trên để tính, giữ nguyên loại sát thương ghi trên món. Ví dụ Kiếm Song Sinh "+60% SMVL" khi cầm Cung thì tính bằng +36% SMPT.
-    - Bảng chỉ số trên màn hình phải đổi theo vũ khí, số tăng màu xanh, số giảm màu đỏ.
-13. Mọi lần lướt, nhảy, kéo đều dừng ở mép vực và tường. Riêng **đẩy** thì đưa địch xuống vực được.
-14. **Vương Quốc:**
-    - Viền là tường vàng: không ai ra vào, đạn không xuyên qua. Va vào viền tính là **đập tường**. Bên trong **không có vực**; cột và vật cản của sàn biến mất tạm thời.
-    - Bị choáng trong 0.7s báo: hủy, hoàn nửa hồi. Không có địch nào trong 5 đv: không cho bấm.
-    - Phán quyết xét **máu thật**, không tính khiên, mỗi 0.1s. Áp chế lúc này không xóa được bằng thanh tẩy. Quỳ 0.8s rồi chết.
-    - Kẻ đang **bất tử** thì không bị phán quyết cho tới khi hết bất tử. Kẻ có **hồi sinh** thì vẫn hồi sinh.
-    - Antony và địch cùng chạm mức trong một nhịp: cả hai chết, tính hòa.
-    - Hết địch, hết giờ, hoặc Antony chết thì đóng lại. Ai đang đứng ở chỗ sàn đã vỡ thì được đặt về mặt sàn gần nhất. Vòng lửa thu hẹp sân không gây sát thương bên trong.
-    - Võ Đài: đồng đội trong 5 đv cũng bị kéo vào, nhưng không chịu và không hưởng luật nào.
+1. **Một khối chỉ đổi trạng thái một lần cho mỗi cái búng.** Tính trạng thái của mọi khối ngay lúc bấm, rồi đổi tất cả cùng lúc.
+2. Dòng S1 đang chảy, giọt S2 đang rơi, dải S3 đang trượt mà bị búng: khối đó **ghi nhớ** và hóa Rắn ngay khi chảy xong, chạm đất hoặc trượt xong. S1, S2, S3 không cắt được bằng búng.
+3. P không có khối nào để đổi: không cho bấm, không mất hồi. P bị câm lặng và choáng chặn, bị trói thì vẫn búng được.
+4. **Bám Kim** thuộc về dòng S1 đã tạo ra nó. Địch đứng trên vệt bạc và cũng đang bị bám của cùng một dòng: chỉ chịu một lần sát thương Rắn. Hai dòng S1 khác nhau thì chịu cả hai.
+5. **Trói của S1** lên một địch: tối đa 1 lần mỗi 3s. Trong thời gian đó dòng thứ hai chỉ gây sát thương.
+6. **Hết giờ:** khối Lỏng quá 5s hoặc khối Rắn quá 4s thì tự tan, trả 50% Thủy Kim, không gây gì.
+7. **Chảy về:** đi đường thẳng từ khối tới chỗ Antony **đang đứng**, cập nhật theo bước đi. Mỗi khối trúng mỗi địch một lần. Đi xuyên qua cột và khối khác. Thủy Kim, khiên của S3 nhận khi dòng **chạm tới Antony**.
+8. **Khối Rắn của S2 và S3 có độ bền:** chịu **3 đòn thường** hoặc **1 chiêu** của địch thì vỡ, không trả Thủy Kim. Gai S1 không chặn đường và không đập được.
+9. Khối Rắn không mọc đè lên người: kẻ đứng đúng chỗ hoa S2 bị dạt ra mép hoa, không tính là đẩy. Antony và đồng đội đi xuyên qua khối Rắn, đạn của phe mình cũng xuyên qua. Địch bị đẩy vào khối Rắn thì tính là **đập tường**.
+10. Dòng S1 và dải S3 dừng ở tường. S1 dừng ở mép vực. Dải S3 trượt qua vực thì chỉ phần nằm trên sàn được giữ lại. Chỗ đáp không có sàn: lướt dừng ở mép.
+11. **Rèm S3 đẩy** địch vuông góc với dải, về phía tâm người nó đang lệch; đúng chính giữa thì về phía xa Antony. Đẩy xuống vực được.
+12. **Không Đáng Bận Tâm:** chỉ xét đạn **sẽ trúng Antony** khi còn cách 1.5 đv. Đạn chùm thì chặn một viên. Nếu đang có khối Rắn đỡ thay thì không tốn lượt chặn.
+13. **Ung Dung** tính cả chiêu đánh vào khiên. Chiêu bị chặn, bị né thì không làm mất. Mất rồi đếm lại 4s từ đầu. Thưởng 20% áp cho toàn bộ khối hóa Rắn trong một cái búng; biển của S4 không hưởng.
+14. **Biển bạc:**
+    - Bị choáng trong 0.6s ngửa tay: hủy, hoàn nửa hồi. Biển đã loang rồi thì khống chế không làm mất biển.
+    - Chưa bấm lần hai mà hết 4s: tự đóng cứng, Đỉnh Kim mọc ở địch gần nhất trong biển, vẫn báo 0.8s.
+    - Trong 0.8s báo, biển **đứng yên**, không đi theo Antony nữa. Mép biển cứng dần từ ngoài vào để địch thấy. Kẻ ra khỏi biển trước khi hết 0.8s thì không trúng gì.
+    - Các khối S1–S3 trong biển vẫn là khối riêng, vẫn cần P để đổi trạng thái.
+    - Kẻ đang bay hoặc không thể chọn làm mục tiêu lúc biển đóng: không trúng.
+    - Khối đặt miễn phí trong biển khi thu về không trả Thủy Kim.
+    - Antony chết: biển và mọi khối tan ngay.
+15. **Trần khống chế:** trói và choáng từ Antony lên một địch cộng lại tối đa **2.5s trong mỗi 6s**. Vượt thì đổi thành chậm 30%.
+16. **Trang bị:** mana từ trang bị đổi sang Thủy Kim, mỗi 300 mana thành +10 tối đa. Hóa Rắn và Chảy về tính là sát thương của **chính chiêu đó**, không tính là dùng chiêu mới. Búng Tay không tính là dùng chiêu.
 
-| Cấp | Nhánh 1 *(Kho Báu)* | Nhánh 2 *(Võ Thần)* | Nhánh 3 *(Ngạo Mạn)* |
+| Cấp | Nhánh 1 *(Dòng Chảy: đánh lâu, xoay vòng)* | Nhánh 2 *(Đông Cứng: nổ một nhịp)* | Nhánh 3 *(Khinh Mạn: đứng yên mà thắng)* |
 |---|---|---|---|
-| **3** | **Rút Gươm Nhanh:** sau khi đổi vũ khí +20% tốc chạy 1s | **Vết Sâu:** Vết Vàng kéo dài 4.5s | **Ngạo Khí:** vào hiệp với 3 tầng Kiêu Ngạo |
-| **6** | **Tay Quen:** thưởng của vũ khí vừa cất còn 2s | **Đòn Nặng:** Nối Đòn gây thêm 40% sát thương | **Không Thèm Né:** đủ tầng tối đa thì giảm 8% sát thương nhận |
-| **9** | **Giáo Vô Tận:** Kim Thương bắt đầu từ 2 cây, tối đa 5; mỗi lần ném tiếp chỉ tốn thêm 12 mana | **Ấn Kép:** Ấn Vũ Khí cường hóa 5 đòn | **Vua Không Lùi:** thấp máu hơn địch thì vẫn còn một nửa Khinh Kẻ Yếu |
-| **12** | **Mở Kho:** một lần giữ S2 chọn được **hai món**: buông chọn món kế, giữ lại trong 1s để chọn món sau nữa | **Song Vũ:** Đòn Xuất Trận kèm bóng vàng của vũ khí kế, 40% sát thương, không có Nối Đòn | **Ngai Vàng:** trong Vương Quốc Antony không chịu mức 5%; đổi lại mức của địch còn 7% |
+| **3** | **Nước Vòng:** S1 dài 8.5 đv, tự uốn tối đa 60° | **Đúng Nhịp:** búng trong 1s sau khi khối vừa chạm đất hoặc vừa trúng: khối đó +12% sát thương Rắn | **Chẳng Buồn Né:** chặn đạn hồi 8→6s |
+| **6** | **Triều Rút:** mỗi lần búng có khối chảy về tới nơi: hồi 25 +4/cấp +10% SMPT máu | **Hoa Gai:** Đóa Kim lúc hóa Rắn bắn 6 gai dài 1.5 đv quanh hoa: 25 +5/cấp +20% SMPT, mỗi địch trúng một gai | **Nhìn Xuống:** Ung Dung trở lại sau 2.5s |
+| **9** | **Dòng Không Dứt:** S1 tích được 3 lượt | **Đông Sâu:** choáng của S2 thành 0.9s; địch choáng nhận thêm 8% sát thương từ Antony trong 2s | **Gương Bạc:** rèm S3 dội đạn về chỗ bắn với 60% sát thương |
+| **12** | **Triều Lên Triều Xuống:** dòng chảy về trúng tướng thì **bám lại**, lần búng sau đóng cứng: 50% sát thương Rắn của S1, trói 0.3s | **Kiệt Tác:** một cái búng làm hai khối khác chiêu cùng hóa Rắn trúng một địch: nổ thêm 60 +8/cấp +40% SMPT | **Ta Đứng Đây:** trong biển bạc Antony miễn khống chế, giảm sát thương nhận 25%→40%, nhưng không dùng được S3 |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
-| Đổi vũ khí | Buông tay, vũ khí cũ hóa bụi vàng | Tay chộp vũ khí mới từ vòng sau lưng, xoay người theo đà | Tiếng kim loại khác nhau cho mỗi loại |
-| Đánh thường | Mỗi vũ khí một dáng đứng: kiếm thẳng lưng, rìu hạ thấp, dao khom | Vệt vàng mảnh theo lưỡi | Tia vàng nhỏ |
-| S1 | Vũ khí sáng viền vàng | ⚔ một nét dọc · 🏹 vệt thẳng xuyên sân · 🔱 hàng giáo nối đuôi · 🪓 nét cong bổ xuống · 🛡 vòng cung khiên · 🗡 quạt dao | Khựng vừa, ký hiệu Vết Vàng hiện trên người địch |
-| S2 giữ | Vòng vũ khí sau lưng xoay, từng món sáng 0.75s | Buông: món được chọn bật lên đỉnh, chớp vàng hoặc tím | — |
-| S2 | Vuốt tay dọc vũ khí | Hình vũ khí nhỏ hiện trên vai, đếm 3 | Đòn cường hóa có vệt dày gấp đôi |
-| S3 | Mắt liếc địch | Động tác riêng từng vũ khí | Thế Thủ đỡ trúng: chớp vàng, khựng mạnh |
-| Nối Đòn | — | Vết Vàng vỡ thành mảnh kính vàng | Tiếng "keng" cao dần theo số lần nối liên tiếp |
-| S4 | Giơ tay: "Quỳ xuống." | Sàn hóa gạch vàng loang từ chân, cột đền mọc quanh, sáu vũ khí khổng lồ cắm thành vòng | Kẻ bị phán quyết quỳ, bóng ngai vàng đè xuống, tan thành bụi vàng |
+| Đánh thường | Một ngón tay gẩy nhẹ, tay kia để sau lưng | Sợi bạc mảnh vút ra rồi tự cuộn về | Vạch sáng mảnh, giọt bạc văng |
+| S1 Lỏng | Hai ngón phẩy ngang như gạt bụi | Dòng bạc lượn chữ S sát đất, phản chiếu màu trời | Giọt bạc dính lên vai, tay địch |
+| S1 Rắn | — | Gai mọc nối nhau từ gần ra xa trong 0.15s, mặt cắt như pha lê | Khựng vừa, "keng" thanh, trong |
+| S2 Lỏng | Lật úp bàn tay, một giọt rơi khỏi đầu ngón | Giọt nở thành vũng gương, gợn ba vòng tròn | — |
+| S2 Rắn | — | Tám cánh khép từ ngoài vào, sáng lạnh ở mép | Khựng mạnh, im tiếng 0.1s rồi mới vang |
+| S3 | Không nhún, chỉ nghiêng người | Trượt thẳng lưng, tà áo bay sau, bóng in trên dải bạc | Rèm vút lên như lụa bị kéo, đứng sững |
+| Chảy về | Ngửa lòng bàn tay | Kim loại mềm ra từ ngọn xuống gốc, chảy về nhập vào dải quanh người | Vệt nước bạc cắt ngang chân địch |
+| **P Búng Tay** | Giơ tay ngang vai, 0.05s | Vòng sóng mảnh tỏa cả sân, mọi khối đổi cùng một nhịp | Tiếng búng rõ, mọi âm khác nhỏ đi 0.15s |
+| S4 mở | Ngửa một bàn tay, mắt nhìn đối thủ | Biển bạc loang, soi ngược cả sân đấu; giáp địch nhỏ giọt | — |
+| S4 đóng | Tay khép lại thành nắm, chậm rãi | Mép biển trắng dần vào trong; Đỉnh Kim mọc như ngọn tháp nhiều mặt | Khựng mạnh nhất, sân đứng hình 0.2s, rồi biển vỡ thành bụi bạc |
+
+**Mọi động tác đều ngắn, tròn và không thừa.** Không gồng, không hét, không vung cả cánh tay. Đòn càng mạnh thì tay càng ít cử động.
 
 ### Ngoại hình
-**Ba điểm 🔑:** vòng **năm vũ khí** xòe như hào quang sau lưng · vương miện gãy một bên · áo choàng trắng một vai, lót tím.
+**Ba điểm 🔑:** **dải thủy ngân** lượn quanh người như khăn lụa không trọng lượng · áo đuôi tôm đen, dáng rất mảnh và thẳng · **găng bạc** ở một bàn tay, dài tới khuỷu.
 
 | | |
 |---|---|
-| Khung | Cao 1,95 đv, vai rộng 0,75, dáng thẳng, cằm hơi hất |
-| Màu | Chủ vàng `#d9a21b` · phụ trắng ngà `#f3ead6` · nhấn tím sẫm `#4a2a6e` · tóc bạch kim `#e8dcb0` |
-| Dựng khối | Giáp ngực hộp vát, vai trái một mảng tròn; áo choàng 〰 vai phải tới gót; găng sắt to |
-| Vũ khí | Sáu món khác hẳn nhau khi tô đen: kiếm thẳng dài 1,3 · cung cong 1,4 · thương 2,2 · rìu lưỡi rộng 0,7 · khiên tròn 0,9 kèm kiếm ngắn · hai dao 0,4 |
-| Vòng sau lưng | Năm vũ khí không cầm, cỡ 60%, xòe quạt nửa vòng. **Món kế tiếp ở trên cùng và sáng hơn** |
-| Chuyển chỉ số | Nét sáng trên giáp chảy về nơi được dồn: ⚔ hai cánh tay · 🏹 mắt và đầu tên, 🔱 chân trụ và bàn tay · 🪓 ngực · 🛡 toàn thân giáp dày thêm · 🗡 hai chân. Phần giáp bị lấy bớt thì mờ đi. **Vũ khí vật lý ánh vàng, vũ khí phép (🏹 🔱 🗡) ánh tím**, để địch nhìn màu là biết cần chống loại nào |
-| Tầng Kiêu Ngạo | Nét vàng lan dần trên giáp; đủ 10 tầng thì cả bộ giáp sáng |
-| Thấp máu hơn địch | Nét vàng tắt, mặt cau lại |
+| Khung | Cao 1,9 đv, vai 0,58, eo thon, chân dài; cằm hơi hất |
+| Màu | Chủ bạc thủy ngân `#c4d0de` · phụ đen xanh `#171b28` · nhấn xanh thép `#5f7fa6` · tóc đen ánh lam `#20263a` |
+| Mặt, tóc | Tóc dài ngang vai buộc thấp, một lọn rủ bên má; mắt xám nhạt, mí hạ nửa chừng |
+| Dựng khối | Áo khoác đuôi tôm hai tà 〰, cổ dựng, cúc bạc; quần thẳng, giày gót nhọn |
+| Dải thủy ngân | Ống mềm bóng như gương, dài 3 đv lúc đầy, mỏng và ngắn dần theo Thủy Kim. Đầu dải luôn nhỏ ngược lên trên |
+| Dưới chân | Vũng gương nhỏ bán kính 0,4; gót giày không chạm đất, cách 0,05 đv |
+| Lỏng và Rắn | Lỏng: tròn, bóng, phản chiếu, viền xanh nhạt. Rắn: phẳng, nhiều cạnh, mờ hơn, **viền trắng sáng**. Phải phân biệt được trong một cái liếc |
+| Ung Dung | Dải bạc trôi chậm và rộng, mép có ánh sáng. Mất Ung Dung: dải co sát người, một lọn tóc rơi, chân mày nhíu |
+| Thấp máu | Dáng vẫn thẳng, nhưng tay sau lưng nắm chặt |
 
-**Điệu bộ:** đứng khoanh tay, vũ khí tự nổi bên cạnh; đi chứ không chạy khi địch thấp máu hơn. Thoại: "Quỳ xuống.", "Ngươi được phép thua."
+**Điệu bộ:** một tay luôn ở sau lưng; đi bộ, không bao giờ chạy; quay lưng lại khi đòn vừa búng, không nhìn kết quả. Đạn bị chặn thì liếc nó một cái. Thắng: chỉnh cổ tay áo. Thua: vẫn đứng, dải bạc rơi xuống trước, rồi mới quỳ một gối.
+**Thoại:** "Sắt thép cũng biết phải cúi trước ai." · "Đừng làm bẩn tay áo ta." · "Đẹp chưa? Đó là lần cuối ngươi thấy."
 
 **🤖 Tự chơi**
-- **Chọn vũ khí theo cự ly.** Trên 5 đv: Cung. 3–5 đv: Thương, Rìu. Dưới 3 đv: Trường Kiếm, Dao Găm. Địch sắp xả chiêu hoặc bắn xa dày: Kiếm Khiên.
-- **Chọn theo giáp của địch.** Địch nhiều giáp, ít kháng phép: ưu tiên S1 và ấn ở **Cung, Thương, Dao Găm**. Địch nhiều kháng phép: ưu tiên **Trường Kiếm, Rìu, Kiếm Khiên**. Hai bên đều dày: Dao Găm, vì có sát thương chuẩn. **Đừng cầm Dao Găm hoặc Cung lúc địch sắp xả chiêu vật lý lớn**, vì đang mất nhiều giáp nhất; P sang Kiếm Khiên.
-- **Mua đồ:** trộn cả SMVL và SMPT đều được. Gợi ý theo thứ tự: giày Thép hoặc Thủy Ngân → Ma Vực Chùy → Kiếm Song Sinh → Giáp Phù Văn → Giáp Cuồng Chiến; kích hoạt Rìu Lốc.
-- **Nhịp chính:** S1 → P → S1 → P, chen 1 đòn thường ở giữa. Mỗi chiêu làm P hồi, nên **đừng dùng hai S1 liền ở cùng vũ khí**, trừ Thương.
-- **Giữ 1 lượt S1** làm dự phòng khi địch còn trên 40% máu; dưới mức đó thì xả hết.
-- **Chạm S2** khi món ngẫu nhiên đã hợp với cự ly và giáp địch. **Giữ S2** khi không hợp, hoặc khi cần đúng một món: 🛡 lúc địch sát vực hoặc sắp xả chiêu, 🗡 để dứt điểm, 🏹 để thoát.
-- Giữ S2 khi đang ở ngoài tầm địch hoặc địch đang bị khống chế. AI cũng phải **chờ món sáng lên rồi mới buông**, có độ trễ phản xạ như mọi hành động khác, không được chọn tức thì.
-- Món ngẫu nhiên không hợp mà S2 đang hồi: vẫn P để lấy Đòn Xuất Trận, rồi P tiếp.
-- Ấn Rìu khi địch dưới 50% máu hoặc mình dưới 50%.
-- **S3 giữ lại** cho lúc bị dồn: Trường Kiếm chống cận chiến, Khiên chống đạn, Rìu chống khống chế, Dao và Cung để thoát.
-- **Kim Thương:** ném tiếp khi vừa được trả lượt và còn mana. **Luôn chừa 100 mana cho S4** nếu S4 sắp hồi, và 40 cho S3. Từ 3 cây trở lên thì ném lúc địch bị kéo, trói hoặc hất tung. Trượt hai lần liền thì đổi vũ khí.
-- **S4** khi địch còn **25–55% máu** và Antony có % máu cao hơn; hoặc sàn có vực mà mình đang sát mép; hoặc cần chặn địch chạy.
-- **Cấm:** S4 khi Antony dưới 25% máu, trừ khi địch dưới 15%; nhảy lùi bằng Cung khi sau lưng là góc tường; dùng cả ba chiêu ở cùng một vũ khí.
+- **Giữ cự ly 4–5.5 đv.** Đi bộ ngang, không lao vào. S3 không dùng để đuổi, trừ khi đủ giết hoặc để đặt dải bạc dưới chân địch gần vực.
+- **Không búng khi chưa có gì đáng.** Búng khi: khối Lỏng đang chạm hoặc bám địch; hoặc khối Rắn đang nằm giữa địch và Antony; hoặc cần rèm, cần khiên gấp.
+- **S1 trước, S2 sau.** Chỉ thả S2 lên địch đang trói, đang chậm, đang ra đòn, hoặc ở chỗ nó buộc phải đi qua. Thả S2 không trúng người thì giữ đó làm bẫy tối đa 5s.
+- **Chen một đòn thường** sau mỗi chiêu để ăn Đòn Phép.
+- **Thu về trước khi khối tự tan.** Dưới 30 Thủy Kim: ưu tiên búng thu về hơn là tung khối mới.
+- **Ung Dung còn thì chờ:** để dành cho cái búng có S2 trúng, đừng phí vào mỗi gai S1.
+- **S3 giữ lại** cho lúc bị áp sát dưới 2.5 đv. Đã có rèm chắn thì đứng sau rèm mà đánh.
+- **S4** khi địch trong 4.5 đv và còn 35–70% máu, S1 còn ít nhất 1 lượt, P đã hồi. Phải trói hoặc choáng được địch rồi mới bấm lần hai. Địch còn lướt trong tay: ép nó dùng trước. Không trói được thì đặt Đỉnh Kim vào **đường ra** gần nhất của địch.
+- S4 thủ: máu dưới 35% mà địch là tướng đánh thường, mở biển để giảm sát thương rồi dùng S3 hai nhịp lấy khiên.
+- **Mua đồ:** giày Pháp Sư → Mũ Đại Pháp → Quyền Trượng Hư Không → Nhẫn Bùng Nổ → Sách Vạn Trang; kích hoạt Đồng Hồ Cát. Không cần Cầu Tích Tụ, vì Antony ra chiêu liên tục.
+- **Cấm:** búng hai lần liền làm khối vừa Rắn tan ngay, trừ khi cần kéo hoặc cần khiên; đứng cách vực dưới 1.5 đv khi S3 đang hồi; mở S4 khi Thủy Kim đã đầy, chưa dùng chiêu nào và địch còn trên 80% máu.
 
-**🤝 Võ Đài** — Vai Sát thương, phụ Mở. Nhốt **một** tướng chủ lực địch vào Vương Quốc để tách khỏi đồng đội. Cứu bạn bằng Khiên Xung.
-**👁 Gặp Antony** — Nhìn món trên cùng sau lưng để biết đòn sắp tới. **Giữ % máu cao hơn Antony** là tắt nửa nội tại: cấu trước, đừng đổi đòn khi đang thấp. Antony cầm **Cung hoặc Dao Găm là lúc mềm nhất**, dồn sát thương vật lý vào đó; cầm Khiên thì đợi. Nửa kho vũ khí gây phép (ánh tím), nửa gây vật lý (ánh vàng), nên **mua chống cả hai**, mua lệch một bên là bị đánh vào bên kia. Có Vết Vàng trên người thì lùi 3s. **Thương là lúc phải né nhất:** bước ngang để Antony trúng dưới một nửa số giáo là chuỗi ném đứt; ném càng lâu Antony càng cạn mana. Vòng vũ khí đang chạy nghĩa là Antony không dùng được chiêu: lao vào lúc đó. Hết lượt S1 thì P chậm lại còn 2s, đó là lúc phản công. Trong Vương Quốc: dồn sát thương lớn, vì Antony chết ở 5% máu; dưới 20% máu thì giữ chiêu thủ và khiên hồi để không chạm 10%.
+**🤝 Võ Đài** — Vai Sát thương, phụ Mở. Đóa Kim và rèm S3 chia đôi sân, tách hai địch ra khỏi nhau. Bạn có chiêu đẩy thì đẩy địch vào khối Rắn để đập tường. Cứu bạn: đặt rèm giữa bạn và kẻ đuổi, đồng đội đi xuyên qua được. Biển bạc mở khi bạn đã giữ chân được một địch.
+**👁 Gặp Antony** — **Nhìn mặt sàn chứ đừng nhìn Antony.** Vũng và vệt bạc viền xanh là chưa đau: bước ra trước khi nghe tiếng búng. Vừa búng xong là có **4s** an toàn: vào lúc đó. Khối cứng nằm sau lưng bạn sẽ chảy ngược về, nên đừng đứng trên đường thẳng giữa nó và Antony. **Đập vỡ hoa và rèm** (3 đòn thường) là Antony mất hẳn Thủy Kim. **Trúng một chiêu bất kỳ là phá Ung Dung**, nên cứ dùng chiêu nhỏ để chọc. Tướng bắn đạn: thả một viên nhỏ trước để lấy mất lượt chặn. Trong biển bạc: chạy ra mép ngay, giữ lướt cho lúc vòng báo Đỉnh Kim hiện; né được là Antony mất thế trong 8s. Tướng nhiều giáp nên mua thêm kháng phép, vì giáp chỉ làm gai đau hơn.
 
 ---
 
@@ -401,19 +313,19 @@ Nhận đòn chí tử khi bể còn từ 10% máu tối đa: Morvath đỡ Cass
 
 ## 3. Bài thử
 **Antony**
-1. Bấm S1 rồi P ngay khi đòn vừa ra: không có đoạn đứng khựng, P hồi lại ngay.
-2. Bấm P 60 lần: không lần nào ra lại món đang cầm hoặc vừa cất, món nào cũng xuất hiện, không món nào vắng quá 8 lần.
-3. S1 cấp 5 có 5 lượt. Dùng 1 lượt bằng Cung rồi đổi sang Rìu: còn 4 lượt.
-4. S2 bằng Rìu, đổi sang Dao Găm: 3 đòn dao có hút máu và sát thương theo máu đã mất.
-5. Kim Thương trúng 3 lần liên tiếp: số lượt S1 không giảm, lần thứ tư ném 4 cây, mana đã tốn 40 + 60 + 80. Ném 4 trúng 1: mất lượt, lần sau vẫn 4 cây. Trượt hết: lần sau 1 cây.
-6. Đang cầm Cung, giữ S2: sáng ⚔ 0.75s → 🪓 0.75s → 🛡… Buông ở giây thứ 1: món kế là Rìu, P rút ra Rìu. Bị choáng lúc đang giữ: không mất lượt, không mất mana.
-7. Dùng Khiên Xung 3 lần liên tiếp vào một địch trong 4s: chỉ lần đầu đẩy 2 đv.
-8. Antony 60% máu, địch 70%: không có thưởng Khinh Kẻ Yếu. Địch xuống 59%: có ngay.
-9. Trong Vương Quốc, địch 11% máu nhận 2% sát thương: quỳ rồi chết. Antony còn 5%: Antony chết.
-10. Nối Đòn liên tục 5s: tổng thời gian địch bị khống chế không quá 2s.
-11. Đúng số trong bảng ví dụ ở Nội tại 3. Đổi vũ khí 20 lần rồi về Trường Kiếm: SMVL vẫn 220, giáp vẫn 76.
-12. Địch 200 giáp, 30 kháng phép: đánh thường và S1 của Cung, Thương, Dao Găm giảm theo kháng phép; của Trường Kiếm, Rìu, Kiếm Khiên giảm theo giáp.
-13. Bắn Xuyên Vân rồi đổi sang Kiếm Khiên lúc tên đang bay: tên vẫn gây sát thương phép với số lúc bắn.
+1. S1 trúng địch, bấm P: gai và kim loại bám đóng cứng, địch chịu đúng **một** lần sát thương Rắn, trói 0.5s. Bấm P lần nữa: gai chảy về, Thủy Kim nhận lại 20.
+2. Để dòng S1 tự tan: nhận lại 10. Đóa Kim Rắn bị đánh 3 đòn thường: vỡ, nhận lại 0.
+3. S1 → P → S1 lượt hai → P: dòng cũ chảy về và dòng mới hóa Rắn **trong cùng một nhịp**.
+4. Bấm P khi giọt S2 còn đang rơi: hoa khép ngay sau khi chạm đất, P chỉ mất một lần hồi.
+5. S1 cấp 5, 200 SMPT, trúng đủ ba nhịp vào địch 0 giáp 0 kháng phép, không Ung Dung: 120 + 185 + 65 = 370. Địch 100 giáp, 0 kháng phép: thêm 20.
+6. Hai dòng S1 cùng đóng cứng lên một địch: hai lần sát thương, một lần trói.
+7. Địch bắn 2 viên cách nhau 1s: viên đầu tan và cho 10 Thủy Kim, viên sau trúng. Chiêu cuối bay tới: không chặn.
+8. Bị đánh thường liên tục 4s, không trúng chiêu: vẫn vào Ung Dung. Trúng một chiêu khi đang có khiên: mất Ung Dung.
+9. S3 lướt qua khoảng vực 2 đv có sàn bên kia: qua được. Bên kia không có sàn: dừng ở mép.
+10. Địch đứng trên dải S3 cách vực 1 đv, búng: bị đẩy 1.5 đv và rơi. Địch bị đẩy vào Đóa Kim Rắn: tính đập tường.
+11. S4 cấp 3, 200 SMPT, đứng giữa Đỉnh Kim, địch 0 kháng phép: 476 + 714 = 1190. Bước ra khỏi biển trong 0.8s: 0 sát thương.
+12. S4 không bấm lần hai: sau 4s tự đóng, vẫn báo 0.8s. Đỉnh Kim trượt: 8s sau mới có thể vào lại Ung Dung.
+13. Hỏi 5 người chưa đọc tài liệu: chỉ nhìn ảnh chụp sân, ít nhất 4 người nói đúng khối nào đang Lỏng, khối nào đang Rắn.
 
 **Cassia**
 14. Bể 1%, bấm S1: bể vẫn 1%, máu thật mất 4%, ra bản thường. Bể 10%, bấm S1: bể còn 8%, máu thật không mất, ra bản Huyết.
@@ -424,8 +336,8 @@ Nhận đòn chí tử khi bể còn từ 10% máu tối đa: Morvath đỡ Cass
 19. Chết khi bể 40%: hồi sinh với 40% máu tối đa; S4 và P khóa tới hết hiệp. Chết lần nữa: chết hẳn.
 20. Chết khi bể 5%: chết hẳn. Bị đẩy xuống vực khi bể đầy hoặc khi đang hóa quỷ: chết hẳn.
 21. Ném thương rồi bấm S2: bị từ chối. Bấm lại S3: lao tới, đẩy đúng 2 đv.
-22. Cassia đang hóa quỷ trong Vương Quốc của Antony, máu 8%: chưa bị phán quyết. Hết dạng: bị phán quyết ngay, bể đã cạn nên không hồi sinh.
+22. Cassia đang hóa quỷ trong Vương Quốc của Aurelion (`DOT_15.md`), máu 8%: chưa bị phán quyết. Hết dạng: bị phán quyết ngay, bể đã cạn nên không hồi sinh.
 
 **Trận đấu**
-23. AI cầm Antony dùng ít nhất 5 vũ khí khác nhau, cả chạm lẫn giữ S2, trong mỗi hiệp dài trên 20s.
+23. AI cầm Antony: trong 10 hiệp, ít nhất 70% số lần búng có một khối chạm địch hoặc một khối thu về; không lần nào búng khi sân trống.
 24. Đấu mỗi tướng 50 trận với 6 tướng mẫu, báo tỉ lệ thắng và thời gian trung bình mỗi hiệp.

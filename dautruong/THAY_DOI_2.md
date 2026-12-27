@@ -538,7 +538,7 @@ Chiêu khác, nhánh, hồi chiêu, mana của các tướng này **không đổ
 | **Lan (`DOT_12`)** | Cứu mạng | Trận khép lại: địch bên trong nhận 300/450/600 +110% SMPT, phe mình hồi bằng 50% số đó +14/17/20% máu tối đa |
 | **Yuki (`DOT_12`)** | Đánh đổi | Trúng tâm: 300/400/500 +100% SMPT khi chưa tụ, tới **700/1000/1300 +210% SMPT** khi tụ đầy |
 | **Minh (`DOT_12`)** | Rất khó trúng | 130/195/260 +55% SMVL mỗi phát. Phát thứ tư luôn chí mạng. **Trúng đủ cả 4 phát:** nổ thêm 150/225/300 +50% SMVL |
-| **Antony (`DOT_13`)** | Đánh đổi | Lúc mở Vương Quốc: 320/480/640 +115% SMVL lên địch *(bấm khi cầm vũ khí phép: +69% SMPT, sát thương phép)* |
+| **Aurelion (`DOT_15`)** | Đánh đổi | Lúc mở Vương Quốc: 320/480/640 +115% SMVL lên địch *(bấm khi cầm vũ khí phép: +69% SMPT, sát thương phép)* |
 | **Cassia (`DOT_13`)** | Lật kèo | Tiếng gầm lúc hóa quỷ: 280/420/560 +95% SMPT quanh 3.5 đv |
 | **Rinne W4 (`DOT_14`)** | Rất khó trúng | Mỗi vòng 160/240/320 +55% SMVL |
 | **Aurelia W4 (`DOT_14`)** | Phải ngắm | mỗi giây 90/135/180 +28% SMPT. Hết giờ, ấm trà khổng lồ úp xuống 2 đv giữa bàn: 260/390/520 +80% SMPT |

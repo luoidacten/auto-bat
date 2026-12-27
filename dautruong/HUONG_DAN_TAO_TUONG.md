@@ -99,7 +99,7 @@ Mỗi cặp có quan hệ được thêm **lời thoại** khi vào trận, khi 
 # PHẦN 4 — KHUNG SỐ
 
 ## 4.1. Chọn vai trò trước
-Lấy 1 trong 10 vai trò *(Đấu Sĩ Hỗn Hợp là vai đặc biệt của Antony, chỉ dùng khi nhân vật thật sự đánh cả hai loại)* và khung chỉ số ở `VAI_TRO_VA_TRANG_BI.md` mục 1. Tướng dùng phép thì **phải có Đòn Phép** theo mục 2 của file đó.
+Lấy 1 trong 10 vai trò *(Đấu Sĩ Hỗn Hợp là vai đặc biệt của Aurelion, chỉ dùng khi nhân vật thật sự đánh cả hai loại)* và khung chỉ số ở `VAI_TRO_VA_TRANG_BI.md` mục 1. Tướng dùng phép thì **phải có Đòn Phép** theo mục 2 của file đó.
 
 | Nhân vật thiên về | Vai trò thường hợp |
 |---|---|
@@ -213,7 +213,8 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Cơ chế | Đã có ở |
 |---|---|
 | Đổi vũ khí, đổi dạng | Raven, Chrono & Neo, Galo, Tsukiyo |
-| Kho 6 vũ khí ra ngẫu nhiên, chỉ số tự chuyển theo vũ khí, nối đòn khi đổi, nhốt địch vào đấu trường riêng | Antony |
+| Kho 6 vũ khí ra ngẫu nhiên, chỉ số tự chuyển theo vũ khí, nối đòn khi đổi, nhốt địch vào đấu trường riêng | Aurelion |
+| Kim loại Lỏng hóa Rắn rồi chảy về, mọi khối đổi cùng một nhịp | Antony |
 | Bể máu dự trữ, tự hiến máu, hóa quỷ không chết rồi tự cháy | Cassia |
 | Biến thân mất kiểm soát | 6 thiếu nữ trong `DOT_14.md` |
 | Ảo ảnh, đổi chỗ, lừa đòn | Alice, Mirage, Luca, Joker |

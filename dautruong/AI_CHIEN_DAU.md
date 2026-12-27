@@ -80,7 +80,9 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Địch sửa địa hình** | Mira ⭐, Seren ⭐ | Tính lại đường đi mỗi khi vườn, cầu, bệ đất hoặc mảnh sân thay đổi. Mira: kéo giao tranh ra xa vườn. Seren: đừng tung chiêu đường thẳng khi Xoay Trang còn; bị nghiêng sân thì chạy ngược dốc |
 | **Càng thấp máu càng hồi nhiều** | Galo dạng thú | Đừng đổi đòn khi nó dưới 40% máu. Thả diều cho hết dạng, hoặc dồn chết trong một lượt khống chế |
 | **Vòng luyện kim đang thắp góc** | Aurum S4 | Đẩy Aurum ra khỏi vòng, hoặc ra ngoài 7 đv trước khi thắp góc thứ ba |
-| **Bị nhốt vào đấu trường riêng** | Vương Quốc của Antony | Không chạy ra được: dồn sát thương vào Antony (chết ở 5% máu). Mình dưới 20% máu thì giữ mọi chiêu thủ, khiên, hồi để không chạm 10% |
+| **Bị nhốt vào đấu trường riêng** | Vương Quốc của Aurelion | Không chạy ra được: dồn sát thương vào Aurelion (chết ở 5% máu). Mình dưới 20% máu thì giữ mọi chiêu thủ, khiên, hồi để không chạm 10% |
+| **Kim loại lỏng trên sàn hoặc bám trên người** | Antony | Viền xanh là chưa đau: ra khỏi vũng và vệt bạc trước khi Antony búng tay. Vừa búng xong thì có 4s để vào. Không đứng giữa khối cứng và Antony. Khối cứng chặn đường: đánh 3 đòn thường cho vỡ |
+| **Sàn hóa biển rồi đóng cứng** | Antony S4 | Chạy ra khỏi 6 đv ngay. Giữ lướt cho lúc vòng báo 0.8s hiện ra |
 | **Địch không thể chết** | Cassia hóa quỷ | Thả diều hoặc đẩy xuống vực. Không phí chiêu cuối, chiêu kết liễu; để dành cho lúc hết dạng |
 | **Địch bị xích một chỗ** | Khan Viêm Hình | Ra ngoài 6 đv quanh đại kiếm, để máu nó tự cháy. Quá 10s thì không ở trong 4 đv. Khan vừa về dạng thường thì phản công ngay: Suy Yếu 5s, sau Ràng Buộc còn choáng 1s tại đại kiếm |
 | **Địch hết đạn dược riêng** | Lan hết bùa, Minh hết lượt lướt | Vào ngay; nhìn số lá và số lượt hiện trên người |
