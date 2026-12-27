@@ -6,18 +6,18 @@
 | Gửi | Nội dung |
 |---|---|
 | **`DOT_15.md`** | Aurelion: sáu vũ khí, Vương Quốc Hoàng Kim |
-| **`DOT_13.md`** | Antony: chuỗi giáo vàng gấp đôi. Cassia không đổi |
-| **`DOT_16.md`** | Augustus: Paladin chùy xích |
+| **`DOT_16.md`** | Antony: chuỗi giáo vàng gấp đôi, S2 thu giáo về. Augustus: Paladin chùy xích |
+| **`DOT_13.md`** | Giờ chỉ còn Cassia, nội dung không đổi |
 | **`VAI_TRO_VA_TRANG_BI.md`** | Hai món mới cho mana: Lõi Linh Hải, Giáp Suối Nguồn (mục 4.9) |
 
 **Lời nhắn kèm:**
 ```
 Có 4 việc, làm đúng thứ tự.
 1. Aurelion, đọc DOT_15.md. Nếu trong code Antony đang dùng bộ sáu vũ khí thì chuyển nguyên bộ đó sang Aurelion, đổi tên và thêm Dấu Đại Tội vào ngoại hình. Chưa có thì làm mới theo DOT_15.md.
-2. Antony, đọc DOT_13.md mục 1. Xóa mọi chiêu, chỉ số, ngoại hình Antony đang có trong code rồi làm theo file này. Nếu code có Thủy Kim, Búng Tay, Dòng Ngân, Đóa Kim, Vạn Kim Triều Bái thì cũng xóa.
-   Làm trước: gọi giáo, đếm giáo trúng, nhân đôi, trừ mana. Sau đó S2 và P, rồi S3, cuối cùng S4.
+2. Antony, đọc DOT_16.md mục 1. Xóa mọi chiêu, chỉ số, ngoại hình Antony đang có trong code rồi làm theo file này. Nếu code có Thủy Kim, Búng Tay, Dòng Ngân, Đóa Kim, Vạn Kim Triều Bái thì cũng xóa.
+   Làm trước: gọi giáo, đếm giáo trúng, nhân đôi, trừ mana. Sau đó giáo cắm dưới đất, S2 (trồi lên và thu về) và P, rồi S3, cuối cùng S4.
 3. Thêm món Lõi Linh Hải, Giáp Suối Nguồn. Tướng dùng mana tự hồi 1% mana tối đa mỗi giây, riêng Antony 2%.
-4. Augustus, đọc DOT_16.md. Làm Đức Tin và Khiên Phép trước, rồi S1, S2, S3, S4.
+4. Augustus, đọc DOT_16.md mục 2. Làm Đức Tin và Khiên Phép trước, rồi S1, S2, S3, S4.
 Xong mỗi tướng thì chạy bài thử ở cuối file và báo bài nào chưa đạt. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
 ```
 
@@ -48,12 +48,12 @@ Xong mỗi phần thì chạy bài thử ở cuối file và báo bài nào chư
 ```
 
 ## 0a. Đợt 13
-**Chỉ gửi 1 file: `DOT_13.md`** (Antony, Cassia). Có đủ chiêu, luật chạy, ngoại hình, cách AI chơi, bài thử.
+**Chỉ gửi 1 file: `DOT_13.md`** (Cassia). Có đủ chiêu, luật chạy, ngoại hình, cách AI chơi, bài thử.
 
 **Lời nhắn kèm:**
 ```
-Thêm 2 tướng mới: Antony và Cassia. Mọi thứ cần biết nằm trong DOT_13.md.
-Làm Cassia trước, Antony sau. Xong mỗi tướng thì chạy bài thử ở mục 3 và báo bài nào chưa đạt.
+Thêm tướng mới Cassia. Mọi thứ cần biết nằm trong DOT_13.md.
+Làm xong thì chạy bài thử ở mục 2 và báo bài nào chưa đạt.
 Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
 ```
 

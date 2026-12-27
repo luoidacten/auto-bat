@@ -83,6 +83,7 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Bị nhốt vào đấu trường riêng** | Vương Quốc của Aurelion | Không chạy ra được: dồn sát thương vào Aurelion (chết ở 5% máu). Mình dưới 20% máu thì giữ mọi chiêu thủ, khiên, hồi để không chạm 10% |
 | **Chuỗi đạn tăng gấp đôi** | Antony S1 | Mỗi lượt ném chỉ cần trúng dưới một nửa là chuỗi đứt: bước ngang, giữ lướt cho lúc giáo quay mũi. Chuỗi vừa đứt thì lao vào, S1 phải hồi 5–7s |
 | **Vàng lỏng dưới chân** | Antony S2, P | Ra ngay trong 1s cảnh báo, vì có thể bị trói tại chỗ |
+| **Đạn cắm trên sàn sẽ bay ngược về** | Antony S2 | Không đứng giữa Antony và đám giáo dưới đất. Antony vừa bấm S2 thì bước ngang khỏi đường đó trong 1s |
 | **Có lớp chặn chiêu** | Augustus, Khiên Phù Thủy, Áo Choàng Đêm | Dùng chiêu nhỏ phá lớp chặn trước, rồi mới dùng chiêu lớn |
 | **Tụ lực miễn khống chế** | Antony S4 | Đừng phí khống chế. Chạy ngang đường bay, lướt ra trong 0.4s cuối khi hướng đã khóa. Ném xong có 0.8s để đánh trả |
 | **Vùng miễn khống chế** | Augustus S4 | Ra ngoài chờ 7–9s, hoặc đẩy khỏi vùng, đẩy xuống vực. Không dùng choáng, trói vào người trong vùng |
