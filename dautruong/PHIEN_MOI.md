@@ -43,9 +43,10 @@ Dùng file này làm **mẫu trình bày**. Tướng mới viết tiếp vào đ
 | **Yamada** — Lưỡi Gươm Báo Thù | Xong. Bộ chiêu do người dùng viết, đã thêm số, luật, nhánh; S3 Vùng Cấm Kiếm |
 | **Pactum (Mammon)** — Đại Tội Lòng Tham | Xong. **SP DPS**. Vật Sở Hữu tích vô hạn, chết không mất *(người dùng chốt)*; chia Vận May cho đồng đội để họ gây Chí Mạng Kép; Chí Mạng Kép, Đồng Xu Mammon, cho vay siết nợ |
 | **Euclid** — Kẻ Bẻ Gãy Không Gian *(bí danh cũ: Người Gác Đền)* | Xong. Vùng chia ô, chiêu hai mặt trong và ngoài vùng, khối vũ khí, S4 giam |
+| **Cresia** — Vũ Công | Xong. Nhật Cung và Nguyệt Song Đao; dạng này gắn ấn, đổi dạng bằng S3 thì gặt; Nhật Thực; S4 hai nửa, ấn vô hạn |
 | **Aurelion** *(file riêng `DOT_15.md`)* | Xong. Đại Tội Kiêu Ngạo, sáu vũ khí, Vương Quốc Hoàng Kim |
 
-**Năm bí danh chờ người dùng gửi mô tả:** Trỗi Dậy · Vị Vua Được Chọn · Thợ Săn Quỷ Quyệt · Vũ Công · Cung Thủ Diều Hâu. *(Augustus được đoán là Thánh Hiệp Sĩ, chưa xác nhận.)* Không tự thiết kế khi chưa có mô tả.
+**Bốn bí danh chờ người dùng gửi mô tả:** Trỗi Dậy · Vị Vua Được Chọn · Thợ Săn Quỷ Quyệt · Cung Thủ Diều Hâu. *(Augustus được đoán là Thánh Hiệp Sĩ, chưa xác nhận.)* Không tự thiết kế khi chưa có mô tả.
 
 **Chưa được xác nhận:**
 1. Tên S1 của Antony: "Hòa Kim" đang hiểu là **Hoàng Kim**.
@@ -58,8 +59,8 @@ Dùng file này làm **mẫu trình bày**. Tướng mới viết tiếp vào đ
 **Luật Đại Tội (người dùng yêu cầu):** tướng Đại Tội nào cũng phải có nội tại tên **Đại Tội: [tên tội]**, kèm Dấu Đại Tội trên người.
 
 ## 5. Tránh trùng
-**72 tướng đã có tên:** xem `DANH_SACH_TUONG.md`. Cơ chế đã có người giữ: `HUONG_DAN_TAO_TUONG.md` mục 6.1.
-Tên dễ lẫn: Aurelion, Aurelia, Aurum, Augustus. Đại Tội đã có: Phàm Ăn (Gorm), Kiêu Ngạo (Aurelion), Đố Kỵ (Livor), Lòng Tham (Pactum).
+**73 tướng đã có tên:** xem `DANH_SACH_TUONG.md`. Cơ chế đã có người giữ: `HUONG_DAN_TAO_TUONG.md` mục 6.1.
+Tên dễ lẫn: Aurelion, Aurelia, Aurum, Augustus; Cresia, Cassia. Đại Tội đã có: Phàm Ăn (Gorm), Kiêu Ngạo (Aurelion), Đố Kỵ (Livor), Lòng Tham (Pactum).
 
 ## 6. Thêm một tướng thì cập nhật
 `DOT_16.md` · `DANH_SACH_TUONG.md` · `VAI_TRO_VA_TRANG_BI.md` mục 3 (và bảng Đòn Phép nếu là tướng phép) · `HUONG_DAN_TAO_TUONG.md` mục 6.1 · `AI_CHIEN_DAU.md` nếu có cơ chế lạ · số tổng tướng trong `THIET_KE_TONG.md` · lời nhắn ở đầu `BAN_GIAO.md` · mục 4 của file này.
