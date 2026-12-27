@@ -41,7 +41,7 @@ Dùng file này làm **mẫu trình bày**. Tướng mới viết tiếp vào đ
 | **Augustus** | Xong. Paladin, Đức Tin, mọi chiêu tính theo giáp cộng kháng phép |
 | **Livor (Leviathan)** — Đại Tội Đố Kỵ | Xong. Không mana, mất 3% máu mỗi giây, hồi 100% sát thương gây ra; tầng Ăn Mòn; S2 cướp thứ địch hơn mình; S4 hóa rắn |
 | **Yamada** — Lưỡi Gươm Báo Thù | Xong. Bộ chiêu do người dùng viết, đã thêm số, luật, nhánh; S3 Vùng Cấm Kiếm |
-| **Pactum (Mammon)** — Đại Tội Lòng Tham | Xong. Vật Sở Hữu tích cả trận, Vận May, Chí Mạng Kép, Đồng Xu Mammon, cho vay siết nợ |
+| **Pactum (Mammon)** — Đại Tội Lòng Tham | Xong. **SP DPS**. Vật Sở Hữu tích vô hạn, chết không mất *(người dùng chốt)*; chia Vận May cho đồng đội để họ gây Chí Mạng Kép; Chí Mạng Kép, Đồng Xu Mammon, cho vay siết nợ |
 | **Euclid** — Kẻ Bẻ Gãy Không Gian *(bí danh cũ: Người Gác Đền)* | Xong. Vùng chia ô, chiêu hai mặt trong và ngoài vùng, khối vũ khí, S4 giam |
 | **Aurelion** *(file riêng `DOT_15.md`)* | Xong. Đại Tội Kiêu Ngạo, sáu vũ khí, Vương Quốc Hoàng Kim |
 

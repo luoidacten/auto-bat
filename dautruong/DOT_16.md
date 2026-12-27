@@ -11,7 +11,7 @@
 | **Augustus** | SP Tank | 1580 +178 | 64 +3.3 | 36 +4.2 | 33 +2.0 | 0.62 +1.5% | 3.4 | 2.2 | Đức Tin 100 | `#e9edf2` |
 | **Livor** | Đấu Sĩ PT | 1480 +168 | 54 +2.9 | 29 +3.8 | 32 +1.8 | 0.70 +2.5% | 3.5 | 1.8 | Không có *(tự mất máu)* | `#8bd13a` |
 | **Yamada** | Đấu Sĩ VL | 1500 +168 | 64 +3.5 | 30 +3.9 | 31 +1.8 | 0.68 +2.5% | 3.5 | 2.0 | Mana 320 +40 | `#b3202c` |
-| **Pactum** | Xạ Thủ VL | 1350 +155 | 56 +3.0 | 23 +3.7 | 30 +1.4 | 0.66 +2.5% | 3.35 | 5.8 | Mana 340 +42 | `#1fa37a` |
+| **Pactum** | SP DPS | 1350 +155 | 54 +2.8 | 23 +3.7 | 30 +1.4 | 0.66 +2.5% | 3.35 | 5.8 | Mana 340 +42 | `#1fa37a` |
 | **Euclid** | Sát Thủ PT | 1400 +160 | 53 +2.8 | 25 +3.6 | 31 +1.6 | 0.68 +2% | 3.45 | 5.0 *(trong vùng 2.4)* | Mana 400 +45 | `#2fd6d0` |
 
 > **Tên dễ lẫn:** Augustus *(hiệp sĩ, file này)*, Aurelion *(sáu vũ khí, `DOT_15.md`)*, Aurelia *(thiếu nữ dùng súng, `DOT_14.md`)*, Aurum *(nhà giả kim, `DOT_10.md`)*. Trong code dùng tên đầy đủ, không viết tắt.
@@ -485,44 +485,47 @@ Số giáo tăng gấp đôi thì sát thương tăng thêm một nấc đều n
 ## 5. PACTUM (MAMMON) — Đại Tội Lòng Tham
 *"Chào. Lần này ngươi muốn trao đổi gì nào?"*
 
-> **Cách chơi trong ba câu:** gom **Vật Sở Hữu** suốt trận, càng nhiều của thì càng may, càng may thì càng chí mạng. Cho địch vay rồi đòi cả gốc lẫn lãi. Đầu trận yếu và phải sống sót; cuối trận, vận may của cả sân đấu là của Pactum.
+> **Cách chơi trong ba câu:** gom **Vật Sở Hữu** suốt trận, không bao giờ mất, không bao giờ đầy; càng nhiều của càng may. **Chia vận may đó cho đồng đội** để cả hai cùng gây Chí Mạng Kép. Cho địch vay rồi hai người cùng đòi nợ.
+
+**Vai trò SP DPS:** Pactum vẫn gây sát thương thật, nhưng phần mạnh nhất nằm ở chỗ biến đồng đội thành người gây sát thương lớn nhất sân. Đi Solo thì tự hưởng phần buff, có ghi ở từng chiêu.
 
 ### Nội tại
 | Phần | Tác dụng |
 |---|---|
-| **Đại Tội: Lòng Tham** | **Vật Sở Hữu** giữ qua các hiệp tới hết trận, không có trần. Mỗi Vật: **+0.5 SMVL, +0.4% tỉ lệ chí mạng** *(phần này tối đa +40%)* và **+0.2% Vận May** |
-| **Vận May** | Gốc 10%, tối đa **60%**. Mỗi đòn chí mạng có [Vận May] % thành **Chí Mạng Kép**. Chí mạng vượt quá 100% thì phần dư đổi thành Vận May |
+| **Đại Tội: Lòng Tham** | **Vật Sở Hữu** giữ qua các hiệp tới hết trận. **Tích vô hạn, không giới hạn mỗi hiệp, chết cũng không mất.** Mỗi Vật: **+0.3 SMVL, +0.3% tỉ lệ chí mạng, +0.15% Vận May** |
+| **Vận May** | Gốc 10%. Mỗi đòn chí mạng có [Vận May] % thành **Chí Mạng Kép** |
+| **Không gì là thừa** | Chí mạng vượt 100%: phần dư đổi thành Vận May. Vận May vượt 100%: mỗi 1% dư cho **+1% sát thương Chí Mạng Kép**. Vì vậy Vật Sở Hữu thứ 500 vẫn có ích |
 | **Chí Mạng Kép** | Sát thương bằng chí mạng thường **×1.5** *(×1.75 thành ×2.6; có Vô Cực Cung thì ×2.0 thành ×3.0)*. Đồng xu trúng hai lần, chữ "KÉP" hiện vàng |
-| **Đồng Xu Mammon** | Vật phẩm **chỉ Pactum có**: có sẵn từ đầu, không chiếm ô đồ, không bán được. Mỗi 8s đồng xu tung một lần, **mặt nào hiện trên mũ cho cả hai thấy**. **NGỬA** *(tỉ lệ 50% + nửa Vận May)*: đòn thường kế chắc chắn chí mạng. **SẤP:** đòn thường kế không chí mạng được, nhưng trúng tướng thì +2 Vật Sở Hữu |
+| **Chia Lãi** *(buff đồng đội, luôn bật)* | Đồng đội trong **8 đv**: **+8% tỉ lệ chí mạng**, thêm 0.1% mỗi Vật Sở Hữu, và đòn chí mạng của họ **thành Chí Mạng Kép theo Vận May của Pactum**. Đồng đội chí mạng thì Đòn Phép kèm theo đòn đó cũng ×1.3 |
+| **Đồng Xu Mammon** | Vật phẩm **chỉ Pactum có**: có sẵn từ đầu, không chiếm ô đồ, không bán được. Mỗi 8s đồng xu tung một lần, **mặt nào hiện trên mũ cho cả hai bên thấy**. **NGỬA** *(tỉ lệ 50% + nửa Vận May)*: đòn thường kế của **Pactum và đồng đội trong 8 đv** chắc chắn chí mạng. **SẤP:** đòn thường kế của Pactum không chí mạng được, nhưng trúng tướng thì +1 Vật Sở Hữu |
 
 **Đồng Xu Mammon lớn dần theo của cải:**
 | Vật Sở Hữu | Tên | Thêm |
 |---|---|---|
 | 0 | Xu Đồng | — |
 | 20 | Xu Bạc | Tung mỗi 6.5s |
-| 50 | Xu Vàng | NGỬA cho luôn **Chí Mạng Kép** |
+| 50 | Xu Vàng | NGỬA cho luôn **Chí Mạng Kép**, cả Pactum lẫn đồng đội |
 | 90 | Xu Đen | Tung mỗi 5s, SẤP vẫn chí mạng được |
 
-**Cách kiếm và mất Vật Sở Hữu:**
+**Cách kiếm Vật Sở Hữu:**
 | Việc | Được |
 |---|---|
-| Đòn chí mạng trúng tướng | +1 *(Kép: +2)*, cách nhau ít nhất 1s |
-| Nhặt đồng xu của S1 | +1 |
-| Giao Kèo S2 kết thúc, dù địch trả hay bị siết nợ | +2 |
-| Hạ gục tướng | +5 |
-| Tối đa trong một hiệp | **18** |
-| **Pactum chết** | **Mất 10%, tối đa 8.** Kẻ hạ Pactum nhận 60 vàng |
+| Pactum chí mạng trúng tướng | +1, cách nhau ít nhất 2s |
+| **Đồng đội** đang hưởng Chia Lãi chí mạng trúng tướng *(tiền hoa hồng)* | +1, cách nhau ít nhất 2s, đếm riêng |
+| Đồng xu S1 được Pactum hoặc đồng đội nhặt | +1 |
+| Giao Kèo hoặc Đầu Tư kết thúc | +1 |
+| Hạ gục hoặc hỗ trợ hạ gục | +3 |
 
 ### Ba chiêu và chiêu cuối
 | Ô | Tên | Hồi · Mana | Tác dụng |
 |---|---|---|---|
-| **S1** | **Đồng Xu Lăn** | 6.5→4.5s · 35 | Bật xu bằng đầu gậy, bay 7 đv, dừng ở tướng đầu tiên: 55→155 +70% SMVL. Trúng rồi xu **văng ra rơi cách địch 1.5 đv**, nằm 4s. Pactum chạm vào: +1 Vật Sở Hữu, S1 giảm 2s hồi. Địch giẫm lên thì xu mất |
-| **S2** *(lên địch)* | **Giao Kèo** | 14→10s · 50 | Ném khế ước khóa một địch trong 6 đv. **Cho vay 5s:** địch +15% tốc chạy và tốc đánh. **Cái giá:** tỉ lệ chí mạng của Pactum lên nó +20→40%. **Hết 5s, siết nợ:** 80→220 +70% SMVL, địch bị lấy lại gấp đôi: −30% tốc chạy và tốc đánh trong 2.5s |
-| **S2** *(lên đồng đội)* | **Đầu Tư** | như trên | Đồng đội +15% tốc chạy và tốc đánh, **+15→25% tỉ lệ chí mạng** trong 5s, không phải trả. Solo hoặc bấm lên chính mình: được một nửa |
-| **S3** | **Hết Vận Rồi** | 17→13s · 45 | Biến mất, hiện ra **sau lưng** một địch trong 5 đv, hoặc tới một điểm trong 4 đv. Địch trong 2 đv quanh chỗ Pactum **rời đi và chỗ hiện ra** dính **Vận Rủi** 3s: đòn thường hoặc chiêu thường kế tiếp của nó **kẹt**, không ra |
-| **S4** | **Tất Tay** | 110/95/80s · 100 | Đặt cược 10 Vật Sở Hữu, tung xu khổng lồ xuống vùng bán kính 2.5 đv trong 8 đv, báo **0.9s**; mặt xu hiện từ giây 0.4. **THẮNG** *(tỉ lệ 50% + Vận May)*: 350/525/700 +115% SMVL, choáng 0.7s, lấy lại cược và lời +5, mở **Giờ Vàng 5s**: +30% tốc đánh, mọi đòn chí mạng đều là **Chí Mạng Kép**. **THUA:** 70% sát thương, mất cược, không choáng, và **S4 chỉ hồi một nửa** |
+| **S1** | **Đồng Xu Lăn** | 6.5→4.5s · 35 | Bật xu bằng đầu gậy, bay 7 đv, dừng ở tướng đầu tiên: 50→140 +60% SMVL. Trúng rồi xu **văng ra rơi cách địch 1.5 đv**, nằm 4s. Pactum chạm vào: S1 giảm 2s hồi. **Đồng đội chạm vào:** đòn thường kế của họ chắc chắn chí mạng. Ai nhặt cũng +1 Vật Sở Hữu. Địch giẫm lên thì xu mất |
+| **S2** *(lên địch)* | **Giao Kèo** | 14→10s · 50 | Ném khế ước khóa một địch trong 6 đv. **Cho vay 5s:** địch +15% tốc chạy và tốc đánh. **Cái giá:** **Pactum và đồng đội trong 8 đv** được +20→35% tỉ lệ chí mạng lên nó. **Hết 5s, siết nợ:** 70→190 +60% SMVL, địch bị lấy lại gấp đôi: −30% tốc chạy và tốc đánh trong 2.5s |
+| **S2** *(lên đồng đội)* | **Đầu Tư** | như trên | Một đồng đội trong 7 đv, trong 5s: +15% tốc chạy, **+20→35% tốc đánh, +20→35% tỉ lệ chí mạng**, và **chiêu của họ cũng chí mạng được** *(×1.4, Kép ×1.8)*. Đòn chí mạng đầu tiên **chắc chắn là Kép**. Không phải trả. Solo hoặc bấm lên chính mình: nhận 60% các con số, vẫn có đòn Kép đầu tiên |
+| **S3** | **Hết Vận Rồi** | 17→13s · 45 | Biến mất, hiện ra **sau lưng** một địch trong 5 đv, **cạnh một đồng đội trong 7 đv**, hoặc tới một điểm trong 4 đv. Địch trong 2 đv quanh chỗ Pactum **rời đi và chỗ hiện ra** dính **Vận Rủi** 3s: đòn thường hoặc chiêu thường kế tiếp của nó **kẹt**, không ra. Hiện ra cạnh đồng đội: người đó được **chuyển vận**, +25% tốc chạy 1.5s và giáp ảo 60→160 +40% SMVL trong 3s |
+| **S4** | **Tất Tay** | 110/95/80s · 100 | Tung xu khổng lồ xuống vùng bán kính 2.5 đv trong 8 đv, báo **0.9s**; mặt xu hiện từ giây 0.4. **THẮNG** *(tỉ lệ 50% + Vận May)*: 300/450/600 +100% SMVL, choáng 0.7s, +3 Vật Sở Hữu, mở **Giờ Vàng 6s cho Pactum và mọi đồng đội trên sân**: +30/40/50% tốc đánh, +15/20/25% tỉ lệ chí mạng, mọi đòn chí mạng đều là **Chí Mạng Kép**. **THUA:** 70% sát thương, không choáng, **Giờ Vàng chỉ dành cho đồng đội và chỉ 3s**, Vận May của Pactum về 0 trong 4s; bù lại S4 chỉ hồi một nửa |
 
-**Chiêu cũng chí mạng được:** S1 và siết nợ của S2 dùng chung tỉ lệ chí mạng, nhưng chỉ ×1.4, Kép ×1.8. S4 không chí mạng.
+**Chiêu của Pactum cũng chí mạng được:** S1 và siết nợ của S2 dùng chung tỉ lệ chí mạng, nhưng chỉ ×1.4, Kép ×1.8. S4 không chí mạng.
 
 ### Chuỗi mẫu
 | Chuỗi | Các bước |
@@ -530,13 +533,15 @@ Số giáo tăng gấp đôi thì sát thương tăng thêm một nấc đều n
 | **Kiếm ăn** | S1 trúng → đánh thường → bước chéo nhặt xu → lùi |
 | **Cho vay nặng lãi** | S2 → đánh thường dồn trong 5s vì chí mạng cao → S1 → nợ siết đúng lúc địch bỏ chạy |
 | **"Cô không may mắn rồi"** | Địch lao tới, sắp dùng chiêu → S3 ra sau lưng → chiêu của nó kẹt → S1 và đánh thường vào lưng |
+| **Nuôi đồng đội** *(Võ Đài)* | S2 Đầu Tư lên bạn lúc bạn vào trận → đứng trong 8 đv bắn S1, để xu rơi cho bạn nhặt → mặt NGỬA thì cả hai cùng bắn |
+| **Cứu bạn** *(Võ Đài)* | S3 hiện ra cạnh bạn → kẻ đang đánh bạn kẹt đòn → S1 |
 | **Tất tay** | S2 lấy lại tốc chạy *(địch bị chậm 30%)* → S4 → THẮNG thì đứng bắn hết Giờ Vàng |
 
 ### Luật chạy
 1. **Kết quả luôn hiện trước.** Trước mỗi đòn thường, đồng xu trên tay Pactum đã có màu: xám là thường, vàng là chí mạng, vàng viền đen là Kép. Kết quả đòn kế quay ngay sau đòn trước, dùng tỉ lệ lúc đó.
 2. **Giao Kèo làm đổi tỉ lệ** thì đòn đang chờ được quay lại một lần khi khế ước dính. Đòn nhắm người không vay dùng tỉ lệ không cộng.
-3. **NGỬA và SẤP** đè lên kết quả đòn kế, giữ tới khi đánh. Chưa đánh mà tới lượt tung mới thì tung lại, không cộng dồn.
-4. **Vật Sở Hữu** đổi thành chỉ số ngay. Trần 18 mỗi hiệp tính cả lời của S4, không tính lấy lại cược và hạ gục. Pactum chết vì rớt vực cũng mất của.
+3. **Đồng đội** cũng thấy đòn kế của mình là thường, chí mạng hay Kép qua một đồng xu nhỏ cạnh thanh máu. **NGỬA và SẤP** đè lên kết quả đòn kế, giữ tới khi đánh. Chưa đánh mà tới lượt tung mới thì tung lại, không cộng dồn.
+4. **Vật Sở Hữu** đổi thành chỉ số ngay, không có trần nào, không việc gì của địch làm mất được. Chỉ mất khi Pactum **tự chọn tiêu** ở nhánh Mua Mạng. Trúng ảo ảnh, vật triệu hồi không được Vật nào. Trên 999 vẫn đếm tiếp.
 5. **Địch trả nợ sớm:** đánh trúng Pactum bằng **5 đòn thường hoặc 3 chiêu** trong lúc vay, đếm chung: một chiêu bằng 5/3 đòn. Trả đủ thì khế ước cháy: **không bị siết nợ**, giữ phần tăng tốc tới hết 5s. Số còn nợ hiện trên khế ước.
 6. **Xù nợ:** ở xa Pactum quá 9 đv lúc hết 5s thì chỉ chịu 50% sát thương siết nợ, vẫn bị chậm. Lớp chặn chiêu chặn được lúc dán khế ước, không chặn được siết nợ. Pactum chết thì nợ xóa.
 7. **Vận Rủi:**
@@ -546,16 +551,17 @@ Số giáo tăng gấp đôi thì sát thương tăng thêm một nấc đều n
     - Phép bổ trợ và trang bị không bị ảnh hưởng, không làm mất Vận Rủi.
     - Biểu tượng xúc xắc nứt hiện trên đầu suốt 3s. Mỗi người dính lại sau ít nhất 6s.
 8. **S3** không tới được chỗ không có sàn. Sau lưng địch là vực hoặc tường thì hiện ra bên cạnh. Bị choáng thì không dùng được. Đòn đang bay về phía Pactum lúc biến mất thì trượt.
-9. **S4:** không đủ 10 Vật thì cược hết số đang có, vẫn tung được. Tỉ lệ thắng tối đa **90%**. Kết quả quay lúc bấm. Choáng Pactum không làm xu dừng.
-10. **Giờ Vàng** không tăng tỉ lệ chí mạng, chỉ biến chí mạng thành Kép.
-11. Chỉ số từ Vật Sở Hữu của Pactum không bị cướp, không bị sao chép. Luca chép được chiêu nhưng coi như có 0 Vật.
+9. **S4:** tỉ lệ thắng tối đa **90%**, dù Vận May cao tới đâu. Kết quả quay lúc bấm. Choáng Pactum không làm xu dừng.
+10. **Giờ Vàng** tính với đồng đội ở bất kỳ đâu trên sân, kể cả ngoài 8 đv. Vận May về 0 vì THUA không làm mất Vật; Chia Lãi trong 4s đó không cho Kép, trừ khi đồng đội đang ở Giờ Vàng hoặc có đòn Kép chắc chắn.
+11. **Chia Lãi:** đồng đội ra khỏi 8 đv thì mất sau 2s. Pactum chết thì mất ngay; Đầu Tư và Giờ Vàng đang có trên đồng đội vẫn chạy tới hết. Chí mạng của đồng đội vượt 100% **cũng đổi thành Vận May** cho riêng họ. Đồng đội dùng hệ số chí mạng của chính mình. Hai Pactum cùng đội *(nếu chế độ cho phép)*: lấy Vận May cao hơn, không cộng.
+12. Chỉ số từ Vật Sở Hữu của Pactum không bị cướp, không bị sao chép. Luca chép được chiêu nhưng coi như có 0 Vật.
 
-| Cấp | Nhánh 1 *(Chủ Nợ: Giao Kèo)* | Nhánh 2 *(Con Bạc: Vận May)* | Nhánh 3 *(Kẻ Tích Trữ: Vật Sở Hữu)* |
+| Cấp | Nhánh 1 *(Chủ Nợ: Giao Kèo)* | Nhánh 2 *(Nhà Đầu Tư: nuôi đồng đội)* | Nhánh 3 *(Kẻ Tích Trữ: Vật Sở Hữu)* |
 |---|---|---|---|
-| **3** | **Lãi Cao:** siết nợ −30→−40% tốc chạy | **Tay Đỏ:** Vận May +8% | **Nhặt Nhạnh:** chạm xu từ 1.2 đv xa hơn |
-| **6** | **Điều Khoản Nhỏ:** địch cần 7 đòn hoặc 4 chiêu mới trả đủ | **Gỡ Gạc:** SẤP thì lần tung kế chắc chắn NGỬA | **Két Sắt:** chết chỉ mất 5%, tối đa 4 |
-| **9** | **Tịch Thu:** siết nợ xóa mọi giáp ảo của địch trước khi gây sát thương | **Xui Lây:** Vận Rủi kẹt được thì địch gần nhất trong 3 đv cũng dính | **Hai Xu:** S1 bật 2 xu, xu thứ hai 40% sát thương, rơi ra hai chỗ |
-| **12** | **Khế Ước Vĩnh Viễn:** S2 không tự hết, kéo dài tới khi địch trả đủ hoặc 12s. Càng lâu siết càng đau, tối đa +60% | **Nhà Cái:** S4 THUA thì tung lại miễn phí một lần sau 2s ở chỗ địch đang đứng | **Mua Mạng:** nhận đòn chí tử thì **trả 25 Vật Sở Hữu** để còn 15% máu và biến tới chỗ cách 4 đv. Mỗi hiệp một lần, không đủ Vật thì không mua được, không cứu được rớt vực |
+| **3** | **Lãi Cao:** siết nợ −30→−40% tốc chạy | **Cổ Phần:** Chia Lãi cho +8→14% chí mạng. Solo: Pactum +5% chí mạng | **Nhặt Nhạnh:** nhặt được xu từ xa hơn 1.2 đv |
+| **6** | **Điều Khoản Nhỏ:** địch cần 7 đòn hoặc 4 chiêu mới trả đủ | **Cổ Tức:** đồng đội gây Kép thì hồi 3% máu tối đa cho cả hai, mỗi 2s. Solo: Kép của Pactum hồi 2% | **Gỡ Gạc:** SẤP thì lần tung kế chắc chắn NGỬA |
+| **9** | **Tịch Thu:** siết nợ xóa mọi giáp ảo của địch trước khi gây sát thương | **Hai Hợp Đồng:** Đầu Tư và Giao Kèo **hồi riêng**. Solo: Đầu Tư lên mình nhận 85% thay vì 60% | **Hai Xu:** S1 bật 2 xu, xu thứ hai 40% sát thương, rơi ra hai chỗ |
+| **12** | **Khế Ước Vĩnh Viễn:** Giao Kèo không tự hết, kéo dài tới khi địch trả đủ hoặc 12s. Càng lâu siết càng đau, tối đa +60% | **Nhà Cái:** S4 THUA thì đồng đội vẫn được **đủ 6s** Giờ Vàng, và xu tung lại miễn phí một lần sau 2s | **Mua Mạng:** Pactum **hoặc đồng đội trong 8 đv** nhận đòn chí tử: tự trả 15 Vật Sở Hữu để người đó còn 15% máu và miễn sát thương 0.75s. Mỗi hiệp một lần, không cứu được rớt vực |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
@@ -565,6 +571,8 @@ Số giáo tăng gấp đôi thì sát thương tăng thêm một nấc đều n
 | S1 | Đặt xu xuống, gậy kéo ra sau | Gạt gậy như đánh gôn | Xu bật vòng cung rồi rơi, còn xoay |
 | S2 | Mở áo khoác lấy khế ước và bút lông | Tờ giấy bay, tự ký tên địch | Xích giấy quấn cổ tay; siết nợ: con dấu đỏ đóng xuống đầu |
 | S3 | Nghiêng mũ chào | Người gập lại như tờ giấy, biến mất; mở ra sau lưng địch | Xúc xắc trên đầu địch nứt; lúc kẹt có tiếng "cạch" khô |
+| Chia Lãi | — | Sợi chỉ vàng mảnh nối Pactum với đồng đội, xu nhỏ xoay cạnh thanh máu bạn | Bạn gây Kép: xu bay theo sợi chỉ về túi Pactum |
+| S2 Đầu Tư | Búng tờ giao kèo viền vàng | Con dấu vàng đóng lên vai bạn | Vũ khí bạn bọc ánh kim 5s |
 | S4 | Gõ gậy hai lần, dang tay | Xu to bằng căn nhà rơi, mặt đang xoay chậm dần | Thắng: mưa vàng, sân ánh kim. Thua: xu vỡ thành than, Pactum nhún vai |
 
 ### Ngoại hình
@@ -592,17 +600,20 @@ Số giáo tăng gấp đôi thì sát thương tăng thêm một nấc đều n
 | Helsa hạ Pactum | "Khoản này... ta ghi nợ." | "Hết giờ trao đổi." |
 
 **🤖 Tự chơi**
-- Cự ly **5–5.8 đv**. Dưới 50 Vật Sở Hữu: chơi an toàn, ưu tiên nhặt xu và sống. Từ 50: chủ động bắt.
+- Cự ly **5–5.8 đv** với địch, và **không quá 7 đv** với đồng đội để giữ Chia Lãi. Dưới 50 Vật Sở Hữu: chơi an toàn, ưu tiên nhặt xu. Từ 50: chủ động bắt.
 - **Nhặt xu** khi xu cách mình dưới 3 đv, địch vừa dùng chiêu khống chế, và đường tới xu không sát mép vực. Dưới 40% máu thì bỏ.
-- **S2** ngay trước khi định đánh dài, khi địch hết hoặc sắp hết chiêu. Không cho **đấu sĩ đang đứng sát mình** vay, vì nó sẽ trả đủ trong 5s.
-- **S3** giữ để phá pha lao vào: dùng khi địch trong 3 đv và chiêu nguy hiểm nhất của nó sẵn sàng. Không dùng để vào trước.
-- **S4** khi địch đang chậm, choáng, hoặc vừa dùng lướt. Dưới 10 Vật vẫn dùng nếu đủ giết ở mức THUA.
+- **S2 trong Võ Đài:** mặc định **Đầu Tư** lên đồng đội khi bạn có địch trong tầm đánh. Đổi thành Giao Kèo khi cả hai cùng dồn được một địch đã hết chiêu.
+- **S2 lên địch** ngay trước khi định đánh dài, khi địch hết hoặc sắp hết chiêu. Không cho **đấu sĩ đang đứng sát mình** vay, vì nó sẽ trả đủ trong 5s.
+- **S3** giữ để phá pha lao vào: dùng khi địch trong 3 đv và chiêu nguy hiểm nhất của nó sẵn sàng. Đồng đội bị dồn và dưới 50% máu: ưu tiên hiện ra cạnh bạn. Không dùng để vào trước.
+- **S4** khi địch đang chậm, choáng, hoặc vừa dùng lướt. Võ Đài: phải có đồng đội đang đánh được, để không phí Giờ Vàng.
 - Mặt xu NGỬA: để dành cho địch đang vay. SẤP: bắn ngay vào bất kỳ tướng nào.
-- **Mua đồ:** giày Cuồng Nộ → Lưỡi Gặt Hồn *(chỉ hiệp 1–2)* → Vô Cực Cung → Súng Bão → Tên Xuyên Tâm; kích hoạt Cung Phong Thần. Tỉ lệ chí mạng quá 80% thì đổi món chí mạng kế tiếp thành Cung Diệt Khổng Lồ.
-- **Cấm:** cược S4 khi đang có 20–29, 50–59 hoặc 90–99 Vật Sở Hữu, vì thua thì tụt cấp Đồng Xu, trừ khi đủ giết.
+- **Mua đồ Solo:** giày Cuồng Nộ → Vô Cực Cung → Súng Bão → Tên Xuyên Tâm → Khiên Sinh Tử; kích hoạt Cung Phong Thần.
+- **Mua đồ Võ Đài:** giày Tĩnh Tâm → Vô Cực Cung → Dây Đồng Tâm → Súng Bão → Khiên Sinh Tử; kích hoạt Tù Và Dẫn Lối.
+- Tỉ lệ chí mạng quá 80%: đổi món chí mạng chưa mua thành Cung Diệt Khổng Lồ.
+- **Cấm:** Đầu Tư vào đồng đội đang bị khống chế hoặc đang chạy; mở S4 khi mình sắp chết và không có đồng đội; đi nhặt xu mà bỏ bạn ngoài 8 đv.
 
-**🤝 Võ Đài** — Vai Sát thương. Có đồng đội xạ thủ hoặc sát thủ chí mạng: **Đầu Tư** cho họ khi họ đang dồn người. Chế độ dài nên Vật Sở Hữu lên cao nhất ở đây.
-**👁 Gặp Pactum** — **Thắng sớm.** Mỗi lần hạ là lấy mất của cải. Giẫm lên xu khi tiện đường. Bị cho vay thì có hai cách: **lao vào trả nợ** đủ 5 đòn, tận dụng tốc độ được cho, hoặc lùi quá 9 đv. Dính Vận Rủi: đánh **một đòn thường** để xả, đừng đem chiêu quan trọng ra thử. Xu trên mũ NGỬA thì bật khiên hoặc lùi. Giáp, Giày Thép là món nên mua.
+**🤝 Võ Đài** — **SP DPS**, vai Sát thương phụ. Đi cùng xạ thủ, đấu sĩ, sát thủ đánh thường nhiều là hợp nhất; đi cùng pháp sư thì dùng Đầu Tư để **chiêu** của bạn chí mạng. Xu S1 cố bắn sao cho rơi về phía bạn. Trận càng dài, cả đội càng mạnh.
+**👁 Gặp Pactum** — **Thắng sớm**, vì của cải chỉ tăng chứ không mất. Võ Đài: **tách hai người ra quá 8 đv** hoặc giết Pactum trước, đồng đội của hắn mất hẳn Chí Mạng Kép. Bạn của hắn được đóng dấu vàng thì lùi 5s. Giẫm lên xu khi tiện đường. Bị cho vay thì có hai cách: **lao vào trả nợ** đủ 5 đòn, tận dụng tốc độ được cho, hoặc lùi quá 9 đv. Dính Vận Rủi: đánh **một đòn thường** để xả, đừng đem chiêu quan trọng ra thử. Xu trên mũ NGỬA thì bật khiên hoặc lùi. Giáp, Giày Thép là món nên mua.
 
 ---
 
@@ -783,19 +794,20 @@ Mỗi chiêu có hai mặt, tùy Euclid đứng đâu. **Hai mặt dùng chung h
 12. AI: trong 20 hiệp, ít nhất 60% số lần S3 chém được từ 1 nhát; ít nhất một nửa số lần S2 dùng trong 3s sau nhát chém.
 
 **Pactum**
-1. 50 Vật Sở Hữu: +25 SMVL, +20% chí mạng, Vận May 20%. 200 Vật: +100 SMVL, chí mạng dừng ở +40%, Vận May 50%.
-2. 250 SMVL, địch 0 giáp: thường 250, chí mạng 437.5, Kép 656. Có Vô Cực Cung: Kép 750.
-3. Màu xu hiện trước khớp với kết quả đòn trong 1000 đòn thử.
-4. Chí mạng 115%, Vận May 30%: tính là 100% và 45%.
-5. Một hiệp kiếm quá 18 Vật: dừng ở 18, hạ gục vẫn cộng 5.
-6. Chết khi có 100 Vật: còn 92. Chết khi có 40: còn 36.
-7. Địch đang vay, đánh trúng 2 đòn thường và 2 chiêu: đủ (2 + 3.33 ≥ 5), không bị siết. Pactum vẫn +2 Vật.
-8. Địch cách 10 đv lúc hết 5s: chịu 50% sát thương siết nợ.
-9. Vận Rủi: địch dùng chiêu lướt: đứng yên, mana trả lại, chiêu hồi 3s. Dùng chiêu cuối: chiêu ra bình thường, Vận Rủi mất.
-10. Helsa bắn khi dính Vận Rủi: đòn không ra, có thoại kẹt súng.
-11. S4 với Vận May 45%: tỉ lệ thắng 90%, không hơn. Có 6 Vật: cược 6.
-12. Xu Vàng, cược 10 khi có 55, thua: còn 45, về Xu Bạc ngay.
-13. Đấu 50 trận Solo: tỉ lệ thắng hiệp 1–2 khoảng 40–45%, hiệp 4–5 khoảng 55–60%. Võ Đài: nếu quá 200 Vật mà không ai cản được thì giảm SMVL mỗi Vật còn 0.4.
+1. 60 Vật Sở Hữu: +18 SMVL, +18% chí mạng, Vận May 19%. 300 Vật: +90 SMVL, +90% chí mạng, Vận May 55%.
+2. Chí mạng 130%, Vận May 80%: tính là 100% và 110%, tức mọi chí mạng đều Kép và Kép đau thêm 10%.
+3. 250 SMVL, địch 0 giáp: thường 250, chí mạng 437.5, Kép 656. Có Vô Cực Cung: Kép 750.
+4. Màu xu hiện trước khớp với kết quả đòn trong 1000 đòn thử, của cả Pactum lẫn đồng đội.
+5. Pactum chết hoặc rớt vực khi có 100 Vật: hiệp sau vẫn 100. Kiếm 40 Vật trong một hiệp: được đủ 40.
+6. Pactum 100 Vật, đồng đội 20% chí mạng đứng cách 6 đv: đồng đội có 38% chí mạng, 25% trong số đó thành Kép. Ra 9 đv: hết sau 2s.
+7. Đầu Tư lên một pháp sư: chiêu của người đó chí mạng được ×1.4, lần chí mạng đầu là Kép ×1.8. Hết 5s: chiêu không chí mạng nữa.
+8. Đồng đội nhặt xu S1: đòn thường kế chắc chắn chí mạng, Pactum +1 Vật.
+9. Địch đang vay, đánh trúng 2 đòn thường và 2 chiêu: đủ (2 + 3.33 ≥ 5), không bị siết. Pactum vẫn +1 Vật.
+10. Địch cách 10 đv lúc hết 5s: chịu 50% sát thương siết nợ.
+11. Vận Rủi: địch dùng chiêu lướt: đứng yên, mana trả lại, chiêu hồi 3s. Dùng chiêu cuối: chiêu ra bình thường, Vận Rủi mất. Helsa bắn: đòn không ra, có thoại kẹt súng.
+12. S4 với Vận May 45%: tỉ lệ thắng 90%, không hơn. THẮNG: đồng đội ở góc sân xa vẫn có Giờ Vàng 6s. THUA: đồng đội có 3s, Pactum không có, số Vật không đổi.
+13. Đo riêng trong Võ Đài: đồng đội có Pactum phải gây nhiều hơn 25–40% so với đi cùng người không buff. Quá 40%: giảm chí mạng của Đầu Tư trước.
+14. Đo số Vật mỗi hiệp: mong đợi 12–18. Trận dài mà quá mạnh thì **giảm chỉ số mỗi Vật**, không đặt trần.
 
 **Euclid**
 1. S1 ném xa hết tầm không trúng ai: vùng vẫn nở, 9 ô, 1 Ô Nổ, 1 Ô Cột, không ô nào dưới chân người.

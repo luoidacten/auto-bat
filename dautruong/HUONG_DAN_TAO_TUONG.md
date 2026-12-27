@@ -99,7 +99,7 @@ Mỗi cặp có quan hệ được thêm **lời thoại** khi vào trận, khi 
 # PHẦN 4 — KHUNG SỐ
 
 ## 4.1. Chọn vai trò trước
-Lấy 1 trong 10 vai trò *(Đấu Sĩ Hỗn Hợp là vai đặc biệt của Aurelion, chỉ dùng khi nhân vật thật sự đánh cả hai loại)* và khung chỉ số ở `VAI_TRO_VA_TRANG_BI.md` mục 1. Tướng dùng phép thì **phải có Đòn Phép** theo mục 2 của file đó.
+Lấy 1 trong 10 vai trò *(Đấu Sĩ Hỗn Hợp là vai đặc biệt của Aurelion, chỉ dùng khi nhân vật thật sự đánh cả hai loại; SP DPS là vai hỗ trợ bằng cách tăng sát thương cho đồng đội, hiện có Pactum)* và khung chỉ số ở `VAI_TRO_VA_TRANG_BI.md` mục 1. Tướng dùng phép thì **phải có Đòn Phép** theo mục 2 của file đó.
 
 | Nhân vật thiên về | Vai trò thường hợp |
 |---|---|
@@ -218,7 +218,7 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Mọi chiêu tính theo giáp và kháng phép, giáp tăng vĩnh viễn, tặng lớp chặn chiêu cho bạn | Augustus |
 | Tự chảy máu và hồi 100% sát thương gây ra, cướp chỉ số địch đang hơn mình | Livor |
 | Đứng yên canh vùng, địch bước vào hoặc dùng chiêu là bị chém | Yamada |
-| Tích của cải cả trận, chí mạng kép, cho địch vay rồi siết nợ, làm kẹt chiêu | Pactum |
+| Tích của cải vô hạn cả trận, chí mạng kép cho mình và đồng đội, cho địch vay rồi siết nợ, làm kẹt chiêu | Pactum |
 | Chia sàn thành ô, tráo ô, nổ ô, giam trong khối lập phương | Euclid |
 | Bể máu dự trữ, tự hiến máu, hóa quỷ không chết rồi tự cháy | Cassia |
 | Biến thân mất kiểm soát | 6 thiếu nữ trong `DOT_14.md` |

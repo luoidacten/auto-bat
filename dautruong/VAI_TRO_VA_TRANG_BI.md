@@ -3,7 +3,7 @@
 > Tài liệu ý tưởng, **không có code**. Bổ sung cho `THIET_KE_TONG.md` mục 3 (chỉ số) và mục 7 (trang bị). 22 món thường, 8 món kích hoạt và 5 giày ở `THIET_KE_TONG.md` vẫn dùng cùng lúc.
 > Mọi con số là khởi điểm, chưa đấu thử. VL = vật lý, PT = phép thuật. SMVL / SMPT = sức mạnh vật lý / phép.
 
-## 1. Mười vai trò, thêm một vai trò đặc biệt
+## 1. Mười vai trò, thêm hai vai trò đặc biệt
 | Vai trò | Thắng bằng cách | Yếu trước | Chỉ số cần |
 |---|---|---|---|
 | 🏹 **Xạ Thủ VL** | Đứng xa, đánh thường liên tục, chí mạng | Bị áp sát, nhiều giáp | SMVL, chí mạng, tốc đánh |
@@ -14,6 +14,7 @@
 | 🗡 **Sát Thủ VL** | Vào nhanh, xả một chuỗi, rút ra | Khống chế, nhiều giáp | SMVL, xuyên giáp |
 | 🌘 **Sát Thủ PT** | Đánh lừa, xả chuỗi chiêu rồi chốt bằng Đòn Phép | Khống chế, nhiều kháng phép | SMPT, xuyên phép |
 | 💚 **SP Buff** | Hồi máu và khiên **rất lớn**, tăng sức; đổi lại máu gốc thấp nhất. Solo thì buff chính mình và vật triệu hồi | Dồn sát thương, giảm hồi máu, phá khiên | Tăng tốc chiêu, SMPT, một ít máu |
+| 💰 **SP DPS** *(đặc biệt)* | Tự gây sát thương khá và **làm đồng đội gây sát thương lớn hơn hẳn**: chí mạng, tốc đánh. Hồi máu và khiên ít. Solo thì tự hưởng phần buff | Bị tách khỏi đồng đội, bị áp sát, thua sớm | SMVL, chí mạng, tăng tốc chiêu |
 | 🛡 **SP Tank** | Chịu đòn, khống chế, đẩy vào tường | Sát thương chuẩn, bị thả diều | Máu, giáp, kháng phép |
 | 💥 **Pháp Sư Dồn Dame** | Khống chế rồi nổ hết trong 2–3 giây | Hụt chiêu là hết bài | SMPT, xuyên phép |
 | 🔥 **Pháp Sư Cấu Rỉa** | Bào máu từ xa bằng nhiều chiêu nhỏ, để lại vùng và vệt cháy | Bị áp sát nhanh, hồi máu nhiều | SMPT, tăng tốc chiêu |
@@ -31,6 +32,7 @@ Tướng mới phải nằm trong khung này. 72 tướng hiện có giữ số 
 | Sát Thủ VL | 1450–1500 +165–170 | 58–64 +3.2–3.6 | 28–30 +3.6 | 30–31 +1.6 | 0.68–0.78 +2.8% | 3.55–3.7 | 1.3–2.3 |
 | Sát Thủ PT | 1380–1420 +160 | 52–54 +2.8–2.9 | 24–26 +3.6 | 30–31 +1.6 | 0.65–0.72 +2% | 3.45–3.5 | 4.8–5.5 |
 | SP Buff | 1180–1400 +134–152 *(thấp nhất game, bù bằng hồi và khiên lớn)* | 50–56 +2.6–3.0 | 24–31 +3.8 | 30–34 +1.8 | 0.63–0.65 +1.5% | 3.35 | 5–5.5 |
+| SP DPS | 1300–1380 +150–156 | 52–56 +2.6–2.9 | 23–26 +3.7 | 30–31 +1.5 | 0.63–0.68 +2.3–2.5% | 3.35 | 5.5–5.8 |
 | SP Tank | 1460–1650 +162–185 | 62–68 +3.2–3.8 | 35–36 +4.2 | 32–33 +2.0 | 0.60–0.68 +1.5% | 3.4–3.5 | 1.7–2.7 |
 | Pháp Sư Dồn | 1380–1450 +160 | 52–54 +2.8 | 24–28 +3.6 | 30–31 +1.5 | 0.62–0.72 +1.8% | 3.35–3.45 | 4.8–5.8 |
 | Pháp Sư Cấu | 1400–1420 +162 | 52–58 +2.8–3.0 | 22–28 +3.7 | 30–31 +1.5 | 0.63–0.66 +1.7% | 3.35–3.4 | 5–5.5 |
@@ -102,7 +104,7 @@ Tướng mới phải nằm trong khung này. 72 tướng hiện có giữ số 
 ## 3. Xếp 72 tướng
 | Vai trò | Số | Tướng |
 |---|---|---|
-| 🏹 **Xạ Thủ VL** | 9 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh, Pactum |
+| 🏹 **Xạ Thủ VL** | 8 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh |
 | 🔮 **Xạ Thủ PT** | 6 | Mira, **Dr. Vector**, **Seren**, Aurelia, Helsa, Yuki |
 | ⚔ **Đấu Sĩ VL** | 15 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic, Khan, Yamada |
 | 🩸 **Đấu Sĩ PT** | 7 | Luca, **Death**, **Dracula**, **Galo**, Gorm, Cassia, Livor |
@@ -110,6 +112,7 @@ Tướng mới phải nằm trong khung này. 72 tướng hiện có giữ số 
 | 🗡 **Sát Thủ VL** | 6 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh |
 | 🌘 **Sát Thủ PT** | 5 | Alice, Mirage, Dahlia, Thanh Phong, Euclid |
 | 💚 **SP Buff** | 7 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan, Mochi |
+| 💰 **SP DPS** | 1 | Pactum |
 | 🛡 **SP Tank** | 6 | Valerius, Gideon, Ariston, Ratok, Regina, Augustus |
 | 💥 **Pháp Sư Dồn Dame** | 5 | Bạch Diệp, Dr. Caelus, Joker, Rannata, Antony |
 | 🔥 **Pháp Sư Cấu Rỉa** | 5 | Ignatius, Roxie, Tesla, July, Aurum |
@@ -299,6 +302,8 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 | Sát Thủ VL | Thủy Ngân | Dao Găm Bóng Đêm | Vuốt Trăng | Kiếm Song Sinh | Lưỡi Hái Tàn Cuộc | Gươm Tàn Bạo |
 | Sát Thủ PT | Pháp Sư | Kiếm Phù Phép | Dao Nguyệt Thực | Mũ Đại Pháp | Hoa Tử Dạ | Đồng Hồ Cát |
 | SP Buff | Tĩnh Tâm | Chuông Ban Mai | Chén Thánh | Gương Trả Lễ *(Solo)* hoặc Lư Hương Nhiệt Huyết *(Võ Đài)* | Áo Choàng Hộ Giới | Đồng Hồ Ân Huệ |
+| SP DPS *(Solo)* | Cuồng Nộ | Vô Cực Cung | Súng Bão | Tên Xuyên Tâm | Khiên Sinh Tử | Cung Phong Thần |
+| SP DPS *(Võ Đài)* | Tĩnh Tâm | Vô Cực Cung | Dây Đồng Tâm | Súng Bão | Khiên Sinh Tử | Tù Và Dẫn Lối |
 | SP Tank | Thép hoặc Thủy Ngân | Đai Bàn Thạch | Chuông Phán Xử hoặc Xích Kìm Hãm | Tường Thành | Trái Tim Núi | Găng Từ Trường |
 | Pháp Sư Dồn | Pháp Sư | Cầu Tích Tụ | Mũ Đại Pháp | Nhẫn Bùng Nổ | Quyền Trượng Hư Không | Đồng Hồ Cát |
 | Pháp Sư Cấu | Tĩnh Tâm | Sách Vạn Trang | Mặt Nạ Tro Tàn | Đèn U Linh | Quyền Trượng Hư Không | Đồng Hồ Cát |
@@ -316,7 +321,7 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 - **Antony:** cần mana nhất, vì mana cộng thêm biến thành SMPT và số giáo. Lõi Linh Hải → Sách Vạn Trang → Mũ Đại Pháp → Quyền Trượng Hư Không. Trâm Sao chỉ hoàn mana theo số giáo gốc.
 - **Augustus:** mọi chiêu tính theo giáp cộng kháng phép, nên ưu tiên món có cả hai: Tường Thành trước.
 - **Livor:** hút máu từ trang bị không có tác dụng. Ma Vực Chùy → Giáp Phù Văn → Quyền Trượng Hư Không → Trái Tim Núi.
-- **Pactum:** Vật Sở Hữu đã cho tới 40% chí mạng. Lưỡi Gặt Hồn *(chỉ hiệp 1–2)* → Vô Cực Cung → Súng Bão → Tên Xuyên Tâm; chí mạng quá 80% thì đổi món chí mạng kế tiếp thành Cung Diệt Khổng Lồ.
+- **Pactum:** Vật Sở Hữu cho chí mạng không giới hạn. Mua theo hai hàng SP DPS ở bảng trên; chí mạng quá 80% thì đổi món chí mạng chưa mua thành Cung Diệt Khổng Lồ.
 - **Yamada:** Rìu Đồ Tể → Huyết Kiếm → Giáp Cuồng Chiến → Lưỡi Hái Tàn Cuộc.
 - **Euclid:** Kiếm Phù Phép → Mũ Đại Pháp → Quyền Trượng Hư Không → Dao Nguyệt Thực.
 - **Minh:** đã có 50% chí mạng, nên chỉ mua tối đa **hai** món chí mạng (Vô Cực Cung, Tên Xuyên Tâm), rồi Súng Bão và Cung Diệt Khổng Lồ.

@@ -90,6 +90,7 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Địch tự chảy máu, sống nhờ gây sát thương** | Livor | Thả diều, đừng đổi đòn. Chưa bật giáp ảo khi S2 của nó còn. Đủ 6 tầng Ăn Mòn thì rời ra 4s. Hóa rắn khổng lồ thì chạy và đẩy |
 | **Địch tra kiếm đứng yên giữa một vòng đỏ** | Yamada S3, S4 | Đứng ngoài 7 đv. Lỡ ở trong: chỉ đi bộ và đánh thường, không lướt, không dùng chiêu. Có khống chế tầm xa thì phá từ ngoài vùng |
 | **Bị cho vay** | Pactum S2 | Đang sát Pactum: đánh đủ 5 đòn hoặc 3 chiêu để trả nợ. Không tới được: lùi quá 9 đv trước khi hết 5s |
+| **Đồng đội của địch được chia vận may** (sợi chỉ vàng) | Pactum | Tách hai người quá 8 đv hoặc giết Pactum trước. Người có dấu vàng trên vai: lùi hoặc khống chế đủ 5s |
 | **Đòn kế sẽ kẹt** (xúc xắc nứt trên đầu) | Pactum S3 | Xả bằng một đòn thường, hoặc chờ hết 3s. Không dùng chiêu lướt, chiêu quan trọng để thử |
 | **Sàn bị chia ô** | Euclid | Ra khỏi vùng. Phải ở trong: tránh ô đỏ, giẫm vỡ khối vũ khí, ô viền sáng thì bước sang ô khác trong 0.35s. Bị vách giam: đứng ô góc chờ Sụp Đổ |
 | **Địch không thể chết** | Cassia hóa quỷ | Thả diều hoặc đẩy xuống vực. Không phí chiêu cuối, chiêu kết liễu; để dành cho lúc hết dạng |
