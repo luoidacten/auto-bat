@@ -2,10 +2,10 @@
 
 > Mỗi khi có thay đổi, cập nhật bảng này. **Chưa chắc AI kia đang có gì thì gửi theo cột "Gửi từ đầu".**
 
-## 0. Mới nhất: bản đồ mới, sương mù, giấu máu địch
+## 0. Mới nhất: bản đồ mới, sương mù, thanh máu mới
 | Gửi | Nội dung |
 |---|---|
-| **`BAN_DO_MOI.md`** | 14 sân kèm tọa độ, vật thể mới, sương mù, giấu thanh máu, luật cho máy chơi, bài thử. Thay mục 1–5 của `BAN_DO.md` |
+| **`BAN_DO_MOI.md`** | 14 sân kèm tọa độ, vật thể mới, sương mù, luật cho máy chơi, bài thử. Thay mục 1–5 của `BAN_DO.md` |
 | **`AI_SUONG_MU.md`** | File mới: máy chơi nhìn, nhớ, truy vết, phục kích, chọn việc, phối hợp trong sương. Gửi cùng `AI_CHIEN_DAU.md`, `AI_VO_DAI.md` |
 | **`DO_HOA.md`** | Mục 8.1: thanh máu mới, có hàng nội tại phía dưới |
 

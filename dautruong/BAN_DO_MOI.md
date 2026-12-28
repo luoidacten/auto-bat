@@ -67,25 +67,21 @@ Mong đợi một hiệp dài 50–85 giây.
 | **Roxie** | Ụ súng thấy vòng 5 đv, chỉ bắn kẻ phe mình đang thấy |
 | **Antony, Tesla, mọi vùng đặt sẵn** | Vùng của mình luôn thấy; của địch thì phải lại gần |
 
-## 3. 🫥 Không thấy thanh máu địch
-Hình thanh máu của mình, đồng đội và hàng nội tại phía dưới: `DO_HOA.md` mục 8.1.
+## 3. 🩸 Thanh máu địch: đúng tới lần cuối nhìn thấy
+Hình thanh máu và hàng nội tại phía dưới: `DO_HOA.md` mục 8.1.
 
-Người chơi chỉ thấy số máu, mana, khiên của **mình và đồng đội**. Địch thì phải **nhìn người mà đoán**.
-
-| Máu địch | Nhìn thấy gì |
+| Địch đang | Thanh máu, mana, khiên, nội tại của nó |
 |---|---|
-| Trên 70% | Đứng thẳng, trang phục lành |
-| 70–40% | Vết xước, bụi bẩn, một mảng giáp nứt |
-| 40–20% | Thở gấp, tay ôm vết thương, đi hơi lệch, dấu *Thấp máu* trong ngoại hình của từng tướng hiện ra |
-| Dưới 20% | Viền người đỏ đập theo nhịp tim, nghe tiếng tim khi ở gần |
+| **Trong tầm nhìn** | Hiện đầy đủ, màu đỏ, cập nhật liên tục |
+| **Khuất** *(sương, bụi, tàng hình)* | **Đứng yên ở số lần cuối thấy**, chuyển màu nhạt. Nó hồi máu, uống quả, mất máu ở ngoài tầm nhìn thì mình **không biết** |
+| **Thấy lại**, dù chỉ 1 giây | Nhảy ngay về số thật, phần chênh nháy trắng 0,4 giây |
+| **Đầu hiệp, chưa thấy lần nào** | Đầy máu |
 
-- **Vẫn thấy:** tên, cấp, biểu tượng choáng, chậm, khống chế, dấu cộng dồn của mình trên họ, và **số sát thương** mình vừa gây.
-- **Khiên của địch:** lớp vỏ sáng quanh người, mỏng dần rồi vỡ. Không có số.
-- **Thanh riêng của địch** *(Nộ, Bể Máu, Vương Nộ, Giải Phóng...)*: không thấy thanh, nhìn dấu trên người như đã ghi ở phần ngoại hình.
-- **Chiêu kết liễu theo ngưỡng máu:** đúng lúc địch dưới ngưỡng, **chỉ người có chiêu đó** thấy ký hiệu nhỏ trên đầu địch. Không hiện khi còn trên ngưỡng.
-- **Vật thể trên sân** vẫn có thanh máu.
-- **Tập luyện:** có nút bật thanh máu địch. Trận thật thì không.
-- **Hết hiệp:** hiện máu còn lại của cả hai bên.
+- **Xem ở đâu khi khuất:** trên bóng mờ dấu cuối trong 2 giây; sau đó ở **ô chân dung địch** phía trên màn hình, kèm số giây từ lần thấy cuối *(ví dụ "7s")*.
+- Đòn của mình trúng địch trong sương *(chiêu mò, thiêu đốt còn cháy)*: vẫn hiện số sát thương, nhưng thanh **không** cập nhật, trừ khi đòn đó làm địch lộ ra. Địch chết thì luôn được báo.
+- Võ Đài: đồng đội thấy thì mình cũng được cập nhật.
+- **Ảo ảnh** mang thanh máu y như bản thật.
+- Hồi chiêu của địch vẫn không hiện, phải tự nhớ.
 
 ## 4. Vật thể mới, có ở mọi sân
 | Món | Ký hiệu | Tác dụng |
@@ -890,7 +886,7 @@ Rìa không vỡ, dùng vòng lửa. Mỗi trận một Hoa Sinh Mệnh, nở **
 - **Cấm sân:** 13 sân Solo thì mỗi bên cấm **2**, còn lại bốc ngẫu nhiên.
 
 ## 8. Máy chơi
-Luật nhìn, nhớ, truy vết, phục kích, chọn việc và phối hợp nằm ở **`AI_SUONG_MU.md`**. Máy không được đọc vị trí, máu, hồi chiêu thật của địch.
+Luật nhìn, nhớ, truy vết, phục kích, chọn việc và phối hợp nằm ở **`AI_SUONG_MU.md`**. Địch đang trong tầm nhìn thì máy đọc được máu, mana như người chơi; khuất thì chỉ biết số lần cuối. Không bao giờ đọc hồi chiêu.
 
 ## 9. Phải xem lại vì sân to và hiệp dài hơn
 | Thứ | Vì sao | Chỉnh thử |
@@ -905,7 +901,7 @@ Luật nhìn, nhớ, truy vết, phục kích, chọn việc và phối hợp n�
 **Làm theo thứ tự, xong bước nào chạy thử bước đó:**
 1. Cỡ sân mới, camera, bản đồ nhỏ, Hành Quân, nhịp hiệp mới. Xếp lại tám sân cũ, chưa cần nguy hiểm mới.
 2. Sương mù. Máy chơi: `AI_SUONG_MU.md` mục 10, 2, 3, 4, 5.
-3. Giấu thanh máu địch, bốn mức hình dáng.
+3. Thanh máu địch theo lần cuối thấy, ô chân dung địch, thanh trên đầu kiểu mới.
 4. Cây Sự Sống, Cây Sức Mạnh, Đá Tỏa Sáng, Hoa Sinh Mệnh. Máy chơi: mục 6, 7.
 5. Nguy hiểm mới của tám sân cũ, mỗi lần một sân. Khai báo bốn thông tin của từng món cho máy.
 6. Sân mới: Đồi Gió → Đảo Rune → Con Tàu Lucas → Xưởng Cơ Khí → Học Viện → Đảo Latter *(kèm Sàn mây mỏng, vì cùng cần sàn có lỗ)*.
@@ -917,7 +913,7 @@ Luật nhìn, nhớ, truy vết, phục kích, chọn việc và phối hợp n�
 2. Địch cách 8 đv, giữa có cột: không thấy. Giữa là tường thấp: thấy.
 3. Bắn từ sương trúng địch: người bắn lộ 1 giây.
 4. Ghi lại dữ liệu máy chơi: không lần nào đọc vị trí hoặc máu thật của địch khi không được phép.
-5. Màn hình trận thật không hiện số hay thanh máu địch ở bất kỳ đâu, kể cả bản đồ nhỏ và nhật ký.
+5. Địch còn 40% máu chạy vào sương, ăn quả lên 60%: thanh của nó vẫn 40%, màu nhạt. Thấy lại: nhảy lên 60%. Không chỗ nào trên màn hình hiện 60% trước lúc thấy lại.
 6. Ăn Hoa 2,9 giây rồi trúng đòn: phải ăn lại. Ăn xong, chết vì đòn: đứng dậy với 30% máu. Chết vì rớt vực: chết hẳn.
 7. Hai người cùng ăn một lúc: ai đủ 3 giây trước thì được, cùng lúc thì **không ai được**, hoa mọc lại sau 5 giây.
 8. Cassia, Arthur nhánh Không Ngã, Lazarus đang có Hồi Sinh: dùng thứ của mình trước, Hồi Sinh vẫn còn.

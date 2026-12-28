@@ -1,7 +1,7 @@
 # AI VÕ ĐÀI — HAI NGƯỜI ĐÁNH NHƯ MỘT ĐỘI
 
 > Tài liệu ý tưởng, **không có code**. Đọc sau `AI_CHIEN_DAU.md`: mọi luật cá nhân ở đó vẫn đúng, file này thêm phần **phối hợp**.
-> Phối hợp trong sương mù *(chung mắt, bắt lẻ, mồi và rình, chặn đầu)*: `AI_SUONG_MU.md` mục 8. Máu địch ở đây là số **đoán**.
+> Phối hợp trong sương mù *(chung mắt, bắt lẻ, mồi và rình, chặn đầu)*: `AI_SUONG_MU.md` mục 8. Địch khuất thì máu là số lần cuối thấy.
 > Dùng cho Võ Đài 2v2 (`THIET_KE_TONG.md` mục 9). Mọi con số là khởi điểm, chưa đấu thử.
 > **Nguồn ý tưởng:** nguyên tắc giao tranh quen thuộc của game MOBA (bảo kê, mở giao tranh, dồn mục tiêu, nối khống chế, dụ hồi sinh), điều chỉnh cho sân có tường, vực và chỉ có 2 người mỗi bên.
 

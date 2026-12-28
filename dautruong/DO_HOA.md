@@ -167,10 +167,10 @@ Người dùng chọn kiểu gọn quen thuộc của MOBA điện thoại, thê
 | | Mình | Đồng đội | Địch |
 |---|---|---|---|
 | Tên, ô cấp | ✅ | ✅ | ✅ *(viền ô cấp màu đỏ)* |
-| Máu, mana, khiên | ✅ | ✅ | ❌ |
-| Hàng nội tại | ✅ | ✅ | ❌, nhìn dấu trên người tướng |
+| Máu, mana, khiên | ✅ | ✅ | ✅ khi thấy; khuất thì đứng ở số lần cuối |
+| Hàng nội tại | ✅ | ✅ | Như trên |
 
-Địch chỉ có ô cấp và tên, **không vẽ khung rỗng**. Chế độ Tập luyện bật được thanh địch, khi đó máu màu đỏ `#e0201b`.
+Địch dùng cùng một khung, máu màu đỏ `#e0201b`. **Khuất tầm nhìn:** thanh giảm còn 45% độ đậm, ngả xám, đứng yên, có số giây từ lần thấy cuối. Hiện trên bóng mờ 2 giây rồi chuyển về ô chân dung địch phía trên màn hình. Luật đầy đủ: `BAN_DO_MOI.md` mục 3.
 
 **Bài thử:** chụp màn hình điện thoại 6 inch, hai tướng đứng cạnh nhau: đọc được cấp, đếm được hạt, hai thanh không đè nhau *(cách dưới 1,5 đv thì tự đẩy lên xuống)*. Kestrel bắn trúng 5 lần: đủ 5 hạt rồi đổi sang thanh rút. Livor, Roxie, Ryoma không có vạch xanh dương.
 

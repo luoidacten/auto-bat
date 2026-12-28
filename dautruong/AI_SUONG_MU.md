@@ -4,7 +4,7 @@
 > File này quyết định **đi đâu, tìm ai, khi nào đánh, khi nào bỏ**. Nếu ba file nói khác nhau về việc tìm, đuổi, rút hay chọn việc lớn thì **theo file này**. Con số là khởi điểm, chưa đấu thử.
 
 **Bảy câu cốt lõi**
-1. Chỉ dùng thứ mình **thấy** hoặc **suy ra được**. Không bao giờ đọc chỗ đứng, máu, mana, hồi chiêu thật của địch.
+1. Chỉ dùng thứ mình **thấy** hoặc **suy ra được**. Địch trong tầm nhìn thì đọc được máu, mana; khuất thì chỉ còn số lần cuối. Không bao giờ đọc hồi chiêu, hay chỗ đứng khi khuất.
 2. Mất dấu thì **đoán chỗ nó sẽ tới**, không chạy tới chỗ nó đã đứng.
 3. Không thò mặt vào bụi hay góc khuất khi chưa thử bằng thứ rẻ hơn.
 4. Địch vừa phí chiêu quan trọng là **lúc đánh**. Mình vừa phí thì là lúc lùi.
@@ -28,7 +28,7 @@
 | Ghi | Lấy từ đâu |
 |---|---|
 | Chỗ, hướng chạy, tốc chạy lần cuối, thấy lúc nào | Mắt mình và đồng đội |
-| **Máu đoán** | Máu tối đa ước theo tên và cấp, trừ sát thương phe mình đã gây, cộng hồi máu nhìn thấy; **khuất mắt thì cộng 1% mỗi giây**; sai số ±12%. Thấy lại thì chỉnh theo bốn mức hình dáng |
+| **Máu đoán** | Đang thấy: **đúng bằng thanh máu**. Khuất: số lần cuối thấy, **cộng 1% mỗi giây** vì nó có thể đang hồi; nghi nó vừa ăn Cây Sự Sống thì cộng thêm 12%. Thấy lại thì lấy số thật |
 | **Chiêu đã dùng** | Thấy dùng là bấm giờ, sai số ±10%. Khuất gần Cây Sức Mạnh đã chín: coi như chiêu về **sớm hơn 40%** |
 | **Phép và món đã dùng** | Như trên |
 | **Quả vàng, Hồi Sinh** | Thấy ăn, hoặc cây trụi mà mình không ăn |
@@ -176,7 +176,7 @@ Mọi luật chia vai, Vào, Rút, Cứu ở `AI_VO_DAI.md` giữ nguyên. Thêm
 ## 9. Kiểu người và độ khó
 | | Dễ | Vừa | Khó |
 |---|---|---|---|
-| Sai số máu | ±25% | ±12% | ±8% |
+| Đoán máu lúc khuất | Giữ nguyên số cuối | Cộng hồi mỗi giây | Cộng hồi, và cả quả cây nghi đã ăn |
 | Giữ bản đồ nghi ngờ | 3 giây | 6 giây | 12 giây |
 | Đọc dấu vết | Chỉ đạn | Đạn, cây, đá | Tất cả |
 | Soi bụi | Hay quên *(50%)* | 80% | 95% |
@@ -188,7 +188,7 @@ Quá thời gian giữ thì bản đồ trộn đều dần, không xóa một p
 **Theo vai trò:** Sát Thủ +15 Rình, +10 Truy · Xạ Thủ, Pháp Sư +15 Đá Tỏa Sáng, không vào bụi trước · Đấu Sĩ +10 Hoa · Đỡ Đòn đi trước, soi bụi · Hỗ Trợ −20 Truy một mình.
 
 ## 10. Màn hình xem máy nghĩ gì *(chỉ khi làm và thử)*
-Bật tắt được: bản đồ nghi ngờ tô nóng lạnh, trạng thái, ba việc điểm cao nhất kèm điểm, máu đoán cạnh máu thật, đường định đi. **Làm phần này trước**, không có nó thì không biết máy ngu ở đâu.
+Bật tắt được: bản đồ nghi ngờ tô nóng lạnh, trạng thái, ba việc điểm cao nhất kèm điểm, máu máy đang tin cạnh máu thật, đường định đi. **Làm phần này trước**, không có nó thì không biết máy ngu ở đâu.
 
 ## 11. Bài thử
 1. **Không gian lận:** dời địch đang khuất sang góc khác mà không để dấu vết: máy vẫn đi tới chỗ cũ. Đi thẳng tới góc mới là hỏng.
