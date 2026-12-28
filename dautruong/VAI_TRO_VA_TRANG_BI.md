@@ -59,7 +59,7 @@ Tướng mới phải nằm trong khung này. 78 tướng hiện có giữ số 
 5. Ảo ảnh, lính, ụ, robot không có Đòn Phép.
 6. "Đòn kế" giữ được 4s; dùng thêm chiêu thì không cộng dồn.
 
-### Bảng Đòn Phép của 37 tướng
+### Bảng Đòn Phép của 38 tướng
 | Tướng | Mỗi đòn thường | Khi đạt điều kiện |
 |---|---|---|
 | **Mira** | 10 +2/cấp +22% SMPT | Đòn thứ 3 tách 4 tia: thêm 20 +4/cấp +25% SMPT |
@@ -74,6 +74,7 @@ Tướng mới phải nằm trong khung này. 78 tướng hiện có giữ số 
 | **Galo** | Người: 8 +1.5/cấp +12% SMPT | Thú: 14 +2.5/cấp +25% SMPT |
 | **Gorm** | 8 +1.5/cấp +10% SMPT +0.8% máu tối đa của Gorm | — |
 | **Cassia** | 8 +1.5/cấp +15% SMPT, hồi 15% phần này | — |
+| **Rashid** | 8 +1.5/cấp +15% SMPT | Dạng Vua: 14 +2.5/cấp +25% SMPT |
 | **Livor** | Cả đòn là phép, thêm 8 +1.5/cấp +15% SMPT, kèm 1 tầng Ăn Mòn | — |
 | **Alice** | 8 +1/cấp +12% SMPT | Đánh từ sau lưng: ×2.5 |
 | **Mirage** | 5 +1/cấp +10% SMPT | Đòn kế sau khi lướt hoặc đổi chỗ: 40 +7/cấp +55% SMPT |
@@ -110,8 +111,8 @@ Tướng mới phải nằm trong khung này. 78 tướng hiện có giữ số 
 | 🏹 **Xạ Thủ VL** | 9 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh, Kestrel Dune |
 | 🔮 **Xạ Thủ PT** | 6 | Mira, **Dr. Vector**, **Seren**, Aurelia, Helsa, Yuki |
 | ⚔ **Đấu Sĩ VL** | 15 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic, Khan, Yamada |
-| 🩸 **Đấu Sĩ PT** | 7 | Luca, **Death**, **Dracula**, **Galo**, Gorm, Cassia, Livor |
-| ⚜ **Đấu Sĩ Hỗn Hợp** | 2 | Aurelion, Arthur |
+| 🩸 **Đấu Sĩ PT** | 8 | Luca, **Death**, **Dracula**, **Galo**, Gorm, Cassia, Livor, Rashid |
+| ⚜ **Đấu Sĩ Hỗn Hợp** | 1 | Aurelion |
 | 🗡 **Sát Thủ VL** | 7 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh, Zafir |
 | 🌘 **Sát Thủ PT** | 6 | Alice, Mirage, Dahlia, Thanh Phong, Euclid, Cresia |
 | 💚 **SP Buff** | 7 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan, Mochi |
@@ -326,7 +327,6 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 - **Livor:** hút máu từ trang bị không có tác dụng. Ma Vực Chùy → Giáp Phù Văn → Quyền Trượng Hư Không → Trái Tim Núi.
 - **Pactum:** Vật Sở Hữu cho chí mạng không giới hạn. Mua theo hai hàng SP DPS ở bảng trên; chí mạng quá 80% thì đổi món chí mạng chưa mua thành Cung Diệt Khổng Lồ.
 - **Yamada:** Rìu Đồ Tể → Huyết Kiếm → Giáp Cuồng Chiến → Lưỡi Hái Tàn Cuộc.
-- **Arthur:** chiêu tính theo SMVL, tự chọn loại sát thương nên không cần xuyên giáp. Kiếm Song Sinh → Giáp Cuồng Chiến → Huyết Kiếm → Lưỡi Hái Tàn Cuộc.
 - **Lazarus:** Cờ Lệnh trước, vì linh là vật triệu hồi.
 - **Kestrel Dune:** đã có sát thương chuẩn nên bỏ Tên Xuyên Tâm. Vô Cực Cung → Súng Bão → Cung Diệt Khổng Lồ → Khiên Sinh Tử.
 - **Zafir:** Dao Găm Bóng Đêm → Lưỡi Hái Tàn Cuộc → Vuốt Trăng → Kiếm Song Sinh.

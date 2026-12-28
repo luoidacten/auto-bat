@@ -96,7 +96,7 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Địch bắn sát thương chuẩn** (mắt sáng hổ phách) | Kestrel Dune | Nấp cột hoặc ra khỏi tầm 5s, bật giáp ảo thay vì trông vào giáp. Mắt tắt thì vào ngay |
 | **Địch rời giao tranh để tàng hình và hồi máu** | Zafir | Áp lưng vào tường, dùng chiêu vùng, để cháy hoặc độc bám trên người nó. Giữ máu trên 45%. Bị dấu Con Mồi: giữ lướt hoặc choáng cho lúc sắp bị cắn |
 | **Xác tướng sẽ bị gọi dậy** | Lazarus S4 | Sắp chết thì chạy xa quá 8 đv. Hạ đồng đội của Lazarus xong thì dồn Lazarus ngay. Dọn linh trước khi kết liễu hắn, hoặc đẩy xuống vực |
-| **Vũ khí của địch cắm giữa sân** | Arthur | Kéo giao tranh ra xa đá. Đá phát sáng: để dành choáng, đẩy cho lúc Arthur rút. Không đứng giữa Arthur và đá |
+| **Địch sắp hóa Vua** (hoa văn trên gậy gần đầy) | Rashid | Lùi ra, đừng đánh lắt nhắt nuôi thanh. Đã hóa Vua: thả diều 8s, rồi phản công ngay khi hết dạng |
 | **Địch càng đứng yên càng mạnh** | Belphegor | Ép hắn di chuyển bằng vùng cháy, độc hoặc đứng ngoài 8.5 đv. Hết hai lượt dịch chuyển thì lao vào |
 | **Hố hút, hố đẩy** | Belphegor S4 | Đen: ra trong 1s báo, đã ở giữa thì lướt. Trắng: lùi 1s đầu rồi vào, ra khỏi 4.5 đv trước khi nổ, không để lưng về phía vực |
 | **Sàn bị chia ô** | Euclid | Ra khỏi vùng. Phải ở trong: tránh ô đỏ, giẫm vỡ khối vũ khí, ô viền sáng thì bước sang ô khác trong 0.35s. Bị vách giam: đứng ô góc chờ Sụp Đổ |

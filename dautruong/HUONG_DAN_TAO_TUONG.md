@@ -99,7 +99,7 @@ Mỗi cặp có quan hệ được thêm **lời thoại** khi vào trận, khi 
 # PHẦN 4 — KHUNG SỐ
 
 ## 4.1. Chọn vai trò trước
-Lấy 1 trong 10 vai trò *(Đấu Sĩ Hỗn Hợp là vai đặc biệt của Aurelion, Arthur, chỉ dùng khi nhân vật thật sự đánh cả hai loại; SP DPS là vai hỗ trợ bằng cách tăng sát thương cho đồng đội, hiện có Pactum)* và khung chỉ số ở `VAI_TRO_VA_TRANG_BI.md` mục 1. Tướng dùng phép thì **phải có Đòn Phép** theo mục 2 của file đó.
+Lấy 1 trong 10 vai trò *(Đấu Sĩ Hỗn Hợp là vai đặc biệt của Aurelion, chỉ dùng khi nhân vật thật sự đánh cả hai loại; SP DPS là vai hỗ trợ bằng cách tăng sát thương cho đồng đội, hiện có Pactum)* và khung chỉ số ở `VAI_TRO_VA_TRANG_BI.md` mục 1. Tướng dùng phép thì **phải có Đòn Phép** theo mục 2 của file đó.
 
 | Nhân vật thiên về | Vai trò thường hợp |
 |---|---|
@@ -223,7 +223,7 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Đánh thường đổi thành sát thương chuẩn, hai kiểu bắn nhanh và ngắm, đổi tốc đánh thành sát thương | Kestrel Dune |
 | Tàng hình và hồi máu khi rời giao tranh, SMVL vĩnh viễn, cắn kết liễu | Zafir |
 | Tích Vong Linh cả trận để chiêu đổi dạng, gọi xác địch và xác bạn đứng dậy | Lazarus |
-| Vũ khí cắm giữa sân phải giành lấy, vòng tròn xóa buff của địch | Arthur |
+| Đánh đầy thanh thì tự hóa Vua vài giây, chiêu lên bậc | Rashid |
 | Đảo trọng lực đen trắng: hút, ép hoặc đẩy, hất; càng nằm yên càng mạnh | Belphegor |
 | Chia sàn thành ô, tráo ô, nổ ô, giam trong khối lập phương | Euclid |
 | Bể máu dự trữ, tự hiến máu, hóa quỷ không chết rồi tự cháy | Cassia |

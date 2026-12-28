@@ -2,7 +2,7 @@
 
 > Mỗi khi có thay đổi, cập nhật bảng này. **Chưa chắc AI kia đang có gì thì gửi theo cột "Gửi từ đầu".**
 
-## 0. Mới nhất: đợt 17 — Lazarus, Arthur, Belphegor
+## 0. Mới nhất: đợt 17 — Lazarus, Rashid, Belphegor
 | Gửi | Nội dung |
 |---|---|
 | **`DOT_17.md`** | Ba tướng mới, bài thử ở mục 4 |
@@ -12,7 +12,7 @@
 ```
 Thêm 3 tướng, đọc DOT_17.md, làm lần lượt từng tướng.
 1. Belphegor: làm P đảo màu và hai mặt của S2 (hút, đẩy) trước, kèm luật chống đẩy liên hoàn. Rồi S1, S3, tầng Ì, cuối cùng hai loại hố của S4.
-2. Arthur: làm tảng đá giữa sân, thanh Xứng Đáng và rút kiếm trước. Rồi bản thường và bản Excalibur của S1, S2, S3, cuối cùng S4.
+2. Rashid: làm thanh Vương Khí và đổi dạng Lữ Khách, Vua trước. Rồi hai bản của S1, S2, S3, cuối cùng S4. Nếu đã làm Arthur (Excalibur, tảng đá giữa sân, Bàn Tròn) thì xóa hết.
 3. Lazarus: làm Linh Xương và Vong Linh (lưu qua các hiệp) trước. Rồi S1, S2, S3 với hai dạng. S4 làm bản Solo (Tử Ảnh) trước, bản Võ Đài sau.
 Xong mỗi tướng thì chạy bài thử ở mục 4 và báo bài nào chưa đạt. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
 ```

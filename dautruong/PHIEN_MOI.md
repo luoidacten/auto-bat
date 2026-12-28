@@ -47,7 +47,7 @@ Dùng `DOT_17.md` làm **mẫu trình bày**, tướng mới viết tiếp vào 
 | **Kestrel Dune** — Cung Thủ Diều Hâu | Xong. Đủ 5 lần bắn thì đánh thường thành sát thương chuẩn; S1 đổi kiểu bắn; S4 do AI thiết kế |
 | **Zafir** — Thợ Săn Quỷ Quyệt | Xong. Tên do AI đặt, chưa duyệt. Tàng hình, Nanh vĩnh viễn, S4 kết liễu |
 | **Lazarus** — Trỗi Dậy *(`DOT_17.md`)* | Xong. Tên do AI đặt, chưa duyệt. Vong Linh đổi dạng chiêu, S4 gọi xác địch, bạn đứng dậy; vùng đất chưa chốt |
-| **Arthur** — Vị Vua Được Chọn *(`DOT_17.md`)* | Xong. AI tự thiết kế, chờ người dùng xem. Excalibur cắm giữa sân |
+| **Rashid** — Vị Vua Được Chọn *(`DOT_17.md`)* | Xong. Hai dạng Lữ Khách và Vua, đầy Vương Khí thì hóa Vua. Người dùng đã bỏ bản Arthur vì quá giống truyền thuyết, quá phức tạp và cần đặt vật trên sân. Tên do AI đặt, chưa duyệt |
 | **Belphegor** — Đại Tội Lười Biếng *(`DOT_17.md`)* | Xong. Đảo Đen Trắng; nội tại và tên S4 do AI làm |
 | **Aurelion** *(file riêng `DOT_15.md`)* | Xong. Đại Tội Kiêu Ngạo, sáu vũ khí, Vương Quốc Hoàng Kim |
 
