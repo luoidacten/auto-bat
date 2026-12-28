@@ -9,13 +9,13 @@
 | | Quý Tộc | Florian |
 | **Thành Phố Up / Down** | Up: Học Viện Latory | Dr. Vector, Dr. Caelus, Chrono & Neo |
 | | Up: Hội Chấp Pháp | Zero |
-| | Down: Hội Sát Thủ UKI | Dahlia, Raven, Galo, Diệp Thanh Phong; Vesper *(cựu)* |
+| | Down: Hội Sát Thủ UKI | Dahlia, Raven, Galo, Diệp Thanh Phong, Grimm *(Đồ Tể)*; Vesper *(cựu)*, Số 7 *(cựu)* |
 | | Down: Ngôi Nhà Nhiệm Màu *(Hội Ảo Thuật)* | Mirage, Alice, Luca |
 | | Down: đấu trường ngầm | Borg |
 | **Vương Quốc Hơi Nước Watty** | Học Viện Nova | Tesla, Roxie & T-Zero |
 | | Trấn Phương Nam | Jack "Sáu Lỗ", Clint |
 | | Cảng Rotter *(vùng giao thương, giáp Deadzone)* | Rannata, Aurum |
-| **Khu Rừng Ánh Sao Navly** | Hiệp Hội Lữ Khách Navly | Elara, Percy, Aria & Oktava, Koda, Boran, Lyra, Joker, Kip, Harika, Hakari, July, Sniper |
+| **Khu Rừng Ánh Sao Navly** | Hiệp Hội Lữ Khách Navly | Elara, Lucy *(con gái Elara, chị của Aria)*, Percy, Aria & Oktava *(con gái Elara)*, Koda, Boran, Lyra, Joker, Kip, Harika, Hakari, July, Sniper |
 | **Vùng Đất Phía Đông** | Các tông môn kiếm đạo, nhẫn đạo | Ryoma, Bạch Diệp, Kazuki, Tsukiyo, Wukong, Lôi Minh, Yamada; Diệp Thanh Phong *(cựu)* |
 | **Deadzone** | Làng Bị Nguyền · Biển Chết *(giáp biển Cảng Rotter)* · Thị Trấn Vô Thanh | Helsa, Cassia & Morvath, Gorm, Dracula, Death, Ratok *(hợp Biển Chết: vũ khí là mỏ neo)*, Pactum *(Mammon)*, Livor *(Đố Kỵ)*, Aurelion, Belphegor *(Lười Biếng)*, Lazarus *(?)* |
 | **Hoang Mạc Lorrane** | Đế Đô Lorrane | Cresia, Euclid *(khối lập phương là bảo vật của hoang mạc)*, Kestrel Dune, Zafir, Arthur |

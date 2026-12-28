@@ -87,9 +87,9 @@ Khung **Cao**, nữ, tai nhọn. Màu `#7ad67a` / `#2c5a45` / `#ffe08a` / `#dfee
 ### Roxie & T-Zero — Thợ máy và thiết vệ
 **Roxie:** khung **Nhỏ**, nữ. Màu `#ffb030` / `#4a5a6a` / `#e0563a` / tóc cam đất `#c8643a`.
 - 🔑 Kính bảo hộ to đẩy lên trán · cờ lê dài gần bằng người · hai búi tóc rối
-- **Đồ:** quần yếm lấm dầu, găng cao su to, túi đồ nghề hông leng keng. **Điệu bộ:** lóng ngóng mà nhanh, lau mũi bằng găng.
+- **Đồ:** quần yếm lấm dầu, găng cao su to, túi đồ nghề hông leng keng, ba lô chứa thỏi Hợp Kim xanh lam, càng nhiều càng cao. **Điệu bộ:** lóng ngóng mà nhanh, lau mũi bằng găng.
 
-**T-Zero:** cao 2,8 đv, thân hình trứng, đầu là vòm kính (Roxie ngồi bên trong khi lái), hai tay trụ to kết thúc bằng nắm đấm, chân ngắn ba khớp, ống khói sau lưng. Vàng cam, sọc cảnh báo đen, đèn mắt đổi màu: xanh yên, đỏ giận. Khi bị thương hiện các mảng giáp rơi dần.
+**T-Zero:** cao 2,8 đv, thân hình trứng, đầu là vòm kính (Roxie ngồi bên trong khi lái), hai tay trụ to kết thúc bằng nắm đấm, chân ngắn ba khớp, ống khói sau lưng. Vàng cam, sọc cảnh báo đen, đèn mắt đổi màu: xanh yên, đỏ giận. **Từ 10 Hợp Kim** tay phải thành súng Gatling, 25 thì thêm giàn tên lửa trên vai, 30 thì viền giáp phát sáng lam. **Siêu Chiến Cơ (40):** thân gập ngang, sải cánh 3,6 đv, hai Gatling dưới cánh, ba ống phản lực xanh, vòm kính vẫn thấy Roxie. Khi bị thương hiện các mảng giáp rơi dần.
 
 ---
 
@@ -464,7 +464,7 @@ Khung **Vạm vỡ**, nữ. Màu `#c83c50` / `#f2ead8` (ngà) / `#2a2226` (ô đ
 ---
 
 ## ĐỢT 12 — TỪ TRUYỆN
-Khan, Lan, Yuki, Minh nằm ở file riêng: `TAO_HINH_DOT_12.md`. Cassia: mục Ngoại hình trong `DOT_13.md`. Aurelion: mục Ngoại hình trong `DOT_15.md`. Antony, Augustus, Livor, Yamada, Pactum, Euclid, Cresia, Kestrel Dune, Zafir: `DOT_16.md`. Lazarus, Arthur, Belphegor: `DOT_17.md`.
+Khan, Lan, Yuki, Minh nằm ở file riêng: `TAO_HINH_DOT_12.md`. Cassia: mục Ngoại hình trong `DOT_13.md`. Aurelion: mục Ngoại hình trong `DOT_15.md`. Antony, Augustus, Livor, Yamada, Pactum, Euclid, Cresia, Kestrel Dune, Zafir: `DOT_16.md`. Lazarus, Arthur, Belphegor: `DOT_17.md`. Số 7, Lucy, Grimm: `DOT_18.md`.
 
 ---
 

@@ -2,7 +2,25 @@
 
 > Mỗi khi có thay đổi, cập nhật bảng này. **Chưa chắc AI kia đang có gì thì gửi theo cột "Gửi từ đầu".**
 
-## 0. Mới nhất: đợt 17 — Lazarus, Arthur, Belphegor
+## 0. Mới nhất: đợt 18 — Số 7, Lucy, Grimm, và 6 tướng cũ làm lại
+| Gửi | Nội dung |
+|---|---|
+| **`DOT_18.md`** | Ba tướng mới. Mục 5: danh sách tướng cũ đã đổi |
+| **`6_TUONG_MAU.md`** | Elara, Roxie, Valerius, Ryoma bản mới |
+| **`DOT_3.md`**, **`DOT_13.md`** | Boran, Cassia bản mới |
+| **`AI_CHIEN_DAU.md`**, **`VAI_TRO_VA_TRANG_BI.md`**, **`TAO_HINH_TUONG.md`** | Cách AI chơi và cách gặp, đồ gợi ý, hình các mốc của T-Zero |
+
+**Lời nhắn kèm:**
+```
+Có 6 tướng cũ đổi chiêu và 3 tướng mới. Làm theo thứ tự này, xong nhóm nào báo nhóm đó.
+A. Sửa nhỏ, đọc file gốc: Valerius (S4 không nhận sát thương), Ryoma (hút máu, Kiếm Khí hồi 100%), Boran (nội tại, S4), Elara (nội tại, Nhắm Chuẩn, nhánh cấp 9 và 12).
+B. Cassia: S4 viết lại theo Máu Xám trong DOT_13.md. Xóa hết Nợ Máu và phần tự đốt cũ.
+C. Roxie: viết lại toàn bộ theo 6_TUONG_MAU.md mục 6. Làm Bánh Răng, Hợp Kim (lưu qua các hiệp) và bộ chiêu gốc trước; chạy ổn rồi thêm từng mốc 3, 5, 8... theo thứ tự; Siêu Chiến Cơ cuối cùng. Xóa Mảnh, Tự Hành, Cyborg.
+D. Ba tướng mới, đọc DOT_18.md: Lucy, rồi Grimm, rồi Số 7 (nhiều phần nhất: làm bộ Kéo xong mới làm Ma Đao, S4 sau cùng).
+Mỗi tướng chạy bài thử trong file của nó và báo bài nào chưa đạt. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
+```
+
+## 0-0000. Đợt 17 — Lazarus, Arthur, Belphegor
 | Gửi | Nội dung |
 |---|---|
 | **`DOT_17.md`** | Ba tướng mới, bài thử ở mục 4 |

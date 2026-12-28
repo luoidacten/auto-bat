@@ -43,7 +43,7 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 ### 3.1. Đừng đánh, hãy tránh
 | Địch đang… | AI làm | Ngoại lệ |
 |---|---|---|
-| **Bất tử** (máu không xuống dưới 1: Valerius S4, Boran nhánh 12) | **Chạy ngay**, đi vòng quanh cột, giữ chiêu mạnh. Dùng làm chậm và trói để kéo dài khoảng cách. Quay lại đánh **đúng 0.2s cuối** | Sàn vực và địch đứng gần mép: **đẩy xuống**. Bất tử không cứu được rớt đài |
+| **Bất tử** (không nhận sát thương: Valerius S4, Số 7 S4; máu không xuống dưới 1: Boran nhánh 12) | **Chạy ngay**, đi vòng quanh cột, giữ chiêu mạnh. Dùng làm chậm và trói để kéo dài khoảng cách. Quay lại đánh **ngay khi hết**. Đánh Valerius lúc này chỉ làm Phản Phán mạnh hơn. Số 7: chỉ cần ra khỏi vòng | Sàn vực và địch đứng gần mép: **đẩy xuống**. Bất tử không cứu được rớt đài |
 | **Không nhận sát thương** (Đồng Hồ Cát, trứng, sương mù) | Ngừng mọi chiêu. Đứng vào vị trí đẹp, tụ sẵn chiêu lớn để nổ đúng lúc hết | Đặt bẫy, đặt trụ, nhặt đồ, hồi máu trong lúc chờ |
 | **Thế phản đòn** (Florian S3, Kazuki chiêu phụ, Luca S2) | **Ngừng đánh trong thời gian thế**, lùi 1 bước. Chỉ dùng thứ không kích hoạt phản: vùng trên sàn, vật triệu hồi, độc đang có sẵn | Cố ý ném một đòn yếu nhất từ xa nếu phản đòn chỉ choáng kẻ đứng gần |
 | **Giơ khiên phía trước** (Valerius S3, Caelus S2) | Vòng ra sau, hoặc chờ hết | Chiêu đánh từ trên xuống hoặc nổ sau lưng vẫn dùng |
@@ -100,7 +100,12 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Địch càng đứng yên càng mạnh** | Belphegor | Ép hắn di chuyển bằng vùng cháy, độc hoặc đứng ngoài 8.5 đv. Hết hai lượt dịch chuyển thì lao vào |
 | **Hố hút, hố đẩy** | Belphegor S4 | Đen: ra trong 1s báo, đã ở giữa thì lướt. Trắng: lùi 1s đầu rồi vào, ra khỏi 4.5 đv trước khi nổ, không để lưng về phía vực |
 | **Sàn bị chia ô** | Euclid | Ra khỏi vùng. Phải ở trong: tránh ô đỏ, giẫm vỡ khối vũ khí, ô viền sáng thì bước sang ô khác trong 0.35s. Bị vách giam: đứng ô góc chờ Sụp Đổ |
-| **Địch không thể chết** | Cassia hóa quỷ | Thả diều hoặc đẩy xuống vực. Không phí chiêu cuối, chiêu kết liễu; để dành cho lúc hết dạng |
+| **Địch sống bằng máu mượn** (Máu Xám) | Cassia hóa quỷ | Thả diều hoặc đẩy xuống vực, đừng để trúng chiêu: không kiếm được máu thật thì Cassia tự chết. Hóa quỷ lúc bình đầy: 5s đầu không đánh. Không phí chiêu kết liễu |
+| **Địch tự né một đòn mỗi 10s** | Elara, Lucy | Đánh một đòn nhỏ trước để lấy mất lượt né, rồi mới ra chiêu lớn. Hoặc dùng chiêu có choáng, thứ đó không né được |
+| **Mảnh đao nằm khắp sàn** | Số 7 | Đứng cùng phía với mảnh, đừng để mảnh nằm sau lưng mình khi hắn ở trước mặt. Khiên và giáp vô dụng với Ma Đao |
+| **Thanh Nỗi Sợ đang lên** | Grimm | Lùi mà **mặt vẫn nhìn hắn**, không quay lưng chạy. Hoặc ra quá 8 đv cho thanh tụt. Thanh trên 85: giữ miễn khống chế |
+| **Sân tối, chỉ thấy 2.5 đv** | Grimm S4 | Tựa lưng vào tường, giữ lướt. AI **không** được biết vị trí thật của Grimm; đoán theo tiếng bước chân |
+| **Địch mạnh lên theo mốc cả trận** | Roxie *(Hợp Kim)*, Lazarus, Pactum | Ép ngay từ hiệp 1–2, giẫm bánh răng, phá ụ. Hiệp 4–5 thì đánh nhanh, không kéo dài |
 | **Địch bị xích một chỗ** | Khan Viêm Hình | Ra ngoài 6 đv quanh đại kiếm, để máu nó tự cháy. Quá 10s thì không ở trong 4 đv. Khan vừa về dạng thường thì phản công ngay: Suy Yếu 5s, sau Ràng Buộc còn choáng 1s tại đại kiếm |
 | **Địch hết đạn dược riêng** | Lan hết bùa, Minh hết lượt lướt | Vào ngay; nhìn số lá và số lượt hiện trên người |
 | **Bẫy vô hình** | Minh S2 | Đi lại trên đường đã an toàn, tránh cột và lối hẹp. Thấy nháy đỏ thì lướt ra trong 0.5s |
@@ -227,7 +232,7 @@ Phản xạ 0.2–0.35s theo độ khó. Mức Dễ bỏ lỡ khoảng 50% đòn
 - **Cự ly:** 1.5–2.5 đv, luôn quay mặt về địch.
 - **Chuỗi chính:** chiêu phụ áp sát → S1 làm chậm → đánh thường → S2.
 - **S3 là chiêu *Thủ*:** bật khi địch vung chiêu lớn; cú húc cuối phải hướng về tường hoặc vực. Đi vòng cho đúng góc trước.
-- **S4:** bật khi dưới 25% máu và địch còn trong 5 đv, hoặc khi nhận đòn đủ chết. Bật xong **chỉ đuổi, không lùi**.
+- **S4:** bật khi dưới 35% máu và địch còn trong 5 đv, hoặc **ngay trước** một chiêu cuối của địch: chặn được nhiều thì Phản Phán càng đau. Bật xong **chỉ đuổi, không lùi**.
 - **Cấm:** giơ khiên khi địch không đánh; đứng cách mép dưới 3 đv lúc bất tử.
 
 **👁 Gặp Valerius**
@@ -239,7 +244,7 @@ Phản xạ 0.2–0.35s theo độ khó. Mức Dễ bỏ lỡ khoảng 50% đòn
 - **Cự ly:** ra vào quanh 2–4 đv.
 - **Chọn cặp combo theo tình huống:** địch xa thì S3+S2; địch sát thì S1+S1; cần khống chế thì S2+S2; cần thoát thì S3+S3.
 - Luôn giữ **1 lượt S3** để thoát. Không để 2 lượt S1 cùng đầy quá 2s.
-- **Chiêu phụ:** dùng ngay khi thấy đạn bay tới, hoặc khi đủ 3 Kiếm Khí.
+- **Chiêu phụ:** dùng ngay khi thấy đạn bay tới, khi đủ 3 Kiếm Khí, hoặc **để hồi máu** khi dưới 60% máu và địch nằm trên đường bay. Dưới 35% máu: giữ lại 1 Kiếm Khí cho lúc chắc trúng.
 - **S4:** khi địch dưới 45% máu, hoặc để né một chiêu lớn vì không thể bị chọn 1.2s.
 - **Cấm:** đánh lẻ một chiêu rồi để quá 2s; dùng S4 vào địch đang có khiên dày.
 
@@ -279,28 +284,32 @@ Phản xạ 0.2–0.35s theo độ khó. Mức Dễ bỏ lỡ khoảng 50% đòn
 ### ELARA
 **🤖 Tự chơi**
 - **Cự ly:** 5.5–6.2 đv, bắn một phát lùi một bước, lùi theo **vòng tròn** quanh sân.
-- **Chuỗi chính:** đòn Tập Trung → S1 → đánh thường. S2 khi địch bị chậm, bị choáng hoặc cách trên 5 đv.
+- **Chuỗi chính:** chạm một đòn để gắn Nhắm Chuẩn → S1 → vừa lùi vừa đánh thường ở **bất kỳ khoảng cách nào** trong 4s. S2 khi địch bị chậm, bị choáng hoặc cách trên 5 đv.
 - **Chiêu phụ trước, S3 sau** khi bị áp sát. S3 không nhảy ra mép.
 - **S4:** xa trên 8 đv thì choáng lâu hơn; dùng để kết liễu hoặc ngắt chiêu tụ.
 - **Cấm:** tụ S2 khi địch trong 3 đv; đứng yên bắn khi địch đang lao tới.
 
 **👁 Gặp Elara**
+- Bị Nhắm Chuẩn *(vòng ngắm lá trên đầu)*: chạy xa không thoát, phải **nấp cột** 4s.
+- Đòn nhỏ trước để lấy lượt né, hoặc dùng chiêu có choáng.
 - Cận chiến: đi zích zắc, giữ chiêu lao cho tới khi S3 và chiêu phụ đã dùng.
 - Thấy quỳ gối kéo cung: bước ngang hoặc nấp cột.
 - Ép vào góc, đừng đuổi thẳng.
 
 ### ROXIE & T-ZERO
 **🤖 Tự chơi**
-- **10s đầu:** nhặt bánh răng, dựng ụ ở giữa mình và địch, chưa giao tranh.
-- Đứng **sau ụ** 2–3 đv. Có 3 bánh răng thừa thì ghép Mảnh.
-- **S2 nổ ụ** khi địch trong 2.5 đv quanh ụ, hoặc khi ụ còn dưới 20% máu.
+- **Luôn nhặt bánh răng**, kể cả khi đã giữ đủ 10, vì còn tính vào Hợp Kim. P khi có từ 4 cái trong 6 đv.
+- **Dành bánh răng:** S4 sắp hồi trong 8s thì giữ lại 3 cái, không đặt thêm ụ.
+- **Đặt ụ** thành tam giác, cách nhau 2–3 đv, Roxie đứng sau. Boom sau cùng, khi địch đã trong tầm từ 2 ụ.
 - **S3 là *Thoát*,** dùng cả khi đang bị choáng.
-- **Buồng Lái:** gọi robot khi dưới 60% máu hoặc địch vừa mở chuỗi. Khi lái thì lao tới, không giữ cự ly. Robot còn dưới 15% máu và địch trong 3 đv thì Tự Hủy.
-- **Tự Hành:** gọi ngay khi đủ 3 Mảnh; Roxie đứng phía đối diện để địch bị kẹp.
-- **Cyborg:** chuyển hẳn sang cự ly 1.5–2 đv.
-- **Cấm:** đi nhặt bánh răng nằm sát mép vực hoặc sát chân địch.
+- **Gọi robot** khi máu Roxie **từ 60% trở xuống** hoặc địch vừa mở chuỗi: giá tính theo máu lúc lên, nên lên lúc máu thấp thì mất ít, nhưng **không** lên khi địch vẫn còn chiêu cuối và Roxie dưới 20%. Khi lái chưa có Gatling thì lao tới; có Gatling thì giữ 4–6 đv.
+- **Robot sắp nổ:** quay lưng về phía có ụ hoặc đồng đội, để bật ra chỗ an toàn. S3 phải sẵn sàng. Tự Hủy khi robot dưới 15% máu và địch trong 3 đv.
+- **Vừa rơi khỏi robot:** S3 ngay, tránh giao tranh 3s.
+- **Siêu Chiến Cơ:** bay trên vực để cận chiến không với tới, Pháo Vệ Tinh khi địch đang choáng.
+- **Nhánh:** cần chọn nhánh cấp 12 mới mở mốc 35 và 40.
+- **Cấm:** đi nhặt bánh răng sát mép vực hoặc sát chân địch.
 
 **👁 Gặp Roxie**
-- Ép ngay 10s đầu, giẫm bánh răng khi tiện đường.
-- Phá ụ nếu dưới 3 đòn; không đứng cạnh ụ đang nháy đỏ.
-- Buồng Lái: giữ chiêu cuối cho **sau khi Roxie bật ra**. Tự Hành: bỏ qua robot, đánh Roxie.
+- Ép ngay từ đầu trận, giẫm bánh răng khi tiện đường. Càng về hiệp cuối càng khó thắng.
+- Phá ụ nếu dưới 3 đòn; từ 3 Hợp Kim ụ chết thì nổ, đánh từ ngoài 2 đv. Bị Khóa Mục Tiêu: chạy ra khỏi tầm ụ trong 4s.
+- Robot: giữ chiêu mạnh cho **sau khi Roxie bật ra**, lúc đó Roxie chỉ còn 20% máu, chậm và yếu 3s.

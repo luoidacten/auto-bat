@@ -20,7 +20,7 @@
 | 🔥 **Pháp Sư Cấu Rỉa** | Bào máu từ xa bằng nhiều chiêu nhỏ, để lại vùng và vệt cháy | Bị áp sát nhanh, hồi máu nhiều | SMPT, tăng tốc chiêu |
 
 ### Khung chỉ số *(cấp 1, mức tăng mỗi cấp)*
-Tướng mới phải nằm trong khung này. 78 tướng hiện có giữ số riêng ở từng file đợt.
+Tướng mới phải nằm trong khung này. 81 tướng hiện có giữ số riêng ở từng file đợt.
 
 | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm |
 |---|---|---|---|---|---|---|---|
@@ -104,7 +104,7 @@ Tướng mới phải nằm trong khung này. 78 tướng hiện có giữ số 
 
 ---
 
-## 3. Xếp 78 tướng
+## 3. Xếp 81 tướng
 | Vai trò | Số | Tướng |
 |---|---|---|
 | 🏹 **Xạ Thủ VL** | 9 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh, Kestrel Dune |
@@ -112,7 +112,7 @@ Tướng mới phải nằm trong khung này. 78 tướng hiện có giữ số 
 | ⚔ **Đấu Sĩ VL** | 16 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic, Khan, Yamada, Arthur |
 | 🩸 **Đấu Sĩ PT** | 7 | Luca, **Death**, **Dracula**, **Galo**, Gorm, Cassia, Livor |
 | ⚜ **Đấu Sĩ Hỗn Hợp** | 1 | Aurelion |
-| 🗡 **Sát Thủ VL** | 7 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh, Zafir |
+| 🗡 **Sát Thủ VL** | 10 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh, Zafir, Số 7, Lucy, Grimm |
 | 🌘 **Sát Thủ PT** | 6 | Alice, Mirage, Dahlia, Thanh Phong, Euclid, Cresia |
 | 💚 **SP Buff** | 7 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan, Mochi |
 | 💰 **SP DPS** | 1 | Pactum |
@@ -132,10 +132,9 @@ Tướng mới phải nằm trong khung này. 78 tướng hiện có giữ số 
 | Justus | Lên máu và kháng thành **SP Tank** |
 | Clint | Lên chí mạng thành **Xạ Thủ VL** tầm ngắn |
 | Borg, Boran | Lên máu và giáp thành **SP Tank** |
-| Roxie | Nhánh Cyborg thành **Đấu Sĩ PT** |
 | Victoria | Lên Cờ Lệnh thành tướng dồn lính, lên chí mạng thành **Xạ Thủ VL** ở thế Lục |
 
-**Chỗ còn mỏng:** Đấu Sĩ VL có 16 người; các vai trò còn lại có 6–9, trừ hai vai đặc biệt. Tướng mới nên tránh Đấu Sĩ VL.
+**Chỗ còn mỏng:** Đấu Sĩ VL có 16 người, Sát Thủ VL có 10; các vai trò còn lại có 6–9, trừ hai vai đặc biệt. Tướng mới nên tránh hai vai này.
 
 ---
 
@@ -327,6 +326,9 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 - **Pactum:** Vật Sở Hữu cho chí mạng không giới hạn. Mua theo hai hàng SP DPS ở bảng trên; chí mạng quá 80% thì đổi món chí mạng chưa mua thành Cung Diệt Khổng Lồ.
 - **Yamada:** Rìu Đồ Tể → Huyết Kiếm → Giáp Cuồng Chiến → Lưỡi Hái Tàn Cuộc.
 - **Arthur:** Rìu Đồ Tể → Giáp Cuồng Chiến → Huyết Kiếm → Áo Choàng Tinh Linh, vì hồi máu nhiều.
+- **Số 7:** Ma Đao bỏ qua giáp sẵn, không mua xuyên giáp. Lưỡi Hái Tàn Cuộc → Kiếm Song Sinh → Vuốt Trăng → Huyết Kiếm.
+- **Lucy:** mua như Xạ Thủ: chí mạng và tốc chạy đều thành Né. Giày Cuồng Nộ → Vô Cực Cung → Súng Bão → Vuốt Trăng → Khiên Sinh Tử; kích hoạt Cung Phong Thần.
+- **Grimm:** Dao Găm Bóng Đêm → Rìu Đồ Tể → Lưỡi Hái Tàn Cuộc → Huyết Kiếm.
 - **Lazarus:** Cờ Lệnh trước, vì linh là vật triệu hồi.
 - **Kestrel Dune:** đã có sát thương chuẩn nên bỏ Tên Xuyên Tâm. Vô Cực Cung → Súng Bão → Cung Diệt Khổng Lồ → Khiên Sinh Tử.
 - **Zafir:** Dao Găm Bóng Đêm → Lưỡi Hái Tàn Cuộc → Vuốt Trăng → Kiếm Song Sinh.

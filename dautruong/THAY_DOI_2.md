@@ -434,12 +434,12 @@ Chiêu khác, nhánh, hồi chiêu, mana của các tướng này **không đổ
 
 | Tướng | Chiêu cuối | Kiểu | Tác dụng |
 |---|---|---|---|
-| **Valerius** | Chiến Thần Bất Tử | Lật kèo | 4/4.5/5s máu không xuống dưới 1, +30% tốc chạy, +25/35/45% sát thương. Ghi lại sát thương phải chịu trong lúc đó. **Hết giờ: Phản Phán** nổ 3.5 đv, gây bằng 60% số đã ghi (tối đa 25/30/35% máu tối đa của Valerius) và hồi máu bằng nửa số vừa gây. **Vẫn chết nếu rớt vực** |
+| **Valerius** | Chiến Thần Bất Tử | Lật kèo | **Không nhận bất kỳ sát thương nào** trong 4/4.5/5s, +30% tốc chạy, +25/35/45% sát thương. Ghi lại sát thương đã chặn. **Hết giờ: Phản Phán** nổ 3.5 đv, gây bằng 60% số đã ghi (tối đa 25/30/35% máu tối đa của Valerius) và hồi máu bằng nửa số vừa gây. Vẫn bị khống chế, bị đẩy. **Vẫn chết nếu rớt vực** |
 | **Ryoma** | Vô Ảnh Trảm | Phải ngắm | Vào mục tiêu trong 5 đv, không thể bị chọn 1.2s: 5 nhát, mỗi nhát 40/60/80 +18% SMVL, rồi nhát cuối 250/375/500 +90% SMVL +15% máu đã mất, **đẩy 3 đv** |
 | **Vesper** | Bão Phi Đao | Đánh đổi | Phóng dao mọi hướng, bán kính 6 đv: 400/600/800 +130% SMVL; địch **trong 2.5 đv ×1.3**. Trong 3s dùng lại để hiện sau lưng kẻ thấp máu nhất bị trúng, đâm thêm 100/150/200 +50% SMVL |
 | **Ignatius** | Thiên Thạch | Rất khó trúng | Báo trước 1s rồi rơi, bán kính 3.5 đv: 500/750/1000 +155% SMPT, **tâm 1.5 đv ×1.25**, hất tung 0.75s, găm 6 tầng. Để dung nham 5s, mỗi giây 35/50/65 +10% SMPT |
 | **Elara** | Thần Tiễn | Rất khó trúng | Mũi tên lớn bay hết sân, trúng tướng đầu tiên: 450/675/900 +160% SMVL, **thêm 4% mỗi 1 đv đã bay**, tối đa +40%; choáng 0.5–1.25s theo quãng bay |
-| **Roxie & T-Zero** | Thiết Vệ T-Zero | Lật kèo | Cần 3 Mảnh. Gọi T-Zero, cách dùng theo nhánh cấp 6. **Lúc rơi xuống:** 3 đv, 200/300/400 +70% SMPT, đẩy 2 đv |
+| **Roxie & T-Zero** | Thiết Vệ T-Zero | Lật kèo | Tốn 3 bánh răng, Roxie vào lái. **Lúc rơi xuống:** 3 đv, 200/300/400 +70% SMPT, đẩy 2 đv. Robot nổ: Roxie mất 80% số máu lúc lên. Mốc Hợp Kim và Siêu Chiến Cơ: `6_TUONG_MAU.md` mục 6 |
 
 **`DOT_2.md`**
 
@@ -454,7 +454,7 @@ Chiêu khác, nhánh, hồi chiêu, mana của các tướng này **không đổ
 
 | Tướng | Chiêu cuối | Kiểu | Tác dụng |
 |---|---|---|---|
-| **Boran** | Băng Ma | Lật kèo | Cần 50 Nộ, tiêu hết. Gầm 3.5 đv 200/300/400 +80% SMVL, rồi 9s hóa thú băng: miễn khống chế cứng, +25/35/45% xuyên giáp, +300/550/800 máu, đánh thường quét cung và thêm 3% máu tối đa của địch |
+| **Boran** | Băng Ma | Lật kèo | Cần 50 Nộ, tiêu hết. Gầm 3.5 đv 200/300/400 +80% SMVL, rồi **12s** hóa thú băng: **miễn mọi khống chế**, **miễn thương 30/40/50%** *(giảm từng đó sát thương nhận)*, **+20/25/30% tốc chạy**, **hút máu 100%** từ đánh thường và chiêu, hơi lạnh **chậm 30%** mọi địch trong 3.5 đv, +25/35/45% xuyên giáp, +300/550/800 máu, đánh thường quét cung và thêm 3% máu tối đa của địch |
 | **Wukong** | Đại Thánh Hàng Thế | Phải ngắm | Sóng 3.5 đv: 350/500/650 +120% SMVL, **đẩy 2.5 đv**. Rồi 7s không thể cản phá, +25% tốc chạy, +20% sát thương, mọi chiêu tự cường hóa |
 | **Ariston** | Đại Phán Quyết | Đánh đổi | **Cần 100 Đức Tin**, tiêu hết. Khóa mục tiêu 5 đv, báo 0.6s, chém: 420/600/780 +140% SMVL, cộng chuẩn bằng **40/50/60%** sát thương nó đã gây lên Ariston trong 5s, phần cộng tối đa 25% máu tối đa của Ariston. Ariston hồi bằng phần cộng đó |
 | **Ratok** | Tàn Phá Thế Giới | Phải ngắm | Cắm neo vào điểm 9 đv, báo 0.75s, bay tới: vùng 3.5 đv 500/725/950 +140% SMVL, hất tung 1s |

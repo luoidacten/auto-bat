@@ -21,11 +21,18 @@
 
 | Ô | Chiêu | Hồi | Tác dụng |
 |---|---|---|---|
-| NT | **Huyết Mạch Băng Cổ** | — | Chém trúng +8 Nộ, bị đánh +4; 5s không đánh thì tụt. Mỗi 10 Nộ: +2.5% tốc đánh, +1% tốc chạy. Đủ 100: đòn thường thêm 10% chuẩn và hút máu 10% |
+| NT | **Huyết Mạch Băng Cổ** | — | Chém trúng +8 Nộ, bị đánh +4; 5s không đánh thì tụt. Mỗi 10 Nộ: +2.5% tốc đánh, +1% tốc chạy. Đủ 100: đòn thường thêm 10% chuẩn, hút máu 10%, và **thời gian bị khống chế giảm 70%** |
 | S1 | **Song Rìu Phi Phao** | 12→9 | Ném 2 rìu 8 đv, mỗi rìu 45→125 +40% SMVL. Rìu 1 chậm 35% 1.5s; rìu 2 trúng cùng người choáng 0.7s. Bấm lại trong 2.5s: giật xích bay tới, đạp thêm 50% |
 | S2 | **Cuồng Phong** | 11→8 | Xoay 2s vừa đi vừa chém 2.5 đv, 6 nhịp, mỗi nhịp 20→48 +18% SMVL |
 | S3 | **Tuyết Lở** | 14→10 | Nhảy tới 6 đv sau 0.5s báo, vùng 2.5 đv: 80→220 +60% SMVL, hất tung 0.6s, để băng trơn chậm 30% 2.5s |
-| S4 | **Băng Ma** | 90/75/60 | Cần 50 Nộ, tiêu hết. Gầm 3.5 đv 200/300/400 +80% SMVL, rồi 9s hóa thú băng: miễn khống chế cứng, +25/35/45% xuyên giáp, +300/550/800 máu, đánh thường quét cung và thêm 3% máu tối đa của địch |
+| S4 | **Băng Ma** | 90/75/60, tính từ lúc hết dạng | Cần 50 Nộ, tiêu hết. Gầm 3.5 đv 200/300/400 +80% SMVL, rồi **12s** hóa thú băng: **miễn mọi khống chế**, **miễn thương 30/40/50%** *(giảm từng đó sát thương nhận)*, **+20/25/30% tốc chạy**, **hút máu 100%** từ đánh thường và chiêu, hơi lạnh **chậm 30%** mọi địch trong 3.5 đv, +25/35/45% xuyên giáp, +300/550/800 máu, đánh thường quét cung và thêm 3% máu tối đa của địch |
+
+**Luật chạy**
+1. **Giảm 70% thời gian khống chế** xét lúc trúng: đủ 100 Nộ thì choáng 1s còn 0.3s. Tụt xuống dưới 100 thì hết. Không giảm quãng đẩy, không áp dụng cho làm chậm.
+2. **Miễn mọi khống chế** của Băng Ma: choáng, trói, câm lặng, sợ, làm chậm. **Vẫn bị đẩy, bị kéo và vẫn chết nếu rớt vực.**
+3. **Hút máu 100%** tính trên sát thương thật sự gây ra sau giáp, lên tướng; lên vật triệu hồi chỉ 30%. Quét trúng nhiều người: người đầu 100%, từ người thứ hai 30%. Giảm hồi máu của địch có tác dụng đầy đủ.
+4. Trong dạng thú không tích Nộ. Hết dạng: Nộ về 0, mất phần máu cộng thêm, còn ít nhất 1.
+5. Vùng hơi lạnh đi theo người, địch miễn làm chậm thì không bị.
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
@@ -40,10 +47,10 @@
 | S1 | Vung tay sau vai | Hai rìu xoay nối xích băng | Rìu cắm, băng nứt; bấm lại thì xích căng, Boran bay tới |
 | S2 | Hít sâu | Bão tuyết xoắn quanh thân | Tia băng văng theo nhịp |
 | S3 | Gầm, hơi lạnh | Nhảy, bóng lớn trên sàn | Vòng gai băng trồi |
-| S4 | 0.5s, lông băng mọc, sừng nhú | To ×1.3, mắt xanh sáng | Mỗi bước in dấu băng |
+| S4 | 0.5s, lông băng mọc, sừng nhú | To ×1.3, mắt xanh sáng, vòng hơi lạnh quanh chân | Mỗi bước in dấu băng, đòn trúng kéo sợi băng đỏ về miệng |
 
 **🤖 Tự chơi** — Luôn muốn đứng 1–1.6 đv. Chuỗi: S1 rìu trúng → giật xích → S2 → S3 khi địch lùi. S4 khi đủ 50 Nộ **và** địch còn trên 30% máu, hoặc sắp ăn khống chế. Đang đủ Nộ mà địch chạy thì đuổi ngay, đừng để tụt. Cấm: S3 vào chỗ trống chỉ để di chuyển.
-**👁 Gặp Boran** — Thả diều 5s là hắn mất đà. Bước ngang tránh rìu thứ hai. Dạng thú 8s: chạy, đừng ném choáng.
+**👁 Gặp Boran** — Thả diều 5s là hắn mất đà. Bước ngang tránh rìu thứ hai. Dạng thú **12s**, hút máu 100%: chạy, đừng đứng đổi đòn, đừng ném choáng; giữ chiêu đẩy và giảm hồi máu. Đủ 100 Nộ thì choáng gần như vô dụng.
 
 ---
 

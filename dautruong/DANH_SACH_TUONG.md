@@ -1,4 +1,4 @@
-# DANH SÁCH ĐỦ 78 TƯỚNG
+# DANH SÁCH ĐỦ 81 TƯỚNG
 
 | File | Tướng |
 |---|---|
@@ -18,5 +18,6 @@
 | `DOT_15.md` | Aurelion |
 | `DOT_16.md` | Antony *(từ truyện)*, Augustus, Livor *(Đố Kỵ)*, Yamada, Pactum *(Lòng Tham)*, Euclid, Cresia, Kestrel Dune, Zafir |
 | `DOT_17.md` | Lazarus, Arthur, Belphegor *(Lười Biếng)* |
+| `DOT_18.md` | Số 7, Lucy, Grimm *(Đồ Tể)*; kèm danh sách 6 tướng cũ làm lại |
 
 Vùng đất, phe phái: `THE_GIOI.md`. Vai trò từng tướng: `VAI_TRO_VA_TRANG_BI.md` mục 3. Ngoại hình: `TAO_HINH_TUONG.md`. Tạo tướng mới: `HUONG_DAN_TAO_TUONG.md`.

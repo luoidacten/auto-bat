@@ -26,7 +26,7 @@ Mana hồi 6 mỗi giây.
 | S1 | **Chém Vòng Cung** | 7/6.5/6/5.5/5 | 40 | Quạt 130°, 2.5 đv: 70/105/140/175/210 +70% SMVL, chậm 20% trong 1s |
 | S2 | **Đâm Thẳng** | 9/8.5/8/7.5/7 | 50 | Đường thẳng 5 đv: 60/95/130/165/200 +80% SMVL +8% máu đã mất của mục tiêu |
 | S3 | **Khiên Chắn** | 14/13/12/11/10 | 60 | Giơ khiên 1s, giảm 60% sát thương từ phía trước, không bị đẩy. Kết thúc bằng cú húc 2.5 đv: 60/95/130/165/200 +60% SMVL, **đẩy 2.5 đv**, choáng 0.5s, câm lặng 1s |
-| S4 | **Chiến Thần Bất Tử** | 90/75/60 | 100 | 4/4.5/5s máu không xuống dưới 1, +30% tốc chạy, +25/35/45% sát thương. Ghi lại sát thương phải chịu trong lúc đó. **Hết giờ: Phản Phán** nổ 3.5 đv, gây bằng 60% số đã ghi (tối đa 25/30/35% máu tối đa của Valerius) và hồi máu bằng nửa số vừa gây. **Vẫn chết nếu rớt vực** |
+| S4 | **Chiến Thần Bất Tử** | 90/75/60 | 100 | **Không nhận bất kỳ sát thương nào** trong 4/4.5/5s, +30% tốc chạy, +25/35/45% sát thương. Ghi lại sát thương đã chặn. **Hết giờ: Phản Phán** nổ 3.5 đv, gây bằng 60% số đã ghi (tối đa 25/30/35% máu tối đa của Valerius) và hồi máu bằng nửa số vừa gây. Vẫn bị khống chế, bị đẩy. **Vẫn chết nếu rớt vực** |
 | P | **Cuồng Phong** | 10 | 30 | +45% tốc chạy 1.5s, chém vòng tròn 2.4 đv: 40 +8/cấp +40% SMVL, chậm 30% |
 
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
@@ -43,7 +43,7 @@ Mana hồi 6 mỗi giây.
 | S1 | 0.15s, xoay hông, kiếm lóe xanh | Cung chém dày, mép vuông như thép gọt | Khựng vừa, 3 vạch xanh bám chân địch báo chậm | Kiếm hất lên |
 | S2 | 0.2s, hạ người, mũi kiếm tụ một điểm trắng | Phóng thẳng, một tia xanh dài 5 đv | Tia xuyên ra sau lưng địch; máu địch càng thấp tia càng đỏ | Rút kiếm, chân trượt lùi |
 | S3 | Khiên cắm xuống, bung lưới lục giác phía trước | Mỗi đòn đỡ được: khiên lóe, ký hiệu trên khiên sáng thêm một nấc. Hết 1s thì đạp đất húc tới | Khựng mạnh, vòng xung kích hình khiên, địch gập người bay | Khiên bốc hơi nóng |
-| S4 | 0.5s, đập kiếm vào khiên hai nhịp, sàn nứt | Giáp phủ vàng, bóng kỵ sĩ khổng lồ hiện sau lưng | Đòn trúng người tóe vàng, máu khóa ở 1 thì khung máu có xích vàng | Bóng kỵ sĩ vỡ thành tro vàng |
+| S4 | 0.5s, đập kiếm vào khiên hai nhịp, sàn nứt | Giáp phủ vàng, bóng kỵ sĩ khổng lồ hiện sau lưng | Đòn trúng người tóe vàng, thanh máu có xích vàng khóa nguyên, số sát thương bị chặn hiện màu xám | Bóng kỵ sĩ vỡ thành tro vàng |
 | P | 0.1s, xoay gót | Một vòng chém kèm gió xoáy bụi | Vạch gió hất tà áo địch | Trượt chân thêm nửa bước |
 
 **Dáng thắng:** cắm kiếm, tựa tay lên khiên. **Lệnh riêng:** 🛡 "Giơ khiên!"
@@ -55,12 +55,12 @@ Mana hồi 6 mỗi giây.
 
 | Ô | Chiêu | Hồi (s) | Tác dụng |
 |---|---|---|---|
-| NT | **Liên Hoàn** | — | Dùng 2 chiêu trong 2s sẽ nổ Combo theo cặp (bảng dưới), nạp 1 **Kiếm Khí** (tối đa 3) và giảm 3s hồi S4. Combo gây thêm 30 +4/cấp +30% SMVL |
+| NT | **Liên Hoàn** | — | Dùng 2 chiêu trong 2s sẽ nổ Combo theo cặp (bảng dưới), nạp 1 **Kiếm Khí** (tối đa 3) và giảm 3s hồi S4. Combo gây thêm 30 +4/cấp +30% SMVL. **Hút máu sẵn có:** hồi 8% +0.4%/cấp mọi sát thương gây lên tướng |
 | S1 | **Nhất Đao** | 4/3.8/3.6/3.5/3.4 mỗi lượt, giữ 2 lượt | Vòng cung 2.2 đv: 50/70/90/110/130 +50% SMVL |
 | S2 | **Đột Thích** | 7/6.5/6/5.5/5 mỗi lượt, giữ 2 lượt | Đâm 4 đv: 40/60/80/100/120 +55% SMVL, đẩy 0.6 đv |
 | S3 | **Thuấn Bộ** | 8/7.5/7/6.5/6 mỗi lượt, giữ 2 lượt | Lướt 3.5 đv, chém kẻ trên đường: 40/60/80/100/120 +35% SMVL |
 | S4 | **Vô Ảnh Trảm** | 90/75/60 | Vào mục tiêu trong 5 đv, không thể bị chọn 1.2s: 5 nhát, mỗi nhát 40/60/80 +18% SMVL, rồi nhát cuối 250/375/500 +90% SMVL +15% máu đã mất, **đẩy 3 đv** |
-| P | **Kiếm Khí** | 1, tốn 1 Kiếm Khí | Luồng chém 7 đv: 22 +2/cấp +40% SMVL, **phá đạn** trên đường bay |
+| P | **Kiếm Khí** | 1, tốn 1 Kiếm Khí | Luồng chém 7 đv: 22 +2/cấp +40% SMVL, **phá đạn** trên đường bay. **Hồi máu bằng 100% sát thương** luồng chém gây lên tướng *(thay cho mức hút máu thường, không cộng thêm)* |
 
 | Cặp | Combo |
 |---|---|
@@ -87,7 +87,7 @@ Mana hồi 6 mỗi giây.
 | S3 | Gần như không có, chỉ khăn giật | Người tan thành nét mực, hiện ở đầu kia | Vết chém hiện sau khi Ryoma đã dừng | Trượt chân, bụi |
 | Combo | Lưỡi kiếm đổi trắng 0.05s | Mỗi cặp có một chữ mực lớn hiện dưới sàn | Khựng mạnh | Một dải khăn sáng lên, tối đa 3 = số Kiếm Khí |
 | S4 | 0.5s, sân tối đi, tra kiếm vào vỏ | Biến mất; 5 vệt chém từ 5 hướng khóa quanh địch | Đứng im 0.2s, rồi mọi vết nổ cùng lúc, khựng cực mạnh | Hiện sau lưng địch, tra kiếm "cách" |
-| P | 0.08s | Lưỡi liềm mực bay thẳng, chém đôi đạn gặp phải | Đạn vỡ làm hai nửa | — |
+| P | 0.08s | Lưỡi liềm mực bay thẳng, chém đôi đạn gặp phải | Đạn vỡ làm hai nửa; trúng tướng thì dải mực đỏ bay ngược về người Ryoma | — |
 
 **Dáng thắng:** quay lưng, tra kiếm, cánh hoa rơi. **Lệnh riêng:** 🌙 "Kiếm khí!"
 
@@ -162,24 +162,31 @@ Mana hồi 6 mỗi giây.
 
 | Ô | Chiêu | Hồi (s) | Mana | Tác dụng |
 |---|---|---|---|---|
-| NT | **Linh Hoạt** | — | — | +20% tốc chạy khi chạy ra xa địch. 5s không tấn công: đòn kế **Tập Trung**, +25% sát thương, +0.8 tầm |
-| S1 | **Liên Xạ** | 7/6.5/6/5.5/5 | 40 | 3 mũi liên tiếp, mỗi mũi 15/22/30/37/45 +40% SMVL |
+| NT | **Phong Thái Tinh Linh** | — | — | **+8% tốc chạy**, +20% khi chạy ra xa địch. Mọi hiệu ứng làm chậm lên Elara **giảm 40%**. Mỗi **10s tự né hoàn toàn 1 đòn**, đòn nào cũng né được kể cả chiêu cuối, **trừ chiêu có choáng** |
+| S1 | **Liên Xạ** | 7/6.5/6/5.5/5 | 40 | 3 mũi liên tiếp, mỗi mũi 15/22/30/37/45 +40% SMVL. **Nội tại — Nhắm Chuẩn** *(hồi 5s)*: tướng bị Elara đánh trúng dính Nhắm Chuẩn 4s: chịu thêm 8/10/12/14/16% sát thương từ Elara, và Elara **đánh thường tới nó ở bất kỳ khoảng cách nào** |
 | S2 | **Kéo Căng Dây** | 12/11/10/9/8 | 60 | Tích tối đa 1.5s (chậm 40%), xuyên thấu 12 đv: 50→100% của 70/110/150/190/230 +100% SMVL. Tích đầy: **đẩy 2 đv** |
 | S3 | **Sao Băng Lùi** | 14/13/12/11/10 | 50 | Nhảy lùi 3.5 đv, bắn 3 sao hình nón: 60/90/120/150/180 +40% SMVL, chậm 40% 1.5s |
 | S4 | **Thần Tiễn** | 90/75/60 | 100 | Mũi tên lớn bay hết sân, trúng tướng đầu tiên: 450/675/900 +160% SMVL, **thêm 4% mỗi 1 đv đã bay**, tối đa +40%; choáng 0.5–1.25s theo quãng bay |
 | P | **Tên Hình Nón** | 10 | 30 | 3 mũi tỏa 3.4 đv, mỗi địch chỉ dính 1 lần: 30 +6/cấp +35% SMVL, **đẩy 1.6 đv** |
 
+**Luật chạy**
+1. **Né 10s** né cả sát thương lẫn hiệu ứng của đòn đó. Chiêu có choáng *(gồm hất tung, trói)* thì trúng như thường và lượt né **không mất**. Sát thương theo thời gian không tính là đòn. Chiêu nhiều nhịp chỉ né nhịp đầu.
+2. **Nhắm Chuẩn** có từ khi học S1, dính khi trúng đòn thường hoặc bất kỳ chiêu nào. Hồi 5s tính từ lúc dấu **hết**. Mỗi lúc chỉ một người.
+3. Bắn xa nhờ Nhắm Chuẩn vẫn cần **thấy** mục tiêu; tên vẫn bị tường, cột chặn và vẫn có thời gian bay. Trong bụi hoặc tàng hình thì không bắn được.
+4. Đòn gây ra dấu chưa được cộng sát thương, từ đòn sau mới tính.
+
 | Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
 |---|---|---|---|
 | **3** | **Bộ Pháp Tinh Linh:** tốc chạy khi lùi +35% | **Ưng Nhãn:** +0.6 tầm đánh | **Thần Tốc:** S1 bắn 4 mũi |
 | **6** | **Băng Vĩnh Cửu:** S3 chậm 60% trong 2s | **Xuyên Phá:** S2 xuyên tường và cột | **Thuận Phong:** S3 hồi lại S1 |
-| **9** | **Tập Trung Tuyệt Đối:** sẵn sàng sau 3s, +40% | **Tiễn Trùng Khí:** sau S1 dùng lại, mũi gió 60% SMVL **đẩy 2 đv** | **Du Mục:** tích S2 không bị chậm |
-| **12** | **Mũi Tên Hư Không:** S2 tích đầy hút địch trong 2.5 đv về đường bay | **Mưa Băng:** S3 để vùng mưa 3 đv, chậm 50% 2.5s | **Cung Thủ Tối Thượng:** bỏ Tập Trung, mọi đòn đánh +15% |
+| **9** | **Lá Rơi:** lượt né 10→7s, né xong +25% tốc chạy 1.5s | **Tiễn Trùng Khí:** sau S1 dùng lại, mũi gió 60% SMVL **đẩy 2 đv** | **Du Mục:** tích S2 không bị chậm |
+| **12** | **Mũi Tên Hư Không:** S2 tích đầy hút địch trong 2.5 đv về đường bay | **Mưa Băng:** S3 để vùng mưa 3 đv, chậm 50% 2.5s | **Không Lối Thoát:** Nhắm Chuẩn kéo dài 4→6s, và đòn thường lên kẻ bị nhắm xuyên cột |
 
 **Hoạt ảnh**
 | Chiêu | Lấy đà | Tung | Trúng | Thu chiêu |
 |---|---|---|---|---|
-| Đánh thường | Kéo nửa dây | Tên sáng xanh, dây rung | Tia lá nhỏ | Rút tên mới |
+| Đánh thường | Kéo nửa dây | Tên sáng xanh, dây rung. Lên kẻ bị Nhắm Chuẩn: tên kéo vệt sao dài | Tia lá nhỏ; Nhắm Chuẩn là vòng ngắm lá xanh trên đầu địch | Rút tên mới |
+| Né | — | Người lệch sang bên thành vệt lá, bóng cũ tan | Chữ "Né", tiếng chuông gió | — |
 | S1 | 0.1s, kẹp 3 tên giữa ngón | 3 nhịp cách nhau 0.12s, mỗi nhịp lùi nhẹ | 3 điểm sáng nối tiếp | Tóc đuôi ngựa hất |
 | S2 | Quỳ một gối, cung cong dần; gió xoáy vào đầu tên; đầy thì "ting" và lóe sao | Vệt sáng thẳng, gió rẽ hai bên | Tích đầy: khựng mạnh, lỗ gió tròn, địch bật lùi | Dây ngân, đứng dậy |
 | S3 | 0.05s, nhún chân | Lộn ngược trên không, 3 sao băng rơi chéo | Sao vỡ thành băng bám chân địch | Đáp một gối |
@@ -191,55 +198,120 @@ Mana hồi 6 mỗi giây.
 ---
 
 ## 6. ROXIE & T-ZERO — Thợ máy
-*Yếu khi tay không. Nhặt đủ bánh răng thì ụ pháo mọc lên, rồi robot bước ra.*
+*Đầu trận chỉ có một cái cờ lê. Cuối trận có cả một đội quân máy.*
 
-| Ô | Chiêu | Hồi (s) | Tác dụng |
+> **Cách chơi trong ba câu:** nhặt **Bánh Răng** để mạnh lên ngay và để đặt ụ súng, gọi robot. Cứ nhặt đủ 5 cái thì được 1 **Hợp Kim**, giữ suốt trận. Hợp Kim tới mốc nào thì chiêu đổi hẳn ở mốc đó, tới Siêu Chiến Cơ là hết.
+
+### Nội tại
+| Phần | Tác dụng |
+|---|---|
+| **Bánh Răng Cơ Giới** | Mỗi 1.5s rơi 1 bánh răng trong 3 đv quanh Roxie, đi qua là nhặt, giữ tối đa **10**. Mỗi bánh răng đang giữ: **+2% tốc đánh, +1.5% sát thương, +1% tốc chạy**. Chiêu trúng tướng: +1 *(mỗi 1s)*. Hạ gục hoặc hỗ trợ: +5. Địch giẫm lên thì phá mất. Đầu hiệp có 3 |
+| **Gia Công** | Cứ **nhặt đủ 5 bánh răng** thì tự được **1 Hợp Kim**, bánh răng đang giữ **không mất**. Đang giữ đủ 10 vẫn nhặt được để tính vào Gia Công. Đầu mỗi hiệp từ hiệp 2: +2 Hợp Kim. **Tích vô hạn, giữ cả trận, chết không mất** |
+| **Mỗi Hợp Kim** | Mọi chiêu **+0.8% sát thương**; ụ súng, robot **+1% máu và sát thương** |
+| **Đòn Phép** | Mỗi đòn thường thêm 6 +1/cấp +12% SMPT. Có ụ trong 4 đv quanh Roxie: ×1.5 |
+
+### Ba chiêu, chiêu phụ và chiêu cuối *(khi chưa có mốc nào)*
+| Ô | Chiêu | Hồi | Tác dụng |
 |---|---|---|---|
-| NT | **Bánh Răng** | — | Mỗi 3s rơi 1 bánh răng gần Roxie, đi qua là nhặt, giữ tối đa 6. Mỗi bánh răng đang giữ +3% tốc chạy. Địch giẫm lên thì phá mất. **Đòn Phép:** mỗi đòn thường thêm 6 +1/cấp +12% SMPT. Có ụ trong 4 đv quanh Roxie: ×1.5 |
-| S1 | **Khai Hỏa** | 3 | Bắn pháo 7 đv: 70/95/120/145/170 +50% SMPT. **Có 2 bánh răng và chưa có ụ:** dựng Ụ Pháo (350 +50/cấp máu, 20s, mỗi giây bắn 12 +2/cấp +20% SMPT) |
-| S2 | **Khai Tâm** | 7/6.5/6/5.5/5 | Kích nổ ụ, bán kính 2.5: 90/130/170/210/250 +50% SMPT, **đẩy 2 đv**, hoàn 2 bánh răng. Không có ụ: ném mìn, 60% sát thương |
-| S3 | **Bất Ngờ Chưa** | 14/13/12/11/10 | Lộn lùi 3 đv, chỗ cũ nổ 80/120/160/200/240 +40% SMPT, choáng 0.7s. Dùng được khi đang bị khống chế |
-| S4 | **Thiết Vệ T-Zero** | 70/60/50, tính từ lúc robot nổ | Cần 3 Mảnh. Gọi T-Zero, cách dùng theo nhánh cấp 6. **Lúc rơi xuống:** 3 đv, 200/300/400 +70% SMPT, đẩy 2 đv |
-| P | **Gia Công / Tự Hủy** | 3 | 3 bánh răng ghép thành 1 **Mảnh** (tối đa 3). Khi có T-Zero: cho robot nổ ngay |
+| **S1** | **Đặt Ụ Súng** | 1 lượt mỗi 10→7s, tích **3** | Tốn **1 bánh răng**. Dựng 1 ụ trong 4 đv, tối đa **3 ụ** cùng lúc. Ụ: 300 +45/cấp +25% SMPT máu, sống 20s, tầm 6 đv, mỗi giây bắn 10→30 +16% SMPT |
+| **S2** | **Boom Khóa Mục Tiêu** | 11→8s | Ném boom tới 7 đv, nổ 2 đv: 70→200 +50% SMPT, **choáng 0.6s, đẩy 1.5 đv**. Ai trúng thì bị **Khóa Mục Tiêu** 4s: mọi ụ dồn bắn kẻ đó, và khi nó ở **trong tầm ụ nào**, ụ đó bắn 1 **Đạn Cường Hóa** |
+| **S3** | **Bất Ngờ Chưa** | 14→10s | Lộn lùi 3 đv, để lại hộp quà, nổ 80→240 +40% SMPT trong 2 đv, choáng 0.7s. **Dùng được khi đang bị khống chế** |
+| **S4** | **Thiết Vệ T-Zero** | 70/60/50s, tính từ lúc robot nổ | Tốn **3 bánh răng**. Robot rơi xuống: 200/300/400 +70% SMPT trong 3 đv, đẩy 2 đv; Roxie **vào buồng lái**. Xem bảng dưới |
+| **P** | **Nam Châm** | 8s | Hút mọi bánh răng trong 6 đv về người. **Đang lái: Tự Hủy**, robot nổ ngay, vụ nổ +50%, vẫn chịu giá như thường |
 
-Mỗi hiệp bắt đầu với 3 bánh răng; từ hiệp có chiêu cuối thì thêm **2 Mảnh** sẵn.
+**Đạn Cường Hóa:** tia năng lượng **xuyên mọi thứ**, dài 9 đv: 35→105 +35% SMPT.
 
-### T-Zero là một nhân vật riêng
-- Máu 500/850/1200 +50% SMPT, giáp và kháng phép 50/70/90, Kháng Đẩy 40%, tốc chạy 3.2, ở lại tới khi bị phá.
-- **Bộ chiêu:** *Đấm Thép* (mỗi 1.6s, 50/80/110 +25% SMPT, đẩy 1 đv) · *Phun Lửa* (mỗi 6s, nón 4 đv trong 1s, tổng 100/150/200 +40% SMPT) · *Húc* (mỗi 9s, lao 4 đv, đẩy 2.5 đv).
-- **Hết máu:** nổ 3 đv, 120/180/240 +40% SMPT.
+### T-Zero
+| | |
+|---|---|
+| **Máu** | 900/1400/1900 +70% SMPT, giáp và kháng phép 60/80/100, Kháng Đẩy 40%, tốc chạy 3.2. Ở lại **tới khi bị phá** |
+| **Chịu đòn thay** | Mọi sát thương trừ vào robot, máu Roxie khóa nguyên |
+| **Đánh thường** | Đấm Thép: 50/80/110 +25% SMPT mỗi 1.3s, tầm 2.2 |
+| **S1 — Phun Lửa** · 5s | Nón 4 đv trong 1s: 110/170/230 +45% SMPT |
+| **S2 — Tên Lửa Vai** · 7s | 3 quả rơi một vùng 2.5 đv trong 8 đv: mỗi quả 50/80/110 +20% SMPT, chậm 30% 1s |
+| **S3 — Húc** · 8s | Lao 4 đv: 80/130/180 +35% SMPT, đẩy 2.5 đv |
+| **Robot nổ** | 200/300/400 +55% SMPT trong 3.5 đv. Roxie bật ra 3 đv, miễn sát thương 0.5s, rồi **mất 80% số máu có lúc lên robot**, **chậm 40%** và **suy yếu** *(gây ít hơn 30% sát thương)* trong 3s. Không tự chết vì giá này |
 
-| Cấp | Nhánh 1 | Nhánh 2 | Nhánh 3 |
+### 🔧 Mốc Hợp Kim
+Tới mốc là có ngay, giữ cả trận, các mốc cộng dồn.
+
+| Hợp Kim | Chiêu | Nâng cấp |
+|---|---|---|
+| **3** | S1 · cấp 1 | Ụ bắn **nhanh hơn 35%**, **nổ khi chết** *(60→160 +30% SMPT, 2 đv)*. Đạn Cường Hóa **choáng 0.4s** |
+| **5** | S2 · cấp 1 | Nổ rộng 2→2.8 đv, để lại vùng dầu **chậm 40%** 3s |
+| **8** | S3 · cấp 1 | **Giải mọi khống chế**, miễn khống chế 1s, giáp ảo 60→160 +35% SMPT **+6 mỗi Hợp Kim** 3s, **tàng hình 1s** |
+| **10** | S4 · cấp 1 | Robot +25% máu. Đánh thường thành **súng Gatling** tầm 6: 8 phát mỗi giây, mỗi phát 8/12/16 +4% SMPT. **Tăng nhiệt:** bắn liên tục thì nhanh dần tới +60% trong 3s, đầy nhiệt thì đạn **đốt** 2% máu tối đa mỗi giây. Phun Lửa thành **vòng lửa quanh thân**, Tên Lửa 5 quả, Húc choáng 0.5s |
+| **15** | S1, S2 · cấp 2 | **Thêm 1 ụ nhỏ đi theo Roxie**, bắn 60%, không tính vào giới hạn. Boom nổ trúng tướng thì **đòn thường kế của Roxie là Đạn Cường Hóa**, và địch **giảm 25% giáp và kháng phép** 4s |
+| **20** | S3 · cấp 2 | +35% tốc chạy 2.5s, đòn kế **+3 đv tầm** |
+| **25** | S4 · cấp 2 | Robot **tự bắn tên lửa dò tìm** mỗi 4s *(80/120/160 +30% SMPT)* và **phóng xung điện** mỗi 9s quanh 3 đv, choáng 0.5s |
+| **30** | **Cả bốn chiêu** · cấp 3 | Mọi ụ tự bắn **Đạn Cường Hóa mỗi 5s** · Boom **nảy thêm 2 lần** · S3 **tích 3 lượt** · Robot **gọi 1 ụ rơi quanh sân mỗi 5s**, máu và mọi chiêu robot +25% |
+| | | *Hai mốc dưới chỉ mở khi đã chọn nhánh cấp 12, gọi là **Tiến Hóa Cuối**. Đủ Hợp Kim trước thì chờ, chọn xong là có ngay* |
+| **35** | S1, S2, S3 · tiến hóa | **Bỏ giới hạn số ụ**, ụ đứng **tới khi bị phá** · S2 **tích 3 lượt** · mỗi hộp quà của S3 *(3 lượt)* nổ xong **mọc ra 1 ụ** |
+| **40** | S4 · tiến hóa | T-Zero thành **SIÊU CHIẾN CƠ T-ZERO** |
+
+### 🚀 Siêu Chiến Cơ *(40 Hợp Kim)*
+Robot rơi xuống thì gập lại, mọc cánh, **bay thấp** trên sân. Thay cho robot, cùng giá, cùng hồi.
+
+| | |
+|---|---|
+| **Thân** | Máu bằng robot +40%, tốc chạy 4.2, **bay**: không bị đẩy, không rớt vực, không dính vùng trên sàn. Vẫn bị choáng, và mọi đòn đều đánh trúng được |
+| **Đánh thường** | Hai Gatling: gấp đôi số phát, luôn đầy nhiệt |
+| **S1 — Rải Thảm** · 5s | Bay thẳng 7 đv, thả 6 boom dọc đường: mỗi quả 60/95/130 +20% SMPT; một người chịu tối đa 3 quả |
+| **S2 — Bão Tên Lửa** · 7s | 8 tên lửa dò tìm chia đều mọi địch: mỗi quả 40/60/80 +12% SMPT |
+| **S3 — Tăng Lực** · 6s | Lao 7 đv, luồng phản lực phía sau đốt và chậm 40% |
+| **Bấm lại S4 — Pháo Vệ Tinh** *(1 lần)* | Báo 1.2s, tia rộng 2.5 đv quét dọc 10 đv: 500/750/1000 +150% SMPT. Không quá 65% máu tối đa mỗi người |
+| **Khi nổ** | Như robot: Roxie bung dù, mất 80% máu lúc lên, chậm và suy yếu 3s. Bung dù luôn đáp xuống **chỗ có sàn gần nhất** |
+
+### Luật chạy
+1. **Bánh răng tính vào Gia Công** là bánh răng *nhận được*, từ mọi nguồn: nhặt, chiêu trúng, hạ gục, Nam Châm; không tính 3 cái đầu hiệp. Tiêu bánh răng không làm lùi bộ đếm. Số lẻ giữ sang hiệp sau.
+2. **Mốc** đạt giữa hiệp thì có ngay, ụ và robot đang đứng cũng được nâng theo.
+3. **Ụ** quá giới hạn: ụ cũ nhất tự nổ. Từ mốc 35 mỗi ụ vẫn tốn 1 bánh răng, hết hiệp thì mất hết. Để khung hình ổn định, từ ụ thứ 13 trở đi ụ mới **gộp** vào ụ gần nhất, cộng 50% máu và sát thương.
+4. **Ụ** không chắn đường, chắn đạn thường. Đặt phải có sàn. Dahlia cướp được ụ, không cướp được robot có người lái.
+5. **Khóa Mục Tiêu:** mỗi ụ bắn một Đạn Cường Hóa cho mỗi lần bị khóa, bắn khi địch vào tầm trong 4s. Một người chịu Đạn Cường Hóa từ quả thứ tư trở đi trong 1s: 40% sát thương.
+6. **Choáng của Đạn Cường Hóa** lên cùng một người cách nhau ít nhất 3s. Mọi choáng của Roxie, ụ, robot tính chung trần **2.5s trong 6s**.
+7. **Boom nảy** mỗi lần 2.5 đv theo hướng ném, lần hai, ba gây 60%, không đẩy, không choáng, vẫn khóa mục tiêu.
+8. **Lên robot** xóa mọi hiệu ứng xấu. Đang lái không nhặt được bánh răng bằng Roxie, robot đi qua thì nhặt. S1–S3 của Roxie dừng dùng, vẫn hồi.
+9. **Giá 80%** tính trên số máu Roxie có lúc bấm S4: lên với 1000 máu thì còn 200. Không giảm được bằng giáp ảo hay giảm sát thương. Robot rớt vực: robot mất, Roxie bật lên sàn và **vẫn chịu giá**.
+10. **Hết hiệp** mà robot còn thì không chịu giá.
+11. Roxie không có mana. Chiêu chỉ tốn bánh răng ở S1 và S4.
+
+| Cấp | Nhánh 1 *(Phi công: robot)* | Nhánh 2 *(Kỹ sư: ụ súng)* | Nhánh 3 *(Phá hoại: boom, bánh răng)* |
 |---|---|---|---|
-| **3** | **Từ Tính:** hút bánh răng trong 3 đv | **Lắp Ráp Nhanh:** ụ chỉ tốn 1 bánh răng | **Xung Điện:** S3 choáng 1.1s |
-| **6** | **Buồng Lái:** Roxie ngồi trong T-Zero | **Tự Hành:** T-Zero tự đánh, Roxie vẫn ở ngoài | **Cyborg:** không gọi robot, lắp Mảnh lên người |
-| **9** | **Gia Cố Khung Gầm:** T-Zero +30% máu | **Tối Tân:** giữ được 2 ụ, ụ thứ hai bắn 60% | **Lõi Quá Tải:** Tự Hủy rộng gấp rưỡi, đẩy 3 đv |
-| **12** | **Vòng Xoáy Lửa:** Phun Lửa ngay sau Húc thì xoay tròn, hất tung 0.75s | **Pháo Đài:** gập robot đứng yên, bắn 100 +35% SMPT mỗi 1.5s, tầm 10 đv | **Từ Trường:** chiêu trúng tướng rơi 1 bánh răng (mỗi 3s) |
-
-**Ba cách dùng robot:**
-- 🕹 **Buồng Lái:** T-Zero là **lớp giáp trọn vẹn**. Mọi sát thương trừ vào máu robot, máu Roxie khóa nguyên. Robot nổ thì Roxie bật ra 3 đv, miễn sát thương 0.5s, **không mất giọt máu nào**, kể cả khi đòn cuối dư sát thương. Lúc lái, S1/S2/S3 thành Đấm / Phun Lửa / Húc và hồi nhanh hơn 25%.
-  - Ở sàn có vực: robot bị đẩy xuống thì robot mất, Roxie bật ngược lên sàn.
-- 🤖 **Tự Hành:** robot là thân thứ hai, đuổi đánh địch, máu và sát thương còn 80%. Roxie vẫn dựng ụ, nhặt bánh răng. Roxie gục thì robot tắt.
-- 🦾 **Cyborg:** S4 dùng 3 Mảnh, giữ tới hết hiệp: khiên bằng 60% máu T-Zero, đánh thường tầm 2 đv thêm 30% SMPT, +20 giáp và kháng phép.
-  - Vì không có robot, các nhánh cấp 9 và 12 nói về T-Zero áp vào khiên và cú đấm: Gia Cố +30% khiên; Tự Hủy cho nổ phần khiên còn lại; Vòng Xoáy thành một vòng lửa quanh người mỗi 6s; Pháo Đài thành pháo vai bắn mỗi 2.5s.
+| **3** | **Bọc Thép:** robot +15% máu | **Đế Vững:** ụ +25% máu | **Từ Tính:** nhặt bánh răng từ 2.5 đv |
+| **6** | **Bảo Trì:** đứng ngoài giao tranh 3s, robot hồi 3% máu mỗi giây | **Nòng Dài:** ụ tầm 6→7.5 đv | **Kíp Nhanh:** S2 giảm 2s hồi |
+| **9** | **Ghế Phóng Êm:** giá khi robot nổ 80→60% máu | **Sửa Tại Chỗ:** đánh thường vào ụ mình hồi 15% máu ụ | **Túi Đồ Nghề:** giữ tối đa 10→14 bánh răng |
+| **12** | **Lõi Kép:** robot nổ xong còn **khung nhỏ** chạy thêm 5s, 40% sát thương, rồi mới chịu giá | **Lưới Lửa:** hai ụ cách nhau dưới 5 đv nối dây điện, địch đi qua chịu 60 +10/cấp +25% SMPT, chậm 30% *(mỗi người 1.5s một lần)* | **Hộp Pandora:** hộp quà S3 bắn ra 3 boom nhỏ, mỗi quả 40% S2 |
 
 **Hoạt ảnh**
 | Chiêu | Lấy đà | Tung | Trúng | Thu chiêu |
 |---|---|---|---|---|
 | Đánh thường | Súng cờ lê giật cò | Ốc vít bay xoay | Tia hàn | Vặn cờ lê |
-| Nhặt bánh răng | — | Bánh răng nhảy lên thắt lưng, "cạch" | Thắt lưng hiện số bánh đang giữ | — |
-| S1 | 0.12s, tì súng lên vai | Dựng ụ: hộp thép rơi xuống, bung 3 chân trong 0.4s | Pháo nổ khói tròn vàng | Hơi nước phụt ra |
-| S2 | 0.1s, bấm nút đỏ, cười | Ụ phồng lên, nháy đỏ 2 nhịp | Khựng vừa, ốc vít văng, 2 bánh răng nảy về | Phủi tay |
-| S3 | 0.05s | Lò xo bật dưới chân, lộn ra sau, để lại hộp quà | Hộp quà nổ, sao choáng | Đáp ngồi xổm, đẩy kính |
-| S4 gọi | 0.6s, bản vẽ xanh hiện trên sàn | 3 khối rơi từ trời: chân, thân, tay; tia hàn nối, mắt robot sáng | Sàn rung mỗi khối | **Buồng Lái:** Roxie nhảy vào ngực, kính đóng. **Tự Hành:** Roxie vỗ chân robot. **Cyborg:** khối lắp thẳng lên tay chân |
-| Đấm Thép | 0.25s, tay lùi, pít-tông nén | Nắm đấm phóng theo ống xả | Khựng mạnh, vòng xung kích | Tay thu về, hơi nước |
-| Phun Lửa | 0.3s, ngực mở, lò đỏ | Lửa cuộn hình nón 1s | Địch cháy xém | Nắp ngực đóng |
-| Húc | 0.3s, chân cày đất | Phản lực sau lưng, lao thẳng | Khựng mạnh, vai lún | Trượt, tia lửa dưới chân |
-| Robot nổ | Còi hú, nháy đỏ 0.3s | Nổ lớn, mảnh thép văng | Khựng cực mạnh | Ghế phóng: Roxie bay vòng cung bằng dù nhỏ, ho khói |
+| Nhặt bánh răng | — | Bánh răng nhảy lên thắt lưng, "cạch" | Đủ 5: búa gõ "keng", một thỏi Hợp Kim xanh lam bay vào ba lô | — |
+| Tới mốc | — | Bản vẽ xanh mở ra 0.5s, biểu tượng chiêu đổi hình | Ụ, robot trên sân mọc thêm bộ phận | Roxie giơ tay reo |
+| S1 | 0.12s, ném hộp thép | Hộp rơi, bung 3 chân trong 0.4s | Nòng quay về địch | Hơi nước phụt |
+| S2 | 0.15s, rút chốt bằng răng | Boom tròn có mắt cười bay vòng cung | Nổ vàng cam, tâm ngắm đỏ hiện trên đầu địch | Mọi ụ cùng xoay nòng |
+| Đạn Cường Hóa | Nòng sáng xanh 0.15s | Tia thẳng xuyên sân | Lỗ sáng tròn | Nòng đỏ rồi nguội |
+| S3 | 0.05s | Lò xo bật, lộn ra sau, để lại hộp quà | Hộp quà nổ, sao choáng | Từ mốc 8: người mờ dần trong khói |
+| S4 gọi | 0.6s, bản vẽ hiện trên sàn | Ba khối rơi: chân, thân, tay; tia hàn nối, mắt robot sáng | Sàn rung mỗi khối | Roxie nhảy vào ngực, kính đóng |
+| Gatling | Nòng quay lấy đà | Vỏ đạn rơi như mưa | Nòng đỏ dần theo nhiệt | Hơi nước xì |
+| Robot nổ | Còi hú, nháy đỏ 0.3s | Nổ lớn, mảnh thép văng | Khựng cực mạnh | Ghế phóng: Roxie rơi bằng dù, cháy xém, loạng choạng |
+| Siêu Chiến Cơ | Robot gập người, cánh bung | Phản lực xanh, bóng lớn trên sàn | Sân rung, bụi tạt ra | Vòng một vòng chào |
+| Pháo Vệ Tinh | Tâm ngắm trên sàn 1.2s | Tia trắng từ trời quét dọc | Khựng rất mạnh, sàn đỏ rực | Khói |
 
-Khi lái: thanh máu robot màu thép ở ngoài, thanh máu Roxie mờ phía trong có hình ổ khóa.
+Khi lái: thanh máu robot màu thép ở ngoài, thanh máu Roxie mờ phía trong có hình ổ khóa và **vạch đỏ ở mức còn lại sau khi nổ**. Thắt lưng hiện số bánh răng, ba lô hiện số Hợp Kim.
 
 **Dáng thắng:** ngồi trên vai T-Zero, đập tay với nó. **Lệnh riêng:** 🤖 "Gọi T-Zero!"
+
+**Bài thử**
+1. Nhặt 5 bánh răng: +1 Hợp Kim, vẫn giữ đủ 5 bánh răng. Đang có 10 vẫn nhặt và đếm tiếp.
+2. Có 3 bánh răng, đặt 1 ụ: còn 2, không gọi được robot. Có 3: gọi được.
+3. Boom trúng địch đứng trong tầm 3 ụ: 3 tia. Địch đứng ngoài tầm rồi bước vào trong 4s: ụ đó bắn lúc nó bước vào.
+4. Lên robot với 1000 máu, robot nổ: Roxie còn 200, chậm và suy yếu 3s. Lên với 100 máu: còn 20.
+5. 40 Hợp Kim mà chưa có nhánh cấp 12: robot vẫn là T-Zero. Chọn nhánh: thành Siêu Chiến Cơ ở lần gọi sau.
+6. Siêu Chiến Cơ nổ trên khoảng vực: Roxie đáp xuống sàn gần nhất, không chết.
+7. Mốc 35, đặt 15 ụ: có 12 ụ, 3 ụ gộp. Khung hình không tụt dưới mức yêu cầu.
+8. **Nhịp Hợp Kim:** mong đợi 7–10 mỗi hiệp dài 35s, tức khoảng 10 ở hiệp 2, 30 ở hiệp 4, 40 ở hiệp 5. Lệch thì chỉnh **thời gian rơi 1.5s** trước, không sửa mốc.
+9. Tỉ lệ thắng theo hiệp: hiệp 1 được phép dưới 45%, hiệp 5 không quá 60%.
 
 ---
 
@@ -250,7 +322,7 @@ Khi lái: thanh máu robot màu thép ở ngoài, thanh máu Roxie mờ phía tr
 | Ryoma | Elara, Ignatius (Kiếm Khí phá đạn) | Valerius giơ khiên giữa combo |
 | Vesper | Elara, Ignatius | Valerius (ít hở lưng), Roxie (ụ và robot lộ đường vào) |
 | Ignatius | Valerius, Roxie (đứng quanh ụ) | Vesper, Ryoma |
-| Elara | Valerius, Roxie Buồng Lái | Vesper, Ryoma |
-| Roxie | Vesper, Valerius nếu dựng được máy | Ignatius, ai dồn ép 10s đầu |
+| Elara | Valerius, Roxie khi lái robot | Vesper, Ryoma |
+| Roxie | Vesper, Valerius nếu dựng được máy | Ignatius, ai dồn ép từ hiệp 1–2, trước mốc 10 Hợp Kim |
 
 Đây là kèo **mong muốn**. Trong ước lượng ở cấp 9, Ryoma đang hơi mạnh và Vesper hơi yếu khi chỉ đứng đổi đòn; cần thử trong trận thật vì phép tính đó không kể tàng hình và khoảng cách.

@@ -32,8 +32,8 @@ Auto-battler 1v1 có chỉ số kiểu MOBA, thêm Võ Đài 2v2 (4 đội) và 
 S4 phải thể hiện chất tướng và tạo cảm giác lật kèo: càng khó trúng, càng đánh đổi thì càng mạnh.
 Đủ quy tắc: `HUONG_DAN_TAO_TUONG.md`. Khung chỉ số theo vai trò, trang bị: `VAI_TRO_VA_TRANG_BI.md` mục 1 và 4. **Chỉ mở đúng mục cần.**
 
-## 4. Đang làm: đợt 17 (`DOT_17.md`)
-Dùng `DOT_17.md` làm **mẫu trình bày**, tướng mới viết tiếp vào đó. `DOT_16.md` đã đủ 9 tướng, không thêm nữa.
+## 4. Đang làm: đợt 18 (`DOT_18.md`)
+Dùng `DOT_18.md` làm **mẫu trình bày**, tướng mới viết tiếp vào đó. **Sửa tướng cũ thì sửa ngay trong file gốc của họ**, và thêm dòng vào `DOT_18.md` mục 5.
 
 | Tướng | Trạng thái |
 |---|---|
@@ -49,6 +49,10 @@ Dùng `DOT_17.md` làm **mẫu trình bày**, tướng mới viết tiếp vào 
 | **Lazarus** — Trỗi Dậy *(`DOT_17.md`)* | Xong. Tên do AI đặt, chưa duyệt. Vong Linh đổi dạng chiêu, S4 gọi xác địch, bạn đứng dậy; vùng đất chưa chốt |
 | **Arthur** — Vị Vua Được Chọn *(`DOT_17.md`)* | Xong. Hoàng đế Đế Quốc Lorrane, đấu sĩ cận chiến trụ tốt. Thanh Vương Nộ đầy thì rút Excalibur 8s. **Người dùng không muốn** kiếm cắm đá hay vật đặt trên sân |
 | **Belphegor** — Đại Tội Lười Biếng *(`DOT_17.md`)* | Xong. Đảo Đen Trắng; nội tại và tên S4 do AI làm |
+| **Số 7** *(`DOT_18.md`)* | Xong. Nấu từ bộ thẻ game cũ của người dùng: Kéo và Ma Đao Ngàn Lưỡi. Cảm hứng A Thất, không vẽ giống |
+| **Lucy** *(`DOT_18.md`)* | Xong. Con Elara, chị Aria. Né, nhún, ẩn nấp, S4 ghi sát thương |
+| **Grimm** — Đồ Tể UKI *(`DOT_18.md`)* | Xong. Người dùng chỉ cho tính cách; tên và bộ chiêu do AI làm, chờ duyệt |
+| **Elara, Roxie, Valerius, Ryoma, Boran, Cassia** | Đã làm lại theo ý người dùng, trong file gốc |
 | **Aurelion** *(file riêng `DOT_15.md`)* | Xong. Đại Tội Kiêu Ngạo, sáu vũ khí, Vương Quốc Hoàng Kim |
 
 **Không còn bí danh nào chờ mô tả.** *(Augustus được đoán là Thánh Hiệp Sĩ, chưa xác nhận.)* Không tự thiết kế khi chưa có mô tả.
@@ -59,16 +63,17 @@ Dùng `DOT_17.md` làm **mẫu trình bày**, tướng mới viết tiếp vào 
 3. Giáp "vĩnh viễn" của Augustus: giữ tới **hết trận**.
 4. Tên **Livor** và **Euclid** do AI đặt, người dùng chưa duyệt.
 5. Yamada: phần **Trả Đủ** (để Dấu có ích ở Solo) và vai trò Đấu Sĩ VL là tự thêm.
-6. Mọi con số chưa đấu thử. Nên thử trước: mana hồi khi thu giáo, mức mất máu 3% của Livor, tốc độ tích Vật Sở Hữu của Pactum.
+6. Boran S4 "miễn thương" đang hiểu là **giảm 30/40/50% sát thương**, không phải miễn hoàn toàn. Cassia hết Máu Xám mà không có máu thật thì chết. Roxie: mốc 35, 40 cần nhánh cấp 12.
+7. Mọi con số chưa đấu thử. Nên thử trước: mana hồi khi thu giáo, mức mất máu 3% của Livor, tốc độ tích Vật Sở Hữu của Pactum.
 
 **Luật Đại Tội (người dùng yêu cầu):** tướng Đại Tội nào cũng phải có nội tại tên **Đại Tội: [tên tội]**, kèm Dấu Đại Tội trên người.
 
 ## 5. Tránh trùng
 Vùng đất và phe của từng tướng: `THE_GIOI.md`. Thêm tướng thì thêm vào đó.
-**78 tướng đã có tên:** xem `DANH_SACH_TUONG.md`. Cơ chế đã có người giữ: `HUONG_DAN_TAO_TUONG.md` mục 6.1.
+**81 tướng đã có tên:** xem `DANH_SACH_TUONG.md`. Cơ chế đã có người giữ: `HUONG_DAN_TAO_TUONG.md` mục 6.1.
 Tên dễ lẫn: Aurelion, Aurelia, Aurum, Augustus; Cresia, Cassia. Đại Tội đã có: Phàm Ăn (Gorm), Kiêu Ngạo (Aurelion), Đố Kỵ (Livor), Lòng Tham (Pactum), Lười Biếng (Belphegor).
 
 ## 6. Thêm một tướng thì cập nhật
-`DOT_17.md` · `THE_GIOI.md` · `DANH_SACH_TUONG.md` · `VAI_TRO_VA_TRANG_BI.md` mục 3 (và bảng Đòn Phép nếu là tướng phép) · `HUONG_DAN_TAO_TUONG.md` mục 6.1 · `AI_CHIEN_DAU.md` nếu có cơ chế lạ · số tổng tướng trong `THIET_KE_TONG.md` · lời nhắn ở đầu `BAN_GIAO.md` · mục 4 của file này.
+`DOT_18.md` · `THE_GIOI.md` · `DANH_SACH_TUONG.md` · `VAI_TRO_VA_TRANG_BI.md` mục 3 (và bảng Đòn Phép nếu là tướng phép) · `HUONG_DAN_TAO_TUONG.md` mục 6.1 · `AI_CHIEN_DAU.md` nếu có cơ chế lạ · số tổng tướng trong `THIET_KE_TONG.md` · lời nhắn ở đầu `BAN_GIAO.md` · mục 4 của file này.
 Kiểm bảng lệch cột (không in gì là đạt):
 `awk -F'|' 'FNR==1{p=0}/^\|/{if(p&&NF!=p)print FILENAME,FNR;p=NF;next}{p=0}' *.md`
