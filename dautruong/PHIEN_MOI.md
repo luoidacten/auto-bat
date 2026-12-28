@@ -13,7 +13,7 @@
 ## 2. Game trong vài dòng
 Auto-battler 1v1 có chỉ số kiểu MOBA, thêm Võ Đài 2v2 (4 đội) và chế độ tự điều khiển. Web, 3D tô kiểu truyện tranh bằng Three.js, hiệu ứng chiêu 2D.
 - Mỗi tướng: nội tại, S1–S3 (5 cấp), S4 (3 cấp, mở ở cấp 6), chiêu phụ P nếu có, 1 phép bổ trợ, 1 trang bị kích hoạt. Nhánh ở cấp 3/6/9/12, mỗi mốc 3 cột, mỗi cột một lối chơi.
-- 1 đv = bề ngang một tướng. Sát thương nhận = 100/(100 + giáp hoặc kháng phép). Hiệp 50–85s trên sân mới. Có sương mù, không thấy thanh máu địch; 12 sân và vật thể: `BAN_DO_MOI.md`.
+- 1 đv = bề ngang một tướng. Sát thương nhận = 100/(100 + giáp hoặc kháng phép). Hiệp 50–85s trên sân mới. Có sương mù, không thấy thanh máu địch; 14 sân và vật thể: `BAN_DO_MOI.md`.
 - Chỉ **chiêu** mới đẩy, quãng đẩy cố định. **Rớt vực là chết**, không gì cứu.
 - Tướng dùng mana tự hồi 1% mana tối đa mỗi giây.
 
