@@ -223,7 +223,7 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Đánh thường đổi thành sát thương chuẩn, hai kiểu bắn nhanh và ngắm, đổi tốc đánh thành sát thương | Kestrel Dune |
 | Tàng hình và hồi máu khi rời giao tranh, SMVL vĩnh viễn, cắn kết liễu | Zafir |
 | Tích Vong Linh cả trận để chiêu đổi dạng, gọi xác địch và xác bạn đứng dậy | Lazarus |
-| Đánh đầy thanh thì tự hóa Vua vài giây, chiêu lên bậc | Rashid |
+| Đầy nộ thì tự rút thần kiếm vài giây, chiêu lên bậc; tự hồi máu liên tục | Arthur |
 | Đảo trọng lực đen trắng: hút, ép hoặc đẩy, hất; càng nằm yên càng mạnh | Belphegor |
 | Chia sàn thành ô, tráo ô, nổ ô, giam trong khối lập phương | Euclid |
 | Bể máu dự trữ, tự hiến máu, hóa quỷ không chết rồi tự cháy | Cassia |
@@ -247,7 +247,7 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Bám tường, tự dựng tường | Sniper |
 
 **Chỗ còn trống, rất hợp để tướng truyện lấp vào:**
-- **Vai trò:** các vai khá đều; nên tránh Đấu Sĩ VL vì đã có 15 người.
+- **Vai trò:** các vai khá đều; nên tránh Đấu Sĩ VL vì đã có 16 người.
 - **Cơ chế:** vẽ, viết chữ thành phép; đổi thời tiết cả sân; đánh bằng giọng nói; hai thân cùng đánh ở hai đầu sân.
 
 ## 6.2. Màu và dáng

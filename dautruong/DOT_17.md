@@ -1,4 +1,4 @@
-# ĐỢT 17 — Lazarus, Rashid, Belphegor
+# ĐỢT 17 — Lazarus, Arthur, Belphegor
 
 > Tài liệu ý tưởng, **không có code**. File này có đủ: chỉ số, chiêu, luật chạy, nhánh, hoạt ảnh, ngoại hình, cách AI chơi, bài thử.
 > **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều. `200/300/400` là chiêu cuối cấp 1/2/3. `30 +7/cấp` nhân với cấp tướng. "7→5s · 40" là hồi chiêu và mana. SMVL = sát thương vật lý, SMPT = sức mạnh phép. 1 đv = bề ngang một tướng.
@@ -8,7 +8,7 @@
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Lazarus** | Pháp Sư Cấu Rỉa | 1400 +162 | 52 +2.8 | 24 +3.7 | 30 +1.5 | 0.64 +1.7% | 3.35 | 5.2 | Mana 420 +48 | `#5fd08a` |
-| **Rashid** | Đấu Sĩ PT | 1520 +170 | 55 +2.9 | 30 +3.8 | 32 +1.8 | 0.68 +2.5% | 3.45 | 2.1 *(dạng Vua 2.6)* | Mana 330 +40 | `#2f5fc4` |
+| **Arthur** | Đấu Sĩ VL | 1620 +178 | 62 +3.5 | 33 +3.9 | 32 +1.8 | 0.65 +2.5% | 3.4 | 2.0 *(Excalibur 2.5)* | Vương Nộ 100 | `#2f5fc4` |
 | **Belphegor** | Pháp Sư Dồn Dame | 1450 +160 | 52 +2.8 | 27 +3.6 | 31 +1.5 | 0.62 +1.8% | **2.9** *(thấp nhất game, có chủ ý)* | 5.5 | Mana 440 +50 | `#8a7fb0` |
 
 ---
@@ -107,84 +107,89 @@ Mọi linh đang có **hồi đầy máu và kéo dài thêm 6s** mỗi khi S4 t
 
 ---
 
-## 2. RASHID — Vị Vua Được Chọn
-*Hôm qua còn chăn lạc đà. Hôm nay mặt trời gọi tên.*
+## 2. ARTHUR — Vị Vua Được Chọn
+*Đế Quốc có thể sụp đổ. Nhà vua thì không được phép ngã.*
 
-> **Cách chơi trong ba câu:** Rashid có hai dạng: **Lữ Khách** và **Vua**. Cứ lao vào đánh thì **Vương Khí** đầy, đầy thì tự hóa Vua 8 giây, ba chiêu đều mạnh lên. Chiêu cuối gọi mặt trời giáng xuống và đăng quang ngay lập tức, dù thanh đang trống.
+> **Cách chơi trong ba câu:** Arthur là đấu sĩ cận chiến rất khó hạ: tự hồi máu, có giáp ảo, càng thấp máu càng lì. Càng đánh, càng chịu đòn thì **Vương Nộ** càng đầy. Đầy thanh là **rút Excalibur**: 8 giây mọi chiêu đều lên bậc.
 
 ### Nội tại
 | Phần | Tác dụng |
 |---|---|
-| **Vương Khí** | Thanh 0–100, đầu hiệp 0. Đánh thường trúng tướng +6 · chiêu trúng tướng +12 · bị tướng đánh +3 *(tối đa +9 mỗi giây)*. Đầy 100: **tự hóa Vua trong 8s**, hết giờ thì về Lữ Khách, thanh về 0 |
-| **Dạng Vua** | +15 +1.5/cấp giáp và kháng phép, tầm đánh +0.5 đv, S1, S2, S3 đổi sang bản Vua |
-| **Trượng Mặt Trời** *(Đòn Phép)* | Mỗi đòn thường thêm 8 +1.5/cấp +15% SMPT. Dạng Vua: 14 +2.5/cấp +25% SMPT |
+| **Vương Nộ** | Thay cho mana, 0–100, đầu hiệp 0. Chiêu **không tốn gì**. Đánh thường trúng tướng +6 · chiêu trúng tướng +12 · bị tướng đánh +3 *(tối đa +9 mỗi giây)*. Đầy 100: **tự rút Excalibur trong 8s**, hết giờ thì tra kiếm, thanh về 0 |
+| **Cầm Excalibur** | Tầm đánh +0.5 đv, đòn thường thêm 10 +2/cấp +15% SMVL, **hút máu 12%** từ đánh thường và chiêu, S1, S2, S3 đổi sang bản Excalibur |
+| **Thân Thể Đế Vương** *(trụ)* | Luôn hồi **0.6% máu tối đa mỗi giây**. Dưới 40% máu: hồi **gấp đôi** và nhận ít hơn 10% sát thương. 4s không bị tướng đánh: hồi **gấp ba** |
 
 ### Ba chiêu và chiêu cuối
-| Ô | 🐪 Lữ Khách | ☀️ Vua |
+| Ô | ⚔ Kiếm Vua | ✨ Excalibur |
 |---|---|---|
-| **S1** · 7→5s · 30 | **Quét Trượng:** quét nửa vòng trước mặt 2.6 đv: 55→160 +55% SMPT | Quét **cả vòng** 3.2 đv, **hồi máu 30%** sát thương gây ra |
-| **S2** · 13→9s · 45 | **Đứng Vững:** giáp ảo 60→180 +40% SMPT trong 3s | Thêm: lúc bật, nắng nổ quanh người 3 đv: 70→190 +50% SMPT, chậm 35% 1.5s |
-| **S3** · 14→10s · 40 | **Bước Tới:** lao 4 đv, dừng ở tướng đầu tiên: 50→140 +40% SMPT, choáng 0.5s | **Nhảy** tới một điểm trong 5 đv, giáng xuống vùng 2 đv: cùng sát thương, choáng **0.7s** mọi người trong vùng |
-| **S4** · 110/95/80s · 100 | **Đăng Quang:** chọn vùng bán kính 2.5 đv trong 7 đv, báo **0.8s**, cột nắng giáng xuống: 450/675/900 +145% SMPT. Rashid **hóa Vua ngay**, đủ 8s, dù trúng hay hụt | Như bên trái, và dạng Vua **đếm lại đủ 8s** |
+| **S1** · 7→5s | **Vương Kiếm:** chém nửa vòng trước mặt 2.6 đv: 55→150 +60% SMVL, hồi 3% máu đã mất nếu trúng tướng | Thêm **sóng kiếm** bay tiếp 6 đv, rộng 1.6 đv: 60% sát thương |
+| **S2** · 13→9s | **Bất Khuất:** giáp ảo 60→180 +6% máu tối đa trong 3s, giảm 30% thời gian bị khống chế | Thêm: lúc bật, hào quang nổ quanh người 3 đv: 60→160 +45% SMVL, chậm 35% 1.5s |
+| **S3** · 14→10s | **Ngự Giá:** lao 4 đv, dừng ở tướng đầu tiên: 50→140 +45% SMVL, choáng 0.5s | Lao **xuyên** mọi người 5 đv, choáng **0.7s** từng người |
+| **S4** · 110/95/80s | **Phán Quyết Của Đế Vương:** giơ kiếm, báo **0.8s**, chém xuống đường sáng dài 8 đv rộng 2.4 đv: 450/675/900 +150% SMVL. **Excalibur được rút ngay**, đủ 8s, dù trúng hay hụt và dù thanh đang trống | Như bên trái, và thời gian Excalibur **đếm lại đủ 8s** |
 
 ### Chuỗi mẫu
 | Chuỗi | Các bước |
 |---|---|
-| **Vào trận** | S3 choáng → S1 → đánh thường, dồn Vương Khí |
-| **Lên ngôi** | Thanh khoảng 80 → S3 → S1 thì đầy, hóa Vua → S2 nổ → đánh thường |
-| **Lật kèo** | Máu thấp, thanh trống → S4 → thành Vua → S1 hồi máu → S3 giáng xuống |
+| **Vào trận** | S3 choáng → S1 → đánh thường, dồn Vương Nộ |
+| **Rút kiếm** | Thanh khoảng 80 → S3 → S1 thì đầy, rút Excalibur → S2 nổ → đánh thường |
+| **Trụ** | S2 đón chiêu lớn của địch → S1 hồi máu → lùi 4s để hồi gấp ba → vào lại |
+| **Lật kèo** | Máu thấp, thanh trống → S4 → có Excalibur → S1, đánh thường hút máu |
 
 ### Luật chạy
-1. **Vương Khí** không tụt theo thời gian. Mỗi lần dùng chiêu chỉ +12 dù trúng mấy người. Trúng ảo ảnh, vật triệu hồi không được gì. Đang là Vua thì không tích.
-2. **Hóa Vua** xảy ra ngay, không khựng, không ngắt chiêu đang ra. Chiêu bấm trước khi hóa vẫn ra bản Lữ Khách. Bị choáng vẫn hóa được.
-3. **Đổi dạng không làm hồi lại chiêu.** Hồi chiêu dùng chung cho hai bản.
-4. **S3 Lữ Khách** dừng ở tường, cột và mép vực. **S3 Vua** bay qua người, cột, vực, chỗ đáp phải có sàn, báo vùng rơi 0.3s.
-5. **S4** bị choáng trong 0.8s báo thì cột nắng vẫn rơi, vì đã gọi xong; Rashid hóa Vua lúc cột rơi. Chết trước đó thì hủy. Không quá 65% máu tối đa mỗi người.
-6. Hồi máu của S1 Vua: trúng nhiều người thì người thứ hai trở đi tính nửa.
+1. **Vương Nộ** không tụt theo thời gian trong hiệp. Mỗi lần dùng chiêu chỉ +12 dù trúng mấy người. Trúng ảo ảnh, vật triệu hồi không được gì. Đang cầm Excalibur thì không tích.
+2. **Rút kiếm** xảy ra ngay, không khựng, không ngắt chiêu đang ra. Chiêu bấm trước khi rút vẫn ra bản Kiếm Vua. Bị choáng vẫn rút được.
+3. **Đổi kiếm không làm hồi lại chiêu.** Hồi chiêu dùng chung cho hai bản.
+4. **S1 Excalibur:** người trúng cả nhát chém lẫn sóng chỉ chịu nửa sóng. Sóng bị tường và cột chặn.
+5. **S3** dừng ở tường, cột và mép vực, cả hai bản.
+6. **S4:** hướng khóa ở 0.3s cuối. Bị choáng, hất, đẩy trong lúc báo thì hủy, hoàn nửa hồi, chưa rút kiếm. Không quá 65% máu tối đa mỗi người.
+7. **Thân Thể Đế Vương:** hồi gấp đôi và gấp ba không nhân với nhau, lấy mức cao hơn. Giảm hồi máu có tác dụng đầy đủ. Chiêu bị giáp ảo chặn hết vẫn tính là bị đánh.
 
-| Cấp | Nhánh 1 *(Mặt Trời: sát thương)* | Nhánh 2 *(Ngai Vàng: ở dạng Vua lâu hơn)* | Nhánh 3 *(Người Dẫn Đường: lì, giúp bạn)* |
+| Cấp | Nhánh 1 *(Excalibur: sát thương)* | Nhánh 2 *(Đế Vương: trụ)* | Nhánh 3 *(Vương Nộ: rút kiếm nhiều hơn)* |
 |---|---|---|---|
-| **3** | **Trượng Dài:** S1 rộng thêm 0.4 đv | **Dòng Máu Vua:** đầu hiệp có 25 Vương Khí | **Da Nắng:** S2 giáp ảo +20% |
-| **6** | **Cháy Nắng:** S1 đốt thêm 3% máu tối đa trong 3s | **Uy Nghi:** dạng Vua 8→10s | **Chung Bóng Râm:** đồng đội gần nhất trong 5 đv nhận 50% giáp ảo S2. Solo: S2 xóa làm chậm |
-| **9** | **Giáng Hai Lần:** S3 Vua để lại vùng nắng 2s, 60% sát thương S3 chia đều | **Không Ngai Trống:** hết dạng Vua giữ lại 30 Vương Khí | **Không Lùi:** dưới 40% máu, Vương Khí tích nhanh gấp rưỡi |
-| **12** | **Chính Ngọ:** S4 vùng 2.5→3.2 đv, kẻ ở giữa 1 đv choáng 0.8s | **Vua Thật Sự:** đã hóa Vua **3 lần** trong hiệp thì ở dạng Vua tới hết hiệp | **Vua Của Mọi Người:** lúc hóa Vua hồi 10% máu tối đa cho mình và đồng đội trong 6 đv |
+| **3** | **Kiếm Dài:** S1 rộng thêm 0.4 đv | **Long Thể:** Thân Thể Đế Vương 0.6→0.8% mỗi giây | **Dòng Máu Vua:** đầu hiệp có 25 Vương Nộ |
+| **6** | **Chém Giáp:** S1 giảm 15% giáp trong 3s | **Áo Choàng Sắt:** S2 còn giáp ảo thì +20 giáp và kháng phép | **Uy Nghi:** cầm Excalibur 8→10s |
+| **9** | **Vương Pháp:** địch dưới 40% máu chịu thêm 12% sát thương khi Arthur cầm Excalibur | **Không Quỳ:** S2 xóa khống chế đang chịu | **Kiếm Chưa Nguội:** tra kiếm xong giữ lại 30 Vương Nộ |
+| **12** | **Phán Quyết Kép:** S4 để lại vệt sáng, 1s sau nổ thêm 40% sát thương | **Nhà Vua Không Ngã:** một lần mỗi hiệp, đòn chí tử thì còn 1 máu, miễn sát thương 1s và **đầy Vương Nộ**. Không cứu được rớt vực | **Vua Thật Sự:** đã rút kiếm **3 lần** trong hiệp thì cầm Excalibur tới hết hiệp |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
-| Đánh thường | Gậy vác vai | Lữ Khách: quật gậy gỗ. Vua: bổ trượng vàng, kéo vệt nắng | Bụi cát · tia nắng |
-| Hóa Vua | Cát xoáy từ chân lên | Áo lữ khách bay đi, áo choàng vua phủ xuống, vành mặt trời hiện sau đầu | Vòng nắng lan ra sàn, khựng nhẹ |
-| S1 | Xoay hông | Quét ngang | Cát văng theo hình quạt, dạng Vua thành vòng tròn lửa nắng |
-| S2 | Dộng gậy xuống đất | Vỏ sáng mờ quanh người | Dạng Vua: chớp nắng nổ tròn |
-| S3 | Hạ vai · nhún chân | Lao thẳng · nhảy vút lên khuất trong nắng | Húc vai · giáng trượng, sàn nứt hình tia nắng |
-| S4 | Ngửa mặt, giơ gậy | Bóng người đổ dài, mây tách ra, cột nắng rơi | Sàn rực trắng 0.2s, khựng rất mạnh |
+| Đánh thường | Kiếm hai tay kéo ngang hông | Chém rộng, chậm rãi, dứt khoát | Kiếm Vua: tia lửa thép. Excalibur: vệt vàng trắng |
+| Rút Excalibur | Tra kiếm cũ, tay đưa sang bên | Ánh sáng tụ thành Excalibur trong tay, áo choàng tung | Vòng sáng lan ra sàn, bóng ngai vàng hiện sau lưng 0.3s |
+| S1 | Xoay hông | Nửa vòng, sóng sáng tách khỏi lưỡi | Mảnh sáng văng, khựng vừa |
+| S2 | Đứng thẳng, cắm mũi kiếm xuống sàn | Vỏ sáng hình huy hiệu sư tử | Excalibur: hào quang nổ tròn |
+| S3 | Hạ vai | Lao thẳng, áo choàng thành vệt lam | Húc vai, địch bị ép khuỵu gối |
+| S4 | Giơ kiếm bằng hai tay, hạt sáng bay lên từ khắp sân | Cột sáng nối trời, bổ xuống | Sàn rạch một đường sáng, khựng rất mạnh |
 
 ### Ngoại hình
-**Ba điểm 🔑:** **cây gậy chăn lạc đà**, thành **trượng vàng đầu mặt trời** khi là Vua · **vành mặt trời** sau đầu, chỉ có ở dạng Vua · **khăn trùm trắng lam** buộc vội.
+**Ba điểm 🔑:** **vương miện vàng** · **áo choàng lam dài chấm đất, cổ lông trắng, thêu sư tử vàng** · **Excalibur**, chỉ hiện ra khi đầy Vương Nộ.
 
 | | |
 |---|---|
-| Khung | Trẻ, săn chắc, 1,84 đv, vai 0,74. Dạng Vua to lên 1,1 lần |
-| Màu | Chủ lam vương giả `#2f5fc4` · phụ trắng lanh `#efe6d2` · nhấn vàng nắng `#e3b23c` · da nâu `#9a6a45` |
-| Lữ Khách | Áo vải sờn, túi nước bên hông, chân quấn vải, đi dép |
-| Vua | Áo choàng lam dài viền vàng, vòng cổ bản rộng, giáp vai mỏng; vẫn đi đôi dép cũ |
-| Vương Khí | Hoa văn trên thân gậy sáng dần từ dưới lên |
-| Thấp máu | Khăn tuột, thở gấp, vẫn đứng thẳng |
+| Khung | Trung niên, cao lớn, 1,92 đv, vai 0,84, lưng luôn thẳng |
+| Màu | Chủ lam vương giả `#2f5fc4` · phụ giáp trắng bạc `#e8ebf2` · nhấn vàng `#e3b23c` · tóc và râu vàng sẫm `#b98a3e` |
+| Trang phục | Giáp tấm trắng bạc viền vàng, giáp vai hình đầu sư tử, đai lưng có ấn Đế Quốc. Lớp lót vải lanh và khăn cổ mỏng gợi gốc Lorrane |
+| Kiếm Vua | Kiếm thép dài 1,25 đv, chuôi vàng, đơn giản |
+| Excalibur | Dài 1,45 đv, lưỡi trắng phát sáng, chuôi sư tử vàng ôm viên ngọc lam |
+| Vương Nộ | Đường viền vàng trên giáp sáng dần từ găng tay lên vai. Đầy: vương miện phát sáng |
+| Thấp máu | Áo choàng rách, giáp nứt, đứng càng thẳng hơn |
 
-**Khác với các tướng gần giống:** Augustus trắng, chùy xích; Aurelion vàng, kiêu ngạo, sáu vũ khí. Rashid **lam và trắng, cầm gậy, giản dị ở một dạng và rực rỡ ở dạng kia**.
-**Lai lịch:** Hoang Mạc Lorrane. Người chăn lạc đà ngoài rìa Đế Đô. Ngai vàng bỏ trống nhiều năm, rồi một buổi trưa mặt trời chiếu đúng một người.
-**Thoại:** "Ta chỉ đi ngang qua thôi mà." · hóa Vua: "Được. Để ta." · S4: "Mặt trời làm chứng!" · hết dạng Vua: "Phù... nặng thật." · Gặp Aurelion: "Vua thì phải cúi xuống được chứ." · Gặp Cresia: "Điệu múa đó... ta xem trộm từ bé."
+**Khác với các tướng gần giống:** Valerius khiên to; Augustus trắng và xanh ngọc, chùy xích; Aurelion sáu vũ khí, kiêu ngạo. Arthur **không khiên, một thanh kiếm, áo choàng lam cổ lông và vương miện**.
+**Lai lịch:** hoàng đế của **Đế Quốc Lorrane**, ngự ở Đế Đô giữa Hoang Mạc Lorrane. Được Excalibur chọn từ lúc còn trẻ, giữ ngai suốt bao năm chiến tranh và cát lấn.
+**Điệu bộ:** đi chậm, không bao giờ vội, không cúi đầu. Thắng thì tra kiếm, phất áo choàng quay đi.
+**Thoại:** "Ngươi đang đứng trên đất của ta." · rút kiếm: "Excalibur." · S2: "Trẫm không lùi." · S4: "Đây là phán quyết." · Gặp Aurelion: "Ngai vàng không chứa nổi kẻ chỉ biết có mình." · Gặp Cresia: "Vũ công của Đế Đô. Hôm nay nàng múa cho ai?" · Gặp Zafir: "Kẻ săn trộm trên đất của ta."
 
 **🤖 Tự chơi**
-- **Lữ Khách:** đánh gần, trao đổi ngắn để tích thanh. Dưới 40% máu mà thanh dưới 60 thì lùi, chờ chiêu.
-- **Thanh từ 80:** chủ động vào bằng S3 rồi S1 để hóa Vua ngay giữa giao tranh. Đừng để đầy lúc địch ở xa.
-- **Vua:** dùng hết chiêu trong 8s, bám sát địch. Còn dưới 1.5s mà máu thấp thì S3 nhảy ra.
-- **S2** ngay trước khi chịu chiêu lớn; ở dạng Vua thì dùng khi địch trong 3 đv.
-- **S4** khi địch đang choáng hoặc chậm; hoặc khi máu dưới 50% và cần hóa Vua gấp, chấp nhận hụt. Không dùng khi vừa mới hóa Vua, trừ lúc đủ giết.
-- **Mua đồ:** giày Thép hoặc Thủy Ngân → Huyết Thư → Ma Vực Chùy → Giáp Phù Văn → Quyền Trượng Hư Không; kích hoạt Đai Tên Lửa.
-- **Cấm:** S3 Vua nhảy vào chỗ sát vực khi địch còn chiêu đẩy.
+- **Đánh dài hơi là lợi thế.** Trao đổi đòn liên tục ở cự ly gần, không cần kết thúc nhanh.
+- **Thanh từ 80:** vào bằng S3 rồi S1 để rút kiếm ngay giữa giao tranh. Đừng để đầy lúc địch ở xa.
+- **Có Excalibur:** dùng hết chiêu trong 8s, bám sát để hút máu.
+- **S2** ngay trước khi chịu chiêu lớn hoặc khống chế; có Excalibur thì dùng khi địch trong 3 đv.
+- **Máu dưới 40%, không có Excalibur, thanh dưới 60:** lùi 4s để hồi gấp ba rồi vào lại.
+- **S4** khi địch đang choáng, chậm; hoặc khi máu dưới 50% và cần Excalibur gấp. Không dùng khi vừa rút kiếm, trừ lúc đủ giết.
+- **Mua đồ:** giày Thép hoặc Thủy Ngân → Rìu Đồ Tể → Giáp Cuồng Chiến → Huyết Kiếm → Áo Choàng Tinh Linh; kích hoạt Rìu Lốc.
+- **Cấm:** S3 về phía mép vực khi địch còn chiêu đẩy; đuổi theo địch tầm xa khi S3 đang hồi.
 
-**🤝 Võ Đài** — Vai Mở. Hóa Vua rồi mới lao vào hai người.
-**👁 Gặp Rashid** — Nhìn hoa văn trên gậy: gần đầy thì **lùi ra**, đừng đánh lắt nhắt nuôi thanh. Lúc là Vua thì thả diều 8s. Vừa về Lữ Khách là lúc phản công.
+**🤝 Võ Đài** — Vai Mở, đứng hàng trước. Trụ được lâu nên kéo cả hai địch về phía mình cho đồng đội đánh.
+**👁 Gặp Arthur** — **Đừng đánh lắt nhắt**, vừa bị hồi lại vừa nuôi thanh. Mua giảm hồi máu, dồn sát thương trong một lượt khi hắn vừa tra kiếm. Viền giáp sáng tới vai là sắp rút kiếm: lùi ra và thả diều 8s. Sàn vực thì đẩy xuống.
 
 ---
 
@@ -299,16 +304,17 @@ Mọi linh đang có **hồi đầy máu và kéo dài thêm 6s** mỗi khi S4 t
 8. Tàn Hồn hạ được một tướng ở giây 9: sống lại thật với 25% máu. Không hạ được ai: tan ở giây 10. Đội chỉ còn Tàn Hồn: chưa thua.
 9. Đo số Vong Linh mỗi hiệp: mong đợi 8–12, để mốc 45 đạt ở hiệp 4–5 của Solo.
 
-**Rashid**
-1. Đánh trúng 10 đòn thường và 4 lần chiêu: 108, đã hóa Vua ở mốc 100. Hết 8s: về Lữ Khách, thanh 0.
-2. Bị trúng 6 đòn trong 1s: chỉ +9.
-3. S1 đang hồi thì hóa Vua: S1 vẫn hồi tiếp, không reset.
-4. S1 Vua cấp 5, 400 SMPT, một địch 0 kháng phép: 160 + 220 = 380, hồi 114 máu.
-5. S4 hụt: vẫn hóa Vua 8s. Dùng khi đang là Vua còn 2s: đếm lại 8s.
-6. S3 Vua chọn điểm không có sàn: không cho. S3 Lữ Khách về phía vực: dừng ở mép.
+**Arthur**
+1. Đánh trúng 10 đòn thường và 4 lần chiêu: đủ 100, rút Excalibur. Hết 8s: tra kiếm, thanh 0.
+2. Bị trúng 6 đòn trong 1s: chỉ +9. Dùng chiêu khi thanh bằng 0: vẫn dùng được.
+3. S1 đang hồi thì rút kiếm: S1 vẫn hồi tiếp, không reset.
+4. 3000 máu tối đa: hồi 18 mỗi giây. Dưới 1200 máu: 36. Ngoài giao tranh 4s: 54, kể cả khi dưới 40%.
+5. S1 Excalibur cấp 5, 250 SMVL, địch 0 giáp trúng cả hai phần: 300 + 90 = 390 *(chưa tính đòn thường)*, hồi 46.8 nhờ hút máu.
+6. S4 hụt: vẫn có Excalibur 8s. Bị choáng lúc giơ kiếm: hủy, chưa rút, hoàn nửa hồi. Đang cầm còn 2s: đếm lại 8s.
 7. S4 cấp 3 lên một địch: không quá 65% máu tối đa.
 8. Chạy ở cả ba chế độ: không có vật thể nào phải đặt trên sân.
-9. AI: mỗi hiệp dài từ 20s hóa Vua ít nhất một lần nhờ thanh, ít nhất 70% số lần khi có địch trong 4 đv.
+9. Đấu 50 trận với từng tướng trong 6 tướng mẫu: Arthur phải nằm trong nhóm sống lâu nhất của Đấu Sĩ VL, nhưng hiệp trung bình không quá 45s. Dài hơn thì giảm hồi mỗi giây 0.6→0.45% trước.
+10. AI: mỗi hiệp dài từ 20s rút kiếm ít nhất một lần nhờ thanh, ít nhất 70% số lần khi có địch trong 4 đv.
 
 **Belphegor**
 1. Đứng yên 5s: 5 tầng, +15% sát thương, −10% nhận. Dịch chuyển hai lần: vẫn 5 tầng. Tự đi 1s: còn 3.
