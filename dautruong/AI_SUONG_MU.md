@@ -230,7 +230,7 @@ Mọi luật chia vai, Vào, Rút, Cứu ở `AI_VO_DAI.md` giữ nguyên. Thêm
 
 Quá thời gian giữ thì bản đồ trộn đều dần, không xóa một phát. Độ khó chỉ đổi **trí nhớ và phản xạ**, không cho thêm máu hay sát thương, không cho nhìn xuyên sương.
 
-**Theo vai trò:** Sát Thủ +15 Rình, +10 Truy · Xạ Thủ, Pháp Sư +15 Đá Tỏa Sáng, không vào bụi trước · Đấu Sĩ +10 Hoa · Đỡ Đòn đi trước, soi bụi · Hỗ Trợ −20 Truy một mình.
+**Theo từng tướng:** tính cách và phản ứng riêng của 81 tướng ở `PHAN_UNG_TUONG.md`. Không cộng thêm điểm theo vai trò.
 
 ## 10. Màn hình xem máy nghĩ gì *(chỉ khi làm và thử)*
 Bật tắt được: bản đồ nghi ngờ tô nóng lạnh, trạng thái, ba việc điểm cao nhất kèm điểm, máu máy đang tin cạnh máu thật, đường định đi. **Làm phần này trước**, không có nó thì không biết máy ngu ở đâu.

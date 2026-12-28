@@ -13,7 +13,7 @@
 ## 2. Game trong vài dòng
 Auto-battler 1v1 có chỉ số kiểu MOBA, thêm Võ Đài 2v2 (4 đội) và chế độ tự điều khiển. Web, 3D tô kiểu truyện tranh bằng Three.js, hiệu ứng chiêu 2D.
 - Mỗi tướng: nội tại, S1–S3 (5 cấp), S4 (3 cấp, mở ở cấp 6), chiêu phụ P nếu có, 1 phép bổ trợ, 1 trang bị kích hoạt. Nhánh ở cấp 3/6/9/12, mỗi mốc 3 cột, mỗi cột một lối chơi.
-- 1 đv = bề ngang một tướng. Sát thương nhận = 100/(100 + giáp hoặc kháng phép). Hiệp 50–85s trên sân mới. Có sương mù, địch khuất thì mất thanh máu, chỉ còn ảnh đại diện ở chỗ thấy cuối; 15 sân và vật thể: `BAN_DO_MOI.md`; máy chơi: `AI_SUONG_MU.md`.
+- 1 đv = bề ngang một tướng. Sát thương nhận = 100/(100 + giáp hoặc kháng phép). Hiệp 50–85s trên sân mới. Có sương mù, địch khuất thì mất thanh máu, chỉ còn ảnh đại diện ở chỗ thấy cuối; 15 sân và vật thể: `BAN_DO_MOI.md`; máy chơi: `AI_SUONG_MU.md`; tính cách từng tướng: `PHAN_UNG_TUONG.md`.
 - Chỉ **chiêu** mới đẩy, quãng đẩy cố định. **Rớt vực là chết**, không gì cứu.
 - Tướng dùng mana tự hồi 1% mana tối đa mỗi giây.
 
@@ -75,6 +75,6 @@ Vùng đất và phe của từng tướng: `THE_GIOI.md`. Chuyện gia đình P
 Tên dễ lẫn: Aurelion, Aurelia, Aurum, Augustus; Cresia, Cassia. Đại Tội đã có: Phàm Ăn (Gorm), Kiêu Ngạo (Aurelion), Đố Kỵ (Livor), Lòng Tham (Pactum), Lười Biếng (Belphegor).
 
 ## 6. Thêm một tướng thì cập nhật
-`DOT_18.md` · `THE_GIOI.md` · `DANH_SACH_TUONG.md` · `VAI_TRO_VA_TRANG_BI.md` mục 3 (và bảng Đòn Phép nếu là tướng phép) · `HUONG_DAN_TAO_TUONG.md` mục 6.1 · `AI_CHIEN_DAU.md` nếu có cơ chế lạ · số tổng tướng trong `THIET_KE_TONG.md` · lời nhắn ở đầu `BAN_GIAO.md` · mục 4 của file này.
+`DOT_18.md` · `THE_GIOI.md` · `DANH_SACH_TUONG.md` · `VAI_TRO_VA_TRANG_BI.md` mục 3 (và bảng Đòn Phép nếu là tướng phép) · `HUONG_DAN_TAO_TUONG.md` mục 6.1 · `PHAN_UNG_TUONG.md` mục 5 · `AI_CHIEN_DAU.md` nếu có cơ chế lạ · số tổng tướng trong `THIET_KE_TONG.md` · lời nhắn ở đầu `BAN_GIAO.md` · mục 4 của file này.
 Kiểm bảng lệch cột (không in gì là đạt):
 `awk -F'|' 'FNR==1{p=0}/^\|/{if(p&&NF!=p)print FILENAME,FNR;p=NF;next}{p=0}' *.md`

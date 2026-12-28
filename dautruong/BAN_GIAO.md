@@ -7,6 +7,7 @@
 |---|---|
 | **`BAN_DO_MOI.md`** | 15 sân kèm tọa độ, vật thể mới, sương mù, luật cho máy chơi, bài thử. Thay mục 1–5 của `BAN_DO.md` |
 | **`AI_SUONG_MU.md`** | File mới: máy chơi nhìn, nhớ, truy vết, phục kích, chọn việc, phối hợp trong sương. Gửi cùng `AI_CHIEN_DAU.md`, `AI_VO_DAI.md` |
+| **`PHAN_UNG_TUONG.md`** | File mới: 81 tướng, mỗi tướng một tính cách và sáu phản ứng riêng. Làm **sau** khi `AI_SUONG_MU.md` chạy ổn |
 | **`DO_HOA.md`** | Mục 8.1: thanh máu mới, có hàng nội tại phía dưới |
 
 **Lời nhắn kèm:**

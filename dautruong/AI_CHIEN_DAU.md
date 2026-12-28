@@ -7,6 +7,8 @@
 
 > **Sương mù:** đọc `AI_SUONG_MU.md` trước. File đó lo việc tìm, đuổi, rình, rút, chọn việc; sáu tầng dưới đây chỉ dùng lúc **đang giáp mặt**. Mọi "địch dưới X% máu" ở đây là số đang thấy; địch khuất thì dùng số máy nhớ từ lần thấy cuối.
 
+> **Tính cách, phản ứng riêng từng tướng:** `PHAN_UNG_TUONG.md`.
+
 ## 1. AI nghĩ theo thứ tự nào
 Mỗi 0.1s AI đi từ trên xuống, gặp tầng nào đúng thì làm và **bỏ qua các tầng dưới**.
 
