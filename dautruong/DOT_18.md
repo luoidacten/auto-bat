@@ -196,7 +196,7 @@ Vũ khí: **nỏ nhỏ đeo cổ tay** *(đánh thường tầm 2.8)* và **dao 
 | Kết Tích | Lộn ngược trên không | Kéo căng khi đầu chúc xuống | Mọi vết thương cũ trên địch sáng lên rồi nổ cùng lúc |
 
 ### Ngoại hình
-**Ba điểm 🔑:** **nỏ nhỏ gấp được trên cổ tay trái** · **khăn choàng ngắn có mũ trùm hình lá** · **hai bím tóc bạch kim ngắn** giống màu tóc mẹ.
+**Ba điểm 🔑:** **nỏ nhỏ gấp được trên cổ tay trái**, có bánh răng ngọc lam `#4ae0d0` của Percy · **khăn choàng ngắn có mũ trùm hình lá** · **hai bím tóc bạch kim ngắn** giống màu tóc mẹ.
 
 | | |
 |---|---|
@@ -207,8 +207,8 @@ Vũ khí: **nỏ nhỏ đeo cổ tay** *(đánh thường tầm 2.8)* và **dao 
 | Thấp máu | Mũ trùm rơi, nỏ nứt |
 
 **Khác với các tướng gần giống:** Elara cung lớn, đứng xa; Aria sáo và Oktava; Vesper ném dao; Zafir săn đêm sa mạc. Lucy có **nỏ cổ tay, mũ lá và luôn nhún nhảy**.
-**Lai lịch:** Khu Rừng Ánh Sao Navly. **Con gái Elara, chị của Aria.** Bỏ nhà đi trinh sát sớm vì không chịu đứng yên một chỗ mà bắn.
-**Thoại:** "Đoán xem ta ở đâu." · né: "Hụt." · S4: "Rừng ơi, chỉ cho ta." · Kết Tích: "Trả ngươi hết đây." · Gặp Elara: "Mẹ đừng nương tay nhé." · Gặp Aria: "Oktava, trông em ta cẩn thận." · Gặp Sniper: "Ngươi nấp dở lắm."
+**Lai lịch:** Khu Rừng Ánh Sao Navly. **Con gái Elara, chị của Aria.** Cha là **Percy**, người tặng chiếc nỏ đeo tay năm Lucy 10 tuổi *(100 năm)* rồi biến mất. Lucy rời nhà đi trinh sát, thật ra là để tìm cha. Chuyện đầy đủ và thoại: `CHUYEN_GIA_DINH_ELARA.md`.
+**Thoại:** "Đoán xem ta ở đâu." · né: "Hụt." · S4: "Rừng ơi, chỉ cho ta." · Kết Tích: "Trả ngươi hết đây." · Gặp Elara: "Mẹ đừng nương tay nhé." · Gặp Percy: "Nỏ tốt lắm. Để con cho cha xem nó bắn thế nào." · Gặp Aria: "Oktava, trông em ta cẩn thận." · Gặp Sniper: "Ngươi nấp dở lắm."
 
 **🤖 Tự chơi**
 - **Trước giao tranh:** ẩn sát tường hoặc bụi, chờ địch vào 6–8 đv thì S1 choáng.

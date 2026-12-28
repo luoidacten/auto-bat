@@ -69,7 +69,7 @@ Dùng `DOT_18.md` làm **mẫu trình bày**, tướng mới viết tiếp vào 
 **Luật Đại Tội (người dùng yêu cầu):** tướng Đại Tội nào cũng phải có nội tại tên **Đại Tội: [tên tội]**, kèm Dấu Đại Tội trên người.
 
 ## 5. Tránh trùng
-Vùng đất và phe của từng tướng: `THE_GIOI.md`. Thêm tướng thì thêm vào đó.
+Vùng đất và phe của từng tướng: `THE_GIOI.md`. Chuyện gia đình Percy, Elara, Lucy, Aria: `CHUYEN_GIA_DINH_ELARA.md`. Thêm tướng thì thêm vào đó.
 **81 tướng đã có tên:** xem `DANH_SACH_TUONG.md`. Cơ chế đã có người giữ: `HUONG_DAN_TAO_TUONG.md` mục 6.1.
 Tên dễ lẫn: Aurelion, Aurelia, Aurum, Augustus; Cresia, Cassia. Đại Tội đã có: Phàm Ăn (Gorm), Kiêu Ngạo (Aurelion), Đố Kỵ (Livor), Lòng Tham (Pactum), Lười Biếng (Belphegor).
 

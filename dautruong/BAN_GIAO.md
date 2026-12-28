@@ -6,6 +6,7 @@
 | Gửi | Nội dung |
 |---|---|
 | **`DOT_18.md`** | Ba tướng mới |
+| **`CHUYEN_GIA_DINH_ELARA.md`** | Cốt truyện và thoại khi gặp nhau của Percy, Elara, Lucy, Aria. Không đổi chỉ số |
 | **`LAM_LAI.md`** | Sáu tướng làm lại, đủ mọi thứ trong một file. **Không cần gửi lại `6_TUONG_MAU.md`, `DOT_3.md`, `DOT_13.md`** |
 | **`AI_CHIEN_DAU.md`**, **`VAI_TRO_VA_TRANG_BI.md`**, **`TAO_HINH_TUONG.md`** | Cách AI chơi và cách gặp, đồ gợi ý, hình các mốc của T-Zero |
 

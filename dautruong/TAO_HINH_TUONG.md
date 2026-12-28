@@ -183,7 +183,7 @@ Khung **Gọn**, nam. Màu `#9aa0a8` / `#23272e` / `#4fd0ff` / tóc đen vuốt 
 - **Điệu bộ:** hai tay cầm súng sát ngực, mọi cử động gọn; thay đạn không nhìn.
 
 ### Percy — Trận địa nỏ
-Khung **Nhỏ**, nam trẻ. Màu `#4ae0d0` / `#5a4634` / `#ffb84a` / tóc nâu rối `#7a5230`.
+Khung **Nhỏ**, nam trưởng thành, luôn trông khoảng 25 tuổi vì bất tử. Màu `#4ae0d0` / `#5a4634` / `#ffb84a` / tóc nâu rối `#7a5230`.
 - 🔑 Nỏ máy to bằng thân gắn tay phải · ba lô giá ba chân gấp · giày bánh răng
 - **Đầu:** mũ phi công có tai, mắt tròn. **Đồ:** áo ghi lê, khăn ngọc lam 〰.
 - **Điệu bộ:** chạy lon ton nhanh; khi cắm nỏ thì nằm rạp sau báng, lưỡi thè ra tập trung.
