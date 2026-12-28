@@ -16,7 +16,7 @@ Thêm 5 tướng, đọc DOT_16.md mục 3 tới 8, làm lần lượt từng t�
 2. Yamada: làm Dấu Báo Thù và Vùng Cấm Kiếm (S3) trước, vì S4 dùng lại cùng bộ kiểm tra "bước vào, lướt, dùng chiêu".
 3. Pactum (vai trò SP DPS): làm Vật Sở Hữu (lưu qua các hiệp, không trần, không mất khi chết), Vận May, Chia Lãi cho đồng đội, Chí Mạng Kép và màu xu báo trước. Sau đó Đồng Xu Mammon, S1, S2, S3, S4.
 4. Euclid: làm vùng 3x3 ô trước, rồi mới tới hai mặt của từng chiêu, khối vũ khí, và S4 lưới 5x5.
-5. Cresia: làm hai dạng, hai loại ấn và S3 đổi dạng gặt ấn trước. Sau đó Nhật Thực, S1, S2, cuối cùng S4 và trạng thái Vô Hạn.
+5. Cresia: làm hai dạng, hai loại ấn và S3 đổi dạng gặt ấn trước. Sau đó Nhật Thực, S1, S2 phá ấn và dùng lại, nội tại Nguyệt Luân tái tạo theo số ấn đã phá, cuối cùng S4 và trạng thái Vô Hạn.
 Gorm: đổi tên nội tại "Đại Tội Phàm Ăn" thành "Đại Tội: Phàm Ăn", số liệu giữ nguyên; thêm Dấu Đại Tội hình cái miệng đầy răng giữa bụng.
 Xong mỗi tướng thì chạy bài thử ở mục 8 và báo bài nào chưa đạt. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
 ```

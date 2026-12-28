@@ -92,7 +92,7 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Bị cho vay** | Pactum S2 | Đang sát Pactum: đánh đủ 5 đòn hoặc 3 chiêu để trả nợ. Không tới được: lùi quá 9 đv trước khi hết 5s |
 | **Đồng đội của địch được chia vận may** (sợi chỉ vàng) | Pactum | Tách hai người quá 8 đv hoặc giết Pactum trước. Người có dấu vàng trên vai: lùi hoặc khống chế đủ 5s |
 | **Đòn kế sẽ kẹt** (xúc xắc nứt trên đầu) | Pactum S3 | Xả bằng một đòn thường, hoặc chờ hết 3s. Không dùng chiêu lướt, chiêu quan trọng để thử |
-| **Đĩa ấn trăng và mặt trời trên đầu mình** | Cresia | Đủ 4–5 cánh một bên: lùi quá 9 đv hoặc khống chế trước khi Cresia đổi dạng. Vừa đổi dạng xong: S3 đang hồi, dồn ngay. Bị Vô Hạn: nấp cột 2s |
+| **Đĩa ấn trăng và mặt trời trên đầu mình** | Cresia | Đủ 4–5 cánh một bên: lùi quá 9 đv hoặc khống chế trước khi Cresia đổi dạng. Vừa đổi dạng xong: S3 đang hồi, dồn ngay. Mang từ 2 ấn: S2 của Cresia dùng lại được, né cả lần hai. Bị Vô Hạn: nấp cột 2s |
 | **Sàn bị chia ô** | Euclid | Ra khỏi vùng. Phải ở trong: tránh ô đỏ, giẫm vỡ khối vũ khí, ô viền sáng thì bước sang ô khác trong 0.35s. Bị vách giam: đứng ô góc chờ Sụp Đổ |
 | **Địch không thể chết** | Cassia hóa quỷ | Thả diều hoặc đẩy xuống vực. Không phí chiêu cuối, chiêu kết liễu; để dành cho lúc hết dạng |
 | **Địch bị xích một chỗ** | Khan Viêm Hình | Ra ngoài 6 đv quanh đại kiếm, để máu nó tự cháy. Quá 10s thì không ở trong 4 đv. Khan vừa về dạng thường thì phản công ngay: Suy Yếu 5s, sau Ràng Buộc còn choáng 1s tại đại kiếm |
