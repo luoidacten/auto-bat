@@ -281,6 +281,6 @@ Vũ khí kế ngẫu nhiên, nên **mỗi Đòn Xuất Trận tự đưa Aurelio
 11. Đúng số trong bảng ví dụ ở Nội tại 3. Đổi vũ khí 20 lần rồi về Trường Kiếm: SMVL vẫn 220, giáp vẫn 76.
 12. Địch 200 giáp, 30 kháng phép: đánh thường và S1 của Cung, Thương, Dao Găm giảm theo kháng phép; của Trường Kiếm, Rìu, Kiếm Khiên giảm theo giáp.
 13. Bắn Xuyên Vân rồi đổi sang Kiếm Khiên lúc tên đang bay: tên vẫn gây sát thương phép với số lúc bắn.
-14. Cassia (`DOT_13.md`) đang hóa quỷ trong Vương Quốc, máu 8%: chưa bị phán quyết. Hết dạng: bị phán quyết ngay, bể đã cạn nên không hồi sinh.
+14. Cassia (`LAM_LAI.md`) đang hóa quỷ trong Vương Quốc, máu 8%: chưa bị phán quyết. Hết dạng: bị phán quyết ngay, bể đã cạn nên không hồi sinh.
 15. AI cầm Aurelion dùng ít nhất 5 vũ khí khác nhau, cả chạm lẫn giữ S2, trong mỗi hiệp dài trên 20s.
 16. Đấu 50 trận với từng tướng trong 6 tướng mẫu, báo tỉ lệ thắng và thời gian trung bình mỗi hiệp.

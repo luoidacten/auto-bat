@@ -33,7 +33,7 @@ S4 phải thể hiện chất tướng và tạo cảm giác lật kèo: càng k
 Đủ quy tắc: `HUONG_DAN_TAO_TUONG.md`. Khung chỉ số theo vai trò, trang bị: `VAI_TRO_VA_TRANG_BI.md` mục 1 và 4. **Chỉ mở đúng mục cần.**
 
 ## 4. Đang làm: đợt 18 (`DOT_18.md`)
-Dùng `DOT_18.md` làm **mẫu trình bày**, tướng mới viết tiếp vào đó. **Sửa tướng cũ thì sửa ngay trong file gốc của họ**, và thêm dòng vào `DOT_18.md` mục 5.
+Dùng `DOT_18.md` làm **mẫu trình bày**, tướng mới viết tiếp vào đó. **Làm lại tướng cũ thì viết vào `LAM_LAI.md`** *(người dùng yêu cầu)*: chuyển hẳn tướng đó sang, file cũ chỉ để một dòng chỉ đường, và **không gửi lại file cũ** cho người dùng.
 
 | Tướng | Trạng thái |
 |---|---|
@@ -52,7 +52,7 @@ Dùng `DOT_18.md` làm **mẫu trình bày**, tướng mới viết tiếp vào 
 | **Số 7** *(`DOT_18.md`)* | Xong. Nấu từ bộ thẻ game cũ của người dùng: Kéo và Ma Đao Ngàn Lưỡi. Cảm hứng A Thất, không vẽ giống |
 | **Lucy** *(`DOT_18.md`)* | Xong. Con Elara, chị Aria. Né, nhún, ẩn nấp, S4 ghi sát thương |
 | **Grimm** — Đồ Tể UKI *(`DOT_18.md`)* | Xong. Người dùng chỉ cho tính cách; tên và bộ chiêu do AI làm, chờ duyệt |
-| **Elara, Roxie, Valerius, Ryoma, Boran, Cassia** | Đã làm lại theo ý người dùng, trong file gốc |
+| **Elara, Roxie, Valerius, Ryoma, Boran, Cassia** | Đã làm lại theo ý người dùng, trong `LAM_LAI.md` |
 | **Aurelion** *(file riêng `DOT_15.md`)* | Xong. Đại Tội Kiêu Ngạo, sáu vũ khí, Vương Quốc Hoàng Kim |
 
 **Không còn bí danh nào chờ mô tả.** *(Augustus được đoán là Thánh Hiệp Sĩ, chưa xác nhận.)* Không tự thiết kế khi chưa có mô tả.

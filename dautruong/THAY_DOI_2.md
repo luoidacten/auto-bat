@@ -439,7 +439,7 @@ Chiêu khác, nhánh, hồi chiêu, mana của các tướng này **không đổ
 | **Vesper** | Bão Phi Đao | Đánh đổi | Phóng dao mọi hướng, bán kính 6 đv: 400/600/800 +130% SMVL; địch **trong 2.5 đv ×1.3**. Trong 3s dùng lại để hiện sau lưng kẻ thấp máu nhất bị trúng, đâm thêm 100/150/200 +50% SMVL |
 | **Ignatius** | Thiên Thạch | Rất khó trúng | Báo trước 1s rồi rơi, bán kính 3.5 đv: 500/750/1000 +155% SMPT, **tâm 1.5 đv ×1.25**, hất tung 0.75s, găm 6 tầng. Để dung nham 5s, mỗi giây 35/50/65 +10% SMPT |
 | **Elara** | Thần Tiễn | Rất khó trúng | Mũi tên lớn bay hết sân, trúng tướng đầu tiên: 450/675/900 +160% SMVL, **thêm 4% mỗi 1 đv đã bay**, tối đa +40%; choáng 0.5–1.25s theo quãng bay |
-| **Roxie & T-Zero** | Thiết Vệ T-Zero | Lật kèo | Tốn 3 bánh răng, Roxie vào lái. **Lúc rơi xuống:** 3 đv, 200/300/400 +70% SMPT, đẩy 2 đv. Robot nổ: Roxie mất 80% số máu lúc lên. Mốc Hợp Kim và Siêu Chiến Cơ: `6_TUONG_MAU.md` mục 6 |
+| **Roxie & T-Zero** | Thiết Vệ T-Zero | Lật kèo | Tốn 3 bánh răng, Roxie vào lái. **Lúc rơi xuống:** 3 đv, 200/300/400 +70% SMPT, đẩy 2 đv. Robot nổ: Roxie mất 80% số máu lúc lên. Mốc Hợp Kim và Siêu Chiến Cơ: `LAM_LAI.md` mục 1 |
 
 **`DOT_2.md`**
 
@@ -539,7 +539,7 @@ Chiêu khác, nhánh, hồi chiêu, mana của các tướng này **không đổ
 | **Yuki (`DOT_12`)** | Đánh đổi | Trúng tâm: 300/400/500 +100% SMPT khi chưa tụ, tới **700/1000/1300 +210% SMPT** khi tụ đầy |
 | **Minh (`DOT_12`)** | Rất khó trúng | 130/195/260 +55% SMVL mỗi phát. Phát thứ tư luôn chí mạng. **Trúng đủ cả 4 phát:** nổ thêm 150/225/300 +50% SMVL |
 | **Aurelion (`DOT_15`)** | Đánh đổi | Lúc mở Vương Quốc: 320/480/640 +115% SMVL lên địch *(bấm khi cầm vũ khí phép: +69% SMPT, sát thương phép)* |
-| **Cassia (`DOT_13`)** | Lật kèo | Tiếng gầm lúc hóa quỷ: 280/420/560 +95% SMPT quanh 3.5 đv |
+| **Cassia (`LAM_LAI`)** | Lật kèo | Tiếng gầm lúc hóa quỷ: 280/420/560 +95% SMPT quanh 3.5 đv |
 | **Rinne W4 (`DOT_14`)** | Rất khó trúng | Mỗi vòng 160/240/320 +55% SMVL |
 | **Aurelia W4 (`DOT_14`)** | Phải ngắm | mỗi giây 90/135/180 +28% SMPT. Hết giờ, ấm trà khổng lồ úp xuống 2 đv giữa bàn: 260/390/520 +80% SMPT |
 | **Kurena W4 (`DOT_14`)** | Rất khó trúng | 500/740/980 +175% SMVL, **đẩy 3 đv** |

@@ -5,17 +5,17 @@
 ## 0. Mới nhất: đợt 18 — Số 7, Lucy, Grimm, và 6 tướng cũ làm lại
 | Gửi | Nội dung |
 |---|---|
-| **`DOT_18.md`** | Ba tướng mới. Mục 5: danh sách tướng cũ đã đổi |
-| **`6_TUONG_MAU.md`** | Elara, Roxie, Valerius, Ryoma bản mới |
-| **`DOT_3.md`**, **`DOT_13.md`** | Boran, Cassia bản mới |
+| **`DOT_18.md`** | Ba tướng mới |
+| **`LAM_LAI.md`** | Sáu tướng làm lại, đủ mọi thứ trong một file. **Không cần gửi lại `6_TUONG_MAU.md`, `DOT_3.md`, `DOT_13.md`** |
 | **`AI_CHIEN_DAU.md`**, **`VAI_TRO_VA_TRANG_BI.md`**, **`TAO_HINH_TUONG.md`** | Cách AI chơi và cách gặp, đồ gợi ý, hình các mốc của T-Zero |
 
 **Lời nhắn kèm:**
 ```
 Có 6 tướng cũ đổi chiêu và 3 tướng mới. Làm theo thứ tự này, xong nhóm nào báo nhóm đó.
-A. Sửa nhỏ, đọc file gốc: Valerius (S4 không nhận sát thương), Ryoma (hút máu, Kiếm Khí hồi 100%), Boran (nội tại, S4), Elara (nội tại, Nhắm Chuẩn, nhánh cấp 9 và 12).
-B. Cassia: S4 viết lại theo Máu Xám trong DOT_13.md. Xóa hết Nợ Máu và phần tự đốt cũ.
-C. Roxie: viết lại toàn bộ theo 6_TUONG_MAU.md mục 6. Làm Bánh Răng, Hợp Kim (lưu qua các hiệp) và bộ chiêu gốc trước; chạy ổn rồi thêm từng mốc 3, 5, 8... theo thứ tự; Siêu Chiến Cơ cuối cùng. Xóa Mảnh, Tự Hành, Cyborg.
+Sáu tướng cũ nằm hết trong LAM_LAI.md, bản này thay cho mọi bản trước.
+A. Sửa nhỏ: Valerius (S4 không nhận sát thương), Ryoma (hút máu, Kiếm Khí hồi 100%), Boran (nội tại, S4), Elara (nội tại, Nhắm Chuẩn, nhánh cấp 9 và 12).
+B. Cassia: S4 viết lại theo Máu Xám. Xóa hết Nợ Máu và phần tự đốt cũ.
+C. Roxie: viết lại toàn bộ theo LAM_LAI.md mục 1. Làm Bánh Răng, Hợp Kim (lưu qua các hiệp) và bộ chiêu gốc trước; chạy ổn rồi thêm từng mốc 3, 5, 8... theo thứ tự; Siêu Chiến Cơ cuối cùng. Xóa Mảnh, Tự Hành, Cyborg.
 D. Ba tướng mới, đọc DOT_18.md: Lucy, rồi Grimm, rồi Số 7 (nhiều phần nhất: làm bộ Kéo xong mới làm Ma Đao, S4 sau cùng).
 Mỗi tướng chạy bài thử trong file của nó và báo bài nào chưa đạt. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
 ```
@@ -63,7 +63,7 @@ Xong mỗi tướng thì chạy bài thử ở mục 10 và báo bài nào chưa
 |---|---|
 | **`DOT_15.md`** | Aurelion: sáu vũ khí, Vương Quốc Hoàng Kim |
 | **`DOT_16.md`** | Antony: chuỗi giáo vàng gấp đôi, S2 thu giáo về. Augustus: Paladin chùy xích |
-| **`DOT_13.md`** | Giờ chỉ còn Cassia, nội dung không đổi |
+| **`LAM_LAI.md`** | Cassia *(trước ở `DOT_13.md`, file đó không còn)* |
 | **`VAI_TRO_VA_TRANG_BI.md`** | Hai món mới cho mana: Lõi Linh Hải, Giáp Suối Nguồn (mục 4.9) |
 
 **Lời nhắn kèm:**
@@ -81,7 +81,7 @@ Xong mỗi tướng thì chạy bài thử ở cuối file và báo bài nào ch
 | Gửi | Nội dung |
 |---|---|
 | **`THAY_DOI_2.md`** | 15 tướng đổi lớn, chiêu cuối mới của mọi tướng, bài thử |
-| **`6_TUONG_MAU.md`, `DOT_2.md` … `DOT_14.md`** *(không có `DOT_8.md`)* | Bộ chiêu đầy đủ, đã có số mới |
+| **`6_TUONG_MAU.md`, `DOT_2.md` … `DOT_14.md`** *(không có `DOT_8.md`, `DOT_13.md`; Cassia ở `LAM_LAI.md`)* | Bộ chiêu đầy đủ, đã có số mới |
 | **`THIET_KE_TONG.md`, `AI_CHIEN_DAU.md`** | Thêm luật chiêu cuối và cách AI đối phó các chiêu mới |
 
 **Lời nhắn kèm:**
@@ -104,11 +104,11 @@ Xong mỗi phần thì chạy bài thử ở cuối file và báo bài nào chư
 ```
 
 ## 0a. Đợt 13
-**Chỉ gửi 1 file: `DOT_13.md`** (Cassia). Có đủ chiêu, luật chạy, ngoại hình, cách AI chơi, bài thử.
+**Chỉ gửi 1 file: `LAM_LAI.md`** (Cassia ở mục 2). Có đủ chiêu, luật chạy, ngoại hình, cách AI chơi, bài thử.
 
 **Lời nhắn kèm:**
 ```
-Thêm tướng mới Cassia. Mọi thứ cần biết nằm trong DOT_13.md.
+Thêm tướng mới Cassia. Mọi thứ cần biết nằm trong LAM_LAI.md mục 2.
 Làm xong thì chạy bài thử ở mục 2 và báo bài nào chưa đạt.
 Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
 ```
@@ -145,7 +145,7 @@ Ba file này **đủ để làm 4 tướng**, với điều kiện AI kia đã l
 | 3 | `VAI_TRO_VA_TRANG_BI.md` | Vai trò, Đòn Phép, trang bị |
 | 4 | `DO_HOA.md`, `TAO_HINH_TUONG.md` | Phong cách và ngoại hình 60 tướng đợt 1–11 |
 | 5 | `6_TUONG_MAU.md` | 6 tướng làm trước |
-| 6 | `DOT_2.md` … `DOT_11.md`, `DOT_13.md` … `DOT_16.md` *(không còn `DOT_8.md`)* | Tướng các đợt sau, làm tới đâu gửi tới đó |
+| 6 | `LAM_LAI.md`, `DOT_2.md` … `DOT_18.md` *(không còn `DOT_8.md`, `DOT_13.md`)* | Tướng các đợt sau, làm tới đâu gửi tới đó |
 | 7 | Ba file đợt 12 ở mục 1 | 4 tướng từ truyện |
 | 8 | `AI_VO_DAI.md` | Khi bắt đầu làm Võ Đài 2v2 |
 

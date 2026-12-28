@@ -840,7 +840,7 @@ Mọi chiêu có hai mặt theo dạng đang cầm, dùng chung hồi.
 
 **Khác với các tướng gần giống:** Tsukiyo là nhẫn giả tím, chọn sẵn chiêu trước hiệp; Raven, Chrono & Neo đổi súng để đổi cự ly. Cresia **hồng hoàng hôn, có dải lụa và mạng che mặt**, và việc **đổi dạng chính là đòn đánh**.
 **Lai lịch:** Hoang Mạc Lorrane. Vũ công của Đế Đô, múa điệu Nhật Nguyệt đón lúc ngày và đêm gặp nhau trên cồn cát. Người ta tới xem múa, và có kẻ không về.
-**Tên dễ lẫn:** Cassia *(quỷ máu, `DOT_13.md`)*. Trong code dùng tên đầy đủ.
+**Tên dễ lẫn:** Cassia *(quỷ máu, `LAM_LAI.md`)*. Trong code dùng tên đầy đủ.
 **Điệu bộ:** không bao giờ đứng yên, nghỉ thì đung đưa theo nhịp. Đổi dạng 3 lần liền không bị trúng đòn thì có tiếng nhạc nhỏ. Thắng thì cúi chào khán giả.
 **Thoại:** "Theo kịp nhịp của ta không?" · đổi dạng: "Đổi điệu." · Quang Tiễn: "Nắng trưa đấy, đừng nhìn." · Ám Lưu: "Đêm xuống." · Nhật Thực: "Trăng che mặt trời rồi." · S4: "Điệu cuối, xem cho kỹ nhé." · Gặp Euclid: "Ngôi đền của ngươi có chỗ để múa không?"
 

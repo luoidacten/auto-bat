@@ -3,7 +3,7 @@
 > Tài liệu ý tưởng, **không có code**. File này có đủ: chỉ số, chiêu, luật chạy, nhánh, hoạt ảnh, ngoại hình, cách AI chơi, bài thử.
 > **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều. `200/300/400` là chiêu cuối cấp 1/2/3. `30 +7/cấp` nhân với cấp tướng. "7→5s · 40" là hồi chiêu và mana. SMVL = sát thương vật lý. 1 đv = bề ngang một tướng.
 > Quãng đẩy, kéo cố định theo chiêu; đánh thường không đẩy. Rớt vực là chết ngay, không gì cứu được. Một người bị khống chế cứng tối đa 2.5s trong mỗi 6s, phần vượt đổi thành chậm 30%.
-> Mọi con số là khởi điểm, chưa đấu thử. Sáu tướng cũ được làm lại cùng đợt này nằm ở file gốc của họ, xem mục 5.
+> Mọi con số là khởi điểm, chưa đấu thử. Sáu tướng cũ được làm lại: `LAM_LAI.md`.
 
 | Tướng | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm | Tài nguyên | Màu |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -133,7 +133,7 @@ Vũ khí: **nỏ nhỏ đeo cổ tay** *(đánh thường tầm 2.8)* và **dao 
 |---|---|
 | **Bóng Hình Tinh Linh** | Mỗi **10s** tự né hoàn toàn **1 đòn**, đòn nào cũng né được, **trừ chiêu có choáng**. Ngoài ra có chỉ số riêng **Né**: cơ hội né **đòn đánh thường** |
 | **Né** | = 5% + **0.2% mỗi 1% chí mạng** + **1% mỗi 0.1 tốc chạy trên 3.65**. Tối đa **35%** |
-| **Phản Ảnh** | Sau khi né *(cả hai kiểu)*: đòn kế trong 4s **+1.5 đv tầm**, thêm 25 +5/cấp +35% SMVL **sát thương phép**, phần này **chí mạng được** |
+| **Phản Ảnh** | Sau khi né *(cả hai kiểu)*: đòn kế trong 4s **bắn bằng cung dài** thay cho nỏ: **+1.5 đv tầm**, thêm 25 +5/cấp **+35% SMVL** sát thương phép, phần này **chí mạng được**. Là sát thương **phép** nhưng chỉ mạnh lên theo **SMVL**, SMPT không có tác dụng |
 | **Bộ Hành Tinh Linh** | Bắn xong một đòn thường, đang đi thì **nhún một bước 1.2 đv** theo hướng đi, xa thêm theo tốc chạy *(tối đa 1.8)* |
 | **Chân Gió** | Mọi nguồn **tăng tốc chạy** cho Lucy mạnh hơn **25%** |
 
@@ -164,7 +164,7 @@ Vũ khí: **nỏ nhỏ đeo cổ tay** *(đánh thường tầm 2.8)* và **dao 
 
 ### Luật chạy
 1. **Né 10s:** né cả sát thương lẫn hiệu ứng của đòn đó, kể cả chiêu cuối. Chiêu có choáng *(gồm hất tung, trói)* thì trúng như thường, và lượt né **không mất**. Sát thương theo thời gian không tính là đòn. Chiêu nhiều nhịp chỉ né nhịp đầu. Đếm lại 10s từ lúc né.
-2. **Né theo tỉ lệ** chỉ với đòn đánh thường, xét trước lượt né 10s. Phản Ảnh không cộng dồn.
+2. **Né theo tỉ lệ** chỉ với đòn đánh thường, xét trước lượt né 10s. Phản Ảnh không cộng dồn, bắn cung thay cho đòn thường kế, phần thêm bị kháng phép giảm, phần đòn thường vẫn bị giáp giảm. Cả hai phần chung một lần xét chí mạng. Nếu đòn kế là Đòn Cường Hóa thì dao ra trước, Phản Ảnh giữ lại cho đòn sau. Đang S4 thì cộng vào tầm cung.
 3. **Nhún** không xuyên người, tường, cột; dừng ở mép vực, không thể tự nhún xuống vực. Đứng yên khi bắn thì không nhún. Bị trói, chậm từ 60% trở lên thì không nhún.
 4. **Ba mức ẩn nấp:** địch trong **3.5 đv** thấy dấu "?" ở gần, không biết chỗ chính xác; trong **1.8 đv** thì thấy hẳn. **Tàng hình thật** *(sau Đòn Cường Hóa, sau S3)* thì không ai thấy, trừ chiêu soi. Đánh hoặc dùng chiêu là hiện. Bị trúng sát thương: hiện 0.5s.
 5. **Địch "chưa thấy Lucy"** xét liên tục 1s trước lúc bắn: đang tàng hình, sau tường, hoặc trong bụi đều tính.
@@ -185,6 +185,7 @@ Vũ khí: **nỏ nhỏ đeo cổ tay** *(đánh thường tầm 2.8)* và **dao 
 |---|---|---|---|
 | Đánh thường | Giơ cổ tay, nỏ bật cánh | Tên lá nhỏ, người nhún theo ngay | Tia lá vàng chanh |
 | Né | — | Người thành vệt lá lệch sang bên, bóng cũ tan | Chữ "Né" nhỏ, tiếng chuông gió |
+| Phản Ảnh | Nỏ gập lại, cung dài ánh sáng mở ra trong tay | Tên sáng xanh lam, bay nhanh, vệt dài | Nổ lá sáng; bắn xong cung tan, nỏ bật lại |
 | S1 | Kẹp tên giữa hai ngón | Tên xanh uốn nhẹ | Choáng: bóng tiên nhỏ xoay quanh đầu địch |
 | S2 | Ngón tay lên môi | Người trong dần từ chân | Chỉ còn hai mắt sáng rồi tắt |
 | Đòn Cường Hóa | Đảo ngược dao | Lao ra từ bóng tối | Cú đạp hai chân, địch trượt, khựng vừa, lộn ngược rồi biến mất |
@@ -344,17 +345,3 @@ Vũ khí: **nỏ nhỏ đeo cổ tay** *(đánh thường tầm 2.8)* và **dao 
 6. Nhát Cuối Ngày cấp 3, 250 SMVL, địch 80 Nỗi Sợ: (600 + 300) × 1.4 = 1260 trước giáp, rồi áp trần.
 7. Tắt Đèn: luôn có dấu chân trễ 0.5s, trừ khi có nhánh Không Dấu Chân.
 8. AI: ít nhất 40% sát thương gây ra nằm ở lúc địch từ 40 Nỗi Sợ trở lên.
-
----
-
-## 5. Sáu tướng cũ làm lại cùng đợt này
-Nội dung đầy đủ đã sửa **ngay trong file gốc**. Bảng này chỉ để biết chỗ nào đổi.
-
-| Tướng | File | Đổi gì |
-|---|---|---|
-| **Elara** | `6_TUONG_MAU.md` mục 5 | Nội tại mới *Phong Thái Tinh Linh*: tốc chạy, chống chậm, né 1 đòn mỗi 10s. Bỏ Tập Trung. S1 có nội tại *Nhắm Chuẩn* |
-| **Roxie & T-Zero** | `6_TUONG_MAU.md` mục 6 | Làm lại toàn bộ: Hợp Kim tích cả trận, 10 mốc nâng cấp, ụ súng tích lượt, robot trâu hơn, Siêu Chiến Cơ. Bỏ Mảnh, bỏ Tự Hành và Cyborg |
-| **Valerius** | `6_TUONG_MAU.md` mục 1 | S4 không nhận sát thương |
-| **Ryoma** | `6_TUONG_MAU.md` mục 2 | Thêm hút máu, Kiếm Khí hồi 100% |
-| **Boran** | `DOT_3.md` mục 1 | Đủ Nộ giảm mạnh thời gian bị khống chế, S4 dài 12s, hút máu 100%, miễn thương |
-| **Cassia** | `DOT_13.md` | S4 đổi thành **Máu Xám**: mượn trước, trả sau |

@@ -228,30 +228,10 @@ Phản xạ 0.2–0.35s theo độ khó. Mức Dễ bỏ lỡ khoảng 50% đòn
 ## 9. Sổ tay 6 tướng đợt 1
 
 ### VALERIUS
-**🤖 Tự chơi**
-- **Cự ly:** 1.5–2.5 đv, luôn quay mặt về địch.
-- **Chuỗi chính:** chiêu phụ áp sát → S1 làm chậm → đánh thường → S2.
-- **S3 là chiêu *Thủ*:** bật khi địch vung chiêu lớn; cú húc cuối phải hướng về tường hoặc vực. Đi vòng cho đúng góc trước.
-- **S4:** bật khi dưới 35% máu và địch còn trong 5 đv, hoặc **ngay trước** một chiêu cuối của địch: chặn được nhiều thì Phản Phán càng đau. Bật xong **chỉ đuổi, không lùi**.
-- **Cấm:** giơ khiên khi địch không đánh; đứng cách mép dưới 3 đv lúc bất tử.
-
-**👁 Gặp Valerius**
-- Khiên đang giơ: vòng ra sau hoặc ngừng 1s. Không ném chiêu lớn vào khiên.
-- S4 sáng vàng: chạy theo vòng quanh cột 3–4s, giữ chiêu mạnh tới lúc hết. Có chiêu đẩy và gần vực thì đẩy.
+Xem `LAM_LAI.md`.
 
 ### RYOMA
-**🤖 Tự chơi**
-- **Cự ly:** ra vào quanh 2–4 đv.
-- **Chọn cặp combo theo tình huống:** địch xa thì S3+S2; địch sát thì S1+S1; cần khống chế thì S2+S2; cần thoát thì S3+S3.
-- Luôn giữ **1 lượt S3** để thoát. Không để 2 lượt S1 cùng đầy quá 2s.
-- **Chiêu phụ:** dùng ngay khi thấy đạn bay tới, khi đủ 3 Kiếm Khí, hoặc **để hồi máu** khi dưới 60% máu và địch nằm trên đường bay. Dưới 35% máu: giữ lại 1 Kiếm Khí cho lúc chắc trúng.
-- **S4:** khi địch dưới 45% máu, hoặc để né một chiêu lớn vì không thể bị chọn 1.2s.
-- **Cấm:** đánh lẻ một chiêu rồi để quá 2s; dùng S4 vào địch đang có khiên dày.
-
-**👁 Gặp Ryoma**
-- Đếm lượt: Ryoma vừa dùng cả hai S3 thì không còn đường lui, hãy vào.
-- Khăn sáng đủ 3 dải thì đừng ném đạn, sẽ bị chém.
-- Khống chế giữa hai chiêu để cắt combo.
+Xem `LAM_LAI.md`.
 
 ### VESPER
 **🤖 Tự chơi**
@@ -282,34 +262,7 @@ Phản xạ 0.2–0.35s theo độ khó. Mức Dễ bỏ lỡ khoảng 50% đòn
 - Ignatius vừa dùng cả chiêu phụ và S3: đây là lúc lao vào.
 
 ### ELARA
-**🤖 Tự chơi**
-- **Cự ly:** 5.5–6.2 đv, bắn một phát lùi một bước, lùi theo **vòng tròn** quanh sân.
-- **Chuỗi chính:** chạm một đòn để gắn Nhắm Chuẩn → S1 → vừa lùi vừa đánh thường ở **bất kỳ khoảng cách nào** trong 4s. S2 khi địch bị chậm, bị choáng hoặc cách trên 5 đv.
-- **Chiêu phụ trước, S3 sau** khi bị áp sát. S3 không nhảy ra mép.
-- **S4:** xa trên 8 đv thì choáng lâu hơn; dùng để kết liễu hoặc ngắt chiêu tụ.
-- **Cấm:** tụ S2 khi địch trong 3 đv; đứng yên bắn khi địch đang lao tới.
-
-**👁 Gặp Elara**
-- Bị Nhắm Chuẩn *(vòng ngắm lá trên đầu)*: chạy xa không thoát, phải **nấp cột** 4s.
-- Đòn nhỏ trước để lấy lượt né, hoặc dùng chiêu có choáng.
-- Cận chiến: đi zích zắc, giữ chiêu lao cho tới khi S3 và chiêu phụ đã dùng.
-- Thấy quỳ gối kéo cung: bước ngang hoặc nấp cột.
-- Ép vào góc, đừng đuổi thẳng.
+Xem `LAM_LAI.md`.
 
 ### ROXIE & T-ZERO
-**🤖 Tự chơi**
-- **Luôn nhặt bánh răng**, kể cả khi đã giữ đủ 10, vì còn tính vào Hợp Kim. P khi có từ 4 cái trong 6 đv.
-- **Dành bánh răng:** S4 sắp hồi trong 8s thì giữ lại 3 cái, không đặt thêm ụ.
-- **Đặt ụ** thành tam giác, cách nhau 2–3 đv, Roxie đứng sau. Boom sau cùng, khi địch đã trong tầm từ 2 ụ.
-- **S3 là *Thoát*,** dùng cả khi đang bị choáng.
-- **Gọi robot** khi máu Roxie **từ 60% trở xuống** hoặc địch vừa mở chuỗi: giá tính theo máu lúc lên, nên lên lúc máu thấp thì mất ít, nhưng **không** lên khi địch vẫn còn chiêu cuối và Roxie dưới 20%. Khi lái chưa có Gatling thì lao tới; có Gatling thì giữ 4–6 đv.
-- **Robot sắp nổ:** quay lưng về phía có ụ hoặc đồng đội, để bật ra chỗ an toàn. S3 phải sẵn sàng. Tự Hủy khi robot dưới 15% máu và địch trong 3 đv.
-- **Vừa rơi khỏi robot:** S3 ngay, tránh giao tranh 3s.
-- **Siêu Chiến Cơ:** bay trên vực để cận chiến không với tới, Pháo Vệ Tinh khi địch đang choáng.
-- **Nhánh:** cần chọn nhánh cấp 12 mới mở mốc 35 và 40.
-- **Cấm:** đi nhặt bánh răng sát mép vực hoặc sát chân địch.
-
-**👁 Gặp Roxie**
-- Ép ngay từ đầu trận, giẫm bánh răng khi tiện đường. Càng về hiệp cuối càng khó thắng.
-- Phá ụ nếu dưới 3 đòn; từ 3 Hợp Kim ụ chết thì nổ, đánh từ ngoài 2 đv. Bị Khóa Mục Tiêu: chạy ra khỏi tầm ụ trong 4s.
-- Robot: giữ chiêu mạnh cho **sau khi Roxie bật ra**, lúc đó Roxie chỉ còn 20% máu, chậm và yếu 3s.
+Xem `LAM_LAI.md`.
