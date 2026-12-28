@@ -156,7 +156,7 @@ Người dùng chọn kiểu gọn quen thuộc của MOBA điện thoại, thê
 | **Livor** | Bỏ hàng này; Ăn Mòn là dấu trên người địch | **Không có**: khung chỉ còn máu |
 | **Lucy** | Né 10 giây *(4)* | Bình thường |
 | **Pactum** | Số Vật Sở Hữu *(3)* + mặt đồng xu *(5)* | Bình thường |
-| **Roxie** | Hạt 10 bánh răng *(1)* + số Hợp Kim *(3, ngoại lệ được ghép)* | Theo hồ sơ tướng |
+| **Roxie** | Hạt 10 bánh răng *(1)* + số Hợp Kim *(3, ngoại lệ được ghép)* | **Không có**: khung chỉ còn máu |
 | **Số 7** | Kéo hoặc Ma Đao *(5)* + số mảnh trên sàn *(3, ngoại lệ được ghép)* | Thay bằng **Giải Phóng**, bạc; đủ 100% thì chớp |
 | **Yamada** | Đang có Dấu trên ai đó: thanh đỏ rút 6 giây *(6)* | Bình thường |
 | **Zafir** | Số Nanh *(3)* | Bình thường |
@@ -172,7 +172,7 @@ Người dùng chọn kiểu gọn quen thuộc của MOBA điện thoại, thê
 
 Địch chỉ có ô cấp và tên, **không vẽ khung rỗng**. Chế độ Tập luyện bật được thanh địch, khi đó máu màu đỏ `#e0201b`.
 
-**Bài thử:** chụp màn hình điện thoại 6 inch, hai tướng đứng cạnh nhau: đọc được cấp, đếm được hạt, hai thanh không đè nhau *(cách dưới 1,5 đv thì tự đẩy lên xuống)*. Kestrel bắn trúng 5 lần: đủ 5 hạt rồi đổi sang thanh rút. Livor không có vạch xanh dương.
+**Bài thử:** chụp màn hình điện thoại 6 inch, hai tướng đứng cạnh nhau: đọc được cấp, đếm được hạt, hai thanh không đè nhau *(cách dưới 1,5 đv thì tự đẩy lên xuống)*. Kestrel bắn trúng 5 lần: đủ 5 hạt rồi đổi sang thanh rút. Livor, Roxie, Ryoma không có vạch xanh dương.
 
 ## 9. Kiểm tra trước khi nhận một tướng
 - [ ] Thu nhỏ còn 100 điểm ảnh, tô đen: vẫn nhận ra ai.
