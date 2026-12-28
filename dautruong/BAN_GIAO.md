@@ -2,7 +2,19 @@
 
 > Mỗi khi có thay đổi, cập nhật bảng này. **Chưa chắc AI kia đang có gì thì gửi theo cột "Gửi từ đầu".**
 
-## 0. Mới nhất: đợt 18 — Số 7, Lucy, Grimm, và 6 tướng cũ làm lại
+## 0. Mới nhất: bản đồ mới, sương mù, giấu máu địch
+| Gửi | Nội dung |
+|---|---|
+| **`BAN_DO_MOI.md`** | 12 sân kèm tọa độ, vật thể mới, sương mù, giấu thanh máu, luật cho máy chơi, bài thử. Thay mục 1–5 của `BAN_DO.md` |
+
+**Lời nhắn kèm:**
+```
+Đọc BAN_DO_MOI.md. Làm đúng thứ tự ở mục 10, xong bước nào chạy thử và báo bước đó, đừng làm gộp.
+Bước 1 chỉ đổi cỡ sân, camera, nhịp hiệp và xếp lại tám sân cũ. Bước 2 sương mù phải sửa cả máy chơi: không được đọc vị trí hay máu thật của địch khi không thấy.
+Vị trí vật thể lấy ở bảng "Vị trí", sơ đồ chữ chỉ để hình dung. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
+```
+
+## 0-00000. Đợt 18 — Số 7, Lucy, Grimm, và 6 tướng cũ làm lại
 | Gửi | Nội dung |
 |---|---|
 | **`DOT_18.md`** | Ba tướng mới |

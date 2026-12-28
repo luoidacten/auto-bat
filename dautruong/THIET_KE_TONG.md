@@ -207,20 +207,13 @@ Hồi của phép tính xuyên hiệp: hiệp sau dùng tiếp phần còn lại
 | 🩸 **Khăn Thủy Ngân** | 45s | +35 SMVL, +40 kháng phép | Xóa mọi khống chế, kể cả áp chế |
 | 🏹 **Cung Phong Thần** | 40s | +30 SMVL, +20% chí mạng | Lướt 3 đv rồi bắn 3 mũi tên, mỗi mũi 60% SMVL |
 
-## 8. Sàn đấu *(lấy từ Legacy)*
-
-| Sàn | Viền | Điểm riêng |
-|---|---|---|
-| **Đấu Trường Đá** | 🧱 Tường | 4 cột đá; đá lở có báo trước, choáng 0.5s |
-| **Rừng Cổ Thụ** | 🧱 Tường | Bụi rậm che tầm nhìn, nhiều gốc cây chắn đạn |
-| **Đền Sấm Sét** | 🧱 Tường | Tia sét giáng gần tướng, báo trước 1s |
-| **Đảo Thiên Không** | 🕳 Vực | Bệ mây bật người về giữa sân |
-| **Miệng Hỏa Sơn** | 🕳 Vực | Sàn nhỏ, mạch dung nham phun trào |
-| **Bến Cảng Bão Tố** | 🕳 Vực | Sóng quét ngang có báo trước: chậm 40% trong 1.5s và nhận 60 sát thương, không đẩy |
-| **Ngai Võ Thần** *(Võ Đài)* | Nửa tường, nửa vực | Ấn Võ Thần: chiếm 2s nhận +15% sát thương trong 8s |
-
-- Kích thước Solo khoảng **22 × 16 đv**; Võ Đài khoảng **30 × 22 đv**.
-- Màn chọn tướng hiện rõ biểu tượng 🧱 hoặc 🕳. Hai bên cấm mỗi người 1 sàn, còn lại bốc ngẫu nhiên. Một trận đánh trên cùng một sàn.
+## 8. Sàn đấu
+**12 sàn**, đầy đủ sơ đồ, vị trí và luật ở **`BAN_DO_MOI.md`**.
+- 🧱 Tường: Đấu Trường Đá, Rừng Cổ Thụ, Mê Cung Nguyệt Thạch, Đền Sấm Sét. 🕳 Vực: Đảo Thiên Không, Miệng Hỏa Sơn, Bến Cảng Bão Tố, Đảo Rune, Đảo Nổi Latter. Nửa nửa: Đồi Gió, Con Tàu Lucas, Ngai Võ Thần *(chỉ Võ Đài)*.
+- Solo khoảng **32 × 24 đv**, Võ Đài khoảng **40 × 30**, Ngai **44 × 30**.
+- Mọi sàn có Cây Sự Sống, Đá Tỏa Sáng, Hoa Sinh Mệnh. Có **sương mù chiến trận**, **không thấy thanh máu địch**.
+- Hiệp dài 50–85 giây, sân thu hẹp từ giây 60. Số này thay cho mọi con số cũ về thời gian hiệp.
+- Hai bên cấm mỗi người **2** sàn, còn lại bốc ngẫu nhiên. Một trận đánh trên cùng một sàn.
 
 ## 9. Võ Đài
 - **4 đội × 2 tướng**, mỗi đội 100 **máu đội**. Chơi một mình: bạn quản **cả 2 tướng**. Chơi online: mỗi người quản 1 tướng.
