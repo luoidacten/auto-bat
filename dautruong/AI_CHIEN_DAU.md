@@ -5,7 +5,7 @@
 > - **🤖 Tự chơi:** AI cầm tướng này đánh thế nào.
 > - **👁 Gặp tướng này:** AI ở phía đối diện phải làm gì.
 
-> **Sương mù và giấu máu:** máy chỉ được dùng thứ phe nó đang thấy; mọi "địch dưới X% máu" trong file này là số **đoán**. Luật, trí nhớ, chọn việc lớn: `BAN_DO_MOI.md` mục 8 và 8.1. Sáu tầng dưới đây chỉ dùng cho lúc **đánh nhau**.
+> **Sương mù và giấu máu:** đọc `AI_SUONG_MU.md` trước. File đó lo việc tìm, đuổi, rình, rút, chọn việc; sáu tầng dưới đây chỉ dùng lúc **đang giáp mặt**. Mọi "địch dưới X% máu" ở đây là số **đoán**.
 
 ## 1. AI nghĩ theo thứ tự nào
 Mỗi 0.1s AI đi từ trên xuống, gặp tầng nào đúng thì làm và **bỏ qua các tầng dưới**.

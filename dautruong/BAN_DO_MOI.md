@@ -49,7 +49,6 @@ Mong đợi một hiệp dài 50–85 giây.
 | **Chung mắt** | Võ Đài: hai đồng đội thấy chung. Vật triệu hồi, ụ súng, chim, robot thấy vòng 5 đv cho phe mình |
 | **Dấu cuối** | Địch vừa khuất: bóng mờ đứng ở chỗ thấy lần cuối 2 giây |
 | **Lộ mình** | Trúng đòn của địch trong sương: kẻ đánh lộ ra 1 giây. Dùng chiêu cuối: lộ 1 giây cho cả hai bên |
-| **Tiếng động** | Địch chạy trong vòng 12 đv: rìa màn hình có gợn sóng nhẹ chỉ hướng, không chỉ khoảng cách. Tàng hình thì không có |
 | **Báo trước** | Vòng báo của **nguy hiểm trên sân** luôn thấy, kể cả trong sương. Vòng báo **chiêu địch** chỉ thấy khi nằm trong tầm nhìn |
 | **Chọn mục tiêu** | Không khóa được kẻ không thấy. Chiêu ngắm hướng, ngắm chỗ vẫn bắn mò vào sương được |
 
@@ -64,7 +63,7 @@ Mong đợi một hiệp dài 50–85 giây.
 | **Lucy** | "Địch chưa thấy Lucy" tính cả đứng trong sương. S4 xóa sương toàn sân |
 | **Grimm** | *Dấu Chân Máu* thấy xuyên sương. Tầm lộ 4,5 đv giữ nguyên |
 | **Kestrel Dune** | Diều hâu thấy vòng 7 đv quanh nó |
-| **Sniper, Zafir, Vesper** | Giữ luật tàng hình; tàng hình trong sương thì không có gợn sóng tiếng động |
+| **Sniper, Zafir, Vesper** | Giữ luật tàng hình |
 | **Joker, Mirage, Alice** | Ảo ảnh trông y như thật, kể cả bóng mờ dấu cuối |
 | **Roxie** | Ụ súng thấy vòng 5 đv, chỉ bắn kẻ phe mình đang thấy |
 | **Antony, Tesla, mọi vùng đặt sẵn** | Vùng của mình luôn thấy; của địch thì phải lại gần |
@@ -108,7 +107,6 @@ Người chơi chỉ thấy số máu, mana, khiên của **mình và đồng đ
 - Phải đứng trong **3 đv** quanh cây thì mới được ăn, kể cả tướng đánh xa. Chiêu, lính, ụ, vật triệu hồi đánh vào không tính.
 - Không giảm hồi của phép bổ trợ và trang bị. Chiêu tích lượt thì giảm thời gian của lượt đang hồi.
 - Đánh cây không bị tính là đánh trúng địch: không nạp nội tại, không tích Nộ, không hút máu, không mất tàng hình.
-- Đang ăn thì có tiếng rung lá, địch trong 12 đv nghe được hướng.
 - **Hình:** cây thấp, thân xoắn như bắp tay, ba quả đỏ cam to. Mỗi lượt nổ một quả, nhìn số quả là biết còn mấy lượt.
 
 Cây Sự Sống **thay cho** hai bông hoa hồi máu cũ ở Võ Đài.
@@ -308,7 +306,7 @@ Sơ đồ nhìn từ trên xuống. Mỗi ô ngang 0,5 đv, dọc 1 đv. Viền 
 | **Công tắc trăng** `N` | Đứng **0,8 giây**: cả ba cổng **xoay nhanh 90°** trong 0,6 giây, ai bị cánh cổng quét trúng: 50 +5/cấp, đẩy 2 đv. Rồi **khóa đứng yên 6 giây**. Hồi 12 giây |
 | **Trăng Tròn** | Giây 40, kéo dài 8 giây: mọi tường cao và cổng **trong suốt**, nhìn xuyên được nhưng vẫn chặn người và đạn. Báo 3 giây bằng ánh trăng |
 
-**Đánh thế nào:** sương mù làm mê cung thành mê cung thật. Nghe hướng tiếng động, dùng cổng dịch chuyển đi vòng, đóng cổng trước mặt kẻ đuổi. **Đấu sĩ, sát thủ** hợp; **xạ thủ tầm xa** phải chờ Trăng Tròn để biết đường.
+**Đánh thế nào:** sương mù làm mê cung thành mê cung thật. Nhìn cổng vừa xoay, cây vừa trụi mà đoán, dùng cổng dịch chuyển đi vòng, đóng cổng trước mặt kẻ đuổi. **Đấu sĩ, sát thủ** hợp; **xạ thủ tầm xa** phải chờ Trăng Tròn để biết đường.
 
 ### 6.4. Đền Sấm Sét *(làm lại)*
 **Cảnh:** đá tím xanh, cờ xanh dương, trời tím đêm. **Mới:** bốn cột đồng quấn dây, đầu cột có quả cầu, nạp điện thì kêu rè rè và sáng xanh.
@@ -890,43 +888,8 @@ Rìa không vỡ, dùng vòng lửa. Mỗi trận một Hoa Sinh Mệnh, nở **
 - Đảo Rune: vòng cổ ngữ rộng thêm 0,5 đv. Đảo Latter: hố bán kính 5,6.
 - **Cấm sân:** 13 sân Solo thì mỗi bên cấm **2**, còn lại bốc ngẫu nhiên.
 
-## 8. Máy chơi thế nào với sương mù và không thấy máu
-**Máy không được gian lận:** không biết vị trí thật của kẻ ngoài tầm nhìn, không đọc số máu, mana, hồi chiêu thật của địch.
-
-- **Trí nhớ:** nhớ chỗ thấy lần cuối, hướng đi và tốc chạy; mỗi giây vùng đoán rộng thêm. Quá 6 giây thì coi như không biết.
-- **Đi tìm:** Đá Tỏa Sáng gần nhất → Cây Sự Sống → chỗ thấy lần cuối. Không đi thẳng qua bụi khi chưa soi. Nghe tiếng động thì quay về hướng đó.
-- **Đoán máu:** lấy máu tối đa ước theo tên và cấp, trừ sát thương mình đã gây, cộng hồi máu nhìn thấy, sai số **±12%**. Rồi chỉnh theo bốn mức hình dáng ở mục 3. Mọi điều kiện "địch dưới X% máu" trong hồ sơ tướng đều dùng **số đoán**, không dùng số thật.
-- **Bắn mò:** chỉ khi vùng đoán nhỏ hơn 3 đv và chiêu không phải chiêu cuối.
-- **Hoa Sinh Mệnh:** bắt đầu ăn khi không thấy địch và địch ít nhất 5 giây chưa xuất hiện gần đó, hoặc địch đang bị khống chế từ 1,5 giây. Thấy địch ăn: bỏ mọi việc, tới phá bằng đòn xa nhất. Giây 30 thì đã phải đứng trong 8 đv quanh hoa.
-- **Quả vàng** đáng đi lấy nếu cách dưới 8 đv và máu trên 40%.
-- **Món phải bấm:** dùng khi địch nằm trong vùng trúng hoặc sẽ đi vào trong 1 giây; không bấm khi chính mình đứng trong vùng. Học Viện: thử tính đường tia nếu xoay từng gương một nấc, có nấc nào trúng địch mà không trúng mình thì đánh gương đó.
-- **Sân vực, hố:** đứng cách mép ít nhất 2,5 đv khi địch còn chiêu đẩy; Đồi Gió là 4 đv phía cuối gió.
-- **Độ khó:** Dễ sai số máu ±25%, quên sau 3 giây. Khó sai số ±8%, nhớ 8 giây.
-
-### 8.1. Máy chơi phải làm lại những gì
-Không viết lại từ đầu. **Sổ tay từng tướng, chuỗi chiêu, luật cấm, cách né giữ được.** Thứ phải làm mới là mắt, trí nhớ và cách đi trên sân.
-
-| Phần | Giữ hay làm mới | Việc |
-|---|---|---|
-| **1. Mắt** | Làm mới, **làm đầu tiên** | Một chỗ duy nhất trả lời "tôi đang thấy gì": địch, vùng chiêu, đạn, vật thể. Mọi phần khác chỉ được hỏi chỗ này, không đọc thẳng dữ liệu trận |
-| **2. Trí nhớ** | Làm mới | Chỗ thấy cuối, máu đoán, chiêu địch đã dùng lúc nào, vật thể nào vừa hết và bao giờ có lại |
-| **3. Tìm đường** | Làm lại | Sân nhiều tường, hố, sàn tạm: tìm đường trên lưới 0,5 đv, tính lại khi địa hình đổi. Chỗ nguy hiểm thì tốn đường hơn, vực và hố thì cấm |
-| **4. Chọn việc lớn** | Làm mới | Mỗi 0,5 giây chấm điểm: đánh · tìm địch · ăn cây · tranh hoa · dùng món trên sân · rút. Việc điểm cao nhất được làm, phải hơn việc đang làm **15%** mới đổi, để máy không giật qua lại |
-| **5. Đánh nhau** | Giữ | Sáu tầng trong `AI_CHIEN_DAU.md`, chỉ thay máu thật bằng máu đoán |
-| **6. Luật từng sân** | Làm mới, nhỏ | Mỗi sân khai báo món của nó bằng bốn thông tin: vùng trúng, lúc trúng, ai kích, lợi gì. Máy dùng chung một cách đọc, **không viết riêng cho từng sân** |
-
-**Điểm thử cho phần 4** *(0–100, cộng hoặc trừ theo tình huống)*
-| Việc | Gốc | Cộng | Trừ |
-|---|---|---|---|
-| Đánh | 50 | +20 máu đoán của địch thấp hơn mình · +15 đủ chiêu | −30 địch đang có thứ bất tử · −15 còn dưới 2 chiêu |
-| Tìm địch | 35 | +5 mỗi giây không thấy ai | −20 máu dưới 40% |
-| Cây Sự Sống | 30 | +25 máu hoặc mana dưới 50% · +10 còn quả vàng | −3 mỗi đv đường đi |
-| **Cây Sức Mạnh** | 25 | **+12 mỗi chiêu đang hồi trên 4 giây** · +10 máu dưới 60% | −3 mỗi đv đường đi · −25 địch trong 5 đv và mình đang yếu hơn |
-| Hoa Sinh Mệnh | 40 | +30 không thấy địch từ 5 giây · +20 đang thua máu | −50 địch đang thấy mình |
-| Phá địch ăn hoa | 90 | | |
-| Rút | 20 | +40 máu dưới 25% · +20 hết chiêu | −20 địch cũng dưới 25% |
-
-**Cách dùng Cây Sức Mạnh:** xả hết chiêu trước rồi mới tới ăn, không ăn khi mọi chiêu đang sẵn. Đang đánh gần cây thì xen đòn vào cây giữa lúc địch bị choáng. Thấy địch đang ăn thì chen vào cướp lượt cuối. Bị đuổi thì đánh một lượt lấy tốc chạy rồi chạy tiếp, không cố ăn đủ ba.
+## 8. Máy chơi
+Luật nhìn, nhớ, truy vết, phục kích, chọn việc và phối hợp nằm ở **`AI_SUONG_MU.md`**. Máy không được đọc vị trí, máu, hồi chiêu thật của địch.
 
 ## 9. Phải xem lại vì sân to và hiệp dài hơn
 | Thứ | Vì sao | Chỉnh thử |
@@ -940,10 +903,10 @@ Không viết lại từ đầu. **Sổ tay từng tướng, chuỗi chiêu, lu�
 ## 10. Thứ tự làm và bài thử
 **Làm theo thứ tự, xong bước nào chạy thử bước đó:**
 1. Cỡ sân mới, camera, bản đồ nhỏ, Hành Quân, nhịp hiệp mới. Xếp lại tám sân cũ, chưa cần nguy hiểm mới.
-2. Sương mù và Tiếng Vang. Máy chơi phần 1, 2, 3 ở mục 8.1.
+2. Sương mù và Tiếng Vang. Máy chơi: `AI_SUONG_MU.md` mục 10, 2, 3, 4, 5.
 3. Giấu thanh máu địch, bốn mức hình dáng.
-4. Cây Sự Sống, Cây Sức Mạnh, Đá Tỏa Sáng, Hoa Sinh Mệnh. Máy chơi phần 4.
-5. Nguy hiểm mới của tám sân cũ, mỗi lần một sân. Máy chơi phần 6.
+4. Cây Sự Sống, Cây Sức Mạnh, Đá Tỏa Sáng, Hoa Sinh Mệnh. Máy chơi: mục 6, 7.
+5. Nguy hiểm mới của tám sân cũ, mỗi lần một sân. Khai báo bốn thông tin của từng món cho máy.
 6. Sân mới: Đồi Gió → Đảo Rune → Con Tàu Lucas → Xưởng Cơ Khí → Học Viện → Đảo Latter *(kèm Sàn mây mỏng, vì cùng cần sàn có lỗ)*.
 
 **Hiệu năng:** lưới sương 0,5 đv *(32 × 24 là 3072 ô)*, tính lại 10 lần mỗi giây, làm mịn khi vẽ. Điện thoại tầm trung không được tụt quá 10% khung hình.

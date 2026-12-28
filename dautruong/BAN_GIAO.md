@@ -6,11 +6,12 @@
 | Gửi | Nội dung |
 |---|---|
 | **`BAN_DO_MOI.md`** | 14 sân kèm tọa độ, vật thể mới, sương mù, giấu thanh máu, luật cho máy chơi, bài thử. Thay mục 1–5 của `BAN_DO.md` |
+| **`AI_SUONG_MU.md`** | File mới: máy chơi nhìn, nhớ, truy vết, phục kích, chọn việc, phối hợp trong sương. Gửi cùng `AI_CHIEN_DAU.md`, `AI_VO_DAI.md` |
 
 **Lời nhắn kèm:**
 ```
 Đọc BAN_DO_MOI.md. Làm đúng thứ tự ở mục 10, xong bước nào chạy thử và báo bước đó, đừng làm gộp.
-Bước 1 chỉ đổi cỡ sân, camera, nhịp hiệp và xếp lại tám sân cũ. Bước 2 sương mù phải sửa cả máy chơi theo mục 8.1, phần "Mắt" làm đầu tiên: không được đọc vị trí hay máu thật của địch khi không thấy.
+Bước 1 chỉ đổi cỡ sân, camera, nhịp hiệp và xếp lại tám sân cũ. Bước 2 sương mù phải sửa cả máy chơi theo AI_SUONG_MU.md, làm màn hình xem máy nghĩ gì trước: không được đọc vị trí hay máu thật của địch khi không thấy.
 Vị trí vật thể lấy ở bảng "Vị trí", sơ đồ chữ chỉ để hình dung. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
 ```
 
