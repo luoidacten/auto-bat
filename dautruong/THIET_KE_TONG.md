@@ -208,10 +208,10 @@ Hồi của phép tính xuyên hiệp: hiệp sau dùng tiếp phần còn lại
 | 🏹 **Cung Phong Thần** | 40s | +30 SMVL, +20% chí mạng | Lướt 3 đv rồi bắn 3 mũi tên, mỗi mũi 60% SMVL |
 
 ## 8. Sàn đấu
-**14 sàn**, đầy đủ sơ đồ, vị trí và luật ở **`BAN_DO_MOI.md`**.
-- 🧱 Tường: Đấu Trường Đá, Rừng Cổ Thụ, Mê Cung Nguyệt Thạch, Đền Sấm Sét, Học Viện, Xưởng Cơ Khí. 🕳 Vực: Đảo Thiên Không, Miệng Hỏa Sơn, Bến Cảng Bão Tố, Đảo Rune, Đảo Nổi Latter. Nửa nửa: Đồi Gió, Con Tàu Lucas, Ngai Võ Thần *(chỉ Võ Đài)*.
+**15 sàn**, đầy đủ sơ đồ, vị trí và luật ở **`BAN_DO_MOI.md`**.
+- 🧱 Tường: Đấu Trường Đá, Rừng Cổ Thụ, Mê Cung Nguyệt Thạch, Đền Sấm Sét, Học Viện, Xưởng Cơ Khí, Đồng Cỏ Gvant. 🕳 Vực: Đảo Thiên Không, Miệng Hỏa Sơn, Bến Cảng Bão Tố, Đảo Rune, Đảo Nổi Latter. Nửa nửa: Đồi Gió, Con Tàu Lucas, Ngai Võ Thần *(chỉ Võ Đài)*.
 - Solo khoảng **32 × 24 đv**, Võ Đài khoảng **40 × 30**, Ngai **44 × 30**.
-- Mọi sàn có Cây Sự Sống, Cây Sức Mạnh, Đá Tỏa Sáng, Hoa Sinh Mệnh. Có **sương mù chiến trận**, thanh máu địch **chỉ cập nhật tới lần cuối nhìn thấy**.
+- Mọi sàn có Cây Sự Sống, Cây Sức Mạnh, Đá Tỏa Sáng, Hoa Sinh Mệnh. Có **sương mù chiến trận**, thanh máu địch **chỉ hiện khi nhìn thấy**, khuất thì còn ảnh đại diện.
 - Hiệp dài 50–85 giây, sân thu hẹp từ giây 60. Số này thay cho mọi con số cũ về thời gian hiệp.
 - Hai bên cấm mỗi người **2** sàn, còn lại bốc ngẫu nhiên. Một trận đánh trên cùng một sàn.
 

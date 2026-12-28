@@ -1,4 +1,4 @@
-# BẢN ĐỒ MỚI — Mười bốn sân, sương mù, vật thể mới
+# BẢN ĐỒ MỚI — Mười lăm sân, sương mù, vật thể mới
 
 > Tài liệu ý tưởng, **không có code**. **Thay cho mục 1–5 của `BAN_DO.md`**: mọi sân cũ đổi cỡ và xếp lại ở đây. Luật nào của `BAN_DO.md` không nhắc tới thì giữ nguyên.
 > **1 đv = bề ngang một tướng.** Tọa độ `(x, z)`: giữa sân `(0; 0)`, x dương bên phải, z dương gần người xem. Nghiêng dương là đầu bên phải chúc về phía người xem.
@@ -46,7 +46,7 @@ Mong đợi một hiệp dài 50–85 giây.
 | **Ngoài tầm nhìn** | Địa hình vẫn thấy nhưng tối và bạc màu. **Không thấy**: tướng, lính, ụ, vật triệu hồi, vùng chiêu và đạn của địch |
 | **Đạn bay từ sương** | Chỉ hiện khi vào vùng mình thấy |
 | **Chung mắt** | Võ Đài: hai đồng đội thấy chung. Vật triệu hồi, ụ súng, chim, robot thấy vòng 5 đv cho phe mình |
-| **Dấu cuối** | Địch vừa khuất: bóng mờ đứng ở chỗ thấy lần cuối 2 giây |
+| **Dấu cuối** | Địch vừa khuất: **ảnh đại diện** của nó nằm lại chỗ thấy lần cuối, mờ dần trong 6 giây |
 | **Lộ mình** | Trúng đòn của địch trong sương: kẻ đánh lộ ra 1 giây. Dùng chiêu cuối: lộ 1 giây cho cả hai bên |
 | **Báo trước** | Vòng báo của **nguy hiểm trên sân** luôn thấy, kể cả trong sương. Vòng báo **chiêu địch** chỉ thấy khi nằm trong tầm nhìn |
 | **Chọn mục tiêu** | Không khóa được kẻ không thấy. Chiêu ngắm hướng, ngắm chỗ vẫn bắn mò vào sương được |
@@ -63,23 +63,23 @@ Mong đợi một hiệp dài 50–85 giây.
 | **Grimm** | *Dấu Chân Máu* thấy xuyên sương. Tầm lộ 4,5 đv giữ nguyên |
 | **Kestrel Dune** | Diều hâu thấy vòng 7 đv quanh nó |
 | **Sniper, Zafir, Vesper** | Giữ luật tàng hình |
-| **Joker, Mirage, Alice** | Ảo ảnh trông y như thật, kể cả bóng mờ dấu cuối |
+| **Joker, Mirage, Alice** | Ảo ảnh trông y như thật, kể cả ảnh đại diện ở chỗ thấy cuối |
 | **Roxie** | Ụ súng thấy vòng 5 đv, chỉ bắn kẻ phe mình đang thấy |
 | **Antony, Tesla, mọi vùng đặt sẵn** | Vùng của mình luôn thấy; của địch thì phải lại gần |
 
-## 3. 🩸 Thanh máu địch: đúng tới lần cuối nhìn thấy
+## 3. 🩸 Thanh máu địch: thấy thì hiện, khuất thì chỉ còn ảnh đại diện
 Hình thanh máu và hàng nội tại phía dưới: `DO_HOA.md` mục 8.1.
 
 | Địch đang | Thanh máu, mana, khiên, nội tại của nó |
 |---|---|
 | **Trong tầm nhìn** | Hiện đầy đủ, màu đỏ, cập nhật liên tục |
-| **Khuất** *(sương, bụi, tàng hình)* | **Đứng yên ở số lần cuối thấy**, chuyển màu nhạt. Nó hồi máu, uống quả, mất máu ở ngoài tầm nhìn thì mình **không biết** |
-| **Thấy lại**, dù chỉ 1 giây | Nhảy ngay về số thật, phần chênh nháy trắng 0,4 giây |
-| **Đầu hiệp, chưa thấy lần nào** | Đầy máu |
+| **Khuất** *(sương, bụi, tàng hình)* | **Không hiện thanh nào.** Chỉ còn **ảnh đại diện** của nó ở chỗ thấy lần cuối |
+| **Thấy lại**, dù chỉ 1 giây | Thanh hiện lại đúng số thật |
+| **Đầu hiệp, chưa thấy lần nào** | Chỉ có ảnh đại diện ở góc màn hình, ghi "chưa thấy" |
 
-- **Xem ở đâu khi khuất:** trên bóng mờ dấu cuối trong 2 giây; sau đó ở **ô chân dung địch** phía trên màn hình, kèm số giây từ lần thấy cuối *(ví dụ "7s")*.
-- Đòn của mình trúng địch trong sương *(chiêu mò, thiêu đốt còn cháy)*: vẫn hiện số sát thương, nhưng thanh **không** cập nhật, trừ khi đòn đó làm địch lộ ra. Địch chết thì luôn được báo.
-- Võ Đài: đồng đội thấy thì mình cũng được cập nhật.
+- **Ảnh đại diện:** hình tròn nhỏ viền đỏ, nằm trên sàn ở chỗ thấy lần cuối và trên bản đồ nhỏ, mờ dần rồi tắt sau **6 giây**. Dưới ảnh có số giây *(ví dụ "3s")*. Mình muốn biết nó còn bao nhiêu máu thì **tự nhớ**.
+- Đòn của mình trúng địch trong sương *(chiêu mò, thiêu đốt còn cháy)*: vẫn hiện số sát thương, nhưng thanh **không** hiện, trừ khi đòn đó làm địch lộ ra. Địch chết thì luôn được báo.
+- Võ Đài: đồng đội thấy thì mình cũng thấy thanh máu.
 - **Ảo ảnh** mang thanh máu y như bản thật.
 - Hồi chiêu của địch vẫn không hiện, phải tự nhớ.
 
@@ -125,11 +125,12 @@ Cây Sự Sống **thay cho** hai bông hoa hồi máu cũ ở Võ Đài.
 | Cánh diều, gió, cối xay | `J` `X` | Đồi Gió | 🟡 |
 | Đại bác, sàn nghiêng, lan can | `U` | Con Tàu Lucas | 🟡 |
 | Laser trần, gương xoay | `B` | Học Viện | 🟡 |
+| Chum lửa, Cây Vọng | `Z` `V` | Đồng Cỏ Gvant | 🟡 |
 | Băng chuyền, máy dập, cần đảo chiều | `>` `<` `W` `N` | Xưởng Cơ Khí | 🟡 |
 
 **Luật chung cho mọi món phải bấm:** đứng cạnh trong 1 đv, giữ yên đủ thời gian ghi ở từng món, trúng đòn của tướng là phải làm lại. Ai cũng dùng được, và **mọi món đều đánh trúng cả người bấm**.
 
-**So nhanh mười bốn sân**
+**So nhanh mười lăm sân**
 | Sân | Cỡ | Viền | Ý chính | Lật kèo bằng gì |
 |---|---|---|---|---|
 | **Đấu Trường Đá** | 32 × 24 | 🧱 | Tường có chông bật lên | Dụ địch đứng sát tường rồi gạt cần |
@@ -146,6 +147,7 @@ Cây Sự Sống **thay cho** hai bông hoa hồi máu cũ ở Võ Đài.
 | **Con Tàu Lucas** 🆕 | 40 × 18 | 🧱 hai đầu, 🕳 hai mạn | Sàn nghiêng, đại bác bắn ngang boong | Lan can chỉ đỡ được một lần |
 | **Học Viện** 🆕 | 32 × 24 | 🧱 | Laser từ trần rạch xuống sàn, bật qua gương | Xoay gương phút chót để bẻ tia vào địch |
 | **Xưởng Cơ Khí** 🆕 | 32 × 24 | 🧱 | Băng chuyền chở người vào máy dập | Đảo chiều băng đúng lúc |
+| **Đồng Cỏ Gvant** 🆕 | 32 × 24 | 🧱 | Bụi khắp nơi, cây cao, góc khuất | Đốt cỏ, lửa lan từ bụi này sang bụi kia |
 
 ## 6. Từng sân
 Sơ đồ nhìn từ trên xuống. Mỗi ô ngang 0,5 đv, dọc 1 đv. Viền `|` `-` là tường, `~` là vực. `1` `2` là chỗ xuất phát. Ký hiệu cũ: `O` cột, `#` tường cao, `=` tường thấp, `%` tường nứt, `X` cổng xoay, `b` bụi, `T` thùng nổ, `C` cổng dịch chuyển, `P` ngọc phù, `^` bệ bật, `a` Ấn.
@@ -878,15 +880,73 @@ Rìa không vỡ, dùng vòng lửa. Mỗi trận một Hoa Sinh Mệnh, nở **
 
 **Đánh thế nào:** băng chuyền là đường rút nhanh, cũng là đường tới máy dập. Trói hoặc choáng địch ở đầu băng rồi để băng tự chở họ vào. Người đang bị đuổi gạt cần cho băng chạy ngược. **Tướng khống chế, đặt bẫy** hợp; **tướng đứng yên bắn** tránh xa hai băng.
 
+### 6.15. 🆕 Đồng Cỏ Gvant
+**Vùng:** chưa chốt. **Cảnh:** đồng cỏ cao ngang đầu người, cây thân thẳng cao vút, tán che nắng thành từng mảng sáng tối, hàng rào đá phủ dây leo, chum đất đựng lửa của người chăn thú. Viền là rặng cây dày. Ba màu: cỏ vàng xanh `#b7b84a`, thân cây `#5a4632`, nắng `#ffe08a`.
+```
+ ----------------------------------------------------------------
+|................................................................|
+|..............Z........bbbbbb.............bbbbbb................|
+|........bbbbb.........bbbbbbbb....M.......bbbbbbb...........L...|
+|.......bbbbbbb........bbbbbbb.........OO..bbbbbb.###............|
+|.......bbbbbbb.........bbbbb.........OOOO........###..bbbbbbb...|
+|........bbbbb..............................V.....###..bbbbbbbb..|
+|.................OOOO....#########...............###..bbbbbbb...|
+|.....OO..........OOO..................bbbbbbb...........bbb.....|
+|....OOOO.......bbb...................bbbbbbbb...................|
+|.............bbbbbbb..................bbbbbbb......OOOO....S....|
+|.............bbbbbbbb...O....bbbbbb.....bb.........OOO..........|
+|..............bbbbbb..OOOO..bbbbbbbb............................|
+|......1.....................bbbbHbbb..OOOO..bbbbbb.......2......|
+|..........OOO.........bb.....bbbbbb....O...bbbbbbbb.............|
+|.........OOOO......bbbbbbb..................bbbbbbb.............|
+|....S..............bbbbbbbb...................bbb.......OOOO....|
+|.....bbb...........bbbbbbb..................OOO..........OO.....|
+|...bbbbbbb..###...............#########....OOOO.................|
+|..bbbbbbbb..###.....V..............................bbbbb........|
+|...bbbbbbb..###........OOOO.........bbbbb.........bbbbbbb.......|
+|............###.bbbbbb..OO.........bbbbbbb........bbbbbbb.......|
+|....L..........bbbbbbb............bbbbbbbb.........bbbbb........|
+|................bbbbbb.......M.....bbbbbb........Z..............|
+|................................................................|
+ ----------------------------------------------------------------
+```
+| Vị trí | |
+|---|---|
+| Xuất phát | (−12,6; 0) · (12,6; 0) |
+| Cây cao, bán kính 0,8 | (−6,6; −5,2) · (−10,4; 2,2) · (−3,4; 7,6) · (−13; −3,8) · (−3,8; −0,6) · (6,6; 5,2) · (10,4; −2,2) · (3,4; −7,6) · (13; 3,8) · (3,8; 0,6) |
+| Tường cao | (−1,4; −5,6) dài 3,6, nằm ngang · (−9,4; 7) dài 3, dọc · (1,4; 5,6) dài 3,6, nằm ngang · (9,4; −7) dài 3, dọc |
+| Bụi rậm, bán kính 2,2 | (0; 0) |
+| Bụi rậm, bán kính 1,9 | (−7,6; −1,8) · (7,6; 1,8) |
+| Bụi rậm, bán kính 2 | (−4,6; 3,4) · (−3,2; −9,2) · (−12,8; 6,4) · (−10,8; −8) · (4,6; −3,4) · (3,2; 9,2) · (12,8; −6,4) · (10,8; 8) |
+| Bụi rậm, bán kính 1,8 | (−6,6; 9,6) · (6,6; −9,6) |
+| Đá Tỏa Sáng | (−13,6; 3) · (13,6; −3) |
+| Cây Sự Sống | (−14; 9,8) · (14; −9,8) |
+| Hoa Sinh Mệnh | (0; 0) |
+| Cây Vọng | (−5,8; 6,4) · (5,8; −6,4) |
+| Chum lửa | (−8,6; −10,6) · (8,6; 10,6) |
+| Cây Sức Mạnh | (1,4; −10) · (−1,4; 10) |
+
+| Địa hình | |
+|---|---|
+| **Cỏ cao** `b` | **13 bụi**, nhiều nhất trong mọi sân, luật như bụi rậm. **Hoa Sinh Mệnh nằm trong bụi giữa sân**: ăn hoa vẫn bị lộ như thường |
+| **Cây cao, rào đá** `O` `#` | Chặn người, đạn, tầm nhìn. Tán cây ở trên cao và **trong suốt** khi tướng đứng dưới, không che màn hình |
+| **Chum lửa** `Z` | Đánh trúng một đòn thì vỡ, **bụi gần nhất trong 4 đv bốc cháy** sau 0,8 giây báo. Bụi cháy **5 giây**: 30 +3/cấp mỗi 0,5 giây cho ai đứng trong, và lộ ra. Cháy được 1,5 giây thì **lan sang bụi cách mép dưới 4 đv**, tối đa thêm 2 bụi. Cháy xong thành gốc rạ, **20 giây** sau mọc lại. Chum có lại sau 25 giây |
+| **Chiêu lửa của tướng** | Trúng bụi cũng làm cháy bụi đó, nhưng **không lan** |
+| **Cây Vọng** `V` | Giữ **0,8 giây** để leo: ở trên tối đa **3 giây**, thấy vòng **13 đv**, thấy cả **trong bụi** *(tàng hình thật thì không)*. Trên cây không đánh được, địch thấy mình, trúng đòn là rơi xuống và chậm 30% trong 1 giây. Hồi 18 giây |
+
+Hoa đang nở mà bụi giữa cháy thì hoa **không** cháy, nhưng người ăn mất máu và phải ăn lại nếu trúng lửa.
+
+**Đánh thế nào:** không ai chắc địch ở đâu, nên ai chịu khó soi thì thắng. Đang thua thì rút vào cỏ, vòng ra sau, hoặc đốt cả dãy bụi địch đang nấp. **Sát thủ, tướng tàng hình, tướng đặt bẫy** hợp; **xạ thủ** nên leo Cây Vọng, giữ Đá Tỏa Sáng và đứng chỗ trống cách bụi 3 đv.
+
 ## 7. Võ Đài khác gì
 - Sân Solo phóng 1,25 lần, mỗi bên hai người xuất phát ở z ±1,5 quanh chỗ cũ.
 - Nguy hiểm "mỗi tướng một chỗ" thì tối đa **ba chỗ** mỗi lần.
 - Sương mù dùng chung mắt với đồng đội. **Vòng hồn** của người ngã lộ cho cả hai phe, bất kể sương.
 - Đảo Rune: vòng cổ ngữ rộng thêm 0,5 đv. Đảo Latter: hố bán kính 5,6.
-- **Cấm sân:** 13 sân Solo thì mỗi bên cấm **2**, còn lại bốc ngẫu nhiên.
+- **Cấm sân:** 14 sân Solo thì mỗi bên cấm **2**, còn lại bốc ngẫu nhiên.
 
 ## 8. Máy chơi
-Luật nhìn, nhớ, truy vết, phục kích, chọn việc và phối hợp nằm ở **`AI_SUONG_MU.md`**. Địch đang trong tầm nhìn thì máy đọc được máu, mana như người chơi; khuất thì chỉ biết số lần cuối. Không bao giờ đọc hồi chiêu.
+Luật nhìn, nhớ, truy vết, phục kích, chọn việc và phối hợp nằm ở **`AI_SUONG_MU.md`**. Địch đang trong tầm nhìn thì máy đọc được máu, mana như người chơi; khuất thì chỉ dùng số nó nhớ từ lần thấy cuối. Không bao giờ đọc hồi chiêu.
 
 ## 9. Phải xem lại vì sân to và hiệp dài hơn
 | Thứ | Vì sao | Chỉnh thử |
@@ -901,10 +961,10 @@ Luật nhìn, nhớ, truy vết, phục kích, chọn việc và phối hợp n�
 **Làm theo thứ tự, xong bước nào chạy thử bước đó:**
 1. Cỡ sân mới, camera, bản đồ nhỏ, Hành Quân, nhịp hiệp mới. Xếp lại tám sân cũ, chưa cần nguy hiểm mới.
 2. Sương mù. Máy chơi: `AI_SUONG_MU.md` mục 10, 2, 3, 4, 5.
-3. Thanh máu địch theo lần cuối thấy, ô chân dung địch, thanh trên đầu kiểu mới.
+3. Thanh máu địch chỉ hiện khi thấy, ảnh đại diện ở chỗ cuối, thanh trên đầu kiểu mới.
 4. Cây Sự Sống, Cây Sức Mạnh, Đá Tỏa Sáng, Hoa Sinh Mệnh. Máy chơi: mục 6, 7.
 5. Nguy hiểm mới của tám sân cũ, mỗi lần một sân. Khai báo bốn thông tin của từng món cho máy.
-6. Sân mới: Đồi Gió → Đảo Rune → Con Tàu Lucas → Xưởng Cơ Khí → Học Viện → Đảo Latter *(kèm Sàn mây mỏng, vì cùng cần sàn có lỗ)*.
+6. Sân mới: Đồi Gió → Đảo Rune → Đồng Cỏ Gvant → Con Tàu Lucas → Xưởng Cơ Khí → Học Viện → Đảo Latter *(kèm Sàn mây mỏng, vì cùng cần sàn có lỗ)*.
 
 **Hiệu năng:** lưới sương 0,5 đv *(32 × 24 là 3072 ô)*, tính lại 10 lần mỗi giây, làm mịn khi vẽ. Điện thoại tầm trung không được tụt quá 10% khung hình.
 
@@ -913,7 +973,7 @@ Luật nhìn, nhớ, truy vết, phục kích, chọn việc và phối hợp n�
 2. Địch cách 8 đv, giữa có cột: không thấy. Giữa là tường thấp: thấy.
 3. Bắn từ sương trúng địch: người bắn lộ 1 giây.
 4. Ghi lại dữ liệu máy chơi: không lần nào đọc vị trí hoặc máu thật của địch khi không được phép.
-5. Địch còn 40% máu chạy vào sương, ăn quả lên 60%: thanh của nó vẫn 40%, màu nhạt. Thấy lại: nhảy lên 60%. Không chỗ nào trên màn hình hiện 60% trước lúc thấy lại.
+5. Địch còn 40% máu chạy vào sương, ăn quả lên 60%: thanh biến mất, còn ảnh đại diện ở chỗ cuối, tắt sau 6 giây. Thấy lại: thanh hiện 60%. Không chỗ nào trên màn hình lộ máu của nó lúc khuất.
 6. Ăn Hoa 2,9 giây rồi trúng đòn: phải ăn lại. Ăn xong, chết vì đòn: đứng dậy với 30% máu. Chết vì rớt vực: chết hẳn.
 7. Hai người cùng ăn một lúc: ai đủ 3 giây trước thì được, cùng lúc thì **không ai được**, hoa mọc lại sau 5 giây.
 8. Cassia, Arthur nhánh Không Ngã, Lazarus đang có Hồi Sinh: dùng thứ của mình trước, Hồi Sinh vẫn còn.
@@ -925,6 +985,6 @@ Luật nhìn, nhớ, truy vết, phục kích, chọn việc và phối hợp n�
 14. Cây Sức Mạnh: S1 còn 8 giây, đánh 3 đòn liền thì còn khoảng 3,4 giây *(trừ thêm thời gian đánh)*. Bắn cây từ 5 đv: không ăn được. A ăn 2 lượt, B đánh đòn thứ ba: B được lượt đó.
 15. Học Viện: tia tới tường cao thì dừng, tới tường thấp thì đi qua. Tia chạy ngang gặp gương nghiêng 45° thì rẽ vuông góc, đau thêm 30%. Xoay gương khi còn 0,2 giây báo: đường tia vẫn đổi và vạch báo đổi theo.
 16. Xưởng: đứng yên trên băng 3 giây thì trôi 6 đv. Gạt cần: đổi hướng ngay, 5 giây sau về như cũ.
-17. Máy chơi trên cả 14 sân, mỗi sân 20 trận: không kẹt vào tường quá 1 giây, không tự đi xuống vực hoặc hố lần nào.
+17. Máy chơi trên cả 15 sân, mỗi sân 20 trận: không kẹt vào tường quá 1 giây, không tự đi xuống vực hoặc hố lần nào.
 18. **Cân bằng:** máy đấu máy 100 trận mỗi sân, hai bên cùng tướng: tỉ lệ thắng bên trái 47–53%. Hiệp kết thúc vì rớt vực không quá 35% ở sân vực. Hoa Sinh Mệnh được ăn trong 25–45% số hiệp.
 19. **Lật kèo:** người ít máu hơn ở giây 30 thắng hiệp trong 30–40% số lần. Dưới 25% thì tăng sức các món trên sân, trên 45% thì giảm.

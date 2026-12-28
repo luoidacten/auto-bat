@@ -28,7 +28,7 @@
 | Ghi | Lấy từ đâu |
 |---|---|
 | Chỗ, hướng chạy, tốc chạy lần cuối, thấy lúc nào | Mắt mình và đồng đội |
-| **Máu đoán** | Đang thấy: **đúng bằng thanh máu**. Khuất: số lần cuối thấy, **cộng 1% mỗi giây** vì nó có thể đang hồi; nghi nó vừa ăn Cây Sự Sống thì cộng thêm 12%. Thấy lại thì lấy số thật |
+| **Máu đoán** | Đang thấy: **đúng bằng thanh máu**. Khuất: thanh biến mất, máy dùng số nó **nhớ** từ lần thấy cuối, **cộng 1% mỗi giây** vì nó có thể đang hồi; nghi nó vừa ăn Cây Sự Sống thì cộng thêm 12%. Thấy lại thì lấy số thật |
 | **Chiêu đã dùng** | Thấy dùng là bấm giờ, sai số ±10%. Khuất gần Cây Sức Mạnh đã chín: coi như chiêu về **sớm hơn 40%** |
 | **Phép và món đã dùng** | Như trên |
 | **Quả vàng, Hồi Sinh** | Thấy ăn, hoặc cây trụi mà mình không ăn |
@@ -61,7 +61,7 @@ Chia sân thành ô 1 đv. Mỗi địch khuất mắt có một bản đồ ri�
 | Cây trụi, quả bị nhặt, đá sáng màu địch | Vừa có mặt trong 2 đv, đúng lúc đổi |
 | Thùng nổ, tường nứt sập, gương xoay, cần gạt, băng đảo chiều | Vừa đứng gần đó. Gương và tường nứt thì trong tầm đánh của nó |
 | Hoa Nuốt ngoạm, mảng mây rung | Đang ở đúng chỗ đó |
-| Bóng mờ, lộ 1 giây | Đặt lại 100% tại chỗ đó |
+| Lộ 1 giây | Đặt lại 100% tại chỗ đó |
 | Hết 12 giây không dấu vết | Bớt tin: trộn 30% đều khắp sân |
 
 Máy **chỉ được suy từ dấu vết mà người chơi cũng thấy** trên màn hình. Vật thể đổi trạng thái ở ngoài tầm nhìn thì tới lúc nhìn lại mới biết.
@@ -96,12 +96,56 @@ Chạy tới chỗ che mắt gần nhất → vừa khuất thì **đổi hướ
 - Chưa đủ chiêu thì không rình. Nếu địch bắn mò trúng bụi thì vào luôn hoặc rời ngay, không đứng chịu.
 
 ## 5. Soi bụi và góc khuất
-Bụi, góc có khả năng từ **25%** thì không đi vào ngay. Theo thứ tự:
-1. Đá Tỏa Sáng gần đó đang sẵn thì đánh.
-2. Thả vật triệu hồi, chim, robot vào.
-3. Ném một chiêu **hồi dưới 6 giây** vào giữa bụi. Không dùng chiêu cuối, chiêu thoát.
-4. Đi vòng ngoài, cách bụi trên 2,5 đv, **soi từ phía lối thoát của địch vào**, để nó chạy ra thì chạy về phía mình.
-5. Buộc phải vào: máu trên 50%, chiêu thoát đang sẵn, đấu sĩ hoặc đỡ đòn đi trước.
+**Chỗ khuất** là mọi bụi, góc tường, sau cột hay cây mà mình không nhìn thấy bên trong. Lúc tải sân, máy lập sẵn danh sách chỗ khuất, mỗi chỗ ghi: tâm, các **lối ra vào**, và chỗ đứng nào bên ngoài nhìn vào được.
+
+### 5.1. Khi nào phải soi
+Mỗi 0,25 giây, xem các chỗ khuất **trong 4 đv quanh đường mình sắp đi** trong 1,5 giây tới.
+
+| Khả năng địch ở đó | Địch còn chuỗi chính | Địch vừa phí chiêu |
+|---|---|---|
+| Dưới 10% | Đi bình thường | Đi bình thường |
+| 10–25% | **Đi lệch ra**, cách mép trên 2,5 đv | Đi bình thường |
+| Trên 25% | **Phải soi** | Soi nhanh hoặc đi lệch |
+| Trên 60% | Coi như **địch đang ở đó**: đánh trước vào chỗ đó, hoặc không đi qua | Vào bắt |
+
+Máu mình dưới 40% thì hạ mọi mốc xuống một nửa. **Luôn soi**, dù khả năng thấp: trước khi ăn Hoa, trước khi cứu người ngã, trước khi đứng yên bấm cần gạt.
+
+### 5.2. Soi bụi bằng gì
+Chọn cách rẻ nhất đang có:
+1. **Đá Tỏa Sáng, Cây Vọng** gần đó.
+2. **Vật triệu hồi**, chim, robot, linh đi vào.
+3. **Bước chạm mép:** áp tới cách mép bụi **2,2 đv** để thấy, rồi lùi ngay 1 đv. Chỉ khi chiêu thoát sẵn và máu trên 50%.
+4. **Chiêu hồi dưới 6 giây**, ném vào nửa bụi **xa mình hơn**, nơi người rình hay đứng. Không dùng chiêu cuối, chiêu thoát.
+5. **Đòn thường vào chum lửa, thùng nổ** cạnh bụi.
+6. Không có gì: **đi vòng**. Không có đường vòng thì đợi, không nhắm mắt đi vào.
+
+- Soi **từ phía lối thoát của địch vào**, để nó chạy ra thì chạy về phía mình.
+- Soi xong trống thì nhớ **3 giây**. Có người kịp chạy vào đó trong lúc mình quay đi thì phải tính lại.
+- Hai bụi sát nhau: soi bụi **gần đường rút của mình** trước.
+
+### 5.3. Góc khuất
+- **Mở góc từng chút:** đi vòng cung cách góc **2–2,5 đv**, để tầm nhìn quét dần ra sau tường. Không bao giờ rẽ ôm sát góc.
+- Trước khi rẽ: đã chọn sẵn một chiêu và hướng ngắm vào **chỗ khuất cuối cùng** còn lại sau góc.
+- Đấu sĩ, sát thủ địch chưa thấy đâu: giữ khoảng cách tới góc bằng **quãng lướt của nó cộng 1 đv**.
+- Đang đuổi mà địch khuất góc: vòng rộng, nhìn trước rồi mới tăng tốc. Nó vừa hết chiêu thì được ôm góc đuổi luôn.
+- Không **dừng lại đánh** ở chỗ có hai góc khuất hai bên chưa soi.
+
+### 5.4. Trúng phục kích thì làm gì
+1. Trong 0,3 giây đầu: né hoặc dùng chiêu thoát **ngang**, không lùi thẳng.
+2. Thua thế: chạy về phía chỗ **đã soi**, không chui vào bụi chưa soi.
+3. Thế ngang hoặc hơn: đánh trả ngay, vì địch đã dùng chiêu mở.
+4. Ghi vào thói quen: nó hay rình chỗ này. Hiệp sau chỗ đó nhân thêm 1,5.
+
+### 5.5. Đừng soi quá đà
+- Tối đa **2 giây** cho một chỗ, tối đa **3 chỗ** liên tiếp. Quá thì quay sang lấy cây, đá hoặc hoa để địch phải tự ra.
+- Không ném quá **một chiêu** vào cùng một bụi trong 6 giây.
+- Đang thấy đủ mọi địch thì **không soi gì cả**.
+
+### 5.6. Võ Đài
+Một người soi, người kia **đứng cách 3–4 đv, sẵn chiêu**, nhìn vào lối ra còn lại. Người trâu hoặc có chiêu thoát đi soi. Không cả hai cùng thò vào một bụi.
+
+### 5.7. Riêng Đồng Cỏ Gvant
+Có 13 bụi nên không soi hết. Đi theo **đường trống** giữa các bụi, giữ Đá và Cây Vọng, chờ hoa. Khả năng dồn vào một dãy bụi liền nhau trên 50% thì **đốt chum lửa** rồi đứng ở đầu kia đợi nó chạy ra. Tự mình nấp thì tránh bụi trong 4 đv quanh chum.
 
 ## 6. Chọn việc lớn
 Bắt đầu bằng điểm gốc, cộng trừ, việc cao nhất thắng.
@@ -179,7 +223,8 @@ Mọi luật chia vai, Vào, Rút, Cứu ở `AI_VO_DAI.md` giữ nguyên. Thêm
 | Đoán máu lúc khuất | Giữ nguyên số cuối | Cộng hồi mỗi giây | Cộng hồi, và cả quả cây nghi đã ăn |
 | Giữ bản đồ nghi ngờ | 3 giây | 6 giây | 12 giây |
 | Đọc dấu vết | Chỉ đạn | Đạn, cây, đá | Tất cả |
-| Soi bụi | Hay quên *(50%)* | 80% | 95% |
+| Soi bụi, mở góc | Hay quên *(50%)* | 80% | 95% |
+| Nhớ chỗ đã soi | 1 giây | 2 giây | 3 giây |
 | Nhớ thói quen | Không | 1 hiệp | Cả trận |
 | Phản xạ | 0,35 giây | 0,27 giây | 0,2 giây |
 
@@ -193,7 +238,7 @@ Bật tắt được: bản đồ nghi ngờ tô nóng lạnh, trạng thái, ba
 ## 11. Bài thử
 1. **Không gian lận:** dời địch đang khuất sang góc khác mà không để dấu vết: máy vẫn đi tới chỗ cũ. Đi thẳng tới góc mới là hỏng.
 2. Địch chạy sang phải rồi khuất tường: trong 1 giây máy đi **đường cắt đầu bên phải**, không tới chỗ mất dấu rồi mới tính.
-3. Địch nấp trong bụi, khả năng trên 25%: máy soi bằng Đá, chiêu nhỏ hoặc đi vòng ít nhất 8/10 lần.
+3. Địch nấp trong bụi, khả năng trên 25%: máy soi hoặc đi vòng ít nhất 8/10 lần. Rẽ góc tường chưa soi: đường đi luôn cách góc từ 2 đv, ít nhất 8/10 lần. Trên Đồng Cỏ Gvant, 50 hiệp: không đứng soi quá 3 chỗ liền, bị phục kích ở bụi khả năng trên 25% dưới 20% số hiệp.
 4. Một mũi tên bay ra từ sương: máy né, rồi quay về đúng hướng ngược đường bay trong 0,5 giây.
 5. Địch thấp máu chạy: máy tìm quanh Cây Sự Sống và bụi trước, ít nhất 7/10 lần.
 6. Đuổi 3 giây không gần thêm: bỏ, và chọn việc khác, không đứng khựng quá 0,5 giây.
