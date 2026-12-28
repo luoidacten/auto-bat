@@ -227,7 +227,7 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Đảo trọng lực đen trắng: hút, ép hoặc đẩy, hất; càng nằm yên càng mạnh | Belphegor |
 | Hai vũ khí hai bộ chiêu, rải mảnh đao khắp sân rồi thu về xuyên người địch, cắt đủ ba lần thì khóa chiêu | Số 7 |
 | Chỉ số né riêng, nhún sau mỗi đòn đánh, ẩn cạnh tường và bụi, dồn sát thương vào dấu rồi trả lại | Lucy |
-| Thanh sợ hãi trên địch, quay lưng chạy thì sợ hơn, che tầm nhìn, lôi người đi | Grimm |
+| Theo dấu chân máu, địch càng thấp máu càng mạnh, vô hình khi ở xa, áo choàng làm vũ khí | Grimm |
 | Tích hợp kim cả trận, mười mốc nâng cấp chiêu, đàn ụ súng, robot thành chiến cơ | Roxie |
 | Chia sàn thành ô, tráo ô, nổ ô, giam trong khối lập phương | Euclid |
 | Bể máu dự trữ, tự hiến máu, hóa quỷ sống bằng máu mượn rồi phải trả | Cassia |
@@ -251,7 +251,7 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Bám tường, tự dựng tường | Sniper |
 
 **Chỗ còn trống, rất hợp để tướng truyện lấp vào:**
-- **Vai trò:** các vai khá đều; nên tránh Đấu Sĩ VL (16 người) và Sát Thủ VL (10 người).
+- **Vai trò:** các vai khá đều; nên tránh Đấu Sĩ VL (16 người) và Sát Thủ VL (9 người).
 - **Cơ chế:** vẽ, viết chữ thành phép; đổi thời tiết cả sân; đánh bằng giọng nói; hai thân cùng đánh ở hai đầu sân.
 
 ## 6.2. Màu và dáng

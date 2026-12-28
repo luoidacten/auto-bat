@@ -1,7 +1,7 @@
 # ĐỢT 18 — Số 7, Lucy, Grimm
 
 > Tài liệu ý tưởng, **không có code**. File này có đủ: chỉ số, chiêu, luật chạy, nhánh, hoạt ảnh, ngoại hình, cách AI chơi, bài thử.
-> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều. `200/300/400` là chiêu cuối cấp 1/2/3. `30 +7/cấp` nhân với cấp tướng. "7→5s · 40" là hồi chiêu và mana. SMVL = sát thương vật lý. 1 đv = bề ngang một tướng.
+> **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều. `200/300/400` là chiêu cuối cấp 1/2/3. `30 +7/cấp` nhân với cấp tướng. "7→5s · 40" là hồi chiêu và mana. SMVL = sát thương vật lý, SMPT = sức mạnh phép. 1 đv = bề ngang một tướng.
 > Quãng đẩy, kéo cố định theo chiêu; đánh thường không đẩy. Rớt vực là chết ngay, không gì cứu được. Một người bị khống chế cứng tối đa 2.5s trong mỗi 6s, phần vượt đổi thành chậm 30%.
 > Mọi con số là khởi điểm, chưa đấu thử. Sáu tướng cũ được làm lại: `LAM_LAI.md`.
 
@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Số 7** | Sát Thủ VL | 1460 +166 | 61 +3.4 | 28 +3.6 | 30 +1.6 | 0.76 +2.8% | 3.7 | Kéo 1.6 · Ma Đao 2.2 | Giải Phóng 100 | `#f2708a` |
 | **Lucy** | Sát Thủ VL | 1430 +160 | 60 +3.3 | 26 +3.6 | 30 +1.6 | 0.74 +3% | 3.65 | **2.8** *(rất ngắn so với người bắn xa)* | Mana 310 +38 | `#c7e85a` |
-| **Grimm** | Sát Thủ VL | 1500 +170 | 64 +3.6 | 30 +3.7 | 31 +1.6 | 0.68 +2.4% | 3.55 | 1.8 | Mana 300 +36 | `#8c1c2b` |
+| **Grimm** | Sát Thủ PT | 1430 +163 | 54 +2.9 | 26 +3.6 | 31 +1.6 | 0.70 +2.2% | 3.55 | 1.8 *(cận chiến)* | Mana 340 +42 | `#8c1c2b` |
 
 ---
 
@@ -227,93 +227,98 @@ Vũ khí: **nỏ nhỏ đeo cổ tay** *(đánh thường tầm 2.8)* và **dao 
 ---
 
 ## 3. GRIMM — Đồ Tể
-*"Chạy đi. Thịt chạy nhiều mới ngon."*
+*"Chạy đi. Ta thích nhìn ngươi chạy."*
 
-> **Cách chơi trong ba câu:** Grimm không vội giết. Hắn đi tới từ từ để **Nỗi Sợ** của con mồi đầy lên: sợ thì đánh yếu, chạy chậm, cuối cùng hoảng loạn bỏ chạy. Lúc con mồi quay lưng là lúc dao chặt xuống.
+> **Cách chơi trong ba câu:** Grimm vô hình khi ở xa, và lần theo dấu máu của con mồi. Địch càng thấp máu, hắn càng nhanh và càng đau. Hắn lao ra từ bóng tối làm con mồi hoảng sợ, xả một chuỗi phép bằng áo choàng máu, rồi chốt bằng Đoạt Mệnh.
 
-### Nội tại
+### Nội tại — Tử Thần Máu
 | Phần | Tác dụng |
 |---|---|
-| **Nỗi Sợ** | Thanh 0–100 trên **mỗi tướng địch**, chỉ Grimm gây ra. Grimm **đi về phía** địch trong 7 đv: +6 mỗi giây · đòn thường trúng +8 · chiêu trúng +15 · địch **quay lưng chạy** khỏi Grimm: +10 mỗi giây. Ở xa quá 8 đv: −5 mỗi giây |
-| **Từ 40 — Run Rẩy** | Địch gây ít hơn 10% sát thương lên Grimm, Grimm +15% tốc chạy về phía địch |
-| **Từ 75 — Nghẹt Thở** | Địch được hồi máu ít hơn 30%, Grimm hút máu 12% từ kẻ đó |
-| **Đủ 100 — Hoảng Loạn** | Địch **bỏ chạy khỏi Grimm 1s**, không điều khiển được. Xong thì còn 30 Nỗi Sợ, và miễn Hoảng Loạn trong 8s |
-| **Dao Sau Lưng** | Đánh trúng lưng địch, hoặc trúng kẻ đang Hoảng Loạn: **+20% sát thương** |
+| **Dấu Chân Máu** | Tướng địch dưới **70% máu** để lại dấu chân máu, chỉ Grimm thấy, ở bất kỳ đâu trên sân. Máu càng thấp dấu càng đậm và càng lâu tan: 2s → 6s |
+| **Khát Máu** | Theo máu đã mất của tướng địch **thấp máu nhất còn sống**: mỗi 1% máu đã mất cho Grimm **+0.3% sát thương** và **+0.25% tốc chạy** *(tối đa +25% sát thương, +20% tốc chạy)* |
+| **Ngoài Tầm Mắt** | Không có tướng địch nào trong **4.5 đv** thì sau 1s **tự tàng hình**. Địch lại gần trong 4.5 đv thì **thấy hắn** |
+| **Đột Kích** | Đòn thường đầu tiên khi đang tàng hình, hoặc trong 1.5s sau khi bị thấy: **lao tới địch trong 5 đv**, thêm 35 +7/cấp +50% SMPT, địch **hoảng sợ 0.8s**, chạy ra xa Grimm |
+| **Lưỡi Huyết** *(Đòn Phép)* | **Mọi đòn thường gây sát thương phép:** 100% SMVL +25% SMPT, bị kháng phép giảm thay cho giáp |
 
 ### Ba chiêu, chiêu phụ và chiêu cuối
-| Ô | Chiêu | Hồi · mana | Tác dụng |
-|---|---|---|---|
-| **S1** | **Pha Thịt** | 8→5.5s · 35 | Ba lần bấm, mỗi lần cách nhau tối đa 3s. ① Chặt chéo 2.2 đv: 35→95 +45% SMVL. ② Chặt ngang 2.4 đv: như trên. ③ **Bổ dọc**, báo 0.35s, 2.6 đv: 65→185 +80% SMVL, chảy máu 5% máu tối đa trong 3s |
-| **S2** | **Tắt Đèn** | 16→12s · 50 | Grimm chìm vào bóng tối **3s**: tàng hình, +25% tốc chạy, nhưng **tiếng bước chân** vẫn vang. Địch trong 8 đv: Nỗi Sợ +10 mỗi giây. Đòn đầu tiên khi hiện ra: thêm 60→160 +50% SMVL, chậm 40% 1.5s |
-| **S3** | **Lôi Đi** | 15→11s · 50 | Chộp 2.5 đv: 50→140 +40% SMVL, túm được thì **lôi địch đi theo mình 1s**, tối đa 3 đv, Grimm chọn hướng. Thả ra: Nỗi Sợ +20. Không lôi được địch xuống vực |
-| **S4** | **Giờ Mổ** | 100/85/70s · 100 | Sân quanh Grimm bán kính 7 đv **tối sầm 6s**, đi theo hắn. Địch bên trong **chỉ nhìn thấy trong 2.5 đv**, Nỗi Sợ tăng gấp đôi, Hoảng Loạn không còn miễn 8s *(tối đa 2 lần)*. **Bấm lại** một lần: **Nhát Cuối Ngày**, lao 6 đv tới một địch, bổ xuống: 300/450/600 +120% SMVL, **thêm 1% mỗi 2 Nỗi Sợ** của nó. Hạ gục: giữ bóng tối thêm 4s và bấm lại được lần nữa |
-| **P** | **Huýt Sáo** | 12s · 20 | Huýt sáo thong thả: mọi địch trong 9 đv **lộ hình 2s** và +15 Nỗi Sợ. Kẻ đang tàng hình: +30 |
+| Ô | Bấm | Nội tại của chiêu |
+|---|---|---|
+| **S1 — Huyết Ảnh Kích** · 8→5.5s · 45 | Áo choàng sau lưng cuộn thành **một khối máu**, phóng thẳng 7 đv rộng 1 đv, dừng ở tướng đầu tiên rồi nổ 1.5 đv: 85→245 +75% SMPT | **Hút máu phép 15%** từ mọi sát thương phép lên tướng |
+| **S2 — Huyết Ảnh Sát** · 12→9s · 50 | Xoay người chém tròn 2.6 đv: 65→185 +55% SMPT, **choáng 0.8s**. Grimm +30→45% tốc chạy 2s | — |
+| **S3 — Huyết Ảnh Bộ** · 1 lượt mỗi 14→10s · 40, **tích 2** | Dịch chuyển tới một chỗ trong 5 đv, **tàng hình 1.2s**. **Kết liễu tướng: hồi lại cả 2 lượt** | **Mổ Vết Thương:** +10→18% sát thương lên địch đang dính **hiệu ứng xấu** |
+| **S4 — Đoạt Mệnh** · 95/80/65s · 100 | Lấy đà 0.25s rồi thành luồng máu bay cực nhanh 7 đv theo hướng chọn, **không thể bị chọn** suốt đường bay. Mọi tướng trên đường chịu **sát thương chuẩn** 150/225/300 +45% SMPT **+20/27/34% máu đã mất** | — |
+| **P — Áo Choàng Bóng Tối** · 15s · 25 | Xoay áo choàng quấn kín người: **tàng hình 1.5s**, +20% tốc chạy | — |
 
 ### Chuỗi mẫu
 | Chuỗi | Các bước |
 |---|---|
-| **Rình** | P → S2 đi vòng ra sau → đòn đầu tiên → S1 ①② → S3 lôi vào góc → S1 ③ |
-| **Chờ quay lưng** | Cứ đi tới, không đánh → địch lùi, Nỗi Sợ đầy → Hoảng Loạn → S1 vào lưng |
-| **Giờ Mổ** | S4 → S2 → đòn đầu tiên → Hoảng Loạn → Nhát Cuối Ngày vào lưng |
+| **Từ bóng tối** | Tàng hình lại gần → Đột Kích *(hoảng sợ)* → S1 vào lưng *(+Mổ Vết Thương)* → S2 choáng → đánh thường |
+| **Hai lần đột kích** | Đột Kích → S1 → P tàng hình → Đột Kích lần nữa → S2 |
+| **Chốt** | S2 choáng → đánh thường → S4 khi địch dưới 40% máu |
+| **Dọn cả đội** | Hạ một người → S3 hồi 2 lượt → dịch chuyển tới người kia → Đột Kích |
+| **Thoát** | S3 → P → ra quá 4.5 đv thì tự tàng hình tiếp |
 
 ### Luật chạy
-1. **"Đi về phía"** là hướng đi lệch không quá 45° so với địch. Đứng yên, bị đẩy, lướt không tính. **"Quay lưng chạy"** là đi ngược hướng Grimm và mặt không hướng về hắn; bắn lùi mà mặt nhìn Grimm thì **không** tính.
-2. Nhiều nguồn đi bộ và quay lưng cộng được, tối đa +25 mỗi giây *(+50 trong Giờ Mổ)*. Vật triệu hồi, ảo ảnh không có Nỗi Sợ.
-3. **Hoảng Loạn** là khống chế cứng, tính vào trần 2.5s trong 6s. Hết trần: đổi thành chậm 40% 1s. Địch chạy **dừng ở mép vực**, không tự nhảy xuống. Miễn khống chế: không chạy, Nỗi Sợ vẫn về 30.
-4. **S1** bổ ③ bị choáng lúc báo thì mất. Hồi chiêu tính từ lần bấm cuối, hoặc khi hết 3s chờ.
-5. **Tắt Đèn:** địch thấy **dấu chân** hiện ra sau 0.5s và nghe tiếng từ đúng hướng. Trúng sát thương thì hiện hình 0.5s. Đánh, dùng S1, S3 là hết.
-6. **Lôi Đi** là khống chế cứng 1s. Trong lúc lôi Grimm đi 80% tốc chạy, không đánh. Grimm bị khống chế thì buông. Dừng trước tường và mép vực 0.5 đv. Không lôi được tướng miễn khống chế, tướng khổng lồ đang biến thân.
-7. **Giờ Mổ** chỉ giảm tầm **nhìn**, không giảm tầm đánh: địch vẫn đánh được vào chỗ đoán. AI địch cũng bị giấu vị trí Grimm khi hắn ngoài 2.5 đv. Chiêu soi vẫn thấy. Hai bên người xem vẫn thấy đủ, chỉ tối hơn.
-8. **Nhát Cuối Ngày** cần địch trong tầm nhìn của Grimm, báo 0.4s, né được bằng lướt. Mỗi nhát không quá 65% máu tối đa. Hết 6s mà chưa bấm: mất.
-9. Mục +% theo Nỗi Sợ xét **trước** khi đòn cộng thêm Nỗi Sợ.
+1. **Hai loại tàng hình.** *Ngoài Tầm Mắt*: địch trong 4.5 đv là thấy. *Tàng hình thật* từ S3 và P: đứng sát cũng không thấy, trừ chiêu soi. Hết tàng hình thật mà không có địch trong 4.5 đv thì nối liền sang Ngoài Tầm Mắt.
+2. **Hiện hình** khi đánh thường, dùng S1, S2, S4, hoặc trúng sát thương. Sau đó cần **1.5s** không đánh, không trúng đòn mới tự tàng hình lại. Dùng S3, P không làm hiện hình.
+3. **Đột Kích** dùng được mỗi lần vào tàng hình một lần. Lao không xuyên tường; giữa hai người có vực thì vẫn bay qua, chỗ đáp phải có sàn, không có thì không lao. **Hoảng sợ** lên cùng một người cách nhau ít nhất 6s, trong lúc đó Đột Kích vẫn gây sát thương và làm chậm 30% 1s.
+4. **Hoảng sợ** là khống chế cứng, tính vào trần 2.5s trong 6s. Địch chạy ra xa và **dừng ở mép vực**, không tự nhảy xuống.
+5. **Khát Máu** cập nhật liên tục, chỉ tính tướng, không tính vật triệu hồi. Người thấp máu nhất chết thì tính sang người tiếp theo.
+6. **Dấu Chân Máu** thấy được cả khi địch **tàng hình**, nhưng dấu hiện trễ 0.5s sau chỗ địch đang đứng. Địch bay thì không có dấu.
+7. **Lưỡi Huyết:** đòn thường vẫn chí mạng được. Hút máu phép tính trên sát thương thật gây ra; trúng nhiều người thì người đầu đủ 15%, từ người thứ hai 5%. Sát thương chuẩn của S4 cũng hút.
+8. **Hiệu ứng xấu** gồm: choáng, hoảng sợ, trói, hất tung, câm lặng, mù, chậm, chảy máu, cháy, độc, giảm giáp, giảm kháng phép, giảm hồi máu. Có từ hai thứ trở lên cũng chỉ cộng một lần. Xét trước khi đòn đánh trúng.
+9. **S1** bị tường và cột chặn. Trong 1s sau khi phóng, Grimm không có áo choàng: P chưa dùng được.
+10. **Kết liễu hồi S3:** phải do Grimm ra đòn cuối. Nô Lệ, Tử Ảnh, ảo ảnh không tính.
+11. **S4:** máu đã mất xét lúc luồng máu chạm từng người. Mỗi người trúng một lần, không quá 65% máu tối đa. Bay qua người, tường, cột, vực; chỗ dừng không có sàn thì dừng ở mép sàn gần nhất trên đường bay. Bị choáng trong 0.25s lấy đà thì hủy, hoàn nửa hồi. Khát Máu và Mổ Vết Thương **không** tăng phần % máu đã mất.
 
-| Cấp | Nhánh 1 *(Dao Chặt: sát thương)* | Nhánh 2 *(Kẻ Rình: săn đuổi)* | Nhánh 3 *(Cơn Ác Mộng: nỗi sợ)* |
+| Cấp | Nhánh 1 *(Áo Choàng Máu: sát thương)* | Nhánh 2 *(Kẻ Trong Tối: tàng hình)* | Nhánh 3 *(Đồ Tể: săn kẻ thấp máu)* |
 |---|---|---|---|
-| **3** | **Dao Nặng:** S1 rộng thêm 0.3 đv | **Mùi Máu:** địch dưới 50% máu: +10% tốc chạy về phía họ | **Tiếng Kéo Lê:** đi về phía địch +6→+8 Nỗi Sợ mỗi giây |
-| **6** | **Lóc Xương:** bổ ③ giảm 20% giáp 3s | **Không Dấu Chân:** Tắt Đèn không để lại dấu chân, chỉ còn tiếng | **Đông Cứng:** Run Rẩy làm địch chậm thêm 10% |
-| **9** | **Khẩu Phần:** hạ gục, hoặc bổ ③ trúng kẻ dưới 30% máu: hồi 10% máu tối đa | **Tủ Lạnh:** S3 lôi 3→4 đv, va tường thì choáng 0.4s | **Lây Lan:** một địch Hoảng Loạn thì địch khác trong 5 đv +30 Nỗi Sợ. Solo: miễn Hoảng Loạn 8→6s |
-| **12** | **Dao Đôi:** S1 lần ③ bổ hai nhát, nhát sau 60% | **Hắn Ở Sau Ngươi:** S2 bấm lại để hiện **sau lưng** một địch trong 6 đv có từ 75 Nỗi Sợ | **Đêm Không Hết:** Giờ Mổ 6→9s, Nỗi Sợ trong đó không bao giờ giảm dưới 40 |
+| **3** | **Khối Lớn:** S1 nổ rộng 1.5→2 đv | **Bước Êm:** tàng hình thì +12% tốc chạy | **Mũi Thính:** Dấu Chân Máu từ dưới 85% máu |
+| **6** | **Khát Phép:** hút máu phép 15→20% | **Áp Sát:** địch phải vào 3.5 đv mới thấy hắn | **Dao Mổ:** đòn thường lên kẻ dưới 40% máu nhanh hơn 25% |
+| **9** | **Huyết Bạo:** S1 trúng kẻ đang bị khống chế: +25% sát thương, giảm 1.5s hồi | **Bóng Đè:** Hoảng sợ 0.8→1.1s, và lặp lại được sau 4s | **Lóc Xương:** S2 giảm 20% kháng phép 3s |
+| **12** | **Hai Khối Máu:** S1 dùng lại được một lần trong 3s, sát thương 60% | **Tan Vào Đêm:** S3 cũng cho **Đột Kích** ngay, dù địch đang nhìn | **Đoạt Mệnh Liên Hoàn:** S4 kết liễu thì dùng lại được trong 5s, tối đa một lần |
 
 | Hoạt ảnh | Lấy đà | Tung | Trúng |
 |---|---|---|---|
-| Đi | Bước chậm, kéo lê dao | Vệt xước trên sàn, tia lửa nhỏ | — |
-| Đánh thường | Nhấc dao như nhấc tạ | Bổ ngắn, gọn, tay nghề | Vệt đỏ tối, tiếng thớt gỗ |
-| S1 ③ | Giơ cao, cười | Bổ thẳng | Dao cắm sàn, khựng mạnh |
-| S2 | Búng tay | Đèn quanh sân chớp rồi tắt, chỉ còn hai mắt | Hiện ra sát mặt, khựng |
-| S3 | Bàn tay to vươn ra | Túm cổ áo, lôi đi | Rãnh trượt trên sàn |
-| P | Chu môi | Giai điệu ru chậm, sóng âm mờ | Tim địch đập to, viền đỏ |
-| Hoảng Loạn | — | Bóng Grimm khổng lồ hiện trước mặt địch | Địch hét, vấp, chạy |
-| S4 | Lau dao lên tạp dề | Bóng tối tràn ra, đèn treo đung đưa | Nhát Cuối Ngày: màn hình chỉ còn hai bóng đen và một vệt đỏ |
+| Tàng hình | — | Người tan từ chân lên, còn hai chấm mắt đỏ rồi tắt | Lại gần: hiện từ mắt trước |
+| Đột Kích | Tiếng tim đập một nhịp | Lao ra, áo choàng bung như cánh dơi | Bóng khổng lồ trùm lên địch, địch hét và chạy |
+| Đánh thường | Nhấc dao nhẹ tênh | Vệt đỏ bản vuông | Giọt máu bay ngược về áo choàng |
+| S1 | Áo choàng xoắn lại sau lưng | Khối máu tròn lao đi, kéo đuôi | Nổ thành gai đỏ, khựng vừa, vải bay về vai |
+| S2 | Hạ thấp, một chân trụ | Xoay một vòng, dao và áo cùng quét | Vòng máu, địch cứng người |
+| S3 | Vạt áo che mặt | Sụp thành vũng máu | Trồi lên từ vũng máu ở chỗ mới |
+| P | Phất áo | Quấn quanh người như kén | Kén rỗng, xẹp xuống |
+| S4 | 0.25s, sân tối đi, dao giơ ngang mặt | Thành một vệt đỏ thẳng, xuyên mọi thứ | Im 0.15s, mọi vết thương cũ trên địch mở ra cùng lúc, khựng rất mạnh |
 
 ### Ngoại hình
-**Ba điểm 🔑:** **dao chặt thịt khổng lồ** bản vuông · **tạp dề da dày** hai lớp · **mặt nạ lợn bằng da khâu**, để hở nụ cười.
+**Ba điểm 🔑:** **áo choàng máu** dài chấm đất, viền luôn nhỏ giọt và tự cử động · **dao chặt thịt** bản vuông to · **mặt nạ da khâu**, để hở nụ cười.
 
 | | |
 |---|---|
-| Khung | To béo mà chắc, 2,02 đv, vai 0,95, cổ gần như không có |
-| Màu | Chủ đỏ thẫm `#8c1c2b` · phụ xám nhà lạnh `#8b949b` · nhấn trắng ngà `#e8dfcf` · da nhợt `#cfa893` |
-| Trang phục | Sơ mi trắng xắn tay gọn gàng, cà vạt, ủng cao su. Rất sạch, trừ con dao |
-| Dao | Dài 1,2 đv, bản 0,5, có lỗ treo, khắc các vạch đếm |
-| Nỗi Sợ trên địch | Vòng quanh chân địch thu dần thành hình miệng cười; đủ 100 thì khép lại |
+| Khung | Cao lớn, 1,98 đv, vai 0,82, di chuyển êm bất thường |
+| Màu | Chủ đỏ thẫm `#8c1c2b` · phụ đen than `#1c171a` · nhấn trắng ngà `#e8dfcf` · da nhợt `#cfa893` |
+| Trang phục | Sơ mi trắng xắn tay gọn gàng, cà vạt, tạp dề da dưới lớp áo choàng. Rất sạch, trừ con dao |
+| Dao | Dài 1,1 đv, bản 0,45, có lỗ treo, khắc các vạch đếm |
+| Khát Máu | Địch càng thấp máu, viền áo choàng càng sáng và càng nhỏ giọt nhiều |
 | Thấp máu | Mặt nạ rách một nửa, vẫn cười |
 
-**Mức độ hình ảnh:** kiểu truyện tranh, không vẽ nội tạng, không chặt rời thân thể. Đáng sợ nhờ bóng tối, âm thanh và nhịp chậm.
-**Khác với các tướng gần giống:** Ratok dùng móc và mỏ neo; Gorm béo tròn, nuốt; Death lưỡi hái. Grimm có **dao vuông, tạp dề, mặt nạ lợn**.
-**Lai lịch:** Thành phố Down, **Hội Sát Thủ UKI**. Người khác trong hội giết vì tiền. Hắn nhận việc miễn phí, chỉ xin được làm chậm.
-**Thoại:** "Đừng run. Dao lệch thì đau hơn." · S2: "Suỵt..." · Hoảng Loạn: "Đúng rồi. Chạy đi." · S4: "Đến giờ rồi." · thua: "Ngươi... không sợ à?" · Gặp Vesper: "Kẻ bỏ hội. Thịt đào ngũ dai lắm." · Gặp Số 7: "Số 7. Ngươi từng khá hơn thế này."
+**Mức độ hình ảnh:** kiểu truyện tranh, máu là mảng màu đỏ phẳng, không vẽ nội tạng, không chặt rời thân thể.
+**Khác với các tướng gần giống:** Dracula áo choàng dơi, quý tộc, bám người; Cassia thương và bình máu; Zafir săn đêm bằng nanh; Death lưỡi hái. Grimm có **dao vuông, mặt nạ, áo choàng là vũ khí**.
+**Lai lịch:** Thành phố Down, **Hội Sát Thủ UKI**. Người khác trong hội giết vì tiền. Với hắn giết người là sở thích, và hắn thích nhất là lúc con mồi biết sợ.
+**Thoại:** "Ngươi để lại dấu chân kìa." · Đột Kích: "Suỵt..." · S2: "Đứng yên nào." · S4: "Mạng này, ta lấy." · kết liễu: "Hết vui rồi à?" · thua: "Ngươi... không sợ à?" · Gặp Vesper: "Kẻ bỏ hội. Ta tìm ngươi lâu rồi." · Gặp Số 7: "Số 7. Ngươi từng khá hơn thế này." · Gặp Dracula: "Áo đẹp. Của ta sống đấy."
 
 **🤖 Tự chơi**
-- **Đi tới liên tục**, chưa cần đánh, để Nỗi Sợ lên. Không đuổi theo kiểu lướt hết chiêu ngay đầu.
-- **S2** khi địch ở 5–8 đv; đi vòng ra sau lưng. Không dùng để chạy trốn, trừ khi dưới 25% máu.
-- **S1 ①②** ngay khi vào tầm; **giữ ③** tới lúc địch quay lưng, bị choáng hoặc Hoảng Loạn, tối đa 2.8s.
-- **S3** lôi địch về góc tường, về phía đồng đội, hoặc ra khỏi trụ, ụ của nó.
-- **P** khi địch tàng hình, hoặc khi thanh từ 85 để đủ 100 ngay.
-- **S4** khi địch từ 40 Nỗi Sợ và dưới 70% máu. Nhát Cuối Ngày để dành cho lúc địch từ 75 Nỗi Sợ hoặc đủ giết.
-- **Mua đồ:** giày Thủy Ngân → Dao Găm Bóng Đêm → Rìu Đồ Tể → Lưỡi Hái Tàn Cuộc → Huyết Kiếm; kích hoạt Gươm Tàn Bạo.
-- **Cấm:** đứng yên chờ ở ngoài 8 đv, vì Nỗi Sợ tụt.
+- **Mở đầu:** đi vòng ngoài 4.5 đv cho tàng hình, tiến vào từ phía địch không quay mặt tới, Đột Kích ở 4–5 đv.
+- **Sau Đột Kích:** S1 ngay khi địch đang chạy *(đường thẳng, khó né)*. S2 dành cho lúc hết hoảng sợ, để hai khống chế không chồng nhau.
+- **Xong một chuỗi mà địch còn trên 50% máu:** S3 rút ra, chờ tàng hình lại, đừng đứng đổi đòn.
+- **S3:** luôn giữ 1 lượt để thoát, trừ khi địch dưới 35% máu.
+- **P** ưu tiên để có thêm một lần Đột Kích; dưới 30% máu thì để chạy.
+- **S4** khi địch dưới 40% máu và đang bị khống chế, hoặc khi sát thương đủ giết. Cũng dùng được để né chiêu cuối, vì không thể bị chọn.
+- **Theo Dấu Chân Máu** khi mất dấu địch, kể cả địch tàng hình.
+- **Mua đồ:** giày Pháp Sư → Kiếm Phù Phép → Dao Nguyệt Thực → Mũ Đại Pháp → Quyền Trượng Hư Không; kích hoạt Đai Tên Lửa.
+- **Cấm:** dùng S4 khi địch trên 70% máu; đi thẳng vào mặt địch khi S2 đang hồi.
 
-**🤝 Võ Đài** — Vai Mở. Giờ Mổ che mắt cả hai địch. Lôi người Hỗ trợ ra khỏi người kia.
-**👁 Gặp Grimm** — **Nhìn thẳng vào hắn mà lùi**, đừng quay lưng chạy. Hoặc bỏ hẳn: ra quá 8 đv cho thanh tụt. Thấy dấu chân: quét chiêu vùng phía trước dấu chân. Trong Giờ Mổ: đứng lưng tựa tường, giữ lướt cho lúc hắn báo 0.4s. Miễn khống chế ngay trước khi thanh đầy là phí của hắn cả một lần Hoảng Loạn.
+**🤝 Võ Đài** — Vai Sát thương. Chờ đồng đội mở và đánh địch xuống dưới 70% rồi mới vào. Hạ được một người là có ngay hai lượt S3 cho người còn lại.
+**👁 Gặp Grimm** — Đứng tựa lưng vào tường để hắn chỉ tới được từ phía trước. Thấy hắn hiện ra ở 4.5 đv thì ra khống chế **ngay**, trước khi hắn lao. Giữ máu trên 70%: không có dấu chân, hắn cũng chậm và yếu. Trúng một đòn nhỏ là hắn mất tàng hình, nên quét chiêu vùng quanh mình khi nghi ngờ. Dưới 40% máu: giữ lướt ngang cho Đoạt Mệnh, vì nó bay đường thẳng. Mua kháng phép và giảm hồi máu.
 
 ---
 
@@ -341,11 +346,13 @@ Vũ khí: **nỏ nhỏ đeo cổ tay** *(đánh thường tầm 2.8)* và **dao 
 10. AI: tỉ lệ đòn đầu tiên mỗi lần giao tranh xuất phát từ tàng hình ít nhất 50%.
 
 **Grimm**
-1. Đi về phía địch đứng yên 5s: +30. Địch quay lưng chạy cùng lúc: tối đa +16 mỗi giây.
-2. Địch bắn lùi, mặt nhìn Grimm: chỉ +6 mỗi giây.
-3. Đủ 100: địch chạy 1s, còn 30, 8s sau mới Hoảng Loạn được tiếp. Đứng cạnh vực: dừng ở mép.
-4. S3 lôi về phía vực: dừng trước mép 0.5 đv.
-5. S4: AI địch cách 4 đv không biết vị trí Grimm. Cách 2 đv: thấy.
-6. Nhát Cuối Ngày cấp 3, 250 SMVL, địch 80 Nỗi Sợ: (600 + 300) × 1.4 = 1260 trước giáp, rồi áp trần.
-7. Tắt Đèn: luôn có dấu chân trễ 0.5s, trừ khi có nhánh Không Dấu Chân.
-8. AI: ít nhất 40% sát thương gây ra nằm ở lúc địch từ 40 Nỗi Sợ trở lên.
+1. Địch gần nhất cách 6 đv trong 1s: Grimm tàng hình. Địch bước vào 4.5 đv: thấy. Đang tàng hình thật nhờ P, địch cách 1 đv: không thấy.
+2. Địch 75% máu: không có dấu chân. 60%: có. Địch tàng hình ở 50% máu: vẫn có dấu, trễ 0.5s.
+3. Địch thấp máu nhất còn 40%: Grimm +18% sát thương, +15% tốc chạy. Còn 5%: +25% và +20% *(chạm trần)*.
+4. Đột Kích hai lần trong 6s lên một người: chỉ lần đầu hoảng sợ, lần sau chậm 30%. Địch sát vực: chạy tới mép rồi dừng.
+5. S1 cấp 5, 400 SMPT, địch đầy máu, 0 kháng phép, không hiệu ứng xấu: 245 + 300 = 545, hồi 82. Địch đang choáng, S3 cấp 5: 643.
+6. Kết liễu khi S3 còn 0 lượt: có ngay 2 lượt. Đồng đội ra đòn cuối: không hồi.
+7. S4 cấp 3, 400 SMPT, địch 3000 máu tối đa còn 1200: 300 + 180 + 612 = 1092 sát thương chuẩn. Địch đầy máu: 480.
+8. S4 bay qua vực, cuối đường không có sàn: dừng ở mép gần nhất trên đường bay.
+9. Đòn thường lên địch 200 giáp, 0 kháng phép: không bị giảm.
+10. AI: ít nhất 70% lần vào giao tranh mở bằng Đột Kích; tỉ lệ hạ gục bằng S4 khi địch trên 60% máu phải gần bằng 0.

@@ -103,8 +103,7 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Địch sống bằng máu mượn** (Máu Xám) | Cassia hóa quỷ | Thả diều hoặc đẩy xuống vực, đừng để trúng chiêu: không kiếm được máu thật thì Cassia tự chết. Hóa quỷ lúc bình đầy: 5s đầu không đánh. Không phí chiêu kết liễu |
 | **Địch tự né một đòn mỗi 10s** | Elara, Lucy | Đánh một đòn nhỏ trước để lấy mất lượt né, rồi mới ra chiêu lớn. Hoặc dùng chiêu có choáng, thứ đó không né được |
 | **Mảnh đao nằm khắp sàn** | Số 7 | Đứng cùng phía với mảnh, đừng để mảnh nằm sau lưng mình khi hắn ở trước mặt. Khiên và giáp vô dụng với Ma Đao |
-| **Thanh Nỗi Sợ đang lên** | Grimm | Lùi mà **mặt vẫn nhìn hắn**, không quay lưng chạy. Hoặc ra quá 8 đv cho thanh tụt. Thanh trên 85: giữ miễn khống chế |
-| **Sân tối, chỉ thấy 2.5 đv** | Grimm S4 | Tựa lưng vào tường, giữ lướt. AI **không** được biết vị trí thật của Grimm; đoán theo tiếng bước chân |
+| **Địch vô hình khi ở xa, hiện ra khi lại gần** | Grimm | Tựa lưng vào tường. Hắn hiện ra ở 4.5 đv: khống chế ngay trước khi hắn lao. Giữ máu trên 70%. Dưới 40% máu thì giữ lướt ngang cho chiêu cuối bay thẳng. AI **không** được biết vị trí thật khi hắn tàng hình |
 | **Địch mạnh lên theo mốc cả trận** | Roxie *(Hợp Kim)*, Lazarus, Pactum | Ép ngay từ hiệp 1–2, giẫm bánh răng, phá ụ. Hiệp 4–5 thì đánh nhanh, không kéo dài |
 | **Địch bị xích một chỗ** | Khan Viêm Hình | Ra ngoài 6 đv quanh đại kiếm, để máu nó tự cháy. Quá 10s thì không ở trong 4 đv. Khan vừa về dạng thường thì phản công ngay: Suy Yếu 5s, sau Ràng Buộc còn choáng 1s tại đại kiếm |
 | **Địch hết đạn dược riêng** | Lan hết bùa, Minh hết lượt lướt | Vào ngay; nhìn số lá và số lượt hiện trên người |

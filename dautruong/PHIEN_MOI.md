@@ -51,7 +51,7 @@ Dùng `DOT_18.md` làm **mẫu trình bày**, tướng mới viết tiếp vào 
 | **Belphegor** — Đại Tội Lười Biếng *(`DOT_17.md`)* | Xong. Đảo Đen Trắng; nội tại và tên S4 do AI làm |
 | **Số 7** *(`DOT_18.md`)* | Xong. Nấu từ bộ thẻ game cũ của người dùng: Kéo và Ma Đao Ngàn Lưỡi. Cảm hứng A Thất, không vẽ giống |
 | **Lucy** *(`DOT_18.md`)* | Xong. Con Elara, chị Aria. Né, nhún, ẩn nấp, S4 ghi sát thương |
-| **Grimm** — Đồ Tể UKI *(`DOT_18.md`)* | Xong. Người dùng chỉ cho tính cách; tên và bộ chiêu do AI làm, chờ duyệt |
+| **Grimm** — Đồ Tể UKI *(`DOT_18.md`)* | Xong. Bộ chiêu **do người dùng viết** *(bản Nỗi Sợ của AI đã bỏ)*: Tử Thần Máu, áo choàng máu, sát thương phép. Tên do AI đặt |
 | **Elara, Roxie, Valerius, Ryoma, Boran, Cassia** | Đã làm lại theo ý người dùng, trong `LAM_LAI.md` |
 | **Aurelion** *(file riêng `DOT_15.md`)* | Xong. Đại Tội Kiêu Ngạo, sáu vũ khí, Vương Quốc Hoàng Kim |
 

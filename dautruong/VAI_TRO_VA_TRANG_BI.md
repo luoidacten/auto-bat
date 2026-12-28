@@ -59,7 +59,7 @@ Tướng mới phải nằm trong khung này. 81 tướng hiện có giữ số 
 5. Ảo ảnh, lính, ụ, robot không có Đòn Phép.
 6. "Đòn kế" giữ được 4s; dùng thêm chiêu thì không cộng dồn.
 
-### Bảng Đòn Phép của 37 tướng
+### Bảng Đòn Phép của 38 tướng
 | Tướng | Mỗi đòn thường | Khi đạt điều kiện |
 |---|---|---|
 | **Mira** | 10 +2/cấp +22% SMPT | Đòn thứ 3 tách 4 tia: thêm 20 +4/cấp +25% SMPT |
@@ -86,6 +86,7 @@ Tướng mới phải nằm trong khung này. 81 tướng hiện có giữ số 
 | **Joker** | — | Đòn kế sau khi ném bài (mỗi 2s): 25 +5/cấp +40% SMPT |
 | **Antony** | Cả đòn là phép, thêm 15% SMPT | Đang có giáo S1: ném kèm một cây, 18→40 +10% SMPT |
 | **Belphegor** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT |
+| **Grimm** | Cả đòn là phép: 100% SMVL +25% SMPT | Đột Kích từ tàng hình: 35 +7/cấp +50% SMPT |
 | **Lazarus** | 5 +1/cấp +10% SMPT | Địch đang bị linh đánh: ×1.5 |
 | **Mochi** | 5 +1/cấp +10% SMPT | — |
 | **Rannata** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT; địch đứng trên ray ×1.3 |
@@ -112,8 +113,8 @@ Tướng mới phải nằm trong khung này. 81 tướng hiện có giữ số 
 | ⚔ **Đấu Sĩ VL** | 16 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic, Khan, Yamada, Arthur |
 | 🩸 **Đấu Sĩ PT** | 7 | Luca, **Death**, **Dracula**, **Galo**, Gorm, Cassia, Livor |
 | ⚜ **Đấu Sĩ Hỗn Hợp** | 1 | Aurelion |
-| 🗡 **Sát Thủ VL** | 10 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh, Zafir, Số 7, Lucy, Grimm |
-| 🌘 **Sát Thủ PT** | 6 | Alice, Mirage, Dahlia, Thanh Phong, Euclid, Cresia |
+| 🗡 **Sát Thủ VL** | 9 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh, Zafir, Số 7, Lucy |
+| 🌘 **Sát Thủ PT** | 7 | Alice, Mirage, Dahlia, Thanh Phong, Euclid, Cresia, Grimm |
 | 💚 **SP Buff** | 7 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan, Mochi |
 | 💰 **SP DPS** | 1 | Pactum |
 | 🛡 **SP Tank** | 6 | Valerius, Gideon, Ariston, Ratok, Regina, Augustus |
@@ -134,7 +135,7 @@ Tướng mới phải nằm trong khung này. 81 tướng hiện có giữ số 
 | Borg, Boran | Lên máu và giáp thành **SP Tank** |
 | Victoria | Lên Cờ Lệnh thành tướng dồn lính, lên chí mạng thành **Xạ Thủ VL** ở thế Lục |
 
-**Chỗ còn mỏng:** Đấu Sĩ VL có 16 người, Sát Thủ VL có 10; các vai trò còn lại có 6–9, trừ hai vai đặc biệt. Tướng mới nên tránh hai vai này.
+**Chỗ còn mỏng:** Đấu Sĩ VL có 16 người, Sát Thủ VL có 9; các vai trò còn lại có 6–9, trừ hai vai đặc biệt. Tướng mới nên tránh hai vai này.
 
 ---
 
@@ -328,7 +329,7 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 - **Arthur:** Rìu Đồ Tể → Giáp Cuồng Chiến → Huyết Kiếm → Áo Choàng Tinh Linh, vì hồi máu nhiều.
 - **Số 7:** Ma Đao bỏ qua giáp sẵn, không mua xuyên giáp. Lưỡi Hái Tàn Cuộc → Kiếm Song Sinh → Vuốt Trăng → Huyết Kiếm.
 - **Lucy:** mua như Xạ Thủ: chí mạng và tốc chạy đều thành Né. Giày Cuồng Nộ → Vô Cực Cung → Súng Bão → Vuốt Trăng → Khiên Sinh Tử; kích hoạt Cung Phong Thần.
-- **Grimm:** Dao Găm Bóng Đêm → Rìu Đồ Tể → Lưỡi Hái Tàn Cuộc → Huyết Kiếm.
+- **Grimm:** Kiếm Phù Phép → Dao Nguyệt Thực → Mũ Đại Pháp → Quyền Trượng Hư Không; kích hoạt Đai Tên Lửa.
 - **Lazarus:** Cờ Lệnh trước, vì linh là vật triệu hồi.
 - **Kestrel Dune:** đã có sát thương chuẩn nên bỏ Tên Xuyên Tâm. Vô Cực Cung → Súng Bão → Cung Diệt Khổng Lồ → Khiên Sinh Tử.
 - **Zafir:** Dao Găm Bóng Đêm → Lưỡi Hái Tàn Cuộc → Vuốt Trăng → Kiếm Song Sinh.
