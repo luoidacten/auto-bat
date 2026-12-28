@@ -44,9 +44,11 @@ Dùng file này làm **mẫu trình bày**. Tướng mới viết tiếp vào đ
 | **Pactum (Mammon)** — Đại Tội Lòng Tham | Xong. **SP DPS**. Vật Sở Hữu tích vô hạn, chết không mất *(người dùng chốt)*; chia Vận May cho đồng đội để họ gây Chí Mạng Kép; Chí Mạng Kép, Đồng Xu Mammon, cho vay siết nợ |
 | **Euclid** — Kẻ Bẻ Gãy Không Gian *(bí danh cũ: Người Gác Đền)* | Xong. Vùng chia ô, chiêu hai mặt trong và ngoài vùng, khối vũ khí, S4 giam |
 | **Cresia** — Vũ Công | Xong. Nhật Cung và Nguyệt Song Đao; dạng này gắn ấn, đổi dạng bằng S3 thì gặt; S2 phá 2 ấn thì được dùng lại; Nguyệt Luân là nội tại; Nhật Thực; S4 hai nửa, ấn vô hạn |
+| **Kestrel Dune** — Cung Thủ Diều Hâu | Xong. Đủ 5 lần bắn thì đánh thường thành sát thương chuẩn; S1 đổi kiểu bắn; S4 do AI thiết kế |
+| **Zafir** — Thợ Săn Quỷ Quyệt | Xong. Tên do AI đặt, chưa duyệt. Tàng hình, Nanh vĩnh viễn, S4 kết liễu |
 | **Aurelion** *(file riêng `DOT_15.md`)* | Xong. Đại Tội Kiêu Ngạo, sáu vũ khí, Vương Quốc Hoàng Kim |
 
-**Bốn bí danh chờ người dùng gửi mô tả:** Trỗi Dậy · Vị Vua Được Chọn · Thợ Săn Quỷ Quyệt · Cung Thủ Diều Hâu. *(Augustus được đoán là Thánh Hiệp Sĩ, chưa xác nhận.)* Không tự thiết kế khi chưa có mô tả.
+**Hai bí danh chờ người dùng gửi mô tả:** Trỗi Dậy · Vị Vua Được Chọn. *(Augustus được đoán là Thánh Hiệp Sĩ, chưa xác nhận.)* Không tự thiết kế khi chưa có mô tả.
 
 **Chưa được xác nhận:**
 1. Tên S1 của Antony: "Hòa Kim" đang hiểu là **Hoàng Kim**.
@@ -59,7 +61,8 @@ Dùng file này làm **mẫu trình bày**. Tướng mới viết tiếp vào đ
 **Luật Đại Tội (người dùng yêu cầu):** tướng Đại Tội nào cũng phải có nội tại tên **Đại Tội: [tên tội]**, kèm Dấu Đại Tội trên người.
 
 ## 5. Tránh trùng
-**73 tướng đã có tên:** xem `DANH_SACH_TUONG.md`. Cơ chế đã có người giữ: `HUONG_DAN_TAO_TUONG.md` mục 6.1.
+Vùng đất và phe của từng tướng: `THE_GIOI.md`. Thêm tướng thì thêm vào đó.
+**75 tướng đã có tên:** xem `DANH_SACH_TUONG.md`. Cơ chế đã có người giữ: `HUONG_DAN_TAO_TUONG.md` mục 6.1.
 Tên dễ lẫn: Aurelion, Aurelia, Aurum, Augustus; Cresia, Cassia. Đại Tội đã có: Phàm Ăn (Gorm), Kiêu Ngạo (Aurelion), Đố Kỵ (Livor), Lòng Tham (Pactum).
 
 ## 6. Thêm một tướng thì cập nhật

@@ -2,23 +2,27 @@
 
 > Mỗi khi có thay đổi, cập nhật bảng này. **Chưa chắc AI kia đang có gì thì gửi theo cột "Gửi từ đầu".**
 
-## 0. Mới nhất: Livor, Yamada, Pactum, Euclid, Cresia
+## 0. Mới nhất: Livor, Yamada, Pactum, Euclid, Cresia, Kestrel Dune, Zafir
 | Gửi | Nội dung |
 |---|---|
-| **`DOT_16.md`** | Mục 3 tới 7: năm tướng mới. Bài thử: mục 8 |
-| **`VAI_TRO_VA_TRANG_BI.md`** | Vai trò, Đòn Phép, đồ gợi ý của năm tướng |
-| **`AI_CHIEN_DAU.md`** | Mục 3.1b: cách đánh khi gặp năm tướng này |
+| **`DOT_16.md`** | Mục 3 tới 9: bảy tướng mới. Bài thử: mục 10 |
+| **`THE_GIOI.md`** | File mới: vùng đất và phe của từng tướng, dùng cho lai lịch và phông nền |
+| **`VAI_TRO_VA_TRANG_BI.md`** | Vai trò, Đòn Phép, đồ gợi ý của bảy tướng |
+| **`AI_CHIEN_DAU.md`** | Mục 3.1b: cách đánh khi gặp bảy tướng này |
 
 **Lời nhắn kèm:**
 ```
-Thêm 5 tướng, đọc DOT_16.md mục 3 tới 8, làm lần lượt từng tướng.
+Thêm 7 tướng, đọc DOT_16.md mục 3 tới 10, làm lần lượt từng tướng.
 1. Livor: làm mất máu mỗi giây và hồi 100% sát thương trước, rồi tầng Ăn Mòn, cướp chỉ số (S2), S1, S3, cuối cùng là S4 hóa rắn.
 2. Yamada: làm Dấu Báo Thù và Vùng Cấm Kiếm (S3) trước, vì S4 dùng lại cùng bộ kiểm tra "bước vào, lướt, dùng chiêu".
 3. Pactum (vai trò SP DPS): làm Vật Sở Hữu (lưu qua các hiệp, không trần, không mất khi chết), Vận May, Chia Lãi cho đồng đội, Chí Mạng Kép và màu xu báo trước. Sau đó Đồng Xu Mammon, S1, S2, S3, S4.
 4. Euclid: làm vùng 3x3 ô trước, rồi mới tới hai mặt của từng chiêu, khối vũ khí, và S4 lưới 5x5.
 5. Cresia: làm hai dạng, hai loại ấn và S3 đổi dạng gặt ấn trước. Sau đó Nhật Thực, S1, S2 phá ấn và dùng lại, nội tại Nguyệt Luân tái tạo theo số ấn đã phá, cuối cùng S4 và trạng thái Vô Hạn.
+6. Kestrel Dune: làm hai kiểu bắn (ba mũi và ngắm) và Mắt Săn đổi sang sát thương chuẩn trước, rồi S3, S2, S4.
+7. Zafir: làm tàng hình khi rời giao tranh và Nanh (lưu qua các hiệp) trước, rồi S2, S3, S1, S4.
+Tạo hình Euclid, Cresia, Kestrel Dune, Zafir: theo thêm mục "Chất riêng của Hoang Mạc Lorrane" trong THE_GIOI.md.
 Gorm: đổi tên nội tại "Đại Tội Phàm Ăn" thành "Đại Tội: Phàm Ăn", số liệu giữ nguyên; thêm Dấu Đại Tội hình cái miệng đầy răng giữa bụng.
-Xong mỗi tướng thì chạy bài thử ở mục 8 và báo bài nào chưa đạt. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
+Xong mỗi tướng thì chạy bài thử ở mục 10 và báo bài nào chưa đạt. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
 ```
 
 ## 0-00. Aurelion, Antony, Augustus

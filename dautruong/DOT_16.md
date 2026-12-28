@@ -1,4 +1,4 @@
-# ĐỢT 16 — Antony, Augustus, Livor, Yamada, Pactum, Euclid, Cresia
+# ĐỢT 16 — Antony, Augustus, Livor, Yamada, Pactum, Euclid, Cresia, Kestrel Dune, Zafir
 
 > Tài liệu ý tưởng, **không có code**. File này có đủ: chỉ số, chiêu, luật chạy từng bước, nhánh, hoạt ảnh, ngoại hình, cách AI chơi, bài thử.
 > **Cách đọc số:** `70→210` là cấp chiêu 1 tới 5, tăng đều. `200/300/400` là chiêu cuối cấp 1/2/3. `30 +7/cấp` nhân với cấp tướng. "Hồi 7→5 · 40" là hồi chiêu giây và mana. SMVL = sát thương vật lý, SMPT = sức mạnh phép. 1 đv = bề ngang một tướng. Khiên = giáp ảo. **Song giáp = giáp + kháng phép cộng lại.**
@@ -13,7 +13,9 @@
 | **Yamada** | Đấu Sĩ VL | 1500 +168 | 64 +3.5 | 30 +3.9 | 31 +1.8 | 0.68 +2.5% | 3.5 | 2.0 | Mana 320 +40 | `#b3202c` |
 | **Pactum** | SP DPS | 1350 +155 | 54 +2.8 | 23 +3.7 | 30 +1.4 | 0.66 +2.5% | 3.35 | 5.8 | Mana 340 +42 | `#1fa37a` |
 | **Euclid** | Sát Thủ PT | 1400 +160 | 53 +2.8 | 25 +3.6 | 31 +1.6 | 0.68 +2% | 3.45 | 5.0 *(trong vùng 2.4)* | Mana 400 +45 | `#2fd6d0` |
-| **Cresia** | Sát Thủ PT | 1400 +160 | 54 +2.8 | 26 +3.6 | 31 +1.6 | 0.72 +2% | 3.5 | 5.5 *(Song Đao 1.7)* | Mana 360 +42 | `#f26fc0` |
+| **Cresia** | Sát Thủ PT | 1400 +160 | 54 +2.8 | 26 +3.6 | 31 +1.6 | 0.72 +2% | 3.5 | 5.5 *(Song Đao 1.7)* | Mana 360 +42 | `#ec6f8e` |
+| **Kestrel Dune** | Xạ Thủ VL | 1360 +157 | 58 +3.2 | 24 +3.7 | 30 +1.4 | 0.68 +2.5% | 3.4 | 6.0 *(khi ngắm 8→9)* | Mana 320 +40 | `#c9793f` |
+| **Zafir** | Sát Thủ VL | 1460 +166 | 62 +3.4 | 28 +3.6 | 30 +1.6 | 0.74 +2.8% | 3.65 | 1.7 | Mana 300 +36 | `#4f79c4` |
 
 > **Tên dễ lẫn:** Augustus *(hiệp sĩ, file này)*, Aurelion *(sáu vũ khí, `DOT_15.md`)*, Aurelia *(thiếu nữ dùng súng, `DOT_14.md`)*, Aurum *(nhà giả kim, `DOT_10.md`)*. Trong code dùng tên đầy đủ, không viết tắt.
 
@@ -691,31 +693,31 @@ Mỗi chiêu có hai mặt, tùy Euclid đứng đâu. **Hai mặt dùng chung h
 |---|---|---|---|
 | Đánh ngoài vùng | Khối xoay trên lòng bàn tay | Đẩy tay, khối bay thẳng, không có vòng cung | Khối vỡ thành mặt phẳng rồi ráp lại |
 | Đánh trong vùng | Rút một cạnh sáng ra khỏi không khí làm kiếm | Chém ngang, dọc, rồi cả hàng ô | Vết cắt lệch: nửa hình của địch trượt đi 0.1s rồi khớp lại |
-| Nở vùng | Khối chạm đất, bung sáu mặt | Lưới sáng lan từng ô, có tiếng tách tách | Màu trong vùng lạnh hơn, đường kẻ sàn thẳng tắp |
+| Nở vùng | Khối cắm xuống, cát bắn tròn | Phiến đá đền trồi lên từng ô, khe ngọc sáng dần | Tiếng đá trượt trầm, bụi cát lơ lửng đứng yên |
 | S1 trong | Người gãy thành mảnh | Ba vệt chém ở ba ô gần như cùng lúc | Ráp lại ở ô cuối |
 | S2 ngoài | Xoay cổ tay nửa vòng | Hai bóng người đổi chỗ như lật thẻ | Khựng nhẹ, địch loạng choạng |
 | S2 trong | Hai ô sáng viền | Hai ô nhấc lên, tráo nhau như trò xếp hình | Sập xuống, bụi vuông bay |
 | S3 ngoài | Bước vào một khe nứt | Hiện ra ở khe khác | Khe cũ vỡ như gương |
 | S3 trong | Chỉ tay, ô đỏ dần | Cột sáng vuông bắn lên | Ô nứt, hiện ổ khóa 2s |
-| S4 giam | Khối to dần trên đầu, sân tối | Bốn vách dựng lên, trời thành trần lưới | Rung mạnh, tiếng ngoài nhỏ lại |
-| Sụp Đổ | Nắm bàn tay lại | Lưới gấp từng lớp vào tâm, hình ảnh méo | Lặng 0.15s rồi nổ trắng, khựng mạnh |
+| S4 giam | Khối to dần trên đầu, mặt trời bị che | Bốn vách đền chạm khắc trồi khỏi cát, trần là lưới sao | Rung mạnh, tiếng gió ngoài tắt hẳn |
+| Sụp Đổ | Nắm bàn tay lại | Ngôi đền gấp từng lớp vào tâm, cát bị hút theo | Lặng 0.15s rồi nổ trắng, mưa cát vàng, khựng mạnh |
 
 ### Ngoại hình
-**Ba điểm 🔑:** **khối lập phương xoay lơ lửng** trên vai phải · **cánh tay trái bị cắt rời thành từng khúc vuông**, các khúc lơ lửng khớp nhau · **mặt nạ phẳng nửa trắng nửa rỗng**.
+**Ba điểm 🔑:** **bảo vật lập phương bằng sa thạch và ngọc lam** xoay lơ lửng trên vai phải · **cánh tay trái bị cắt rời thành từng khúc đá vuông**, cát chảy giữa các khúc · **mặt nạ vàng của người gác đền**, nửa trái bị cắt phẳng.
 
 | | |
 |---|---|
-| Khung | Cao mảnh, 1,85 đv, vai 0,66, áo dài vạt cắt vuông góc như giấy gấp |
-| Màu | Chủ lam ngọc `#2fd6d0` · phụ xám đá đền `#4a4f5a` · nhấn trắng `#f1f5f7` · tím sâu bên trong các vết cắt `#3a2a66` |
-| Đầu | Mặt nạ đá của người gác đền xưa, một nửa bị cắt phẳng, bên trong là khoảng không có sao |
-| Vũ khí | Khối 0,45 đv, sáu mặt khắc hoa văn đền; Không Gian Kiếm dài 1,3 đv, chỉ là một cạnh sáng, nhìn ngang gần như không thấy |
-| Trong vùng | Thêm hai khối nhỏ xoay quanh, viền áo sáng |
-| Thấp máu | Các khúc tay trôi xa nhau, thân thể lệch từng mảng |
+| Khung | Cao mảnh, 1,85 đv, vai 0,66. Áo choàng gác đền nhiều lớp vải lanh, vạt cắt vuông góc, đai lưng bản rộng khắc chữ cổ |
+| Màu | Chủ lam ngọc `#2fd6d0` · phụ sa thạch `#c2a477` · nhấn vàng đền `#e0b64a` · chàm sâu bên trong các vết cắt `#3a2a66` |
+| Đầu | Khăn trùm sọc rủ hai bên vai. Nửa mặt nạ còn lại kẻ mắt đen, nửa bị cắt lộ ra khoảng không có bầu trời sao sa mạc |
+| Vũ khí | Khối 0,45 đv, sáu mặt khắc sáu dấu: mặt trời, trăng, mắt, gió, cát, cửa. Không Gian Kiếm dài 1,3 đv là một cạnh ngọc lam, nhìn ngang gần như không thấy |
+| Trong vùng | Sàn thành nền đền lát đá có khe ngọc sáng; cát rơi ngược lên trời ở bốn cạnh. Ô Cột là trụ đền khắc chữ, Ô Nổ là phiến đá nung đỏ |
+| Thấp máu | Các khúc tay trôi xa nhau, cát chảy ra khỏi người không ngừng, mặt nạ nứt |
 
 **Khác với các tướng gần giống:** Aurelion đổi sáu vũ khí thật và kéo địch sang đấu trường riêng, màu vàng; Mirage đổi chỗ bằng ảo ảnh; Dr. Caelus trả người về chỗ cũ. Euclid **không rời sàn đấu, mà cắt sàn đấu ra ô**; khối vũ khí chỉ dùng một đòn.
-**Lai lịch gợi ý:** từng là người gác một ngôi đền giữ khối lập phương. Khối vỡ, đền biến mất, chỉ còn người gác và khoảng không bên trong. Vì vậy lúc đứng yên vẫn đứng nghiêm như canh cửa.
+**Lai lịch:** Hoang Mạc Lorrane. Khối lập phương là **bảo vật** của hoang mạc, được giữ trong một ngôi đền chôn dưới cát. Ngày khối vỡ, ngôi đền bị gấp lại và biến mất, chỉ còn người gác. Euclid đi khắp sàn đấu để mở lại ngôi đền đó, mỗi lần một góc nhỏ. Vì vậy lúc đứng yên vẫn đứng nghiêm như canh cửa.
 **Điệu bộ:** chỉ nói và cử động bằng góc vuông, xoay khối bằng một ngón tay. Thắng thì gấp hình địch thành khối nhỏ, cất vào tay áo.
-**Thoại:** "Ngươi đang đứng sai ô." · S2: "Đổi." · S4: "Khép lại." · Sụp Đổ: "Không gian này... hết hạn."
+**Thoại:** "Ngươi đang đứng sai ô." · S2: "Đổi." · S4: "Cửa đền khép lại." · Sụp Đổ: "Trở về với cát."
 
 **🤖 Tự chơi**
 - **Không có vùng:** giữ 5–6 đv, S1 vào **địch hoặc chỗ địch sắp đứng**, ưu tiên chỗ vùng nằm trọn trên sàn. S2, S3 để dành tự vệ.
@@ -813,10 +815,10 @@ Mọi chiêu có hai mặt theo dạng đang cầm, dùng chung hồi.
 | Đánh Cung | Một chân nhón, cung vòng tròn vàng | Dây cung là tia sáng, tên bạc | Cánh hoa trăng mở ra trên địch |
 | Đánh Đao | Hai tay bắt chéo | Chém trái phải theo nhịp, đòn thứ tư xoay cả người | Cánh hoa nắng mở ra trên địch |
 | S1 Cung | Xoay nửa vòng, năm ngón tay kẹp năm tên | Quạt tên bạc xòe ra | Vệt sáng mảnh như dải lụa |
-| S1 Đao | Hạ thấp, một chân quét | Hai vòng xoay, tà váy và lưỡi đao thành vòng tròn | Bụi vàng cuốn theo |
+| S1 Đao | Hạ thấp, một chân quét cát | Hai vòng xoay, khăn voan và lưỡi đao thành vòng tròn | Lốc cát nhỏ cuốn theo |
 | Nguyệt Luân | Vầng trăng bên hông đầy, tách làm ba | Ba vầng trăng khuyết bay quanh người | Chặn đạn: tiếng "keng", lưỡi vỡ thành hạt bạc |
-| S2 Quang Tiễn | Cung giương ngang, mặt trời nhỏ tụ ở đầu tên | Luồng nắng quét thẳng, 0.25s sau mũi tên xé giữa luồng sáng | Mắt địch có vòng tối, ấn vỡ như kính, khựng vừa |
-| S2 Ám Lưu | Hạ người, hai đao kéo sau lưng, bóng dưới chân sẫm lại | Người tan thành dòng nước tối viền bạc, cuộn xuyên qua địch | Vết chém hiện sau khi Cresia đã qua, ấn vỡ, khựng vừa |
+| S2 Quang Tiễn | Cung giương ngang, mặt trời giữa trưa tụ ở đầu tên, không khí rung như ảo ảnh nóng | Luồng nắng quét thẳng, 0.25s sau mũi tên xé giữa luồng sáng | Mắt địch có vòng tối, vệt cát trên sàn hóa thủy tinh, ấn vỡ, khựng vừa |
+| S2 Ám Lưu | Hạ người, hai đao kéo sau lưng, bóng dưới chân sẫm lại | Người tan thành dòng cát đen viền bạc, chảy xuyên qua địch như sông ngầm dưới sa mạc | Vết chém hiện sau khi Cresia đã qua, ấn vỡ, khựng vừa |
 | Dùng lại S2 | Chuông chân kêu một tiếng | Dải lụa sáng rực, động tác nhanh hơn | Mỗi lần dùng lại, tiếng nhạc cao thêm một nốt |
 | S3 Bước Trăng | Nhún mũi chân | Người thành dải lụa bạc, cung tách đôi thành hai đao | Mưa Tên rơi theo nhịp trống |
 | S3 Bước Nắng | Lộn ngược ra sau | Hai đao ghép lại thành cung, bắn khi đầu chúc xuống | Chớp nắng trắng, mắt địch có vòng tối |
@@ -825,21 +827,22 @@ Mọi chiêu có hai mặt theo dạng đang cầm, dùng chung hồi.
 | S4 Nhật Diệu Trảm | Hai đao chéo trước ngực, sàn sáng | Lướt như tia nắng qua khe cửa | Vết chém cháy vàng, khựng mạnh |
 
 ### Ngoại hình
-**Ba điểm 🔑:** **vũ khí vòng cung vàng, tách ra thành hai đao trăng khuyết** · **hai dải lụa dài** buộc ở cổ tay, một vàng một bạc, luôn bay sau động tác · **trâm cài tóc hình nhật thực**.
+**Ba điểm 🔑:** **vòng cung vàng chạm khắc mặt trời, tách ra thành hai đao trăng khuyết** · **hai dải lụa mỏng dài** ở cổ tay, một vàng một bạc, luôn bay sau động tác · **mạng che nửa mặt đính xu vàng** và trâm hình nhật thực.
 
 | | |
 |---|---|
-| Khung | Dáng vũ công trưởng thành, 1,72 đv, vai 0,54, chân dài, luôn đứng trên mũi chân |
-| Màu | Chủ hồng sen `#f26fc0` · nhấn vàng nắng `#ffc861` · nhấn bạc trăng `#bcd0f2` · tóc nâu đỏ sẫm `#5a2a35` |
-| Trang phục | Váy múa xẻ tà dài tới gối ngoài quần bó, vai áo có lớp vảy kim loại mỏng, vòng chân có chuông nhỏ |
-| Theo dạng | Cung: dải lụa vàng sáng, nền chân có vòng nắng. Đao: dải lụa bạc sáng, vòng trăng dưới chân |
+| Khung | Dáng vũ công trưởng thành, 1,72 đv, vai 0,54, chân dài, đi chân trần trên cát, luôn đứng trên mũi chân |
+| Màu | Chủ hồng hoàng hôn `#ec6f8e` · nhấn vàng nắng `#ffc861` · nhấn bạc trăng `#bcd0f2` · da nâu mật `#b57a4f` · tóc đen ánh đỏ `#3d1f24` |
+| Trang phục | Áo múa cổ kín tay lửng thêu chỉ vàng, đai hông đính xu, quần lụa rộng bó ở cổ chân, khăn voan dài từ tóc xuống lưng. Vòng chân có chuông nhỏ |
+| Theo dạng | Cung: dải lụa vàng sáng, cát quanh chân nóng rực như giữa trưa. Đao: dải lụa bạc sáng, cát dưới chân lạnh, ánh bạc như đêm sa mạc |
 | Lưỡi trăng | Ba lưỡi khuyết 0,35 đv xoay ngang hông |
-| Thấp máu | Tóc xổ ra, một dải lụa rách, chuông không còn kêu |
+| Thấp máu | Khăn voan tuột, một dải lụa rách, chuông không còn kêu |
 
-**Khác với các tướng gần giống:** Tsukiyo là nhẫn giả tím, chọn sẵn chiêu trước hiệp; Raven, Chrono & Neo đổi súng để đổi cự ly. Cresia **hồng, có dải lụa**, và việc **đổi dạng chính là đòn đánh**.
+**Khác với các tướng gần giống:** Tsukiyo là nhẫn giả tím, chọn sẵn chiêu trước hiệp; Raven, Chrono & Neo đổi súng để đổi cự ly. Cresia **hồng hoàng hôn, có dải lụa và mạng che mặt**, và việc **đổi dạng chính là đòn đánh**.
+**Lai lịch:** Hoang Mạc Lorrane. Vũ công của Đế Đô, múa điệu Nhật Nguyệt đón lúc ngày và đêm gặp nhau trên cồn cát. Người ta tới xem múa, và có kẻ không về.
 **Tên dễ lẫn:** Cassia *(quỷ máu, `DOT_13.md`)*. Trong code dùng tên đầy đủ.
 **Điệu bộ:** không bao giờ đứng yên, nghỉ thì đung đưa theo nhịp. Đổi dạng 3 lần liền không bị trúng đòn thì có tiếng nhạc nhỏ. Thắng thì cúi chào khán giả.
-**Thoại:** "Theo kịp nhịp của ta không?" · đổi dạng: "Đổi điệu." · Nhật Thực: "Trăng che mặt trời rồi." · S4: "Điệu cuối, xem cho kỹ nhé."
+**Thoại:** "Theo kịp nhịp của ta không?" · đổi dạng: "Đổi điệu." · Quang Tiễn: "Nắng trưa đấy, đừng nhìn." · Ám Lưu: "Đêm xuống." · Nhật Thực: "Trăng che mặt trời rồi." · S4: "Điệu cuối, xem cho kỹ nhé." · Gặp Euclid: "Ngôi đền của ngươi có chỗ để múa không?"
 
 **🤖 Tự chơi**
 - **Vòng lặp chính:** gắn **từ 4 ấn** rồi mới đổi dạng. Đổi sớm hơn chỉ khi cần né, đuổi, hoặc đủ giết.
@@ -858,7 +861,187 @@ Mọi chiêu có hai mặt theo dạng đang cầm, dùng chung hồi.
 
 ---
 
-## 8. Bài thử
+## 8. KESTREL DUNE — Cung Thủ Diều Hâu
+*Trên cao có một đôi mắt, dưới cát có một mũi tên. Không ai trốn được cả hai.*
+
+> **Cách chơi trong ba câu:** bắn đủ 5 lần để mở **Mắt Săn**, từ đó mũi tên bỏ qua mọi giáp. Địch ở gần thì bắn nhanh ba mũi, địch ở xa thì vào **Ngắm Bắn** từng mũi thật nặng. Mùi Cát tìm ra kẻ trốn, Cát Lưu giữ khoảng cách, còn con diều hâu lo phần kết thúc.
+
+### Nội tại — Tinh Tường
+| Phần | Tác dụng |
+|---|---|
+| **Mắt Diều Hâu** | Kẻ địch **tàng hình trong 5 đv** bị lộ 2s. Hồi 5s, tự kích hoạt, chỉ tính hồi khi thật sự bắt được ai |
+| **Tập Trung** | Mỗi lần bắn thường trúng tướng: +1 tầng, mỗi tầng **+3% sát thương đánh thường**, tối đa 5 tầng *(+15%)*. 4s không trúng thì mất hết |
+| **Mắt Săn** *(đủ 5 tầng)* | Trong **5s**, toàn bộ sát thương vật lý của đánh thường **chuyển thành sát thương chuẩn**, vẫn chí mạng được *(hệ số ×1.5 thay cho ×1.75)*. Mỗi lần bắn trúng: **+6% tốc đánh**, tối đa +30%. Hết 5s, Tập Trung về 0 và tích lại |
+
+### Ba chiêu và chiêu cuối
+| Ô | Tên | Hồi · Mana | Tác dụng |
+|---|---|---|---|
+| **S1** *(bị động)* | **Ba Mũi Liền Tay** | — | Ở kiểu bắn thường, mỗi lần đánh thường bắn **3 mũi liên tiếp**, mỗi mũi 36→40% SMVL, trúng cùng mục tiêu |
+| **S1** *(bật)* | **Ngắm Bắn** | 8→5s · 30 | Nhảy lùi 2.5 đv, vào thế ngắm: tầm **6 → 8→9 đv**, mỗi lần chỉ **1 mũi**, gây **150→190% SMVL**. Tốc đánh **cố định 0.6 lần/giây**; mỗi 1% tốc đánh cộng thêm đổi thành **+0.6% SMVL** cho mũi tên. **Đứng yên 0.5s mỗi lần ngắm**, giữa hai lần được đi lại |
+| **S1** *(bấm lại)* | **Buông Thế** | 1s · 0 | Về kiểu bắn thường, không nhảy |
+| **S2** | **Mùi Cát** | 12→9s · 45 | Thả nắm cát xuống vùng bán kính 3 đv trong 9 đv, báo 0.4s: 60→180 +60% SMVL lên mọi địch, chậm 25→40% trong 1.5s. **Một** tướng gần tâm nhất bị **lộ vị trí 4s**: thấy qua cột, bụi và tàng hình; Kestrel bắn kẻ đó xa thêm 1 đv |
+| **S3** | **Cát Lưu** | 12→8s mỗi lượt · 35 | Trượt 2.5 đv theo hướng chọn. **Dùng được khi đang ngắm** mà không mất thế. Đòn đánh thường kế trong 4s **chắc chắn chí mạng**. Tích 1 lượt, từ cấp 3 tích **2 lượt** |
+| **S4** | **Thiên Nhãn: Bão Cát Diều Hâu** | 110/95/80s · 100 | Huýt sáo 0.4s, gọi **diều hâu cát khổng lồ** lượn trên sân **8s**: mọi địch bị lộ, **Mắt Săn mở ngay và giữ suốt 8s**. Mỗi lần Kestrel bắn trúng, diều hâu mổ xuống người đó 25/40/55 +15% SMVL |
+| **S4** *(bấm lại, hoặc hết 8s)* | **Bổ Nhào** | — | Diều hâu lao dọc một đường 12 đv rộng 2 đv, báo **0.8s**: 250/375/500 +90% SMVL, **đẩy 2.5 đv** theo đường bay |
+
+### Chuỗi mẫu
+| Chuỗi | Các bước |
+|---|---|
+| **Mở Mắt Săn** | S2 làm chậm → bắn thường 5 lần → Mắt Săn → S3, đòn chí mạng chuẩn → bắn tiếp |
+| **Tỉa từ xa** | S1 nhảy lùi → S2 lộ vị trí → ngắm → S3 né *(vẫn giữ thế)* → mũi tên chí mạng |
+| **Bị áp sát** | S3 trượt ngang → S1 nhảy lùi → ngắm một mũi → bấm lại, bắn ba mũi |
+| **Đại chiến** | S4 → bắn liên tục trong 8s → địch lùi về phía vực → Bổ Nhào đẩy xuống |
+
+### Luật chạy
+1. **Một lần bắn** ba mũi tính là một đòn thường: một tầng, một lần kích hiệu ứng trúng đòn, chí mạng quay **một lần** cho cả ba. Ba mũi cách nhau 0.08s, mục tiêu khuất cột thì mũi còn lại trúng cột.
+2. **Mắt Săn** chỉ đổi phần sát thương **vật lý** của đánh thường. Sát thương phép từ trang bị giữ nguyên. Sát thương chuẩn bỏ qua giáp, **không** bỏ qua giáp ảo và giảm sát thương. Chiêu không được đổi.
+3. Đang Mắt Săn thì không tích tầng. +15% của Tập Trung vẫn giữ trong lúc đó. Vô Cực Cung làm chí mạng của Mắt Săn thành ×1.75.
+4. **Ngắm Bắn:** đứng yên tính từ lúc giương cung; tự đi thì hủy mũi đó, không mất thế. Choáng thì mất mũi đang ngắm, vẫn giữ thế. Vẫn được bắn vào kẻ ở sát. Tốc đánh cộng thêm gồm cả của Mắt Săn.
+5. **S1** hồi từ lúc bật. Bấm lại không tốn gì, nhưng muốn vào thế lần nữa phải chờ hồi. Nhảy lùi ngược hướng địch gần nhất; sau lưng là vực thì dừng ở mép.
+6. **Tầm khi ngắm** không vượt **10 đv** dù cộng từ mọi nguồn. Tên không xuyên cột.
+7. **S2** không trúng ai thì không lộ ai. Kẻ tàng hình trong vùng vẫn trúng.
+8. **S3** không xuyên người, không xuyên tường, không bay qua vực. Đòn chắc chắn chí mạng không cộng dồn từ hai lượt.
+9. **S4:** diều hâu không bị nhắm, không bị bắn hạ. Kestrel bị choáng thì Mắt Săn vẫn chạy; Kestrel chết thì diều hâu bay đi, không có Bổ Nhào. Hết 8s tự Bổ Nhào vào địch gần nhất. Hết S4, Tập Trung về 0.
+10. Sát thương mổ và Bổ Nhào tính vào trần 65% máu tối đa; đánh thường trong lúc đó thì không.
+
+| Cấp | Nhánh 1 *(Thần Tiễn: Ngắm Bắn)* | Nhánh 2 *(Mưa Tên: bắn nhanh)* | Nhánh 3 *(Lữ Khách Cát: cơ động)* |
+|---|---|---|---|
+| **3** | **Nín Thở:** ngắm nhanh hơn, đứng yên 0.5→0.35s | **Dây Cung Nóng:** Tập Trung mỗi tầng 3→4% | **Giày Cát:** S3 trượt xa 2.5→3.2 đv |
+| **6** | **Vừa Đi Vừa Ngắm:** ngắm **không cần đứng yên**, chỉ bị giảm 40% tốc chạy | **Bốn Mũi:** kiểu bắn thường bắn 4 mũi, mỗi mũi 30→33% SMVL | **Dấu Vết:** địch bị Mùi Cát lộ: Kestrel chạy về phía hoặc ra xa nó nhanh hơn 15% |
+| **9** | **Xuyên Tim:** mũi Ngắm Bắn xuyên người, kẻ phía sau chịu 60% | **Mắt Không Chớp:** Mắt Săn 5→6.5s | **Bão Trong Tay:** S3 thêm 1 lượt tích |
+| **12** | **Một Mũi Là Đủ:** trong thế ngắm, cứ mũi thứ 4 trúng tướng gây thêm 10% máu đã mất, sát thương chuẩn | **Săn Không Nghỉ:** hết Mắt Săn thì giữ lại 3 tầng thay vì về 0 | **Đôi Cánh:** trong S4, S3 hồi còn 2s và trượt được qua vực *(chỗ đáp phải có sàn)* |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Bắn thường | Ba tên kẹp giữa các ngón | Tạch-tạch-tạch, dây cung rung ba lần | Ba bụi cát nhỏ |
+| Mắt Săn | Mắt sáng hổ phách, bóng diều hâu lướt qua sàn | Tên thành vệt trắng mảnh | Xuyên giáp không tóe lửa, chỉ có lỗ sáng |
+| S1 | Bật lùi, một gối chạm cát | Kéo cung quá tai, đường ngắm mảnh hiện ra | Khựng vừa, mục tiêu bị giật vai *(không đẩy)* |
+| S2 | Bốc cát ở túi hông, thổi | Cát bay thành dải, xoáy xuống vùng | Hình mắt chim hiện trên đầu kẻ bị lộ |
+| S3 | Nghiêng người, chân lún cát | Trượt trên sóng cát, áo choàng phủ sàn | Đầu tên kế tiếp đỏ rực |
+| S4 | Hai ngón đưa lên miệng huýt sáo | Cát cuộn thành diều hâu sải cánh 5 đv, sân ngả màu hoàng hôn | Mổ: vệt cát chéo. Bổ Nhào: cả đường cát nổ tung, khựng mạnh |
+
+### Ngoại hình
+**Ba điểm 🔑:** **cung dài hơn người, hai đầu là cánh diều hâu** · **khăn trùm và áo choàng cát phủ một bên vai** · **mặt nạ mỏ chim kéo lên trán**, chỉ hạ xuống khi ngắm.
+
+| | |
+|---|---|
+| Khung | Cao, săn chắc, 1,85 đv, vai 0,66. Áo lữ khách sa mạc nhiều lớp, bắp chân quấn vải chống cát, ủng mềm |
+| Màu | Chủ đất nung `#c9793f` · phụ cát nhạt `#e4cfa3` · nhấn lam ngọc cổ `#2b9c9a` · da nâu `#8f5f3f` |
+| Đầu | Khăn turban đất nung quấn cả cổ, đuôi khăn bay ngược gió; mắt hổ phách, dải than đen ngang mắt chống chói |
+| Vũ khí | Cung sừng cao 1,9 đv bọc da, buộc lông chim; ống tên đan bằng cói đeo sau hông; găng da của người nuôi chim ở tay trái |
+| Diều hâu nhỏ | Một con diều hâu thật đậu trên vai, bay quanh khi Mắt Săn mở |
+| Thấp máu | Áo choàng rách, diều hâu kêu gọi trên đầu |
+
+**Khác với các tướng gần giống:** Elara là cung thủ rừng; Sniper bám tường bằng súng; Cresia múa với cung vòng tròn. Kestrel **nâu cam, áo choàng cát, cung cánh chim**.
+**Lai lịch:** Hoang Mạc Lorrane. Trinh sát dẫn đường cho các đoàn thương buôn qua cồn cát. Diều hâu tên là Dune, nuôi từ lúc mới nở.
+**Điệu bộ:** hay ngẩng nhìn trời, thử hướng gió bằng nắm cát. Thắng thì giơ tay cho diều hâu đậu.
+**Thoại:** "Thấy ngươi rồi." · S1: "Đứng yên nào." · S4: "Dune, xuống!" · Gặp Zafir: "Cát không giấu được ngươi đâu, báo con."
+
+**🤖 Tự chơi**
+- **Chọn kiểu bắn:** địch trong 6 đv và chưa có cách áp sát thì bắn ba mũi. Địch ngoài 6 đv, đang chạy, hoặc là đấu sĩ chưa lao vào thì **Ngắm Bắn**.
+- **Ưu tiên giữ nhịp** để đủ 5 tầng, không đổi mục tiêu vô cớ. Mắt Săn mở thì dùng S3 ngay cho đòn chí mạng chuẩn, bắn người nhiều giáp nhất trong tầm.
+- **S2** để giữ chân trước khi bắn, khi địch vừa tàng hình, hoặc vào người đang đuổi mình.
+- **S3** giữ ít nhất một lượt để né khi địch còn chiêu lao tới.
+- **S4** khi địch trong 8 đv và máu 40–80%. **Bổ Nhào** ngay khi đường bay hướng ra vực hoặc tường, hoặc khi đủ giết; không thì để hết 8s.
+- **Mua đồ:** giày Cuồng Nộ → Vô Cực Cung → Súng Bão → Cung Diệt Khổng Lồ → Khiên Sinh Tử; kích hoạt Cung Phong Thần. **Không cần món xuyên giáp.**
+- **Cấm:** vào thế ngắm khi địch cận chiến trong 3 đv và S3 đã hết lượt; trượt về phía địch, trừ khi đủ giết.
+
+**🤝 Võ Đài** — Vai Sát thương. Dọn tank cho đội nhờ sát thương chuẩn. S2 và S4 lộ địch cho cả đội thấy.
+**👁 Gặp Kestrel** — Mắt sáng hổ phách là **5s nguy hiểm**: nấp cột hoặc rời tầm bắn, giáp lúc đó vô dụng nên hãy dùng giáp ảo. Mắt vừa tắt là lúc vào. Đang quỳ ngắm thì bước ngang ra sau cột. Hết hai lượt trượt là không còn đường chạy.
+
+---
+
+## 9. ZAFIR — Thợ Săn Quỷ Quyệt
+*Tàng hình giữa hoang mạc. Mạnh mẽ như báo. Lạnh lẽo như màn đêm.*
+
+> **Cách chơi trong ba câu:** rời khỏi giao tranh để tan vào cát, vừa hồi máu vừa vòng ra sau lưng con mồi. Vồ một lượt thật đau rồi lại biến mất. Mỗi chiến tích thêm một chiếc **Nanh** vĩnh viễn, còn con mồi yếu máu thì không bao giờ thoát được cú cắn cuối.
+
+### Nội tại
+| Phần | Tác dụng |
+|---|---|
+| **Tan Vào Cát** | **3s** không gây và không nhận sát thương: **tàng hình**, +15% tốc chạy, mỗi giây hồi 1.5% máu tối đa +3% máu đã mất. Đánh thường, dùng S1, S3 hoặc trúng đòn thì hiện ra. Địch trong **1.5 đv** thấy bóng mờ |
+| **Vồ Mồi** | Đòn đánh thường đầu tiên từ tàng hình: thêm **40 +8/cấp +35% SMVL**, làm chậm 30% trong 1s. Từ sau lưng địch thì thêm 25% nữa |
+| **Nanh Chiến Lợi** *(vĩnh viễn)* | Mỗi Nanh **+1 SMVL**, giữ tới hết trận, **không có trần**. Vồ Mồi trúng tướng: +1 *(cách nhau ít nhất 8s)*. Hạ gục hoặc hỗ trợ: +3. Kết liễu bằng S4: thêm +3 |
+
+### Ba chiêu và chiêu cuối
+| Ô | Tên | Hồi · Mana | Tác dụng |
+|---|---|---|---|
+| **S1** | **Vuốt Báo** | 6→4s · 25 | Cào hai nhát trong hình quạt 2.5 đv: mỗi nhát 30→80 +38% SMVL. Địch dưới 50% máu chịu thêm 20%. Trúng cả hai nhát thì đòn thường kế nhanh gấp đôi |
+| **S2** | **Màn Đêm Lạnh** | 14→10s · 45 | Ném túi bóng đêm vào vùng bán kính 2.5 đv trong 6 đv, bay 0.3s: 60→180 +55% SMVL, chậm 35→45% trong 1.5s. **Vùng tối nằm lại 4s**: Zafir bước vào thì **tàng hình ngay** *(mỗi vùng một lần, tối đa 1.5s sau khi rời vùng)*. Địch trong vùng chỉ thấy trong 2.5 đv |
+| **S3** | **Báo Vồ** | 13→9s · 40 | Nhảy tới một địch hoặc một điểm trong 5 đv: 50→150 +50% SMVL trong 1.2 đv. **Nhảy từ tàng hình:** choáng 0.6s. Trúng tướng **dưới 40% máu**: hoàn 50% hồi chiêu |
+| **S4** | **Cuộc Săn Đêm** | 110/95/80s · 100 | Đánh dấu một tướng trong 9 đv làm **Con Mồi**. Zafir **tàng hình 3.5s**, +40% tốc chạy hướng về Con Mồi, thấy Con Mồi ở bất cứ đâu |
+| **S4** *(bấm lại trong 3.5 đv)* | **Cắn Cổ** | — | Báo 0.4s, vồ lên cắn: 300/450/600 +130% SMVL, tăng theo máu đã mất của Con Mồi, tối đa **+50%** khi nó còn 25% máu trở xuống. Sau cú cắn, còn dưới **12/15/18% máu tối đa** thì bị **kết liễu**. Kết liễu xong: hồi 20% máu tối đa, hoàn 40% hồi S4, **tàng hình lại ngay 2s** |
+
+### Chuỗi mẫu
+| Chuỗi | Các bước |
+|---|---|
+| **Săn cơ bản** | Tàng hình → vòng ra sau lưng → S3 choáng → đòn thường → S1 → đòn thường nhanh → rút |
+| **Đêm lạnh** | S2 vào chỗ địch → bước vào vùng tối, tàng hình → **Vồ Mồi** → S1 |
+| **Rút** | S2 dưới chân mình → tàng hình → đi ngang → 3s sau tự hồi máu |
+| **Kết liễu** | Địch dưới 45% máu → S4 → áp sát → Cắn Cổ → tàng hình lại, tìm người thứ hai |
+
+### Luật chạy
+1. **Tàng hình:** địch và AI không thấy vị trí thật ngoài 1.5 đv, chiêu nhắm mục tiêu không khóa được; chiêu theo vùng vẫn trúng và làm lộ. Mỗi 2s có một vệt cát nhỏ dưới chân Zafir mà ai cũng thấy.
+2. **Tan Vào Cát** tính lại 3s sau mỗi lần gây hoặc nhận sát thương, kể cả cháy, độc. **Hồi máu** chỉ chạy khi đang ở trạng thái này, không chạy khi tàng hình nhờ S2 hoặc S4.
+3. **Chống trốn cả hiệp:** Tan Vào Cát kéo dài tối đa **8s** mỗi lần. Hết 8s thì hiện ra, phải gây sát thương lên tướng rồi mới tàng hình lại được.
+4. **Dùng S2 không làm lộ** khi đang tàng hình. Trúng đòn trong lúc tàng hình thì hiện ra 1s; còn trong vùng tối cũng không tàng hình lại nhờ vùng đó.
+5. **Vồ Mồi** dùng được với mọi loại tàng hình. Rời tàng hình bằng S3 thì đòn thường kế trong 1.5s **vẫn** được tính là Vồ Mồi. Sau lưng: góc 120° phía sau địch.
+6. **S3** bay qua người và cột, qua được vực nếu chỗ đáp có sàn. Choáng giữa đường: rơi tại chỗ, trên vực thì chết.
+7. **S4:** Con Mồi **biết** mình bị đánh dấu *(dấu vuốt trên đầu, tiếng gầm)*. Trong S4, trúng đòn chỉ làm lộ 0.5s. Hết 3.5s mà chưa cắn: chiêu kết thúc, hoàn 40% hồi. Đánh thường và S1 kết thúc tàng hình nhưng vẫn cắn được cho tới hết 3.5s.
+8. **Cắn Cổ:** Zafir bị choáng trong 0.4s báo thì hủy, hoàn nửa hồi. Con Mồi lướt ra xa quá 5 đv thì hụt. Sát thương cắn không quá 65% máu tối đa; kết liễu xét **sau** đó và không tính vào trần.
+9. **Kết liễu** xuyên giáp ảo. Không kết liễu được kẻ đang hóa vàng hoặc đang không thể chết.
+10. **Nanh** từ ảo ảnh, vật triệu hồi: không có. Chết không mất Nanh. Số Nanh hiện cạnh ảnh tướng, cả hai bên thấy.
+
+| Cấp | Nhánh 1 *(Báo Đen: xả một lượt)* | Nhánh 2 *(Bóng Đêm: ẩn và rút)* | Nhánh 3 *(Bộ Sưu Tập: Nanh)* |
+|---|---|---|---|
+| **3** | **Vuốt Dài:** S1 tầm 2.5→3 đv | **Bước Êm:** địch chỉ thấy bóng mờ trong 1 đv thay vì 1.5 | **Thèm Săn:** Vồ Mồi cho Nanh cách nhau 6s thay vì 8s |
+| **6** | **Gặm Giáp:** Vồ Mồi giảm 20% giáp trong 3s | **Đêm Dài:** vùng tối S2 kéo dài 6s, tàng hình được 2 lần | **Vòng Nanh:** mỗi 10 Nanh: +2% hút máu, tối đa +10% |
+| **9** | **Vồ Kép:** S3 trúng tướng thì trong 2s nhảy được lần nữa 3 đv, 50% sát thương | **Máu Lạnh:** Tan Vào Cát sau 2.2s thay vì 3s | **Đánh Hơi:** địch dưới 40% máu hiện vị trí cho Zafir ở mọi nơi; +12% tốc chạy về phía nó |
+| **12** | **Chúa Sơn Lâm:** Cắn Cổ kết liễu xong thì **đánh dấu ngay** kẻ khác trong 9 đv, cắn lần hai 60% sát thương. Solo: thay bằng +25% tốc đánh 5s sau khi cắn trúng | **Ảo Ảnh Hoang Mạc:** vào tàng hình thì để lại một bóng giả đi tiếp hướng cũ 2s | **Nanh Cuối:** mỗi Nanh thêm 0.1% ngưỡng kết liễu, tối đa +5 điểm %. *(tổng cao nhất 20%, theo trần chung)* |
+
+| Hoạt ảnh | Lấy đà | Tung | Trúng |
+|---|---|---|---|
+| Đánh thường | Hạ thấp người, vai trước vai sau | Dao cong và vuốt sắt luân phiên | Ba vệt cào mảnh |
+| Tan Vào Cát | Kéo khăn che mặt | Người rã thành cát từ chân lên | Chỉ còn hai đốm mắt lam, rồi tắt |
+| Vồ Mồi | — | Cát tụ lại thành người ngay sau lưng địch | Khựng vừa, bóng báo hiện chớp mắt |
+| S1 | Hai tay mở rộng | Chéo trái, chéo phải | Năm vệt cào lam |
+| S2 | Rút túi vải đen ở thắt lưng | Túi vỡ, đêm tràn ra như mực, có sao li ti | Hơi lạnh bám lên địch, bước chân có sương |
+| S3 | Bốn chi chạm cát, cát lún xuống | Bóng báo đen trùm lên người khi nhảy, kéo theo đuôi cát | Đè địch xuống, cát bắn thành vòng |
+| S4 | Gầm khẽ, cả sân thành đêm sa mạc, trăng lưỡi liềm trên cồn cát | Dấu vuốt sáng trên đầu Con Mồi, nhịp tim vang dần | Báo đen khổng lồ ngoạm, màn hình đen 0.1s, khựng mạnh |
+| Kết liễu | — | Một chiếc nanh mới xâu vào dây chuyền | Địch tan thành cát |
+
+### Ngoại hình
+**Ba điểm 🔑:** **áo da báo đen có đầu báo làm mũ trùm** · **dây chuyền nanh** dài dần theo chiến tích · **găng vuốt sắt tay trái, dao cong tay phải**.
+
+| | |
+|---|---|
+| Khung | Dẻo, săn, 1,78 đv, vai 0,62, đứng khom, trọng tâm rất thấp. Tay và ngực quấn vải lanh sờn, khăn choàng ngắn màu cát lộn mặt trong là màu đêm |
+| Màu | Chủ lam đêm sa mạc `#4f79c4` · phụ đen báo `#15161d` · phụ cát nguội `#a8977a` · nhấn trắng nanh `#ece4d2` · da nâu sẫm `#6d4630` |
+| Đầu | Mũ đầu báo che tới mũi, khăn che miệng, chỉ thấy hai mắt lam sáng |
+| Nanh | 5, 15, 30, 50 Nanh: dây chuyền thêm một vòng. Từ 30: vai áo mọc gai nanh |
+| Thấp máu | Mũ trùm rơi ra sau, vải quấn tay bung ra, thở ra hơi lạnh |
+
+**Khác với các sát thủ khác:** Vesper mặt nạ quạ, tím; Kip nhỏ, tóc nhọn; Tsukiyo nhẫn giả; Galo hóa thú thật. Zafir **vẫn là người**, chỉ có **bóng** là báo.
+**Lai lịch:** Hoang Mạc Lorrane. Ngày ngủ dưới cát, đêm mới đi săn, lúc hoang mạc lạnh nhất. Kestrel Dune là đối thủ tự nhiên, vì mắt diều hâu nhìn ra kẻ tàng hình.
+**Điệu bộ:** không phát tiếng bước chân, nghiêng đầu ngửi gió. Thắng thì ngồi xổm lau dao, thêm nanh vào dây.
+**Thoại:** "Ngươi nghe thấy gì không? Không à? Tốt." · S2: "Đêm xuống rồi." · S4: "Chạy đi. Ta thích lúc nó chạy." · Gặp Kestrel: "Bảo con chim của ngươi nhắm mắt lại."
+
+**🤖 Tự chơi**
+- **Đầu hiệp** chờ Tan Vào Cát *(3s)* rồi đi vòng, vào từ sau lưng hoặc bên hông.
+- **Một lượt săn:** S3 → đòn thường → S1 → đòn thường, khoảng 2s. Không giết được thì S2 dưới chân để rút, đi vòng, chờ hồi máu.
+- **Ở lại đánh tiếp** chỉ khi địch dưới 40% máu hoặc đã hết chiêu khống chế.
+- **S2** giữ cho lúc rút khi máu dưới 60%; trên mức đó thì dùng để vào.
+- **S4** khi Con Mồi dưới 45% máu, hoặc dưới 60% nếu S1 và S3 đều sẵn. Cắn khi ước tính máu còn lại dưới ngưỡng kết liễu; giây thứ 3 mà chưa đủ thì vẫn cắn.
+- **Gặp kẻ lộ được tàng hình** *(Kestrel)*: đứng ngoài 5 đv chờ Mắt Diều Hâu vừa bắt xong rồi mới vào.
+- **Mua đồ:** giày Thủy Ngân → Dao Găm Bóng Đêm → Lưỡi Hái Tàn Cuộc → Vuốt Trăng → Kiếm Song Sinh; kích hoạt Gươm Tàn Bạo.
+- **Cấm:** đứng tàng hình hết 8s mà không vào; S3 qua vực khi địch còn chiêu choáng; đổi đòn lâu với đấu sĩ đầy máu.
+
+**🤝 Võ Đài** — Vai Sát thương. Để đồng đội mở trước, vào sau 1–2s nhắm người ít máu nhất. Kết liễu xong được tàng hình lại nên có thể săn tiếp người thứ hai.
+**👁 Gặp Zafir** — Biến mất thì **lưng áp tường hoặc cột**, tung chiêu vùng quanh mình, nhìn vệt cát mỗi 2s. **Giữ máu trên 45%**, dưới mức đó là vào tầm săn. Đánh dính cháy, độc để nó không tàng hình được. Bị dấu Con Mồi: giữ chiêu lướt hoặc choáng cho lúc 0.4s trước cú cắn.
+
+---
+
+## 10. Bài thử
 **Antony**
 1. S1 cấp 3 gọi 4 cây, trúng 4: S1 hồi ngay, lần sau 8 cây, tốn 80 mana. Trúng 6: lần sau 12 cây, tốn 120. Trúng 5: vào hồi chiêu, lần sau 4 cây.
 2. Gọi 4 cây, đánh thường trúng 1, ném hết 3 cây trúng 1: tổng 2, đủ một nửa, lần sau 4 cây.
@@ -971,3 +1154,29 @@ Mọi chiêu có hai mặt theo dạng đang cầm, dùng chung hồi.
 17. Địch có 10 ấn, S2 dùng liên tiếp: dừng sau lần thứ 3. Địch đang Vô Hạn có 10 ấn: dùng được tới khi hết ấn, tổng tính theo trần 65%.
 18. Quang Tiễn, S3, dùng lại S2: ra Ám Lưu, 60% sát thương, không gây mù, không tốn mana.
 19. Gặt 5 ấn rồi S2 phá 2, rồi phá thêm 2: Nguyệt Luân tái tạo, bộ đếm còn 1. Tái tạo lần trước mới 5s: chờ đủ 8s rồi mới hiện.
+
+**Kestrel Dune**
+1. Bắn trúng 5 lần: Mắt Săn mở, 5s. Hết giờ: 0 tầng. Ba mũi của một lần bắn chỉ tính 1 tầng.
+2. S1 cấp 5, 250 SMVL, Mắt Săn, địch 100 giáp: 3 × 40% × 250 × 1.15 = 345 sát thương chuẩn. Chí mạng: 517.5.
+3. Cùng số đó, chưa có Mắt Săn, 4 tầng: 300 × 1.12 = 336, qua 100 giáp còn 168.
+4. Ngắm Bắn cấp 5, 250 SMVL, +50% tốc đánh từ đồ: mỗi mũi 190% + 30% = 220% SMVL là 550. Tốc đánh vẫn 0.6.
+5. Đi trong lúc giương cung: mũi đó hủy, vẫn còn trong thế ngắm. Có nhánh Vừa Đi Vừa Ngắm: không hủy.
+6. S3 khi đang ngắm: vẫn trong thế, mũi kế chắc chắn chí mạng. Dùng 2 lượt liền: chỉ một mũi chí mạng.
+7. Zafir tàng hình đi vào 5 đv: lộ 2s. Ra rồi vào lại sau 3s: chưa lộ, phải đủ 5s.
+8. Mùi Cát trúng hai địch: cả hai chịu sát thương và chậm, chỉ một người bị lộ.
+9. S4: Mắt Săn đủ 8s dù trước đó có 0 tầng. Bổ Nhào đẩy đúng 2.5 đv, rớt vực thì chết.
+10. Mổ và Bổ Nhào cộng lại không quá 65% máu tối đa.
+11. So sát thương mỗi giây của bắn thường và Ngắm Bắn ở cấp 9 với 3 món: chênh nhau không quá 15%. Lệch nhiều hơn thì chỉnh hệ số đổi tốc đánh 0.6 trước.
+
+**Zafir**
+1. 3s không đánh: tàng hình, hồi máu. Dính cháy: không tàng hình.
+2. Tàng hình đủ 8s: hiện ra, đứng yên thêm 10s cũng không tàng hình lại. Đánh trúng tướng rồi rời 3s: được.
+3. S3 từ tàng hình: choáng 0.6s, đòn thường trong 1.5s sau vẫn có Vồ Mồi. S3 lúc đang hiện hình: không choáng.
+4. Vồ Mồi hai lần cách nhau 5s: chỉ được 1 Nanh. Chết: giữ nguyên Nanh.
+5. Bước vào vùng tối, tàng hình, đánh, bước ra rồi vào lại: không tàng hình lần nữa.
+6. S4 cấp 3, 300 SMVL, Con Mồi 3000 máu tối đa còn 750 *(25%)*, 0 giáp: (600 + 390) × 1.5 = 1485, chết. Con Mồi đầy máu: 990.
+7. Con Mồi còn 17% máu tối đa sau cú cắn cấp 3: kết liễu. Còn 19%: không.
+8. Con Mồi có Giáp Sinh Mệnh: kết liễu làm vỡ món đó, Con Mồi hóa kén như thường.
+9. Choáng Zafir trong 0.4s báo: hủy cắn, hoàn nửa hồi.
+10. AI: mỗi hiệp ít nhất 2 lần vào từ tàng hình; ít nhất 50% số lần S4 kết thúc bằng kết liễu hoặc hạ gục trong 3s sau đó.
+11. Đấu 50 trận: hiệp trung bình không quá 45s. Dài hơn thì giảm hồi máu của Tan Vào Cát trước.

@@ -20,7 +20,7 @@
 | 🔥 **Pháp Sư Cấu Rỉa** | Bào máu từ xa bằng nhiều chiêu nhỏ, để lại vùng và vệt cháy | Bị áp sát nhanh, hồi máu nhiều | SMPT, tăng tốc chiêu |
 
 ### Khung chỉ số *(cấp 1, mức tăng mỗi cấp)*
-Tướng mới phải nằm trong khung này. 73 tướng hiện có giữ số riêng ở từng file đợt.
+Tướng mới phải nằm trong khung này. 75 tướng hiện có giữ số riêng ở từng file đợt.
 
 | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm |
 |---|---|---|---|---|---|---|---|
@@ -102,15 +102,15 @@ Tướng mới phải nằm trong khung này. 73 tướng hiện có giữ số 
 
 ---
 
-## 3. Xếp 73 tướng
+## 3. Xếp 75 tướng
 | Vai trò | Số | Tướng |
 |---|---|---|
-| 🏹 **Xạ Thủ VL** | 8 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh |
+| 🏹 **Xạ Thủ VL** | 9 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh, Kestrel Dune |
 | 🔮 **Xạ Thủ PT** | 6 | Mira, **Dr. Vector**, **Seren**, Aurelia, Helsa, Yuki |
 | ⚔ **Đấu Sĩ VL** | 15 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic, Khan, Yamada |
 | 🩸 **Đấu Sĩ PT** | 7 | Luca, **Death**, **Dracula**, **Galo**, Gorm, Cassia, Livor |
 | ⚜ **Đấu Sĩ Hỗn Hợp** | 1 | Aurelion |
-| 🗡 **Sát Thủ VL** | 6 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh |
+| 🗡 **Sát Thủ VL** | 7 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh, Zafir |
 | 🌘 **Sát Thủ PT** | 6 | Alice, Mirage, Dahlia, Thanh Phong, Euclid, Cresia |
 | 💚 **SP Buff** | 7 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan, Mochi |
 | 💰 **SP DPS** | 1 | Pactum |
@@ -324,6 +324,8 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 - **Livor:** hút máu từ trang bị không có tác dụng. Ma Vực Chùy → Giáp Phù Văn → Quyền Trượng Hư Không → Trái Tim Núi.
 - **Pactum:** Vật Sở Hữu cho chí mạng không giới hạn. Mua theo hai hàng SP DPS ở bảng trên; chí mạng quá 80% thì đổi món chí mạng chưa mua thành Cung Diệt Khổng Lồ.
 - **Yamada:** Rìu Đồ Tể → Huyết Kiếm → Giáp Cuồng Chiến → Lưỡi Hái Tàn Cuộc.
+- **Kestrel Dune:** đã có sát thương chuẩn nên bỏ Tên Xuyên Tâm. Vô Cực Cung → Súng Bão → Cung Diệt Khổng Lồ → Khiên Sinh Tử.
+- **Zafir:** Dao Găm Bóng Đêm → Lưỡi Hái Tàn Cuộc → Vuốt Trăng → Kiếm Song Sinh.
 - **Cresia:** Kiếm Phù Phép → Dao Nguyệt Thực → Mũ Đại Pháp → Quyền Trượng Hư Không; kích hoạt Đai Tên Lửa.
 - **Euclid:** Kiếm Phù Phép → Mũ Đại Pháp → Quyền Trượng Hư Không → Dao Nguyệt Thực.
 - **Minh:** đã có 50% chí mạng, nên chỉ mua tối đa **hai** món chí mạng (Vô Cực Cung, Tên Xuyên Tâm), rồi Súng Bão và Cung Diệt Khổng Lồ.

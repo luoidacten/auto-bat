@@ -220,6 +220,8 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Đứng yên canh vùng, địch bước vào hoặc dùng chiêu là bị chém | Yamada |
 | Tích của cải vô hạn cả trận, chí mạng kép cho mình và đồng đội, cho địch vay rồi siết nợ, làm kẹt chiêu | Pactum |
 | Hai dạng: dạng này gắn ấn, đổi sang dạng kia thì ấn nổ; ấn tích vô hạn | Cresia |
+| Đánh thường đổi thành sát thương chuẩn, hai kiểu bắn nhanh và ngắm, đổi tốc đánh thành sát thương | Kestrel Dune |
+| Tàng hình và hồi máu khi rời giao tranh, SMVL vĩnh viễn, cắn kết liễu | Zafir |
 | Chia sàn thành ô, tráo ô, nổ ô, giam trong khối lập phương | Euclid |
 | Bể máu dự trữ, tự hiến máu, hóa quỷ không chết rồi tự cháy | Cassia |
 | Biến thân mất kiểm soát | 6 thiếu nữ trong `DOT_14.md` |
