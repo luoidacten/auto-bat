@@ -105,7 +105,74 @@ Nét cọ 2D đặt vào cảnh 3D, vẽ thẳng bằng code. Mỗi chiêu ghép
 - Ảnh chân dung: chụp từ chính mẫu 3D, nền màu chủ, viền mực. Không vẽ riêng để khỏi lệch.
 - Biểu tượng chiêu: một hình khối trắng trên nền màu chủ, đọc được ở cỡ 40 điểm ảnh.
 - Màu loại sát thương: vật lý cam `#ff9a3d`, phép tím xanh `#8f7bff`, chuẩn trắng, hồi máu xanh `#58d68d`.
-- Thanh máu có vạch chia, khiên màu trắng nối sau máu.
+- Thanh trên đầu tướng: mục 8.1.
+
+### 8.1. Thanh trên đầu tướng
+Người dùng chọn kiểu gọn quen thuộc của MOBA điện thoại, thêm một **hàng nội tại ở dưới cùng**. Vẽ theo nét của game mình *(viền mực, góc vát)*, không chép khung của game khác.
+
+```
+              TÊN NGƯỜI CHƠI
+   /--\ +----------------------------+
+  | 15 || máu ▮▮▮|▮▮▮|▮▮▮|▮▮▮ ░khiên░ |   cao 10
+   \--/ | mana ━━━━━━━━━━━━━━━━━━━━━  |   cao 4
+        +----------------------------+
+          ◆ ◆ ◆ ◇ ◇      hoặc  ▬▬▬▬   cao 7   ← NỘI TẠI
+```
+
+| Phần | Cách vẽ *(điểm ảnh trên màn 1080 dọc; điện thoại nhân 1,2)* |
+|---|---|
+| **Tên** | Chữ trắng viền đen, giữa, phía trên thanh |
+| **Ô cấp** | Bát giác xanh đen `#1c2333`, viền vàng `#d9a62e`, chồng lên đầu trái thanh. Số trắng đậm. Viền vàng chạy vòng theo kinh nghiệm nếu chế độ có |
+| **Khung** | Rộng 120, viền đen 2, nền `#15181f`. Mình đang điều khiển thì thêm quầng sáng vàng mảnh quanh khung |
+| **Máu** | Mình và đồng đội: xanh lá `#5fe03a`. Vạch mảnh mỗi **250 máu**, vạch đậm mỗi **1000**, nhìn vạch là biết trâu hay mỏng. Vừa mất máu: phần mất hiện trắng 0,4 giây rồi rút |
+| **Khiên, giáp ảo** | Xám trắng `#d6d9e0`, nối ngay sau phần máu. Tràn khung thì co tỉ lệ cả thanh |
+| **Mana** | Xanh dương `#2f8df5`, sát dưới máu, không có vạch, không có số |
+| **Hàng nội tại** | Ngay dưới khung, thụt vào bằng mép trái thanh máu. Chỉ hiện khi tướng có thứ cần đếm, **không có thì bỏ hẳn hàng**, không để ô trống |
+| **Trạng thái** | Choáng, chậm, câm lặng: biểu tượng nhỏ phía trên tên, tối đa 3 |
+
+**Sáu kiểu hàng nội tại.** Mỗi tướng chọn **một** kiểu, nhiều nhất hai *(kiểu 5 và 6 được ghép với kiểu khác)*.
+| Kiểu | Dùng cho | Hình |
+|---|---|---|
+| **1. Hạt** | Tầng tối đa **10** trở xuống | Hạt thoi, sáng màu chủ khi có, rỗng khi chưa. Đủ hạt thì cả hàng nhấp nháy |
+| **2. Thanh** | Thứ tính phần trăm hoặc tới 100 | Thanh mảnh màu chủ. Đầy thì sáng rực |
+| **3. Số** | Tích không trần, hoặc trần trên 10 | Biểu tượng nhỏ kèm số. Mỗi lần tăng số nảy lên |
+| **4. Đồng hồ** | Nội tại tự hồi theo giây | Chấm tròn, viền chạy vòng; sẵn thì đặc và sáng |
+| **5. Dạng** | Đang ở dạng, vũ khí nào | Biểu tượng dạng đang cầm, đổi dạng thì lật như đồng xu |
+| **6. Đang bật** | Hiệu ứng có giờ hạn | Thanh cũ đổi màu và rút dần theo thời gian còn lại |
+
+**Tướng đã biết nên dùng kiểu nào**
+| Tướng | Hàng nội tại | Thanh mana |
+|---|---|---|
+| **Arthur** | Đang cầm Excalibur: thanh vàng rút 8 giây *(6)* | Thay bằng **Vương Nộ**, vàng đỏ |
+| **Aurelion** | Hạt 10 tầng *(1)* + vũ khí đang cầm *(5)* | Bình thường |
+| **Augustus** | Khiên Phép 15 giây *(4)* | Thay bằng **Đức Tin**, vàng nhạt |
+| **Belphegor** | Hạt 5 tầng Ì *(1)* + mặt Đen hoặc Trắng *(5)* | Bình thường |
+| **Cassia** | Lúc S4: thanh máu đổi thành Máu Xám | Thay bằng **Bể Máu**, đỏ sẫm |
+| **Cresia** | Hạt 8 ấn tới Nguyệt Luân *(1)* + Cung hoặc Đao *(5)* | Bình thường |
+| **Euclid** | Khối vũ khí đang giữ *(5)*, rút 6 giây *(6)* | Bình thường |
+| **Grimm** | Biểu tượng mặt nạ: sáng khi **Đột Kích** dùng được *(4)* | Bình thường |
+| **Kestrel Dune** | Hạt 5 tầng Tập Trung *(1)*; Mắt Săn thì thành thanh rút 5 giây *(6)* | Bình thường |
+| **Lazarus** | Số Vong Linh *(3)* | Bình thường |
+| **Livor** | Bỏ hàng này; Ăn Mòn là dấu trên người địch | **Không có**: khung chỉ còn máu |
+| **Lucy** | Né 10 giây *(4)* | Bình thường |
+| **Pactum** | Số Vật Sở Hữu *(3)* + mặt đồng xu *(5)* | Bình thường |
+| **Roxie** | Hạt 10 bánh răng *(1)* + số Hợp Kim *(3, ngoại lệ được ghép)* | Theo hồ sơ tướng |
+| **Số 7** | Kéo hoặc Ma Đao *(5)* + số mảnh trên sàn *(3, ngoại lệ được ghép)* | Thay bằng **Giải Phóng**, bạc; đủ 100% thì chớp |
+| **Yamada** | Đang có Dấu trên ai đó: thanh đỏ rút 6 giây *(6)* | Bình thường |
+| **Zafir** | Số Nanh *(3)* | Bình thường |
+
+**Tướng khác:** đọc nội tại trong hồ sơ rồi chọn theo cột "Dùng cho". Có thanh riêng **thay cho mana** thì vẽ vào chỗ mana. Thanh riêng **không** thay mana thì xuống hàng nội tại. Chỉ cộng chỉ số ngầm, không có gì để đếm thì không vẽ.
+
+**Ai thấy gì**
+| | Mình | Đồng đội | Địch |
+|---|---|---|---|
+| Tên, ô cấp | ✅ | ✅ | ✅ *(viền ô cấp màu đỏ)* |
+| Máu, mana, khiên | ✅ | ✅ | ❌ |
+| Hàng nội tại | ✅ | ✅ | ❌, nhìn dấu trên người tướng |
+
+Địch chỉ có ô cấp và tên, **không vẽ khung rỗng**. Chế độ Tập luyện bật được thanh địch, khi đó máu màu đỏ `#e0201b`.
+
+**Bài thử:** chụp màn hình điện thoại 6 inch, hai tướng đứng cạnh nhau: đọc được cấp, đếm được hạt, hai thanh không đè nhau *(cách dưới 1,5 đv thì tự đẩy lên xuống)*. Kestrel bắn trúng 5 lần: đủ 5 hạt rồi đổi sang thanh rút. Livor không có vạch xanh dương.
 
 ## 9. Kiểm tra trước khi nhận một tướng
 - [ ] Thu nhỏ còn 100 điểm ảnh, tô đen: vẫn nhận ra ai.

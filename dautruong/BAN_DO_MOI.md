@@ -22,7 +22,6 @@ Phóng cho Võ Đài thì nhân vị trí với 1,25; cột, tường, bụi **k
 
 **Để sân rộng mà không loãng:**
 - **Hành Quân:** 3 giây không giao tranh và không thấy địch thì **+20% tốc chạy**. Thấy địch là hết sau 0,5 giây.
-- **Tiếng Vang:** từ giây 10, nếu hai bên **12 giây** không thấy nhau thì cả hai bên thấy một vòng sóng ở chỗ đối phương trong 1 giây. Lặp lại mỗi 8 giây cho tới khi gặp. Không ai trốn cả hiệp được.
 - **Camera** lùi ra khoảng 15% và đi theo tướng, không cố hiện cả sân. Có **bản đồ nhỏ** ở góc, cũng bị sương che.
 
 ### 1.2. Nhịp hiệp mới
@@ -69,6 +68,8 @@ Mong đợi một hiệp dài 50–85 giây.
 | **Antony, Tesla, mọi vùng đặt sẵn** | Vùng của mình luôn thấy; của địch thì phải lại gần |
 
 ## 3. 🫥 Không thấy thanh máu địch
+Hình thanh máu của mình, đồng đội và hàng nội tại phía dưới: `DO_HOA.md` mục 8.1.
+
 Người chơi chỉ thấy số máu, mana, khiên của **mình và đồng đội**. Địch thì phải **nhìn người mà đoán**.
 
 | Máu địch | Nhìn thấy gì |
@@ -903,7 +904,7 @@ Luật nhìn, nhớ, truy vết, phục kích, chọn việc và phối hợp n�
 ## 10. Thứ tự làm và bài thử
 **Làm theo thứ tự, xong bước nào chạy thử bước đó:**
 1. Cỡ sân mới, camera, bản đồ nhỏ, Hành Quân, nhịp hiệp mới. Xếp lại tám sân cũ, chưa cần nguy hiểm mới.
-2. Sương mù và Tiếng Vang. Máy chơi: `AI_SUONG_MU.md` mục 10, 2, 3, 4, 5.
+2. Sương mù. Máy chơi: `AI_SUONG_MU.md` mục 10, 2, 3, 4, 5.
 3. Giấu thanh máu địch, bốn mức hình dáng.
 4. Cây Sự Sống, Cây Sức Mạnh, Đá Tỏa Sáng, Hoa Sinh Mệnh. Máy chơi: mục 6, 7.
 5. Nguy hiểm mới của tám sân cũ, mỗi lần một sân. Khai báo bốn thông tin của từng món cho máy.
@@ -912,7 +913,7 @@ Luật nhìn, nhớ, truy vết, phục kích, chọn việc và phối hợp n�
 **Hiệu năng:** lưới sương 0,5 đv *(32 × 24 là 3072 ô)*, tính lại 10 lần mỗi giây, làm mịn khi vẽ. Điện thoại tầm trung không được tụt quá 10% khung hình.
 
 **Bài thử**
-1. Hai tướng đứng yên từ đầu hiệp: không thấy nhau; giây 12 có Tiếng Vang.
+1. Hai tướng đứng yên từ đầu hiệp: không thấy nhau, không có gì làm lộ vị trí cho tới khi có người thấy.
 2. Địch cách 8 đv, giữa có cột: không thấy. Giữa là tường thấp: thấy.
 3. Bắn từ sương trúng địch: người bắn lộ 1 giây.
 4. Ghi lại dữ liệu máy chơi: không lần nào đọc vị trí hoặc máu thật của địch khi không được phép.

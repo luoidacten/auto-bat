@@ -64,7 +64,7 @@ Dùng `DOT_18.md` làm **mẫu trình bày**, tướng mới viết tiếp vào 
 4. Tên **Livor** và **Euclid** do AI đặt, người dùng chưa duyệt.
 5. Yamada: phần **Trả Đủ** (để Dấu có ích ở Solo) và vai trò Đấu Sĩ VL là tự thêm.
 6. Boran S4 "miễn thương" đang hiểu là **giảm 30/40/50% sát thương**, không phải miễn hoàn toàn. Cassia hết Máu Xám mà không có máu thật thì chết. Roxie: mốc 35, 40 cần nhánh cấp 12.
-7. Bản đồ mới: vùng đất của Latter, Đồi Gió, Con Tàu Lucas và Lucas là ai chưa chốt; nhịp nguy hiểm, Hành Quân, Tiếng Vang là AI tự thêm.
+7. Bản đồ mới: vùng đất của Latter, Đồi Gió, Con Tàu Lucas và Lucas là ai chưa chốt; nhịp nguy hiểm, Hành Quân là AI tự thêm. Người dùng **không muốn** Tiếng động và Tiếng Vang.
 8. Mọi con số chưa đấu thử. Nên thử trước: mana hồi khi thu giáo, mức mất máu 3% của Livor, tốc độ tích Vật Sở Hữu của Pactum.
 
 **Luật Đại Tội (người dùng yêu cầu):** tướng Đại Tội nào cũng phải có nội tại tên **Đại Tội: [tên tội]**, kèm Dấu Đại Tội trên người.

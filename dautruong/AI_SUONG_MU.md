@@ -61,7 +61,7 @@ Chia sân thành ô 1 đv. Mỗi địch khuất mắt có một bản đồ ri�
 | Cây trụi, quả bị nhặt, đá sáng màu địch | Vừa có mặt trong 2 đv, đúng lúc đổi |
 | Thùng nổ, tường nứt sập, gương xoay, cần gạt, băng đảo chiều | Vừa đứng gần đó. Gương và tường nứt thì trong tầm đánh của nó |
 | Hoa Nuốt ngoạm, mảng mây rung | Đang ở đúng chỗ đó |
-| Bóng mờ, lộ 1 giây, Tiếng Vang | Đặt lại 100% tại chỗ đó |
+| Bóng mờ, lộ 1 giây | Đặt lại 100% tại chỗ đó |
 | Hết 12 giây không dấu vết | Bớt tin: trộn 30% đều khắp sân |
 
 Máy **chỉ được suy từ dấu vết mà người chơi cũng thấy** trên màn hình. Vật thể đổi trạng thái ở ngoài tầm nhìn thì tới lúc nhìn lại mới biết.
