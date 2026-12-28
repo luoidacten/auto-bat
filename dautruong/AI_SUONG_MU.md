@@ -100,7 +100,7 @@ Bụi, góc có khả năng từ **25%** thì không đi vào ngay. Theo thứ t
 1. Đá Tỏa Sáng gần đó đang sẵn thì đánh.
 2. Thả vật triệu hồi, chim, robot vào.
 3. Ném một chiêu **hồi dưới 6 giây** vào giữa bụi. Không dùng chiêu cuối, chiêu thoát.
-4. Đi vòng ngoài, cách bụi trên 2,5 đv.
+4. Đi vòng ngoài, cách bụi trên 2,5 đv, **soi từ phía lối thoát của địch vào**, để nó chạy ra thì chạy về phía mình.
 5. Buộc phải vào: máu trên 50%, chiêu thoát đang sẵn, đấu sĩ hoặc đỡ đòn đi trước.
 
 ## 6. Chọn việc lớn
@@ -135,6 +135,24 @@ Bắt đầu bằng điểm gốc, cộng trừ, việc cao nhất thắng.
 - **Ngắm:** địch chạy thẳng thì ngắm trước mặt. Địch đang né qua lại thì chờ nó ra đòn, bị chậm hoặc bị chặn một phía mới bắn chiêu lớn.
 - **Địch vừa khuất:** được bắn một chiêu mò nếu vùng nghi dưới 3 đv và chiêu đó đủ giết hoặc hồi dưới 8 giây. Chiêu cuối chỉ bắn mò khi máu đoán đủ giết **và** một ô nắm từ 60%.
 - **Địch còn sống nhờ Hồi Sinh:** giết lần một bằng đòn nhỏ, giữ chiêu mạnh và đứng sẵn chỗ nó đứng dậy.
+
+### 7.1. Tám luật rút từ cách người giỏi chơi
+| Luật | Máy làm thế nào | Nguồn |
+|---|---|---|
+| **Mục tiêu gần nhất mà an toàn** | Đánh kẻ gần nhất đánh được mà không phải bước vào tầm khống chế của địch. Chỉ đổi khi mục tiêu mới **an toàn bằng hoặc hơn**. "Nó thấp máu" không đủ lý do để đi xuyên qua kẻ khác | A |
+| **Tạo chỗ trống** | Mỗi giây so: phe mình đang đánh được ai, phe nó đang đánh được ai. Lợi thì **giữ nguyên thế**, không làm gì thêm. Địch lao vào một mình thì cả hai đánh kẻ đó, không ai nhảy sang phía bạn nó | B |
+| **Hỏi hai câu trước chiêu lớn** | Bạn mình làm được gì sau chiêu này? Địch làm được gì? Bạn không nối được trong 1 giây thì chưa tung khống chế lớn, dù trúng cả hai | B |
+| **Giết kẻ che chắn cũng được** | Không với tới người gây sát thương thì giết người bảo vệ. Còn lại một mình thì nó phải lùi | B |
+| **Oẳn tù tì ba kiểu đội** | *Lao vào* thắng *cấu rỉa*; *cấu rỉa* thắng *giữ thế*; *giữ thế* thắng *lao vào*. Tính lúc bắt đầu vòng, cộng 20 điểm cho chiến thuật đúng kèo trong sáu chiến thuật đội | B |
+| **Đánh, lùi, hồi, đánh lại** | Không đủ sức giết trong một lần thì chia nhiều lần: đổi đòn → lùi về cây → vào lại. Được dùng **chiêu cuối sớm để giành Cây Sức Mạnh** nếu chắc chiếm được cả ba lượt | C |
+| **Giữ đất, không ham đuổi** | Đang hơn thì giữ vùng giữa sân, chỗ cây và hoa, nơi vòng lửa sẽ khép về. Đuổi ra rìa chỉ khi chắc giết | C |
+| **Đếm chiêu lướt** | Đếm đủ số lần lướt của từng tướng. Hết lượt cuối thì vào ngay, trong 1 giây | D |
+
+**Ba chặng của một giao tranh** *(A)*: *chuẩn bị* (tới chỗ trước, soi trước, đủ chiêu) → *3 giây đầu* (mất chiêu quan trọng hay mất người là quyết định đi tiếp hay rút) → *dọn dẹp* (thắng xong thì lấy hoa, cây, cứu người, **không đuổi theo quán tính**).
+
+**Cách thắng của đội** *(A)*: đầu vòng chọn đúng một câu và ghi lên bảng chung: "giữ người bắn sống", "giết nhanh một người", "rỉa rồi vào", "sống lâu hơn, để vòng lửa làm việc". Mỗi 5 giây kiểm: việc đang làm có phục vụ câu đó không.
+
+Nguồn: **A** BoostRoom, *Teamfighting Basics* · **B** Skill Capped, *How to Teamfight in League of Legends* · **C** Skill Capped, *Guide to League's Arena Mode* · **D** STRONGZ TV, *Bush Checking + Picking Off* (Liên Quân), gồm cả cách soi bụi từ phía lối thoát ở mục 5. Con số trong cột "Máy làm thế nào" là đặt thêm cho game này, không phải của nguồn.
 
 ## 8. Hai người trong Võ Đài
 Mọi luật chia vai, Vào, Rút, Cứu ở `AI_VO_DAI.md` giữ nguyên. Thêm phần sương mù:
@@ -184,7 +202,10 @@ Bật tắt được: bản đồ nghi ngờ tô nóng lạnh, trạng thái, ba
 9. Xả hết chiêu cạnh Cây Sức Mạnh chín, địch không ở gần: tới ăn trong 2 giây.
 10. Võ Đài, chỉ thấy một địch: Người Bảo kê đứng về phía ô nghi của kẻ còn lại.
 11. Võ Đài, địch chạy: một người đuổi, một người chặn đầu, ít nhất 7/10 lần.
-12. Máy Khó thắng máy Vừa 60–70%, thắng máy Dễ trên 80%, cùng tướng.
-13. Từ lúc bắt đầu tới lần chạm đầu tiên: trung bình dưới 12 giây trên mọi sân. Tổng thời gian không thấy nhau dưới 35% hiệp.
+12. Địch A lao vào một mình, địch B đứng xa: cả hai máy đánh A, không ai chạy qua A để tới B, ít nhất 8/10 lần.
+13. Máy có khống chế lớn nhưng bạn cách trên 7 đv: không tung, trừ khi để tự cứu.
+14. Địch dùng hết lượt lướt trong tầm nhìn: máy đủ chiêu vào trong 1 giây, ít nhất 7/10 lần.
+15. Máy Khó thắng máy Vừa 60–70%, thắng máy Dễ trên 80%, cùng tướng.
+16. Từ lúc bắt đầu tới lần chạm đầu tiên: trung bình dưới 12 giây trên mọi sân. Tổng thời gian không thấy nhau dưới 35% hiệp.
 
 **Thứ tự làm:** 10 → 2 → 3 → 4 → 5 → 6 → 7 → 9 → 8. Xong mỗi mục chạy bài thử liên quan.

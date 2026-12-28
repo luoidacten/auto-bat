@@ -122,7 +122,8 @@ Mỗi 0.5s chấm điểm từng địch, ai cao hơn là mục tiêu.
 | Mỗi 10% máu đã mất | +3 |
 | Đang có khiên lớn hoặc giảm sát thương | −20 |
 | Đang bất tử, hóa vàng, hóa kén, trong bụng Gorm | **loại** |
-| Muốn tới phải đi xuyên qua người kia | −15 |
+| Là kẻ gần nhất mà đánh được an toàn | +20 |
+| Muốn tới phải đi xuyên qua người kia | −25 |
 
 - Mục tiêu mới phải **hơn 15 điểm** mới đổi, để hai người không đổi qua đổi lại.
 - Xạ thủ không cố với tới người phía sau: **bắn kẻ gần nhất an toàn** vẫn tốt hơn là đi vào giữa địch.
