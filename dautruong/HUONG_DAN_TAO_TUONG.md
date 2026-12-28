@@ -99,7 +99,7 @@ Mỗi cặp có quan hệ được thêm **lời thoại** khi vào trận, khi 
 # PHẦN 4 — KHUNG SỐ
 
 ## 4.1. Chọn vai trò trước
-Lấy 1 trong 10 vai trò *(Đấu Sĩ Hỗn Hợp là vai đặc biệt của Aurelion, chỉ dùng khi nhân vật thật sự đánh cả hai loại; SP DPS là vai hỗ trợ bằng cách tăng sát thương cho đồng đội, hiện có Pactum)* và khung chỉ số ở `VAI_TRO_VA_TRANG_BI.md` mục 1. Tướng dùng phép thì **phải có Đòn Phép** theo mục 2 của file đó.
+Lấy 1 trong 10 vai trò *(Đấu Sĩ Hỗn Hợp là vai đặc biệt của Aurelion, Arthur, chỉ dùng khi nhân vật thật sự đánh cả hai loại; SP DPS là vai hỗ trợ bằng cách tăng sát thương cho đồng đội, hiện có Pactum)* và khung chỉ số ở `VAI_TRO_VA_TRANG_BI.md` mục 1. Tướng dùng phép thì **phải có Đòn Phép** theo mục 2 của file đó.
 
 | Nhân vật thiên về | Vai trò thường hợp |
 |---|---|
@@ -222,6 +222,9 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Hai dạng: dạng này gắn ấn, đổi sang dạng kia thì ấn nổ; ấn tích vô hạn | Cresia |
 | Đánh thường đổi thành sát thương chuẩn, hai kiểu bắn nhanh và ngắm, đổi tốc đánh thành sát thương | Kestrel Dune |
 | Tàng hình và hồi máu khi rời giao tranh, SMVL vĩnh viễn, cắn kết liễu | Zafir |
+| Tích Vong Linh cả trận để chiêu đổi dạng, gọi xác địch và xác bạn đứng dậy | Lazarus |
+| Vũ khí cắm giữa sân phải giành lấy, vòng tròn xóa buff của địch | Arthur |
+| Đảo trọng lực đen trắng: hút, ép hoặc đẩy, hất; càng nằm yên càng mạnh | Belphegor |
 | Chia sàn thành ô, tráo ô, nổ ô, giam trong khối lập phương | Euclid |
 | Bể máu dự trữ, tự hiến máu, hóa quỷ không chết rồi tự cháy | Cassia |
 | Biến thân mất kiểm soát | 6 thiếu nữ trong `DOT_14.md` |
@@ -244,7 +247,7 @@ Vẫn dùng lại được, nhưng phải có **một điểm xoay khác hẳn**
 | Bám tường, tự dựng tường | Sniper |
 
 **Chỗ còn trống, rất hợp để tướng truyện lấp vào:**
-- **Vai trò:** Pháp Sư Dồn, Pháp Sư Cấu đang ít nhất, mỗi vai 5 tướng.
+- **Vai trò:** các vai khá đều; nên tránh Đấu Sĩ VL vì đã có 15 người.
 - **Cơ chế:** vẽ, viết chữ thành phép; đổi thời tiết cả sân; đánh bằng giọng nói; hai thân cùng đánh ở hai đầu sân.
 
 ## 6.2. Màu và dáng

@@ -19,7 +19,7 @@
 
 > **Tên dễ lẫn:** Augustus *(hiệp sĩ, file này)*, Aurelion *(sáu vũ khí, `DOT_15.md`)*, Aurelia *(thiếu nữ dùng súng, `DOT_14.md`)*, Aurum *(nhà giả kim, `DOT_10.md`)*. Trong code dùng tên đầy đủ, không viết tắt.
 
-> **Luật chung của các Đại Tội:** tướng Đại Tội nào cũng có một nội tại mang tên **Đại Tội: [tên tội]** và một **Dấu Đại Tội** trên người. Hiện có: Gorm *(Phàm Ăn, `DOT_11.md`)*, Aurelion *(Kiêu Ngạo, `DOT_15.md`)*, Livor *(Đố Kỵ)*, Pactum *(Lòng Tham)*. Dấu của Gorm: **cái miệng đầy răng nhọn** giữa bụng, há rộng dần theo số lần ăn.
+> **Luật chung của các Đại Tội:** tướng Đại Tội nào cũng có một nội tại mang tên **Đại Tội: [tên tội]** và một **Dấu Đại Tội** trên người. Hiện có: Gorm *(Phàm Ăn, `DOT_11.md`)*, Aurelion *(Kiêu Ngạo, `DOT_15.md`)*, Livor *(Đố Kỵ)*, Pactum *(Lòng Tham)*, Belphegor *(Lười Biếng, `DOT_17.md`)*. Dấu của Gorm: **cái miệng đầy răng nhọn** giữa bụng, há rộng dần theo số lần ăn.
 
 ---
 

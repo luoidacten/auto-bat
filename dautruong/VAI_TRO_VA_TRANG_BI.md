@@ -20,7 +20,7 @@
 | 🔥 **Pháp Sư Cấu Rỉa** | Bào máu từ xa bằng nhiều chiêu nhỏ, để lại vùng và vệt cháy | Bị áp sát nhanh, hồi máu nhiều | SMPT, tăng tốc chiêu |
 
 ### Khung chỉ số *(cấp 1, mức tăng mỗi cấp)*
-Tướng mới phải nằm trong khung này. 75 tướng hiện có giữ số riêng ở từng file đợt.
+Tướng mới phải nằm trong khung này. 78 tướng hiện có giữ số riêng ở từng file đợt.
 
 | Vai trò | Máu | SMVL | Giáp | Kháng phép | Tốc đánh | Tốc chạy | Tầm |
 |---|---|---|---|---|---|---|---|
@@ -59,7 +59,7 @@ Tướng mới phải nằm trong khung này. 75 tướng hiện có giữ số 
 5. Ảo ảnh, lính, ụ, robot không có Đòn Phép.
 6. "Đòn kế" giữ được 4s; dùng thêm chiêu thì không cộng dồn.
 
-### Bảng Đòn Phép của 35 tướng
+### Bảng Đòn Phép của 37 tướng
 | Tướng | Mỗi đòn thường | Khi đạt điều kiện |
 |---|---|---|
 | **Mira** | 10 +2/cấp +22% SMPT | Đòn thứ 3 tách 4 tia: thêm 20 +4/cấp +25% SMPT |
@@ -85,6 +85,8 @@ Tướng mới phải nằm trong khung này. 75 tướng hiện có giữ số 
 | **Dr. Caelus** | — | Địch đang choáng hoặc đứng trong Ma Trận (mỗi 3s): 30 +6/cấp +50% SMPT |
 | **Joker** | — | Đòn kế sau khi ném bài (mỗi 2s): 25 +5/cấp +40% SMPT |
 | **Antony** | Cả đòn là phép, thêm 15% SMPT | Đang có giáo S1: ném kèm một cây, 18→40 +10% SMPT |
+| **Belphegor** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT |
+| **Lazarus** | 5 +1/cấp +10% SMPT | Địch đang bị linh đánh: ×1.5 |
 | **Mochi** | 5 +1/cấp +10% SMPT | — |
 | **Rannata** | — | Đòn kế sau chiêu (mỗi 2s): 25 +5/cấp +40% SMPT; địch đứng trên ray ×1.3 |
 | **Ignatius** | Hỏa Ấn: 1 tầng cháy | Đủ 6 tầng nổ Hỏa Bạo |
@@ -102,21 +104,21 @@ Tướng mới phải nằm trong khung này. 75 tướng hiện có giữ số 
 
 ---
 
-## 3. Xếp 75 tướng
+## 3. Xếp 78 tướng
 | Vai trò | Số | Tướng |
 |---|---|---|
 | 🏹 **Xạ Thủ VL** | 9 | Elara, Zero, Percy, Raven, Jack, Chrono & Neo, Sniper, Minh, Kestrel Dune |
 | 🔮 **Xạ Thủ PT** | 6 | Mira, **Dr. Vector**, **Seren**, Aurelia, Helsa, Yuki |
 | ⚔ **Đấu Sĩ VL** | 15 | Ryoma, Theron, Florian, Borg, Boran, Wukong, Kazuki, Clint, Harika, Hakari, Kurena, Batter, Classic, Khan, Yamada |
 | 🩸 **Đấu Sĩ PT** | 7 | Luca, **Death**, **Dracula**, **Galo**, Gorm, Cassia, Livor |
-| ⚜ **Đấu Sĩ Hỗn Hợp** | 1 | Aurelion |
+| ⚜ **Đấu Sĩ Hỗn Hợp** | 2 | Aurelion, Arthur |
 | 🗡 **Sát Thủ VL** | 7 | Vesper, Koda, Tsukiyo, Kip, Rinne, Lôi Minh, Zafir |
 | 🌘 **Sát Thủ PT** | 6 | Alice, Mirage, Dahlia, Thanh Phong, Euclid, Cresia |
 | 💚 **SP Buff** | 7 | Olivia, Aria & Oktava, Justus, Lyra, Victoria *(VL)*, Lan, Mochi |
 | 💰 **SP DPS** | 1 | Pactum |
 | 🛡 **SP Tank** | 6 | Valerius, Gideon, Ariston, Ratok, Regina, Augustus |
-| 💥 **Pháp Sư Dồn Dame** | 5 | Bạch Diệp, Dr. Caelus, Joker, Rannata, Antony |
-| 🔥 **Pháp Sư Cấu Rỉa** | 5 | Ignatius, Roxie, Tesla, July, Aurum |
+| 💥 **Pháp Sư Dồn Dame** | 6 | Bạch Diệp, Dr. Caelus, Joker, Rannata, Antony, Belphegor |
+| 🔥 **Pháp Sư Cấu Rỉa** | 6 | Ignatius, Roxie, Tesla, July, Aurum, Lazarus |
 
 **Năm tướng in đậm gây sát thương phép:**
 - **Dr. Vector:** laser là năng lượng. **Seren:** đạn thời gian. **Death:** hắc ám. **Dracula:** huyết thuật. **Galo dạng thú:** axit và độc.
@@ -133,7 +135,7 @@ Tướng mới phải nằm trong khung này. 75 tướng hiện có giữ số 
 | Roxie | Nhánh Cyborg thành **Đấu Sĩ PT** |
 | Victoria | Lên Cờ Lệnh thành tướng dồn lính, lên chí mạng thành **Xạ Thủ VL** ở thế Lục |
 
-**Chỗ còn mỏng:** Đấu Sĩ VL có 15 người; Pháp Sư Dồn, Pháp Sư Cấu mỗi vai chỉ có 5. Tướng mới nên ưu tiên hai vai này.
+**Chỗ còn mỏng:** Đấu Sĩ VL có 15 người; các vai trò còn lại có 6–9, trừ hai vai đặc biệt. Tướng mới nên tránh Đấu Sĩ VL.
 
 ---
 
@@ -324,6 +326,8 @@ Lúc mới mua yếu hơn món cùng giá, tích đủ thì mạnh hơn hẳn.
 - **Livor:** hút máu từ trang bị không có tác dụng. Ma Vực Chùy → Giáp Phù Văn → Quyền Trượng Hư Không → Trái Tim Núi.
 - **Pactum:** Vật Sở Hữu cho chí mạng không giới hạn. Mua theo hai hàng SP DPS ở bảng trên; chí mạng quá 80% thì đổi món chí mạng chưa mua thành Cung Diệt Khổng Lồ.
 - **Yamada:** Rìu Đồ Tể → Huyết Kiếm → Giáp Cuồng Chiến → Lưỡi Hái Tàn Cuộc.
+- **Arthur:** chiêu tính theo SMVL, tự chọn loại sát thương nên không cần xuyên giáp. Kiếm Song Sinh → Giáp Cuồng Chiến → Huyết Kiếm → Lưỡi Hái Tàn Cuộc.
+- **Lazarus:** Cờ Lệnh trước, vì linh là vật triệu hồi.
 - **Kestrel Dune:** đã có sát thương chuẩn nên bỏ Tên Xuyên Tâm. Vô Cực Cung → Súng Bão → Cung Diệt Khổng Lồ → Khiên Sinh Tử.
 - **Zafir:** Dao Găm Bóng Đêm → Lưỡi Hái Tàn Cuộc → Vuốt Trăng → Kiếm Song Sinh.
 - **Cresia:** Kiếm Phù Phép → Dao Nguyệt Thực → Mũ Đại Pháp → Quyền Trượng Hư Không; kích hoạt Đai Tên Lửa.

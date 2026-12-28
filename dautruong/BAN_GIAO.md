@@ -2,7 +2,22 @@
 
 > Mỗi khi có thay đổi, cập nhật bảng này. **Chưa chắc AI kia đang có gì thì gửi theo cột "Gửi từ đầu".**
 
-## 0. Mới nhất: Livor, Yamada, Pactum, Euclid, Cresia, Kestrel Dune, Zafir
+## 0. Mới nhất: đợt 17 — Lazarus, Arthur, Belphegor
+| Gửi | Nội dung |
+|---|---|
+| **`DOT_17.md`** | Ba tướng mới, bài thử ở mục 4 |
+| **`VAI_TRO_VA_TRANG_BI.md`**, **`AI_CHIEN_DAU.md`**, **`THE_GIOI.md`** | Vai trò, Đòn Phép, cách đánh khi gặp, vùng đất |
+
+**Lời nhắn kèm:**
+```
+Thêm 3 tướng, đọc DOT_17.md, làm lần lượt từng tướng.
+1. Belphegor: làm P đảo màu và hai mặt của S2 (hút, đẩy) trước, kèm luật chống đẩy liên hoàn. Rồi S1, S3, tầng Ì, cuối cùng hai loại hố của S4.
+2. Arthur: làm tảng đá giữa sân, thanh Xứng Đáng và rút kiếm trước. Rồi bản thường và bản Excalibur của S1, S2, S3, cuối cùng S4.
+3. Lazarus: làm Linh Xương và Vong Linh (lưu qua các hiệp) trước. Rồi S1, S2, S3 với hai dạng. S4 làm bản Solo (Tử Ảnh) trước, bản Võ Đài sau.
+Xong mỗi tướng thì chạy bài thử ở mục 4 và báo bài nào chưa đạt. Chỗ nào không rõ thì hỏi lại, đừng tự đoán.
+```
+
+## 0-000. Đợt 16: Livor, Yamada, Pactum, Euclid, Cresia, Kestrel Dune, Zafir
 | Gửi | Nội dung |
 |---|---|
 | **`DOT_16.md`** | Mục 3 tới 9: bảy tướng mới. Bài thử: mục 10 |

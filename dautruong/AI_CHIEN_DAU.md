@@ -95,6 +95,10 @@ Người chơi ra mệnh lệnh thì lệnh nằm giữa tầng 1 và 2. Riêng 
 | **Đĩa ấn trăng và mặt trời trên đầu mình** | Cresia | Đủ 4–5 cánh một bên: lùi quá 9 đv hoặc khống chế trước khi Cresia đổi dạng. Vừa đổi dạng xong: S3 đang hồi, dồn ngay. Mang từ 2 ấn: S2 của Cresia dùng lại được, né cả lần hai. Bị Vô Hạn: nấp cột 2s |
 | **Địch bắn sát thương chuẩn** (mắt sáng hổ phách) | Kestrel Dune | Nấp cột hoặc ra khỏi tầm 5s, bật giáp ảo thay vì trông vào giáp. Mắt tắt thì vào ngay |
 | **Địch rời giao tranh để tàng hình và hồi máu** | Zafir | Áp lưng vào tường, dùng chiêu vùng, để cháy hoặc độc bám trên người nó. Giữ máu trên 45%. Bị dấu Con Mồi: giữ lướt hoặc choáng cho lúc sắp bị cắn |
+| **Xác tướng sẽ bị gọi dậy** | Lazarus S4 | Sắp chết thì chạy xa quá 8 đv. Hạ đồng đội của Lazarus xong thì dồn Lazarus ngay. Dọn linh trước khi kết liễu hắn, hoặc đẩy xuống vực |
+| **Vũ khí của địch cắm giữa sân** | Arthur | Kéo giao tranh ra xa đá. Đá phát sáng: để dành choáng, đẩy cho lúc Arthur rút. Không đứng giữa Arthur và đá |
+| **Địch càng đứng yên càng mạnh** | Belphegor | Ép hắn di chuyển bằng vùng cháy, độc hoặc đứng ngoài 8.5 đv. Hết hai lượt dịch chuyển thì lao vào |
+| **Hố hút, hố đẩy** | Belphegor S4 | Đen: ra trong 1s báo, đã ở giữa thì lướt. Trắng: lùi 1s đầu rồi vào, ra khỏi 4.5 đv trước khi nổ, không để lưng về phía vực |
 | **Sàn bị chia ô** | Euclid | Ra khỏi vùng. Phải ở trong: tránh ô đỏ, giẫm vỡ khối vũ khí, ô viền sáng thì bước sang ô khác trong 0.35s. Bị vách giam: đứng ô góc chờ Sụp Đổ |
 | **Địch không thể chết** | Cassia hóa quỷ | Thả diều hoặc đẩy xuống vực. Không phí chiêu cuối, chiêu kết liễu; để dành cho lúc hết dạng |
 | **Địch bị xích một chỗ** | Khan Viêm Hình | Ra ngoài 6 đv quanh đại kiếm, để máu nó tự cháy. Quá 10s thì không ở trong 4 đv. Khan vừa về dạng thường thì phản công ngay: Suy Yếu 5s, sau Ràng Buộc còn choáng 1s tại đại kiếm |

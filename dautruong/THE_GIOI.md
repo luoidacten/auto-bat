@@ -17,14 +17,13 @@
 | | Cảng Rotter *(vùng giao thương, giáp Deadzone)* | Rannata, Aurum |
 | **Khu Rừng Ánh Sao Navly** | Hiệp Hội Lữ Khách Navly | Elara, Percy, Aria & Oktava, Koda, Boran, Lyra, Joker, Kip, Harika, Hakari, July, Sniper |
 | **Vùng Đất Phía Đông** | Các tông môn kiếm đạo, nhẫn đạo | Ryoma, Bạch Diệp, Kazuki, Tsukiyo, Wukong, Lôi Minh, Yamada; Diệp Thanh Phong *(cựu)* |
-| **Deadzone** | Làng Bị Nguyền · Biển Chết *(giáp biển Cảng Rotter)* · Thị Trấn Vô Thanh | Helsa, Cassia & Morvath, Gorm, Dracula, Death, Ratok *(hợp Biển Chết: vũ khí là mỏ neo)*, Pactum *(Mammon)*, Livor *(Đố Kỵ)*, Aurelion |
-| **Hoang Mạc Lorrane** | Đế Đô Lorrane | Cresia, Euclid *(khối lập phương là bảo vật của hoang mạc)*, Kestrel Dune, Zafir |
+| **Deadzone** | Làng Bị Nguyền · Biển Chết *(giáp biển Cảng Rotter)* · Thị Trấn Vô Thanh | Helsa, Cassia & Morvath, Gorm, Dracula, Death, Ratok *(hợp Biển Chết: vũ khí là mỏ neo)*, Pactum *(Mammon)*, Livor *(Đố Kỵ)*, Aurelion, Belphegor *(Lười Biếng)*, Lazarus *(?)* |
+| **Hoang Mạc Lorrane** | Đế Đô Lorrane | Cresia, Euclid *(khối lập phương là bảo vật của hoang mạc)*, Kestrel Dune, Zafir, Arthur |
 
 **Chưa có vùng:** Antony, Batter, Classic, Khan, Lan, Yuki, Minh, Mira, Seren, Rinne, Aurelia, Kurena, Mochi.
-**Tướng chưa ra:** Trỗi Dậy *(Deadzone hoặc Lorrane)*, Vị Vua Được Chọn *(Lorrane)*.
 
 ## Chất riêng của Hoang Mạc Lorrane
-Dùng chung cho Cresia, Euclid, Kestrel Dune, Zafir và tướng Lorrane sau này. Nhìn vào phải nhận ra cùng quê, nhưng mỗi người một vai.
+Dùng chung cho Cresia, Euclid, Kestrel Dune, Zafir, Arthur và tướng Lorrane sau này. Nhìn vào phải nhận ra cùng quê, nhưng mỗi người một vai.
 
 | | |
 |---|---|
@@ -33,7 +32,7 @@ Dùng chung cho Cresia, Euclid, Kestrel Dune, Zafir và tướng Lorrane sau nà
 | **Dấu chung** | Ai cũng có **khăn hoặc vải bay theo gió** và **một chi tiết ngọc lam hoặc vàng khắc hoa văn mặt trời, trăng** |
 | **Hiệu ứng** | Cát là nền của mọi chiêu: bụi khi đáp, dấu chân, vệt lướt. Hạt cát to, ít hạt, viền rõ kiểu truyện tranh |
 | **Âm thanh** | Gió, trống tay, chuông nhỏ, đàn dây |
-| **Tránh** | Bốn người cùng một màu nâu cát. Kestrel giữ **cam đất**, Cresia **hồng hoàng hôn**, Euclid **lam ngọc**, Zafir **lam đêm và đen** |
+| **Tránh** | Mọi người cùng một màu nâu cát. Kestrel giữ **cam đất**, Cresia **hồng hoàng hôn**, Euclid **lam ngọc**, Zafir **lam đêm và đen**, Arthur **lam vương giả và trắng** |
 
 | Tướng | Vai trong hoang mạc | Thời điểm trong ngày |
 |---|---|---|
@@ -41,3 +40,4 @@ Dùng chung cho Cresia, Euclid, Kestrel Dune, Zafir và tướng Lorrane sau nà
 | **Cresia** | Vũ công Đế Đô | Lúc ngày và đêm gặp nhau |
 | **Euclid** | Người gác đền giữ bảo vật | Giữa trưa, trong đền tối |
 | **Zafir** | Kẻ săn đêm | Nửa đêm |
+| **Arthur** | Người chăn lạc đà thành vua | Bình minh |

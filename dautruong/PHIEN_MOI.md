@@ -32,8 +32,8 @@ Auto-battler 1v1 có chỉ số kiểu MOBA, thêm Võ Đài 2v2 (4 đội) và 
 S4 phải thể hiện chất tướng và tạo cảm giác lật kèo: càng khó trúng, càng đánh đổi thì càng mạnh.
 Đủ quy tắc: `HUONG_DAN_TAO_TUONG.md`. Khung chỉ số theo vai trò, trang bị: `VAI_TRO_VA_TRANG_BI.md` mục 1 và 4. **Chỉ mở đúng mục cần.**
 
-## 4. Đang làm: đợt 16 (`DOT_16.md`)
-Dùng file này làm **mẫu trình bày**. Tướng mới viết tiếp vào đây.
+## 4. Đang làm: đợt 17 (`DOT_17.md`)
+Dùng `DOT_17.md` làm **mẫu trình bày**, tướng mới viết tiếp vào đó. `DOT_16.md` đã đủ 9 tướng, không thêm nữa.
 
 | Tướng | Trạng thái |
 |---|---|
@@ -46,9 +46,12 @@ Dùng file này làm **mẫu trình bày**. Tướng mới viết tiếp vào đ
 | **Cresia** — Vũ Công | Xong. Nhật Cung và Nguyệt Song Đao; dạng này gắn ấn, đổi dạng bằng S3 thì gặt; S2 phá 2 ấn thì được dùng lại; Nguyệt Luân là nội tại; Nhật Thực; S4 hai nửa, ấn vô hạn |
 | **Kestrel Dune** — Cung Thủ Diều Hâu | Xong. Đủ 5 lần bắn thì đánh thường thành sát thương chuẩn; S1 đổi kiểu bắn; S4 do AI thiết kế |
 | **Zafir** — Thợ Săn Quỷ Quyệt | Xong. Tên do AI đặt, chưa duyệt. Tàng hình, Nanh vĩnh viễn, S4 kết liễu |
+| **Lazarus** — Trỗi Dậy *(`DOT_17.md`)* | Xong. Tên do AI đặt, chưa duyệt. Vong Linh đổi dạng chiêu, S4 gọi xác địch, bạn đứng dậy; vùng đất chưa chốt |
+| **Arthur** — Vị Vua Được Chọn *(`DOT_17.md`)* | Xong. AI tự thiết kế, chờ người dùng xem. Excalibur cắm giữa sân |
+| **Belphegor** — Đại Tội Lười Biếng *(`DOT_17.md`)* | Xong. Đảo Đen Trắng; nội tại và tên S4 do AI làm |
 | **Aurelion** *(file riêng `DOT_15.md`)* | Xong. Đại Tội Kiêu Ngạo, sáu vũ khí, Vương Quốc Hoàng Kim |
 
-**Hai bí danh chờ người dùng gửi mô tả:** Trỗi Dậy · Vị Vua Được Chọn. *(Augustus được đoán là Thánh Hiệp Sĩ, chưa xác nhận.)* Không tự thiết kế khi chưa có mô tả.
+**Không còn bí danh nào chờ mô tả.** *(Augustus được đoán là Thánh Hiệp Sĩ, chưa xác nhận.)* Không tự thiết kế khi chưa có mô tả.
 
 **Chưa được xác nhận:**
 1. Tên S1 của Antony: "Hòa Kim" đang hiểu là **Hoàng Kim**.
@@ -62,10 +65,10 @@ Dùng file này làm **mẫu trình bày**. Tướng mới viết tiếp vào đ
 
 ## 5. Tránh trùng
 Vùng đất và phe của từng tướng: `THE_GIOI.md`. Thêm tướng thì thêm vào đó.
-**75 tướng đã có tên:** xem `DANH_SACH_TUONG.md`. Cơ chế đã có người giữ: `HUONG_DAN_TAO_TUONG.md` mục 6.1.
-Tên dễ lẫn: Aurelion, Aurelia, Aurum, Augustus; Cresia, Cassia. Đại Tội đã có: Phàm Ăn (Gorm), Kiêu Ngạo (Aurelion), Đố Kỵ (Livor), Lòng Tham (Pactum).
+**78 tướng đã có tên:** xem `DANH_SACH_TUONG.md`. Cơ chế đã có người giữ: `HUONG_DAN_TAO_TUONG.md` mục 6.1.
+Tên dễ lẫn: Aurelion, Aurelia, Aurum, Augustus; Cresia, Cassia. Đại Tội đã có: Phàm Ăn (Gorm), Kiêu Ngạo (Aurelion), Đố Kỵ (Livor), Lòng Tham (Pactum), Lười Biếng (Belphegor).
 
 ## 6. Thêm một tướng thì cập nhật
-`DOT_16.md` · `DANH_SACH_TUONG.md` · `VAI_TRO_VA_TRANG_BI.md` mục 3 (và bảng Đòn Phép nếu là tướng phép) · `HUONG_DAN_TAO_TUONG.md` mục 6.1 · `AI_CHIEN_DAU.md` nếu có cơ chế lạ · số tổng tướng trong `THIET_KE_TONG.md` · lời nhắn ở đầu `BAN_GIAO.md` · mục 4 của file này.
+`DOT_17.md` · `THE_GIOI.md` · `DANH_SACH_TUONG.md` · `VAI_TRO_VA_TRANG_BI.md` mục 3 (và bảng Đòn Phép nếu là tướng phép) · `HUONG_DAN_TAO_TUONG.md` mục 6.1 · `AI_CHIEN_DAU.md` nếu có cơ chế lạ · số tổng tướng trong `THIET_KE_TONG.md` · lời nhắn ở đầu `BAN_GIAO.md` · mục 4 của file này.
 Kiểm bảng lệch cột (không in gì là đạt):
 `awk -F'|' 'FNR==1{p=0}/^\|/{if(p&&NF!=p)print FILENAME,FNR;p=NF;next}{p=0}' *.md`

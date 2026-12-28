@@ -464,7 +464,7 @@ Khung **Vạm vỡ**, nữ. Màu `#c83c50` / `#f2ead8` (ngà) / `#2a2226` (ô đ
 ---
 
 ## ĐỢT 12 — TỪ TRUYỆN
-Khan, Lan, Yuki, Minh nằm ở file riêng: `TAO_HINH_DOT_12.md`. Cassia: mục Ngoại hình trong `DOT_13.md`. Aurelion: mục Ngoại hình trong `DOT_15.md`. Antony, Augustus, Livor, Yamada, Pactum, Euclid, Cresia, Kestrel Dune, Zafir: `DOT_16.md`.
+Khan, Lan, Yuki, Minh nằm ở file riêng: `TAO_HINH_DOT_12.md`. Cassia: mục Ngoại hình trong `DOT_13.md`. Aurelion: mục Ngoại hình trong `DOT_15.md`. Antony, Augustus, Livor, Yamada, Pactum, Euclid, Cresia, Kestrel Dune, Zafir: `DOT_16.md`. Lazarus, Arthur, Belphegor: `DOT_17.md`.
 
 ---
 
