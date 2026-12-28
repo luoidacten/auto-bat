@@ -129,7 +129,7 @@ Cây Sự Sống **thay cho** hai bông hoa hồi máu cũ ở Võ Đài.
 | Hố giữa sân | `~` | Đảo Latter | 🔴 |
 | Cánh diều, gió, cối xay | `J` `X` | Đồi Gió | 🟡 |
 | Đại bác, sàn nghiêng, lan can | `U` | Con Tàu Lucas | 🟡 |
-| Kệ sách, bảng đen | `B` `E` | Học Viện | 🟡 |
+| Laser trần, gương xoay | `B` | Học Viện | 🟡 |
 | Băng chuyền, máy dập, cần đảo chiều | `>` `<` `W` `N` | Xưởng Cơ Khí | 🟡 |
 
 **Luật chung cho mọi món phải bấm:** đứng cạnh trong 1 đv, giữ yên đủ thời gian ghi ở từng món, trúng đòn của tướng là phải làm lại. Ai cũng dùng được, và **mọi món đều đánh trúng cả người bấm**.
@@ -149,7 +149,7 @@ Cây Sự Sống **thay cho** hai bông hoa hồi máu cũ ở Võ Đài.
 | **Đảo Latter** 🆕 | 32 × 24 | 🕳 cả trong lẫn ngoài | Hố lớn giữa đảo, thỉnh thoảng thổi ngược | Nhảy qua hố đúng lúc nó thổi |
 | **Đồi Gió** 🆕 | 32 × 24 | 🧱 hai bên, 🕳 trên dưới | Gió đẩy mọi người | Thuận gió đẩy xa hơn, bám diều thoát thân |
 | **Con Tàu Lucas** 🆕 | 40 × 18 | 🧱 hai đầu, 🕳 hai mạn | Sàn nghiêng, đại bác bắn ngang boong | Lan can chỉ đỡ được một lần |
-| **Học Viện** 🆕 | 32 × 24 | 🧱 | Bảng đen ra bài thi, kệ sách đổ dây chuyền | Làm bài trước địch để lấy thưởng |
+| **Học Viện** 🆕 | 32 × 24 | 🧱 | Laser từ trần rạch xuống sàn, bật qua gương | Xoay gương phút chót để bẻ tia vào địch |
 | **Xưởng Cơ Khí** 🆕 | 32 × 24 | 🧱 | Băng chuyền chở người vào máy dập | Đảo chiều băng đúng lúc |
 
 ## 6. Từng sân
@@ -780,63 +780,55 @@ Rìa không vỡ, dùng vòng lửa. Mỗi trận một Hoa Sinh Mệnh, nở **
 **Đánh thế nào:** tàu hẹp nên lúc nào cũng gần mạn. Nhớ đoạn lan can nào đã gãy. Tàu nghiêng cùng hướng đại bác là lúc bắn. **Tướng đánh gần** hợp vì ít chỗ chạy; **đánh xa** dùng chiều dài boong và ba cột buồm. Lucas là ai thì **chờ người dùng kể**.
 
 ### 6.13. 🆕 Học Viện
-**Vùng:** Học Viện Latory, Thành Phố Up. **Cảnh:** đại sảnh thư viện trần kính, kệ sách cao, bàn học, cầu thang xoắn, giấy bay, học viên bóng mờ đứng xem trên lầu. Ba màu: gỗ óc chó `#6b4630`, xanh học viện `#2f5d9b`, đèn vàng `#ffd37a`.
+**Vùng:** Học Viện Latory, Thành Phố Up. **Cảnh:** đại sảnh thí nghiệm mái vòm kính, kệ sách cao sát tường, trên trần treo cỗ máy laser như kính thiên văn khổng lồ tự xoay, dưới sàn là sáu tấm gương trên bệ đồng, giữa sân là trụ pha lê. Ba màu: gỗ óc chó `#6b4630`, xanh học viện `#2f5d9b`, tia laser đỏ hồng `#ff3d6e`.
 ```
  ----------------------------------------------------------------
 |................................................................|
-|................................E...............................|
-|......................................M.........................|
-|.........................................................L......|
 |................................................................|
-|.............BBB...BBB..BBB.....................................|
-|.............BBB...BBB..BBB.....H....................OOOO.......|
-|.............BBB...BBB..BBB.............==========...OOOO.......|
-|.............BBB...BBB..BBB.....................................|
-|..............................====..............................|
-|..............................====..............................|
-|..............................====..............................|
-|........1.............S.......====........S.............2.......|
-|..............................====..............................|
-|..............................====..............................|
-|.....................................BBB..BBB...BBB.............|
-|.......OOOO...==========.............BBB..BBB...BBB.............|
-|.......OOOO.....................H....BBB..BBB...BBB.............|
-|.....................................BBB..BBB...BBB.............|
+|...........========..........M....BBB...........................|
+|...........========................BBBB..................L......|
+|.....................................BBB........................|
+|............BBB.................................................|
+|............BBBBB...............H...............................|
+|..............BBBB.......BBB.............##########.............|
+|.......................BBBB.....................................|
+|......................BBB.......................................|
 |................................................................|
+|..............................OOOO..............................|
+|........1.............S.......OOOO........S.............2.......|
 |................................................................|
-|......L..................M......................................|
-|................................E...............................|
+|.......................................BBB......................|
+|.....................................BBBB.......................|
+|.............##########.............BBB.......BBBB..............|
+|................................H..............BBBBB............|
+|.................................................BBB............|
+|........................BBB.....................................|
+|.........................BBBB................========...........|
+|......L....................BBB....M..........========...........|
+|................................................................|
 |................................................................|
  ----------------------------------------------------------------
 ```
 | Vị trí | |
 |---|---|
 | Xuất phát | (−12; 0) · (12; 0) |
-| Cột, bán kính 0,9 | (−11,4; 5) · (11,4; −5) |
-| Tường thấp | (0; 0) dài 5, dọc · (−6,4; 4,6) dài 4, nằm ngang · (6,4; −4,6) dài 4, nằm ngang |
+| Cột, bán kính 1,1 | (0; 0) |
+| Tường cao | (−7; 4,6) dài 4,4, nằm ngang · (7; −4,6) dài 4,4, nằm ngang |
+| Tường thấp | (−8,4; −9) dài 3,4, nằm ngang · (8,4; 9) dài 3,4, nằm ngang |
 | Đá Tỏa Sáng | (−5; 0) · (5; 0) |
 | Cây Sự Sống | (−12,6; 9) · (12,6; −9) |
 | Hoa Sinh Mệnh *(mỗi hiệp mọc ngẫu nhiên một trong các chỗ)* | (0; 5,6) · (0; −5,6) |
-| Kệ sách | (−8,6; −5) dài 4, dọc · (−5,9; −5) dài 4, dọc · (−3,2; −5) dài 4, dọc · (8,6; 5) dài 4, dọc · (5,9; 5) dài 4, dọc · (3,2; 5) dài 4, dọc |
-| Bảng đen | (0; −10,8) · (0; 10,8) |
-| Cây Sức Mạnh | (3,4; −9,2) · (−3,4; 9,2) |
+| Gương xoay | (−8,6; −5,4) dài 2,6, nghiêng 45° · (−3,6; −3,4) dài 2,6, nghiêng −45° · (−2,6; 8,4) dài 2,6, nghiêng 45° · (8,6; 5,4) dài 2,6, nghiêng 45° · (3,6; 3,4) dài 2,6, nghiêng −45° · (2,6; −8,4) dài 2,6, nghiêng 45° |
+| Cây Sức Mạnh | (−1,4; −9,6) · (1,4; 9,6) |
 
 | Nguy hiểm | |
 |---|---|
-| **Kệ sách** `B` | Tường cao. Trúng **3 chiêu**, hoặc có người bị **đẩy vào**, thì đổ về phía đối diện bên bị đánh: báo 0,6 giây, đè dải rộng 2,7 đv: 90 +9/cấp, choáng 0,7 giây. **Đè trúng kệ bên cạnh thì kệ đó đổ tiếp** sau 0,3 giây; một người chỉ chịu một kệ mỗi dây. Đổ xong thành đống sách: không chặn gì, đi qua chậm 30%. Đầu hiệp sau dựng lại |
-| **Bài Thi** `E` | Giây 12, rồi mỗi **20 giây**, chuông reo, hai bảng đen cùng hiện **một đề giống nhau** cho cả hai bên, làm trong **10 giây**. Ai xong **trước** thì nhận thưởng, không ai xong thì thôi |
+| **Laser trần** | Từ giây 10, mỗi **9 giây**, mỗi tướng một tia bắn từ trần xuống cách họ 4 đv, rồi **rạch một đường trên sàn** về phía họ. Báo **1,2 giây**: hiện sẵn **cả đường tia sẽ chạy**, kể cả chỗ bật gương. Tia rộng 1,2 đv, chạy 9 đv mỗi giây, dài tối đa **16 đv**. Trúng: 90 +9/cấp và chậm 40% trong 1 giây, mỗi tia trúng một người một lần |
+| **Gặp địa hình** | **Tường cao, cột, trụ pha lê: tia dừng**, đứng sau là an toàn. **Tường thấp: tia đi qua.** **Gương: tia bật lại** theo đúng góc, đau thêm **30%** mỗi lần bật, tối đa 3 lần |
+| **Gương xoay** `B` | Chặn người và đạn như tường cao. Trúng **một đòn bất kỳ** của tướng thì xoay **45°**, mỗi gương 1,5 giây mới xoay tiếp. Xoay trong lúc báo thì đường tia đổi theo ngay |
+| **Khai Hỏa** | Giây **30, 50** và mỗi 20 giây sau: máy bắn thẳng vào **trụ pha lê giữa sân**, trụ tách thành **bốn tia chữ X** chạy ra bốn góc, dài 20 đv, cùng luật bật gương. Báo **2 giây** |
 
-| Đề | Làm gì | Thưởng |
-|---|---|---|
-| **Thực Hành** | Trúng 2 chiêu lên địch | +15% sát thương 8 giây |
-| **Thể Dục** | Chạy tới bảng đen gần mình rồi sang bảng còn lại | +25% tốc chạy 8 giây, đường chạy sáng lên |
-| **Vật Lý** | Đẩy, kéo hoặc khống chế địch 1 lần | Khiên 12% máu tối đa 6 giây |
-| **Kỷ Luật** | Không trúng đòn 4 giây liền **và** đang đứng trong 9 đv quanh giữa sân | Giảm 25% hồi chiêu còn lại của S4 |
-
-- Đề ngẫu nhiên, không lặp lại đề vừa ra. Tướng không có chiêu đẩy hay khống chế thì đề Vật Lý đổi thành "đánh trúng 4 đòn thường".
-- **Học bù:** bên **thua hiệp trước** nhận thưởng gấp rưỡi. Thưởng cho cả đội ở Võ Đài.
-
-**Đánh thế nào:** nghe chuông là đổi mục tiêu: có lúc nên lao vào, có lúc nên né. Đứng giữa dãy kệ là đứng trong bẫy của người biết đẩy. **Tướng nhiều chiêu nhỏ** hợp; **tướng dồn hết vào một chiêu** thiệt.
+**Đánh thế nào:** tia nhắm vào mình là vũ khí của mình: đứng sao cho địch hoặc một tấm gương nằm trên đường tia, rồi bước ra. Đánh vào gương phút chót để bẻ tia sang địch đang tưởng mình an toàn. Bị dồn thì nấp sau tường cao, đẩy địch ra khỏi chỗ nấp lúc tia chạy. Người thấp máu vẫn lật được bằng một cú xoay gương, nên hiệp chưa bao giờ xong sớm. **Tướng cơ động, tướng đẩy** hợp; **tướng chậm** nên ôm tường cao.
 
 ### 6.14. 🆕 Xưởng Cơ Khí
 **Vùng:** Vương Quốc Hơi Nước Watty. **Cảnh:** nhà xưởng gạch đỏ, bánh răng lớn quay trên tường, ống đồng phun hơi, xác robot nằm trên băng chuyền trôi ra lò. Ba màu: đồng `#b8733a`, thép `#5c6670`, lửa lò `#ff7a2e`.
@@ -907,7 +899,7 @@ Rìa không vỡ, dùng vòng lửa. Mỗi trận một Hoa Sinh Mệnh, nở **
 - **Bắn mò:** chỉ khi vùng đoán nhỏ hơn 3 đv và chiêu không phải chiêu cuối.
 - **Hoa Sinh Mệnh:** bắt đầu ăn khi không thấy địch và địch ít nhất 5 giây chưa xuất hiện gần đó, hoặc địch đang bị khống chế từ 1,5 giây. Thấy địch ăn: bỏ mọi việc, tới phá bằng đòn xa nhất. Giây 30 thì đã phải đứng trong 8 đv quanh hoa.
 - **Quả vàng** đáng đi lấy nếu cách dưới 8 đv và máu trên 40%.
-- **Món phải bấm:** dùng khi địch nằm trong vùng trúng hoặc sẽ đi vào trong 1 giây; không bấm khi chính mình đứng trong vùng.
+- **Món phải bấm:** dùng khi địch nằm trong vùng trúng hoặc sẽ đi vào trong 1 giây; không bấm khi chính mình đứng trong vùng. Học Viện: thử tính đường tia nếu xoay từng gương một nấc, có nấc nào trúng địch mà không trúng mình thì đánh gương đó.
 - **Sân vực, hố:** đứng cách mép ít nhất 2,5 đv khi địch còn chiêu đẩy; Đồi Gió là 4 đv phía cuối gió.
 - **Độ khó:** Dễ sai số máu ±25%, quên sau 3 giây. Khó sai số ±8%, nhớ 8 giây.
 
@@ -971,7 +963,7 @@ Không viết lại từ đầu. **Sổ tay từng tướng, chuỗi chiêu, lu�
 12. Con Tàu: đẩy hai lần vào cùng một đoạn lan can: lần đầu dội lại, lần sau rớt.
 13. Đảo Rune, chữ Lực: chiêu đẩy 3 đv thành 5 đv *(chạm trần)*.
 14. Cây Sức Mạnh: S1 còn 8 giây, đánh 3 đòn liền thì còn khoảng 3,4 giây *(trừ thêm thời gian đánh)*. Bắn cây từ 5 đv: không ăn được. A ăn 2 lượt, B đánh đòn thứ ba: B được lượt đó.
-15. Học Viện: đẩy người vào kệ đầu dãy, cả ba kệ đổ nối nhau, người bị đè chỉ mất máu một lần. Hai bên xong bài cùng lúc: cả hai được nửa thưởng.
+15. Học Viện: tia tới tường cao thì dừng, tới tường thấp thì đi qua. Tia chạy ngang gặp gương nghiêng 45° thì rẽ vuông góc, đau thêm 30%. Xoay gương khi còn 0,2 giây báo: đường tia vẫn đổi và vạch báo đổi theo.
 16. Xưởng: đứng yên trên băng 3 giây thì trôi 6 đv. Gạt cần: đổi hướng ngay, 5 giây sau về như cũ.
 17. Máy chơi trên cả 14 sân, mỗi sân 20 trận: không kẹt vào tường quá 1 giây, không tự đi xuống vực hoặc hố lần nào.
 18. **Cân bằng:** máy đấu máy 100 trận mỗi sân, hai bên cùng tướng: tỉ lệ thắng bên trái 47–53%. Hiệp kết thúc vì rớt vực không quá 35% ở sân vực. Hoa Sinh Mệnh được ăn trong 25–45% số hiệp.
