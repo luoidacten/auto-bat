@@ -14,9 +14,9 @@
 | Khi nào | Chuyện gì |
 |---|---|
 | Trước tất cả | Percy tìm thấy cái cây. Từ đó hắn không già thêm ngày nào |
-| Năm đầu | Percy lạc vào Navly, gặp Elara |
-| Vài chục năm sau đó | Hai người sống cùng nhau, Lucy ra đời. Elara nhận ra hắn không già đi |
-| Rồi | Percy bỏ đi theo dấu cái cây |
+| Năm đầu | Percy lạc vào Navly, gặp Elara. Lucy ra đời không lâu sau |
+| Khoảng 30 năm sau đó | Cả nhà sống cùng nhau. Elara nhận ra hắn không già đi |
+| Lucy 3 tuổi *(30 năm)* | Percy bỏ đi theo dấu cái cây. Lucy còn quá nhỏ để nhớ mặt cha |
 | Lucy 10 tuổi *(100 năm)* | Percy về lần cuối, tặng nỏ, rồi lại đi |
 | Ít lâu sau | Aria ra đời |
 | Hiện tại | Lucy đã trưởng thành và rời nhà. Aria còn nhỏ, đi cùng Oktava. Percy vẫn trông như ngoài hai mươi |
@@ -30,7 +30,7 @@ Percy bước vào Navly với một tấm bản đồ vẽ sai và một đôi 
 
 "Vậy chắc ta phải ở lại lâu đấy."
 
-Hắn ở lại thật. Mùa đông đầu tiên, Elara dạy hắn phân biệt tiếng gió với tiếng thú. Mùa đông thứ mười, hắn làm hỏng cây cung của cô rồi sửa lại, bắn còn xa hơn trước. Mùa đông thứ ba mươi, Elara nhìn hắn ngủ bên bếp lửa và đếm. Không một sợi tóc bạc. Không một nếp nhăn.
+Hắn ở lại thật. Mùa đông đầu tiên, Elara dạy hắn phân biệt tiếng gió với tiếng thú. Mùa đông thứ hai, trong nhà có thêm tiếng trẻ con. Mùa đông thứ mười, hắn làm hỏng cây cung của cô rồi sửa lại, bắn còn xa hơn trước. Mùa đông thứ ba mươi, Lucy mới lên ba, ngủ gục trên ngực cha bên bếp lửa. Elara nhìn hắn và đếm. Không một sợi tóc bạc. Không một nếp nhăn.
 
 Cô đã chuẩn bị tinh thần để mất một người chồng vì tuổi già. Cô chưa từng nghĩ mình sẽ mất hắn vì một lý do khác.
 
