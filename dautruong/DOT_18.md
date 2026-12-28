@@ -143,7 +143,7 @@ Vũ khí: **nỏ nhỏ đeo cổ tay** *(đánh thường tầm 2.8)* và **dao 
 | **S1 — Tinh Linh Tiễn** · 10→7s · 40 | Mũi tên 8 đv, trúng tướng đầu tiên: 60→180 +65% SMVL, chậm 35% 1.5s, **câm lặng 1s**. Bắn khi địch **chưa thấy Lucy** trong 1s trước đó: thay câm lặng bằng **choáng 1.2s** | **Dấu Tên:** đòn thường trúng tướng +1 dấu, giữ 5s. Đủ **5**: nổ 5→9% máu tối đa của địch *(vật lý)* |
 | **S2 — Ẩn Nấp** · 14→10s · 45 | Tàng hình **1.5s**. Còn đứng sát tường, cột *(1 đv)* hoặc trong bụi thì **kéo dài mãi** | **Rời Bóng:** đứng yên 1.5s, vào bụi, hoặc 4s không giao tranh thì **tự ẩn nấp**. Thoát tàng hình hoặc ra khỏi bụi: đòn kế **chắc chắn chí mạng**, +30→50% tốc đánh 3s, và thành **Đòn Cường Hóa** |
 | **S3 — Kỹ Thuật** · 15→11s · 50 | Dịch chuyển tới một chỗ trong 5 đv, tàng hình 1s. Chỗ đó có tướng địch trong 3 đv: đòn kế là **Đòn Cường Hóa, bỏ qua hồi** | — |
-| **P — Bước Lá** · 8s · 20 | Lướt 2.5 đv, +25% tốc chạy 2s | — |
+| **P — Bước Lá** · 8s · 20 | **Lướt đâm dao** 2.5 đv theo hướng chọn, xuyên qua địch: 35 +7/cấp +50% SMVL lên mọi kẻ trên đường, +25% tốc chạy 2s | **Đâm từ trong tàng hình:** nhát này **chắc chắn chí mạng** |
 
 **Đòn Cường Hóa** *(hồi 3s)*: lao dao tới địch trong **4 đv**: 100% SMVL +30 +6/cấp, rồi **đạp mạnh** làm địch lùi 1 đv, Lucy bật lùi 3 đv và **tàng hình thật 1s**.
 
@@ -158,6 +158,7 @@ Vũ khí: **nỏ nhỏ đeo cổ tay** *(đánh thường tầm 2.8)* và **dao 
 | Chuỗi | Các bước |
 |---|---|
 | **Từ trong bóng** | Ẩn sát tường → S1 *(choáng 1.2s)* → Đòn Cường Hóa chí mạng → tàng hình thật → đi |
+| **Đâm từ bóng** | Đang ẩn → P đâm xuyên, chí mạng → Đòn Cường Hóa chí mạng → tàng hình thật |
 | **Hai lần đạp** | Đòn Cường Hóa → S3 tới cạnh địch → Đòn Cường Hóa ngay |
 | **Trả lại tất cả** | S4 trúng → bắn cung dài đủ 5 dấu tên → S1 → Kết Tích |
 | **Thoát** | P → S3 ra sau cột → tự ẩn nhờ sát tường |
@@ -170,7 +171,7 @@ Vũ khí: **nỏ nhỏ đeo cổ tay** *(đánh thường tầm 2.8)* và **dao 
 5. **Địch "chưa thấy Lucy"** xét liên tục 1s trước lúc bắn: đang tàng hình, sau tường, hoặc trong bụi đều tính.
 6. **Tự ẩn nấp** cần 1.5s sau lần hiện hình gần nhất. Choáng 1.2s của S1 tính vào trần khống chế chung.
 7. **Đòn Cường Hóa** tính là chiêu nên được đẩy. Bật lùi dừng ở mép vực. Địch chết vì nhát dao thì không đạp, vẫn bật lùi. Hết hồi mà không có điều kiện Rời Bóng hoặc S3 thì không tự có.
-8. **S3** phải tới chỗ có sàn, xuyên tường được.
+8. **S3** phải tới chỗ có sàn, xuyên tường được. **P** không xuyên tường, dừng ở mép vực, mỗi địch dính một lần. Không ở trong tàng hình thì vẫn chí mạng theo tỉ lệ thường. "Đang tàng hình" xét lúc bấm, gồm cả Ẩn Nấp và tàng hình thật. Đâm trúng tướng thì hiện hình, **không làm mất** đòn Rời Bóng kế tiếp; đâm trượt thì vẫn còn ẩn. P không tính là đòn thường: không cộng Dấu Tên, không nhún, không dùng mất Phản Ảnh.
 9. **S4** lao dao trượt: vẫn có tầm nhìn, tốc chạy, cung dài; người đầu tiên trúng đòn thường sẽ bị Đánh Dấu nhưng phần ghi giảm còn một nửa. Hết giờ mà chưa bấm lại: Kết Tích tự bắn về phía kẻ bị Đánh Dấu. Phần ghi **không** tính sát thương của chính Kết Tích. Trần 65% máu tối đa tính nhát lao dao cộng Kết Tích.
 10. Đang cung dài: không có Đòn Cường Hóa; Rời Bóng thì đòn kế chỉ chắc chắn chí mạng.
 
@@ -190,6 +191,7 @@ Vũ khí: **nỏ nhỏ đeo cổ tay** *(đánh thường tầm 2.8)* và **dao 
 | S2 | Ngón tay lên môi | Người trong dần từ chân | Chỉ còn hai mắt sáng rồi tắt |
 | Đòn Cường Hóa | Đảo ngược dao | Lao ra từ bóng tối | Cú đạp hai chân, địch trượt, khựng vừa, lộn ngược rồi biến mất |
 | S3 | Xoay một vòng | Tan thành lá | Lá tụ lại thành người |
+| P | Hạ thấp người, dao ngang hông | Lao vụt, vệt dao mảnh màu chanh | Vết cắt hiện trễ sau lưng địch; từ tàng hình: vệt đậm, chớp trắng, khựng vừa |
 | S4 | Mắt sáng, tai động | Vòng sóng lan khắp sân, viền mọi người hiện rõ | Cung dài mở ra từ ánh sáng |
 | Kết Tích | Lộn ngược trên không | Kéo căng khi đầu chúc xuống | Mọi vết thương cũ trên địch sáng lên rồi nổ cùng lúc |
 
@@ -212,6 +214,7 @@ Vũ khí: **nỏ nhỏ đeo cổ tay** *(đánh thường tầm 2.8)* và **dao 
 - **Trước giao tranh:** ẩn sát tường hoặc bụi, chờ địch vào 6–8 đv thì S1 choáng.
 - **Đánh rồi rời:** Đòn Cường Hóa xong thì dùng 1s tàng hình thật để đổi hướng, **không** quay lại cùng phía. Vào lại khi Đòn Cường Hóa hồi.
 - **Nhún** theo vòng tròn quanh địch ở 2.5 đv; máu dưới 40% thì nhún ra xa.
+- **P** đang ẩn và địch trong 2.5 đv thì đâm xuyên qua để mở đầu; địch dưới 25% máu thì dùng để kết liễu. S3 đang hồi thì giữ P để thoát.
 - **S3** ưu tiên nối Đòn Cường Hóa lần hai khi địch dưới 50% máu; không thì giữ để thoát.
 - **S4:** lao dao khi địch vừa dùng lướt hoặc đang bị choáng. **Kết Tích** khi đủ giết, khi còn 1s, hoặc khi địch áp sát trong 2 đv.
 - **Sân không có tường, bụi:** dựa vào đứng yên 1.5s và tàng hình thật.
@@ -334,7 +337,8 @@ Vũ khí: **nỏ nhỏ đeo cổ tay** *(đánh thường tầm 2.8)* và **dao 
 6. Đòn Cường Hóa → S3 cạnh địch: có ngay Đòn Cường Hóa thứ hai.
 7. Trong S4 gây 1000 lên kẻ bị Đánh Dấu, cấp 3, 250 SMVL: Kết Tích = 300 + 175 + 550 = 1025 trước giáp, rồi áp trần.
 8. Nhún liên tục ở mép vực: không bao giờ tự rớt.
-9. AI: tỉ lệ đòn đầu tiên mỗi lần giao tranh xuất phát từ tàng hình ít nhất 50%.
+9. P cấp tướng 9, 250 SMVL, địch 0 giáp: 98 + 125 = 223. Bấm khi đang tàng hình, hệ số chí mạng ×1.75: 390, và đòn kế vẫn là Đòn Cường Hóa chí mạng. Đâm trượt: vẫn tàng hình.
+10. AI: tỉ lệ đòn đầu tiên mỗi lần giao tranh xuất phát từ tàng hình ít nhất 50%.
 
 **Grimm**
 1. Đi về phía địch đứng yên 5s: +30. Địch quay lưng chạy cùng lúc: tối đa +16 mỗi giây.
